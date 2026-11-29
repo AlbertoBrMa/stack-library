@@ -5,7 +5,7 @@ import tseslint from "typescript-eslint";
 // Reglas de ~/.claude/RULES.md: 1 (promesas capturadas), 7 (≤250 líneas), 8 (funciones ≤50),
 // 9 (sin restos de depuración), 10 (tipado explícito) y 11 (anidamiento ≤4).
 export default tseslint.config(
-  { ignores: ["dist/", "node_modules/", ".astro/", ".venv/"] },
+  { ignores: ["dist/", "node_modules/", ".astro/", ".venv/", ".venv-*/"] },
   js.configs.recommended,
   ...tseslint.configs.strictTypeChecked,
   ...astro.configs["flat/recommended"],

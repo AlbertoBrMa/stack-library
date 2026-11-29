@@ -9,7 +9,7 @@ file=$(jq -r '.tool_input.file_path // .tool_response.filePath // empty')
 [[ -n "$file" && -f "$file" ]] || exit 0
 
 case "$file" in
-    "$project_dir"/.venv/* | "$project_dir"/dist/* | "$project_dir"/node_modules/*) exit 0 ;;
+    "$project_dir"/.venv/* | "$project_dir"/.venv-*/* | "$project_dir"/dist/* | "$project_dir"/node_modules/*) exit 0 ;;
 esac
 
 output=""

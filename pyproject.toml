@@ -7,7 +7,7 @@ requires-python = ">=3.13"
 [tool.ruff]
 line-length = 100
 target-version = "py313"
-extend-exclude = [".venv", "dist", "node_modules"]
+extend-exclude = [".venv", ".venv-*", "dist", "node_modules"]
 
 [tool.ruff.lint]
 preview = true
@@ -35,7 +35,7 @@ max-nested-blocks = 4
 strict = true
 mypy_path = "tools"
 python_version = "3.13"
-exclude = ["^\\.venv/", "^dist/", "^node_modules/"]
+exclude = ["^\\.venv(-[^/]+)?/", "^dist/", "^node_modules/"]
 
 [tool.pytest.ini_options]
 testpaths = ["tools/tests"]
