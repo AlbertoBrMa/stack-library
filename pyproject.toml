@@ -1,0 +1,33 @@
+[project]
+name = "stack-library"
+version = "0.1.0"
+description = "Herramientas Python de la biblioteca técnica (comprobación de ejemplos de los capítulos)."
+requires-python = ">=3.13"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+extend-exclude = [".venv", "dist", "node_modules"]
+
+[tool.ruff.lint]
+preview = true
+explicit-preview-rules = true
+select = [
+    "E", "F", "W", "I", "B", "UP", "SIM", "RUF",
+    "BLE", "S", "TRY",
+    "C90", "PLR0915", "PLR1702", "PLR2004",
+    "T10", "T20",
+    "ANN",
+]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.pylint]
+max-statements = 40
+max-nested-blocks = 4
+
+[tool.mypy]
+strict = true
+python_version = "3.13"
+exclude = ["^\\.venv/", "^dist/", "^node_modules/"]

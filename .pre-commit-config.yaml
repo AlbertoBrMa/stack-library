@@ -1,0 +1,30 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: ruff
+        entry: .venv/bin/ruff check
+        language: system
+        types: [python]
+      - id: mypy
+        name: mypy
+        entry: .venv/bin/mypy .
+        language: system
+        types: [python]
+        pass_filenames: false
+      - id: eslint
+        name: eslint
+        entry: mise x -- npx --no-install eslint
+        language: system
+        files: \.(ts|astro|js|mjs)$
+      - id: astro-check
+        name: astro check (tipos)
+        entry: mise x -- npx --no-install astro check
+        language: system
+        files: \.(ts|astro)$
+        pass_filenames: false
+      - id: file-length
+        name: longitud de ficheros (regla 7)
+        entry: scripts/check-file-length.sh
+        language: system
+        files: \.(py|ts|astro|js|mjs|css|sh)$
