@@ -1,0 +1,20 @@
+---
+import BookCard from "../components/BookCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { loadBooks } from "../lib/books";
+
+const books = await loadBooks();
+---
+
+<BaseLayout title="Mi biblioteca técnica">
+  <main class="library">
+    <header>
+      <p class="library-kicker">Biblioteca</p>
+      <h1>Mi biblioteca técnica</h1>
+      <p class="library-lead">Libros-guía para entender cómo funcionan las cosas por dentro.</p>
+    </header>
+    <div class="shelf">
+      {books.map((book) => <BookCard book={book} />)}
+    </div>
+  </main>
+</BaseLayout>

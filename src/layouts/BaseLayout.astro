@@ -1,0 +1,26 @@
+---
+import "../styles/base.css";
+
+interface Props {
+  title: string;
+  accent?: string;
+  description?: string;
+}
+
+const { title, accent, description = "Biblioteca técnica personal" } = Astro.props;
+const accentStyle = accent ? `--accent: ${accent};` : undefined;
+---
+
+<!doctype html>
+<html lang="es" style={accentStyle}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

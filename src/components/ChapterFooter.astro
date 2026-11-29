@@ -1,0 +1,38 @@
+---
+import type { Chapter } from "../lib/books";
+import { chapterUrl } from "../lib/paths";
+
+interface Props {
+  bookId: string;
+  chapter: Chapter;
+  previous: Chapter | undefined;
+  next: Chapter | undefined;
+}
+
+const { bookId, chapter, previous, next } = Astro.props;
+---
+
+<footer class="chapter-footer">
+  <label class="read-toggle">
+    <input type="checkbox" id="read-check" data-chapter={chapter.number} />
+    Marcar como leído
+  </label>
+  <nav class="chapter-nav" aria-label="Capítulos">
+    {
+      previous && (
+        <a class="prev" href={chapterUrl(bookId, previous.slug)}>
+          <small>← Anterior</small>
+          <span>{previous.title}</span>
+        </a>
+      )
+    }
+    {
+      next && (
+        <a class="next" href={chapterUrl(bookId, next.slug)}>
+          <small>Siguiente →</small>
+          <span>{next.title}</span>
+        </a>
+      )
+    }
+  </nav>
+</footer>

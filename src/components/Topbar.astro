@@ -1,0 +1,23 @@
+---
+import { url } from "../lib/paths";
+
+interface Props {
+  bookTitle: string;
+  total: number;
+}
+
+const { bookTitle, total } = Astro.props;
+---
+
+<header class="topbar">
+  <button type="button" id="menu-btn" class="icon-btn menu-btn" aria-label="Abrir índice" aria-controls="sidebar" aria-expanded="false">☰</button>
+  <a class="brand" href={url()} title="Volver a la biblioteca">
+    <span class="brand-logo" aria-hidden="true">▤</span>
+    <span class="brand-title">{bookTitle}</span>
+  </a>
+  <div class="search">
+    <input type="search" id="search-input" placeholder="Buscar en el libro…" autocomplete="off" aria-label="Buscar en el libro" />
+    <div id="search-results" class="search-results" hidden></div>
+  </div>
+  <span id="read-counter" class="read-counter" title="Capítulos leídos">0/{total} leídos</span>
+</header>

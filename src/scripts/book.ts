@@ -1,0 +1,18 @@
+import { initAsk } from "./ask";
+import { initCopyButtons } from "./copy-code";
+import { readBookContext } from "./dom";
+import { initDrawer } from "./drawer";
+import { initProgress } from "./progress";
+import { initSearch } from "./search";
+
+export function initBook(): void {
+  const context = readBookContext();
+  if (!context) {
+    return;
+  }
+  initDrawer();
+  initProgress(context);
+  initSearch(context);
+  initAsk(context);
+  initCopyButtons();
+}

@@ -1,0 +1,19 @@
+---
+import type { Book } from "../lib/books";
+import { bookUrl } from "../lib/paths";
+import PartList from "./PartList.astro";
+
+interface Props {
+  book: Book;
+  currentChapter?: number | undefined;
+}
+
+const { book, currentChapter } = Astro.props;
+---
+
+<aside id="sidebar" class="sidebar" aria-label="Índice del libro">
+  <a class="toc-cover" href={bookUrl(book.id)}>Portada</a>
+  <nav class="toc">
+    <PartList bookId={book.id} parts={book.parts} currentChapter={currentChapter} />
+  </nav>
+</aside>

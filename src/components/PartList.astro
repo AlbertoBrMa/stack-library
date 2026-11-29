@@ -1,0 +1,35 @@
+---
+import type { Part } from "../lib/books";
+import { chapterUrl } from "../lib/paths";
+
+interface Props {
+  bookId: string;
+  parts: Part[];
+  currentChapter?: number | undefined;
+}
+
+const { bookId, parts, currentChapter } = Astro.props;
+---
+
+{
+  parts.map((part) => (
+    <>
+      <h3 class="part-name">{part.name}</h3>
+      <ol class="part-chapters">
+        {part.chapters.map((chapter) => (
+          <li>
+            <a
+              class="toc-link"
+              href={chapterUrl(bookId, chapter.slug)}
+              data-chapter={chapter.number}
+              aria-current={chapter.number === currentChapter ? "page" : undefined}
+            >
+              <span class="toc-num">{chapter.number}</span>
+              <span class="toc-title">{chapter.title}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </>
+  ))
+}

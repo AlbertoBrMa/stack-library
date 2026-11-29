@@ -1,0 +1,237 @@
+.reading {
+  max-width: var(--measure);
+  margin: 0 auto;
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  line-height: 1.7;
+}
+
+.reading h1,
+.reading h2,
+.reading h3,
+.reading summary,
+.reading table {
+  font-family: var(--font-sans);
+}
+
+.chapter-kicker {
+  margin: 0;
+  color: var(--accent);
+  font: 700 0.8rem var(--font-sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.chapter-head h1 {
+  margin: 0.2em 0 0.6em;
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+  line-height: 1.2;
+}
+
+.mini-toc {
+  margin: 0 0 2em;
+  padding: 12px 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg-soft);
+  font: 0.92rem var(--font-sans);
+}
+
+.mini-toc ol {
+  margin: 0;
+  padding-left: 1.3em;
+}
+
+.mini-toc a {
+  color: var(--ink);
+}
+
+.sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin-top: 2.2em;
+  border-bottom: 1px solid var(--line);
+}
+
+.sec-head h2 {
+  margin: 0 0 0.3em;
+  font-size: 1.45rem;
+  line-height: 1.3;
+}
+
+.sec-anchor {
+  color: inherit;
+  text-decoration: none;
+}
+
+.ask-btn {
+  flex: none;
+  margin-bottom: 0.4em;
+  padding: 3px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--blue);
+  font: 600 0.8rem var(--font-sans);
+  cursor: pointer;
+}
+
+.ask-btn:hover {
+  border-color: var(--blue);
+  background: var(--blue-bg);
+}
+
+.reading :not(pre) > code {
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  background: var(--bg-soft);
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  overflow-wrap: anywhere;
+}
+
+.reading pre {
+  position: relative;
+  margin: 1.2em 0;
+  padding: 14px 16px;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.shiki {
+  background-color: var(--shiki-light-bg) !important;
+}
+
+.shiki span {
+  color: var(--shiki-light);
+}
+
+@media (prefers-color-scheme: dark) {
+  .shiki {
+    background-color: var(--shiki-dark-bg) !important;
+  }
+
+  .shiki span {
+    color: var(--shiki-dark);
+  }
+}
+
+.reading table {
+  display: block;
+  max-width: 100%;
+  margin: 1.2em 0;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.reading th,
+.reading td {
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.reading th {
+  background: var(--bg-soft);
+}
+
+.admonition {
+  margin: 1.4em 0;
+  padding: 12px 16px;
+  border-left: 4px solid var(--yel);
+  border-radius: 0 8px 8px 0;
+  background: var(--yel-bg);
+}
+
+.admonition-title {
+  margin: 0 0 0.3em;
+  font: 700 0.95rem var(--font-sans);
+}
+
+.admonition > :last-child {
+  margin-bottom: 0;
+}
+
+details.ej {
+  margin: 1em 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+details.ej > summary {
+  padding: 12px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+details.ej[open] > summary {
+  border-bottom: 1px solid var(--line);
+}
+
+details.ej > :not(summary) {
+  margin-left: 16px;
+  margin-right: 16px;
+}
+
+.chapter-footer {
+  margin-top: 3em;
+  padding-top: 1.5em;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-sans);
+}
+
+.read-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.read-toggle input {
+  width: 1.2em;
+  height: 1.2em;
+  accent-color: var(--accent);
+}
+
+.chapter-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 1.5em;
+}
+
+.chapter-nav a {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.chapter-nav a:hover {
+  border-color: var(--accent);
+}
+
+.chapter-nav .next {
+  grid-column: 2;
+  text-align: right;
+}
+
+.chapter-nav small {
+  color: var(--mute);
+}

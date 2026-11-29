@@ -1,0 +1,19 @@
+<dialog id="ask-dialog" class="ask-dialog" aria-labelledby="ask-heading">
+  <form method="dialog" class="ask-form">
+    <h2 id="ask-heading">Preguntar a una IA</h2>
+    <p id="ask-context" class="ask-context"></p>
+    <div id="ask-selection-box" class="ask-selection" hidden>
+      <p>Fragmento seleccionado:</p>
+      <blockquote id="ask-selection"></blockquote>
+    </div>
+    <label for="ask-question">¿Qué no te ha quedado claro?</label>
+    <textarea id="ask-question" rows="3" placeholder="Opcional. Si lo dejas vacío, se pide otra explicación más sencilla."></textarea>
+    <div class="ask-actions">
+      <button type="button" class="btn btn-primary" data-target="chatgpt">Abrir en ChatGPT</button>
+      <button type="button" class="btn btn-primary" data-target="claude">Abrir en Claude</button>
+      <button type="button" class="btn btn-primary" data-target="gemini">Abrir en Gemini</button>
+      <button type="button" class="btn" data-target="copy">Solo copiar la pregunta</button>
+    </div>
+    <button type="submit" class="icon-btn ask-close" aria-label="Cerrar">✕</button>
+  </form>
+</dialog>

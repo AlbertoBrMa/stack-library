@@ -1,0 +1,49 @@
+---
+import type { GetStaticPaths } from "astro";
+import ChapterFooter from "../../components/ChapterFooter.astro";
+import BookLayout from "../../layouts/BookLayout.astro";
+import { type Book, type Chapter, loadBooks } from "../../lib/books";
+
+export const getStaticPaths = (async () => {
+  const books = await loadBooks();
+  return books.flatMap((book) =>
+    book.chapters.map((chapter, index) => ({
+      params: { book: book.id, chapter: chapter.slug },
+      props: { book, chapter, previous: book.chapters[index - 1], next: book.chapters[index + 1] },
+    })),
+  );
+}) satisfies GetStaticPaths;
+
+interface Props {
+  book: Book;
+  chapter: Chapter;
+  previous: Chapter | undefined;
+  next: Chapter | undefined;
+}
+
+const { book, chapter, previous, next } = Astro.props;
+---
+
+<BookLayout book={book} chapter={chapter} title={`${chapter.number}. ${chapter.title} · ${book.meta.title}`}>
+  <article class="chapter reading">
+    <header class="chapter-head">
+      <p class="chapter-kicker">Capítulo {chapter.number}</p>
+      <h1>{chapter.title}</h1>
+    </header>
+    {
+      chapter.sections.length > 0 && (
+        <nav class="mini-toc" aria-label="Secciones">
+          <ol>
+            {chapter.sections.map((section) => (
+              <li>
+                <a href={`#${section.slug}`}>{section.title}</a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )
+    }
+    <Fragment set:html={chapter.html} />
+    <ChapterFooter bookId={book.id} chapter={chapter} previous={previous} next={next} />
+  </article>
+</BookLayout>

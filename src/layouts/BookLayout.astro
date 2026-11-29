@@ -1,0 +1,50 @@
+---
+import "../styles/layout.css";
+import "../styles/content.css";
+import "../styles/widgets.css";
+import AskDialog from "../components/AskDialog.astro";
+import Sidebar from "../components/Sidebar.astro";
+import Topbar from "../components/Topbar.astro";
+import type { Book, Chapter } from "../lib/books";
+import { bookUrl, searchIndexUrl } from "../lib/paths";
+import BaseLayout from "./BaseLayout.astro";
+
+interface Props {
+  book: Book;
+  title: string;
+  chapter?: Chapter | undefined;
+}
+
+const { book, title, chapter } = Astro.props;
+---
+
+<BaseLayout title={title} accent={book.meta.color} description={book.meta.subtitle}>
+  <div
+    id="book-root"
+    data-book={book.id}
+    data-book-title={book.meta.title}
+    data-topic={book.meta.topic}
+    data-total={book.chapters.length}
+    data-book-url={bookUrl(book.id)}
+    data-search-url={searchIndexUrl(book.id)}
+    data-chapter={chapter?.number}
+    data-chapter-title={chapter?.title}
+  >
+    <Topbar bookTitle={book.meta.title} total={book.chapters.length} />
+    <div class="layout">
+      <Sidebar book={book} currentChapter={chapter?.number} />
+      <div id="drawer-overlay" class="drawer-overlay" hidden></div>
+      <main id="content" class="content">
+        <slot />
+      </main>
+    </div>
+    <AskDialog />
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+</BaseLayout>
+
+<script>
+  import { initBook } from "../scripts/book";
+
+  initBook();
+</script>

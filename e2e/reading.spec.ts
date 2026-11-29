@@ -1,0 +1,83 @@
+import { BOOK, CHAPTER, expect, overflowX, test } from "./fixtures";
+
+test("la biblioteca enlaza al libro", async ({ page, errors }) => {
+  await page.goto("/");
+  await expect(page.locator(".book-card")).toHaveCount(1);
+  await expect(page.locator(".book-stats")).toContainText("23 capítulos");
+  expect(errors).toEqual([]);
+});
+
+test("la portada del libro muestra ilustración, partes y Empezar", async ({ page, errors }) => {
+  await page.goto(BOOK);
+  await expect(page.locator(".cover-art svg")).toBeVisible();
+  await expect(page.locator(".cover-parts .part-name")).toHaveCount(5);
+  await page.getByRole("link", { name: "Empezar" }).click();
+  await expect(page).toHaveURL(/cap-01\/$/);
+  expect(errors).toEqual([]);
+});
+
+test("el capítulo tiene mini índice, secciones, ejercicios y botones Copiar", async ({ page, errors }) => {
+  await page.goto(CHAPTER);
+  const sections = page.locator("section.sec");
+  await expect(page.locator(".mini-toc li")).toHaveCount(await sections.count());
+  await expect(page.locator("section#is-frente-a")).toHaveCount(1);
+  await expect(page.locator("details.ej").first()).not.toHaveAttribute("open");
+  await expect(page.locator(".admonition .admonition-title").first()).toHaveText("Free-threaded");
+  await expect(page.locator("pre .copy-btn").first()).toBeAttached();
+  expect(errors).toEqual([]);
+});
+
+test("marcar como leído actualiza el contador y Continuar", async ({ page, errors }, info) => {
+  test.skip(info.project.name === "mobile", "el contador se oculta en móvil");
+  await page.goto(CHAPTER);
+  await page.getByLabel("Marcar como leído").check();
+  await expect(page.locator("#read-counter")).toHaveText("1/23 leídos");
+  await expect(page.locator('.toc-link[data-chapter="2"]')).toHaveClass(/is-read/);
+  await page.goto(BOOK);
+  await expect(page.locator("#continue-btn")).toHaveText("Continuar: Todo es un objeto");
+  expect(errors).toEqual([]);
+});
+
+test("ninguna página desborda en horizontal", async ({ page, errors }) => {
+  await page.goto(BOOK);
+  const hrefs = await page.locator(".toc-link").evaluateAll((links) => links.map((a) => (a as HTMLAnchorElement).href));
+  for (const href of [BOOK, "/", ...hrefs]) {
+    for (const scheme of ["light", "dark"] as const) {
+      await page.emulateMedia({ colorScheme: scheme });
+      await page.goto(href);
+      expect(await overflowX(page), `${href} (${scheme})`).toBeLessThanOrEqual(0);
+    }
+  }
+  expect(errors).toEqual([]);
+});
+
+test("en móvil el índice es un cajón", async ({ page, errors }, info) => {
+  test.skip(info.project.name !== "mobile", "solo móvil");
+  await page.goto(CHAPTER);
+  await expect(page.locator("#sidebar")).not.toBeInViewport();
+  await page.getByRole("button", { name: "Abrir índice" }).click();
+  await expect(page.locator("#sidebar")).toBeInViewport();
+  await page.locator("#drawer-overlay").click({ position: { x: 340, y: 300 } });
+  await expect(page.locator("#sidebar")).not.toBeInViewport();
+  expect(errors).toEqual([]);
+});
+
+test("en escritorio el índice está fijo y no hay botón de menú", async ({ page, errors }, info) => {
+  test.skip(info.project.name !== "desktop", "solo escritorio");
+  await page.goto(CHAPTER);
+  await expect(page.getByRole("button", { name: "Abrir índice" })).toBeHidden();
+  await expect(page.locator("#sidebar")).toBeInViewport();
+  expect(errors).toEqual([]);
+});
+
+test("el progreso se combina entre pestañas", async ({ page, context, errors }, info) => {
+  test.skip(info.project.name === "mobile", "el contador se oculta en móvil");
+  const other = await context.newPage();
+  await page.goto("/python/cap-01/");
+  await other.goto("/python/cap-03/");
+  await page.getByLabel("Marcar como leído").check();
+  await expect(other.locator("#read-counter")).toHaveText("1/23 leídos");
+  await other.getByLabel("Marcar como leído").check();
+  await expect(page.locator("#read-counter")).toHaveText("2/23 leídos");
+  expect(errors).toEqual([]);
+});

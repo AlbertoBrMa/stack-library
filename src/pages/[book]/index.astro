@@ -1,0 +1,49 @@
+---
+import type { GetStaticPaths } from "astro";
+import PartList from "../../components/PartList.astro";
+import BookLayout from "../../layouts/BookLayout.astro";
+import { type Book, loadBooks } from "../../lib/books";
+import { chapterUrl } from "../../lib/paths";
+
+export const getStaticPaths = (async () => {
+  const books = await loadBooks();
+  return books.map((book) => ({ params: { book: book.id }, props: { book } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  book: Book;
+}
+
+const { book } = Astro.props;
+const first = book.chapters[0];
+---
+
+<BookLayout book={book} title={book.meta.title}>
+  <section class="cover reading">
+    {book.coverSvg && <div class="cover-art" set:html={book.coverSvg} />}
+    <h1 class="cover-title">{book.meta.title}</h1>
+    <p class="cover-subtitle">{book.meta.subtitle}</p>
+    <div class="cover-actions">
+      {first && <a class="btn btn-primary" href={chapterUrl(book.id, first.slug)}>Empezar</a>}
+      <a class="btn" id="continue-btn" href="#" hidden>Continuar</a>
+    </div>
+    <div class="how-to">
+      <h2>Cómo usar este libro</h2>
+      <ul>
+        <li>Lee un capítulo cada vez: el índice lateral (o el botón ☰ en el móvil) te lleva a cualquiera.</li>
+        <li>Prueba los ejemplos: la salida esperada va en el comentario <code># =&gt;</code>.</li>
+        <li>Haz los ejercicios antes de desplegar la solución.</li>
+        <li>
+          Si algo no te queda claro, selecciona el fragmento y pulsa <strong>Preguntar</strong> en esa sección: se copia
+          la duda con su contexto y se abre el chat que elijas.
+        </li>
+        <li>Marca cada capítulo como leído al terminarlo; el progreso se guarda en este navegador.</li>
+      </ul>
+    </div>
+    <div class="cover-parts">
+      <h2>Contenido</h2>
+      <PartList bookId={book.id} parts={book.parts} />
+    </div>
+    {book.meta.note && <p class="cover-note">{book.meta.note}</p>}
+  </section>
+</BookLayout>
