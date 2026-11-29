@@ -3,14 +3,15 @@ import { BOOK, CHAPTER, expect, overflowX, test } from "./fixtures";
 test("la biblioteca agrupa por áreas y series y enlaza al libro", async ({ page, errors }) => {
   await page.goto("/");
   await expect(page.locator("section.area")).toHaveCount(6);
-  await expect(page.locator(".book-card")).toHaveCount(1);
+  await expect(page.locator(".book-card")).toHaveCount(2);
   await expect(page.locator(".planned-card").first()).toContainText("Próximamente");
   await expect(page.locator(".book-stats").first()).toBeVisible();
-  await expect(page.locator(".book-card .book-stats")).toContainText("23 capítulos");
-  await expect(page.locator(".progress-label")).toHaveText("Sin empezar");
-  await expect(page.locator(".book-continue")).toBeHidden();
+  const python = page.locator('.book-card[data-book="python"]');
+  await expect(python.locator(".book-stats")).toContainText("23 capítulos");
+  await expect(python.locator(".progress-label")).toHaveText("Sin empezar");
+  await expect(python.locator(".book-continue")).toBeHidden();
   await expect(page.locator("#continue-reading")).toBeHidden();
-  await page.locator(".book-card .book-link").click();
+  await python.locator(".book-link").click();
   await expect(page).toHaveURL(new RegExp(`${BOOK}$`));
   expect(errors).toEqual([]);
 });
@@ -21,8 +22,9 @@ test("la biblioteca muestra el progreso y Sigue leyendo tras abrir un capítulo"
   const recent = page.locator("#continue-reading");
   await expect(recent).toBeVisible();
   await expect(recent).toContainText("Python por dentro");
-  await expect(page.locator(".progress-label")).toHaveText("Sin empezar");
-  await expect(page.locator(".book-continue")).toContainText("Continuar:");
+  const python = page.locator('.book-card[data-book="python"]');
+  await expect(python.locator(".progress-label")).toHaveText("Sin empezar");
+  await expect(python.locator(".book-continue")).toContainText("Continuar:");
   await recent.getByRole("link").click();
   await expect(page).toHaveURL(/cap-06\/$/);
   expect(errors).toEqual([]);
@@ -59,10 +61,17 @@ test("marcar como leído actualiza el contador y Continuar", async ({ page, erro
   expect(errors).toEqual([]);
 });
 
-test("ninguna página desborda en horizontal", async ({ page, errors }) => {
-  await page.goto(BOOK);
-  const hrefs = await page.locator(".toc-link").evaluateAll((links) => links.map((a) => (a as HTMLAnchorElement).href));
-  for (const href of [BOOK, "/", ...hrefs]) {
+test("ninguna página de ningún libro desborda en horizontal", async ({ page, errors }) => {
+  test.setTimeout(120_000);
+  await page.goto("/");
+  const books = await page.locator(".book-link").evaluateAll((links) => links.map((a) => (a as HTMLAnchorElement).href));
+  const hrefs = ["/", ...books];
+  for (const book of books) {
+    await page.goto(book);
+    hrefs.push(...(await page.locator(".toc-link").evaluateAll((links) => links.map((a) => (a as HTMLAnchorElement).href))));
+  }
+  expect(books.length).toBeGreaterThanOrEqual(2);
+  for (const href of hrefs) {
     for (const scheme of ["light", "dark"] as const) {
       await page.emulateMedia({ colorScheme: scheme });
       await page.goto(href);

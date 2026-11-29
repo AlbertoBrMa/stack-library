@@ -1,0 +1,16 @@
+{
+  "title": "FastAPI por dentro",
+  "subtitle": "Qué pasa entre el socket y tu función: ASGI, Starlette, rutas, validación con Pydantic, inyección de dependencias, OpenAPI, seguridad, streaming, WebSockets, bases de datos, tests y producción. Con la versión actual de FastAPI, ejemplos ejecutables, ejercicios y cuatro proyectos.",
+  "topic": "cómo funciona FastAPI por dentro (ASGI, Starlette, Pydantic)",
+  "note": "Ejemplos probados con FastAPI 0.165, Starlette 1.10 y Pydantic 2.14 sobre CPython 3.14 y 3.15. FastAPI cambia a menudo: cuando algo depende de la versión, se indica. Los ejemplos ejecutables usan TestClient, así que no necesitan servidor ni red; necesitan fastapi[standard] instalado.",
+  "color": "#0f766e",
+  "order": 2,
+  "parts": [
+    {"name": "Los cimientos: de HTTP a ASGI", "chapters": [1, 2, 3, 4, 5, 6]},
+    {"name": "Del decorador a la respuesta", "chapters": [7, 8, 9, 10, 11]},
+    {"name": "Inyección de dependencias", "chapters": [12, 13, 14, 15]},
+    {"name": "Contrato, errores y seguridad", "chapters": [16, 17, 18, 19]},
+    {"name": "Más allá de petición y respuesta", "chapters": [20, 21, 22]},
+    {"name": "Datos, tests y producción", "chapters": [23, 24, 25, 26, 27, 28]}
+  ]
+}

@@ -24,7 +24,7 @@
           "name": "Python",
           "books": [
             {"book": "python"},
-            {"planned": "FastAPI por dentro", "summary": "ASGI, Starlette, inyección de dependencias y validación con Pydantic."},
+            {"book": "fastapi"},
             {"planned": "SQLAlchemy y Pydantic", "summary": "El ORM, sesiones y transacciones, y la validación de datos a fondo."},
             {"planned": "Django", "summary": "ORM, middleware, el ciclo de una petición y el admin."}
           ]

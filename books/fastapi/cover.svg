@@ -1,0 +1,26 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: una petición baja por las capas servidor, Starlette, FastAPI y tu función, y la respuesta sube de vuelta">
+  <defs>
+    <marker id="fa-down" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--blue)"/></marker>
+    <marker id="fa-up" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--yel)"/></marker>
+  </defs>
+  <g font-family="system-ui, sans-serif" font-weight="700">
+    <text x="70" y="32" font-size="16" fill="var(--blue)" text-anchor="middle">petición</text>
+    <text x="430" y="32" font-size="16" fill="var(--yel)" text-anchor="middle">respuesta</text>
+  </g>
+  <path d="M70 44 V352" stroke="var(--blue)" stroke-width="4" fill="none" marker-end="url(#fa-down)"/>
+  <path d="M430 352 V48" stroke="var(--yel)" stroke-width="4" fill="none" marker-end="url(#fa-up)"/>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <rect x="110" y="50" width="280" height="60" rx="12" fill="var(--bg)" stroke="var(--mute)" stroke-width="2"/>
+    <text x="250" y="87" fill="var(--ink)">Servidor ASGI</text>
+    <rect x="130" y="126" width="240" height="60" rx="12" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+    <text x="250" y="163" fill="var(--ink)">Starlette</text>
+    <rect x="150" y="202" width="200" height="60" rx="12" fill="var(--blue)"/>
+    <text x="250" y="239" fill="var(--bg)">FastAPI</text>
+    <rect x="170" y="278" width="160" height="72" rx="12" fill="var(--bg)" stroke="var(--yel)" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="250" y="321" fill="var(--ink)" font-family="ui-monospace, monospace">tu función</text>
+  </g>
+  <g fill="var(--mute)">
+    <circle cx="96" cy="80" r="5"/><circle cx="116" cy="156" r="5"/><circle cx="136" cy="232" r="5"/><circle cx="156" cy="314" r="5"/>
+    <circle cx="404" cy="80" r="5"/><circle cx="384" cy="156" r="5"/><circle cx="364" cy="232" r="5"/><circle cx="344" cy="314" r="5"/>
+  </g>
+</svg>
