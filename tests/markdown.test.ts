@@ -28,6 +28,11 @@ describe("preprocessMarkdown", () => {
     expect(preprocessMarkdown(source)).toBe(source);
   });
 
+  it("solo cierra una valla con el mismo marcador y longitud", () => {
+    const source = '````md\n```\n!!! nota "x"\n    y\n````\n\n```py\n~~~\n!!! nota "z"\n```';
+    expect(preprocessMarkdown(source)).toBe(source);
+  });
+
   it("quita markdown=\"1\" de los <details>", () => {
     expect(preprocessMarkdown('<details class="ej" markdown="1">')).toBe('<details class="ej">');
   });

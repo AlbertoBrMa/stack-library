@@ -1,14 +1,9 @@
-/**
- * Traduce la sintaxis de Python-Markdown que usan los capítulos a CommonMark con HTML,
- * para que los .md sigan siendo la fuente de verdad sin cambiar de formato:
- * - `!!! tipo "Título"` + bloque sangrado con 4 espacios -> <div class="admonition tipo">.
- * - `<details markdown="1">` -> <details> (CommonMark ya interpreta Markdown tras una línea en blanco).
- */
-
+// Los .md usan sintaxis de Python-Markdown y son la fuente de verdad: se traduce aquí en vez de cambiarlos.
 import { BuildError } from "../errors";
 
 const ADMONITION = /^!!! ([\w-]+)(?: "(.*)")?\s*$/;
-const FENCE = /^\s*(```|~~~)/;
+const FENCE_OPEN = /^ {0,3}(`{3,}|~{3,})/;
+const FENCE_CLOSE = /^ {0,3}(`{3,}|~{3,})\s*$/;
 const MARKDOWN_ATTR = /\s+markdown="1"/;
 const INDENT = "    ";
 
@@ -45,24 +40,32 @@ function renderAdmonition(kind: string, title: string | undefined, body: string[
   return [`<div class="admonition ${kind}">`, ...heading, "", ...body, "", "</div>", ""];
 }
 
+// Una valla solo se cierra con el mismo carácter y al menos la misma longitud (CommonMark).
+function nextFence(open: string | null, line: string): string | null {
+  if (open === null) {
+    return FENCE_OPEN.exec(line)?.[1] ?? null;
+  }
+  const close = FENCE_CLOSE.exec(line)?.[1];
+  const closes = close !== undefined && close[0] === open[0] && close.length >= open.length;
+  return closes ? null : open;
+}
+
 export function preprocessMarkdown(source: string): string {
   const lines = source.split(/\r?\n/);
   const output: string[] = [];
-  let inFence = false;
+  let fence: string | null = null;
   let index = 0;
   while (index < lines.length) {
     const line = lines[index] ?? "";
-    if (FENCE.test(line)) {
-      inFence = !inFence;
-    }
-    const admonition = inFence ? null : ADMONITION.exec(line);
+    fence = nextFence(fence, line);
+    const admonition = fence === null ? ADMONITION.exec(line) : null;
     if (admonition) {
       const { body, next } = collectIndented(lines, index + 1);
       output.push(...renderAdmonition(admonition[1] ?? "nota", admonition[2], body));
       index = next;
       continue;
     }
-    const isDetails = !inFence && line.trimStart().startsWith("<details");
+    const isDetails = fence === null && line.trimStart().startsWith("<details");
     output.push(isDetails ? line.replace(MARKDOWN_ATTR, "") : line);
     index += 1;
   }

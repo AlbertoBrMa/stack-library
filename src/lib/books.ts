@@ -163,11 +163,23 @@ async function findBookDirs(booksDir: string): Promise<string[]> {
   return withMeta.filter((dir): dir is string => dir !== null);
 }
 
-let cache: Promise<Book[]> | undefined;
+async function readBooks(booksDir: string): Promise<Book[]> {
+  const books = await Promise.all((await findBookDirs(booksDir)).map(loadBook));
+  return books.sort((a, b) => a.meta.order - b.meta.order || a.meta.title.localeCompare(b.meta.title));
+}
 
+const cache = new Map<string, Promise<Book[]>>();
+
+// En `astro dev` se relee siempre para ver los cambios de books/; en el build se lee una sola vez.
 export function loadBooks(booksDir: string = BOOKS_DIR): Promise<Book[]> {
-  cache ??= findBookDirs(booksDir)
-    .then((dirs) => Promise.all(dirs.map(loadBook)))
-    .then((books) => books.sort((a, b) => a.meta.order - b.meta.order || a.meta.title.localeCompare(b.meta.title)));
-  return cache;
+  if (!import.meta.env.PROD) {
+    return readBooks(booksDir);
+  }
+  let books = cache.get(booksDir);
+  if (!books) {
+    books = readBooks(booksDir);
+    cache.set(booksDir, books);
+    books.catch(() => cache.delete(booksDir));
+  }
+  return books;
 }
