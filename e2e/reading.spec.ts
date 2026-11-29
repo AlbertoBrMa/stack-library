@@ -3,7 +3,7 @@ import { BOOK, CHAPTER, expect, overflowX, test } from "./fixtures";
 test("la biblioteca agrupa por áreas y series y enlaza al libro", async ({ page, errors }) => {
   await page.goto("/");
   await expect(page.locator("section.area")).toHaveCount(6);
-  await expect(page.locator(".book-card")).toHaveCount(2);
+  await expect(page.locator(".book-card")).toHaveCount(3);
   await expect(page.locator(".planned-card").first()).toContainText("Próximamente");
   await expect(page.locator(".book-stats").first()).toBeVisible();
   const python = page.locator('.book-card[data-book="python"]');

@@ -1,0 +1,14 @@
+{
+  "title": "SQLAlchemy y Pydantic",
+  "subtitle": "Los datos de tu aplicación por dentro: cómo valida y serializa Pydantic v2 con su núcleo en Rust, y cómo SQLAlchemy convierte objetos en SQL, gestiona conexiones, sesiones, transacciones y relaciones. Con Alembic, tests y su integración con FastAPI; ejemplos ejecutables, ejercicios y cuatro proyectos.",
+  "topic": "cómo funcionan Pydantic v2 y SQLAlchemy 2 por dentro",
+  "note": "Escrito con SQLAlchemy 2.1, Pydantic 2.14 (pydantic-core 2.50), pydantic-settings 2.16 y Alembic 1.20 sobre CPython 3.14 y 3.15. Los ejemplos ejecutables usan SQLite en memoria; lo que solo existe en PostgreSQL va en bloques sin ejecutar, comprobados a mano con PostgreSQL 18.",
+  "color": "#9f1239",
+  "order": 3,
+  "parts": [
+    {"name": "Pydantic por dentro", "chapters": [1, 2, 3, 4, 5, 6, 7, 8, 9]},
+    {"name": "SQLAlchemy Core", "chapters": [10, 11, 12, 13]},
+    {"name": "El ORM por dentro", "chapters": [14, 15, 16, 17, 18, 19, 20, 21]},
+    {"name": "Migraciones, tests e integración", "chapters": [22, 23, 24, 25, 26]}
+  ]
+}

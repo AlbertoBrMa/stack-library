@@ -1,0 +1,40 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: un JSON pasa por la validación de Pydantic, se convierte en un objeto Python y SQLAlchemy lo guarda como fila de una tabla">
+  <defs>
+    <marker id="sp-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--blue)"/></marker>
+  </defs>
+  <g font-family="ui-monospace, monospace" font-size="14" fill="var(--ink)">
+    <rect x="14" y="60" width="140" height="110" rx="12" fill="var(--bg)" stroke="var(--mute)" stroke-width="2"/>
+    <text x="26" y="90">{"id": 7,</text>
+    <text x="34" y="112">"nombre":</text>
+    <text x="34" y="134">  "Luis",</text>
+    <text x="34" y="156">"edad": "41"}</text>
+  </g>
+  <path d="M155 115 H205" stroke="var(--blue)" stroke-width="4" marker-end="url(#sp-arrow)"/>
+  <g>
+    <path d="M250 50 L300 68 V118 C300 146 278 166 250 176 C222 166 200 146 200 118 V68 Z" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="3"/>
+    <path d="M228 114 L244 130 L274 96" fill="none" stroke="var(--yel)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M305 115 H341" stroke="var(--blue)" stroke-width="4" marker-end="url(#sp-arrow)"/>
+  <g font-family="ui-monospace, monospace" font-size="14" fill="var(--ink)">
+    <rect x="346" y="60" width="146" height="110" rx="12" fill="var(--bg)" stroke="var(--yel)" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="358" y="90">Persona(</text>
+    <text x="366" y="112">id=7,</text>
+    <text x="366" y="134">nombre="Luis",</text>
+    <text x="366" y="156">edad=41)</text>
+  </g>
+  <path d="M415 178 V232" stroke="var(--blue)" stroke-width="4" marker-end="url(#sp-arrow)"/>
+  <g font-family="ui-monospace, monospace" font-size="16" text-anchor="middle">
+    <rect x="90" y="245" width="390" height="130" rx="10" fill="var(--bg)" stroke="var(--blue)" stroke-width="2"/>
+    <rect x="90" y="245" width="390" height="40" rx="10" fill="var(--blue)"/>
+    <rect x="90" y="270" width="390" height="15" fill="var(--blue)"/>
+    <text x="155" y="272" fill="var(--bg)" font-weight="700">id</text>
+    <text x="285" y="272" fill="var(--bg)" font-weight="700">nombre</text>
+    <text x="415" y="272" fill="var(--bg)" font-weight="700">edad</text>
+    <line x1="220" y1="245" x2="220" y2="375" stroke="var(--blue)" stroke-width="2"/>
+    <line x1="350" y1="245" x2="350" y2="375" stroke="var(--blue)" stroke-width="2"/>
+    <line x1="90" y1="330" x2="480" y2="330" stroke="var(--mute)" stroke-width="1"/>
+    <text x="155" y="315" fill="var(--ink)">6</text><text x="285" y="315" fill="var(--ink)">Ana</text><text x="415" y="315" fill="var(--ink)">35</text>
+    <rect x="94" y="334" width="382" height="37" rx="6" fill="var(--yel)" opacity="0.25"/>
+    <text x="155" y="359" fill="var(--ink)">7</text><text x="285" y="359" fill="var(--ink)">Luis</text><text x="415" y="359" fill="var(--ink)">41</text>
+  </g>
+</svg>

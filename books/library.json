@@ -25,7 +25,7 @@
           "books": [
             {"book": "python"},
             {"book": "fastapi"},
-            {"planned": "SQLAlchemy y Pydantic", "summary": "El ORM, sesiones y transacciones, y la validación de datos a fondo."},
+            {"book": "sqlalchemy-pydantic"},
             {"planned": "Django", "summary": "ORM, middleware, el ciclo de una petición y el admin."}
           ]
         },
