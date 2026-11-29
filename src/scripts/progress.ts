@@ -48,6 +48,7 @@ export function initProgress(context: BookContext): void {
   const progress = loadProgress(context.bookId);
   if (context.chapter !== null) {
     progress.last = context.chapter;
+    progress.at = Date.now();
     saveProgress(context.bookId, progress);
     bindReadCheck(context, context.chapter);
   }

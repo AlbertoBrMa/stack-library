@@ -1,103 +1,117 @@
-.book-card {
-  container-type: inline-size;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-top: 6px solid var(--spine);
-  border-radius: 14px;
-  background: var(--card);
-  box-shadow: var(--shadow);
-}
-
-.book-layout {
-  display: grid;
-  height: 100%;
-}
-
-.book-art {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  background: color-mix(in srgb, var(--spine) 12%, var(--card));
-}
-
-.book-art svg {
-  width: 100%;
-  max-width: 360px;
-}
-
-.book-monogram {
-  color: var(--spine);
-  font: 700 5rem var(--font-serif);
-}
-
-.book-body {
+.book-card,
+.planned-card {
+  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: 24px;
+  gap: 8px;
+  min-width: 0;
+  padding: 18px 18px 16px;
+  border-radius: 12px;
+}
+
+.book-card {
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--spine);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  transition: transform 0.15s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .book-card,
+  .progress-fill {
+    transition: none;
+  }
+
+  .book-card:hover {
+    transform: none;
+  }
+}
+
+.planned-card {
+  border: 1px dashed var(--line);
+  color: var(--mute);
 }
 
 .book-stats {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   margin: 0;
   color: var(--mute);
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+
+.book-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--bg-soft);
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.book-card .book-step {
+  background: var(--spine);
+  color: var(--on-spine);
 }
 
 .book-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.8rem;
-  line-height: 1.15;
+  font-size: 1.25rem;
+  line-height: 1.2;
 }
 
-.book-title a {
+.book-link {
   color: var(--ink);
   text-decoration: none;
 }
 
-.book-title a:hover {
-  color: var(--spine);
+.book-link::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  content: "";
+}
+
+.book-link:focus-visible {
+  outline: none;
+}
+
+.book-card:has(.book-link:focus-visible) {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
 }
 
 .book-subtitle {
+  display: -webkit-box;
   margin: 0;
+  overflow: hidden;
   color: var(--mute);
   font-family: var(--font-serif);
-  font-size: 1rem;
-}
-
-.book-parts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  counter-reset: part;
-}
-
-.book-parts li {
-  padding: 3px 10px;
-  border-radius: 999px;
-  background: var(--bg-soft);
-  font-size: 0.8rem;
-  counter-increment: part;
-}
-
-.book-parts li::before {
-  content: counter(part, upper-roman) ". ";
-  color: var(--mute);
+  font-size: 0.92rem;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
 }
 
 .book-progress {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   margin-top: auto;
-  padding-top: 4px;
+  padding-top: 6px;
 }
 
 .progress-track {
@@ -119,37 +133,16 @@
 .progress-label {
   flex: none;
   color: var(--mute);
-  font-size: 0.8rem;
-}
-
-.book-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.book-actions .btn-primary {
-  border-color: var(--spine);
-  background: var(--spine);
+  font-size: 0.75rem;
 }
 
 .book-continue {
+  position: relative;
+  z-index: 1;
+  display: block;
   max-width: 100%;
   overflow: hidden;
+  font-size: 0.85rem;
   text-overflow: ellipsis;
   white-space: nowrap;
-}
-
-@container (min-width: 720px) {
-  .book-layout {
-    grid-template-columns: 5fr 6fr;
-  }
-
-  .book-art {
-    padding: 32px;
-  }
-
-  .book-body {
-    padding: 32px 36px;
-  }
 }

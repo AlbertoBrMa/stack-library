@@ -1,0 +1,35 @@
+---
+import type { Area } from "../lib/shelves";
+import BookCard from "./BookCard.astro";
+import PlannedCard from "./PlannedCard.astro";
+
+interface Props {
+  area: Area;
+}
+
+const { area } = Astro.props;
+const headingId = `${area.id}-title`;
+---
+
+<section class="area" id={area.id} aria-labelledby={headingId}>
+  <header class="area-head">
+    <h2 id={headingId}>{area.name}</h2>
+    {area.description && <p>{area.description}</p>}
+  </header>
+  {
+    area.series.map((series) => (
+      <div class="series">
+        {series.name && <p class="series-name">{series.name}</p>}
+        <div class="series-books" role="group" aria-label={series.name || area.name}>
+          {series.entries.map((entry, i) =>
+            entry.kind === "book" ? (
+              <BookCard book={entry.book} step={i + 1} />
+            ) : (
+              <PlannedCard title={entry.title} summary={entry.summary} step={i + 1} />
+            ),
+          )}
+        </div>
+      </div>
+    ))
+  }
+</section>

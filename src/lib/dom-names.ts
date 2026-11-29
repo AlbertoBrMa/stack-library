@@ -16,6 +16,10 @@ export const IDS = {
   askSelectionBox: "ask-selection-box",
   askQuestion: "ask-question",
   toast: "toast",
+  continueReading: "continue-reading",
+  continueReadingLink: "continue-reading-link",
+  continueReadingBook: "continue-reading-book",
+  continueReadingChapter: "continue-reading-chapter",
 } as const;
 
 export const CLASSES = {

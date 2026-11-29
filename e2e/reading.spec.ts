@@ -1,26 +1,29 @@
 import { BOOK, CHAPTER, expect, overflowX, test } from "./fixtures";
 
-test("la biblioteca enlaza al libro", async ({ page, errors }) => {
+test("la biblioteca agrupa por áreas y series y enlaza al libro", async ({ page, errors }) => {
   await page.goto("/");
+  await expect(page.locator("section.area")).toHaveCount(6);
   await expect(page.locator(".book-card")).toHaveCount(1);
-  await expect(page.locator(".book-stats")).toContainText("23 capítulos");
+  await expect(page.locator(".planned-card").first()).toContainText("Próximamente");
+  await expect(page.locator(".book-stats").first()).toBeVisible();
+  await expect(page.locator(".book-card .book-stats")).toContainText("23 capítulos");
   await expect(page.locator(".progress-label")).toHaveText("Sin empezar");
   await expect(page.locator(".book-continue")).toBeHidden();
-  await page.getByRole("link", { name: "Abrir el libro" }).click();
+  await expect(page.locator("#continue-reading")).toBeHidden();
+  await page.locator(".book-card .book-link").click();
   await expect(page).toHaveURL(new RegExp(`${BOOK}$`));
   expect(errors).toEqual([]);
 });
 
-test("la biblioteca muestra el progreso y Continuar de cada libro", async ({ page, errors }) => {
+test("la biblioteca muestra el progreso y Sigue leyendo tras abrir un capítulo", async ({ page, errors }) => {
+  await page.goto("/python/cap-06/");
   await page.goto("/");
-  await page.evaluate(() => {
-    localStorage.setItem("stack-library:python:progress", JSON.stringify({ read: [1, 2, 3, 4, 5], last: 6 }));
-  });
-  await page.reload();
-  await expect(page.locator(".progress-label")).toHaveText("5 de 23 capítulos leídos");
-  const next = page.locator(".book-continue");
-  await expect(next).toContainText("Continuar:");
-  await next.click();
+  const recent = page.locator("#continue-reading");
+  await expect(recent).toBeVisible();
+  await expect(recent).toContainText("Python por dentro");
+  await expect(page.locator(".progress-label")).toHaveText("Sin empezar");
+  await expect(page.locator(".book-continue")).toContainText("Continuar:");
+  await recent.getByRole("link").click();
   await expect(page).toHaveURL(/cap-06\/$/);
   expect(errors).toEqual([]);
 });

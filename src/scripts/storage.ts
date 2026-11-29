@@ -1,6 +1,7 @@
 export interface Progress {
   read: number[];
   last: number | null;
+  at?: number;
 }
 
 const STORAGE_PREFIX = "stack-library";
@@ -20,7 +21,8 @@ function isProgress(value: unknown): value is Progress {
   }
   const candidate = value as Partial<Progress>;
   const readOk = Array.isArray(candidate.read) && candidate.read.every((n) => Number.isInteger(n));
-  return readOk && (candidate.last === null || Number.isInteger(candidate.last));
+  const atOk = candidate.at === undefined || Number.isFinite(candidate.at);
+  return readOk && atOk && (candidate.last === null || Number.isInteger(candidate.last));
 }
 
 export function loadProgress(bookId: string): Progress {

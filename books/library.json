@@ -1,0 +1,111 @@
+{
+  "areas": [
+    {
+      "id": "fundamentos",
+      "name": "Fundamentos de informática",
+      "description": "Lo que hay debajo de todo lo demás: la máquina, el sistema operativo, la red y los algoritmos.",
+      "series": [
+        {
+          "books": [
+            {"planned": "Cómo funciona un ordenador", "summary": "CPU, memoria y caché, binario y cómo se ejecuta un programa."},
+            {"planned": "Sistemas operativos", "summary": "Procesos, hilos, memoria virtual, ficheros y señales."},
+            {"planned": "Redes", "summary": "IP, TCP, DNS y TLS: qué pasa al escribir una URL."},
+            {"planned": "Estructuras de datos y algoritmos", "summary": "Complejidad, árboles, grafos, hashing y ordenación."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lenguajes",
+      "name": "Lenguajes y frameworks",
+      "description": "Cada lenguaje por dentro y, después, sus frameworks: cómo funcionan, no solo cómo se usan.",
+      "series": [
+        {
+          "name": "Python",
+          "books": [
+            {"book": "python"},
+            {"planned": "FastAPI por dentro", "summary": "ASGI, Starlette, inyección de dependencias y validación con Pydantic."},
+            {"planned": "SQLAlchemy y Pydantic", "summary": "El ORM, sesiones y transacciones, y la validación de datos a fondo."},
+            {"planned": "Django", "summary": "ORM, middleware, el ciclo de una petición y el admin."}
+          ]
+        },
+        {
+          "name": "JavaScript y TypeScript",
+          "books": [
+            {"planned": "JavaScript por dentro", "summary": "Event loop, prototipos, closures y cómo lo ejecuta el motor."},
+            {"planned": "TypeScript", "summary": "El sistema de tipos: inferencia, genéricos, tipos condicionales."},
+            {"planned": "Node.js", "summary": "libuv, streams, módulos y el servidor por dentro."},
+            {"planned": "React por dentro", "summary": "Render, reconciliación, hooks y estado."},
+            {"planned": "Next.js", "summary": "Renderizado en servidor, rutas y caché."}
+          ]
+        },
+        {
+          "name": "Java",
+          "books": [
+            {"planned": "Java y la JVM", "summary": "Bytecode, recolector de basura, JIT y concurrencia."},
+            {"planned": "Spring Boot por dentro", "summary": "Contenedor de dependencias, autoconfiguración y JPA."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "web-backend",
+      "name": "Web y backend",
+      "description": "Cómo hablan los programas por la red y cómo se diseña un servicio que aguante en producción.",
+      "series": [
+        {
+          "books": [
+            {"planned": "HTTP y APIs", "summary": "HTTP/1.1, 2 y 3, REST, versionado, errores e idempotencia."},
+            {"planned": "Autenticación y seguridad web", "summary": "Sesiones, JWT, OAuth2/OIDC, CORS y OWASP."},
+            {"planned": "Arquitectura backend", "summary": "Capas, colas, caché, eventos; monolito frente a microservicios."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "datos",
+      "name": "Datos",
+      "description": "Dónde viven los datos y qué hace la base de datos cuando le pides algo.",
+      "series": [
+        {
+          "books": [
+            {"planned": "Bases de datos relacionales por dentro", "summary": "Índices B-tree, planes de consulta, transacciones y MVCC con PostgreSQL."},
+            {"planned": "SQL a fondo", "summary": "Joins, funciones de ventana, CTE y pensar en conjuntos."},
+            {"planned": "Redis y NoSQL", "summary": "Modelos de datos, cuándo sí y cuándo no."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devops",
+      "name": "DevOps e infraestructura",
+      "description": "Del código en tu máquina al servicio funcionando y vigilado.",
+      "series": [
+        {
+          "books": [
+            {"planned": "Linux y la terminal", "summary": "Shell, permisos, procesos y systemd."},
+            {"planned": "Git por dentro", "summary": "Objetos, ramas, rebase y cómo recuperar cosas."},
+            {"planned": "Docker y contenedores", "summary": "Namespaces, cgroups, capas de imagen y redes."},
+            {"planned": "CI/CD", "summary": "Pipelines, GitHub Actions y estrategias de despliegue."},
+            {"planned": "Kubernetes", "summary": "Pods, servicios, despliegues y el plano de control."},
+            {"planned": "Observabilidad", "summary": "Logs, métricas y trazas."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "name": "Inteligencia artificial",
+      "description": "Qué hay dentro de un modelo y cómo construir aplicaciones que lo usen bien.",
+      "series": [
+        {
+          "books": [
+            {"planned": "Fundamentos de machine learning", "summary": "Qué es aprender, regresión y redes neuronales."},
+            {"planned": "LLMs por dentro", "summary": "Tokens, transformers, atención y por qué alucinan."},
+            {"planned": "Construir con LLMs", "summary": "Prompts, RAG, agentes y evaluación."}
+          ]
+        }
+      ]
+    }
+  ]
+}

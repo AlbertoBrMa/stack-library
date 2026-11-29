@@ -1,33 +1,26 @@
 ---
-import BookCard from "../components/BookCard.astro";
+import ContinueReading from "../components/ContinueReading.astro";
+import Shelf from "../components/Shelf.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { loadBooks } from "../lib/books";
 import { libraryTotals, plural } from "../lib/library";
+import { loadShelves } from "../lib/shelves";
 import "../styles/library.css";
+import "../styles/shelf.css";
 
-const books = await loadBooks();
-const totals = libraryTotals(books);
+const areas = await loadShelves();
+const entries = areas.flatMap((area) => area.series.flatMap((series) => series.entries));
+const books = entries.flatMap((entry) => (entry.kind === "book" ? [entry.book] : []));
+const totals = libraryTotals(books, entries.length - books.length);
 const stats = [
-  plural(totals.books, "libro", "libros"),
+  plural(totals.books, "libro publicado", "libros publicados"),
+  plural(totals.planned, "previsto", "previstos"),
   plural(totals.chapters, "capítulo", "capítulos"),
   `~${String(totals.pages)} páginas`,
 ];
 const features = [
-  {
-    icon: "?",
-    title: "Del porqué al cómo",
-    text: "Cada idea empieza por el problema que resuelve y baja hasta el mecanismo interno.",
-  },
-  {
-    icon: "▶",
-    title: "Ejemplos que se ejecutan",
-    text: "Código corto con su salida real comprobada, ejercicios con solución y proyectos sin IA.",
-  },
-  {
-    icon: "↗",
-    title: "Pregunta a tu chat",
-    text: "Cada sección tiene un botón Preguntar que copia tu duda con su contexto y abre el chat.",
-  },
+  { icon: "¿", title: "Del porqué al cómo", text: "Cada idea empieza por el problema que resuelve y baja hasta el mecanismo interno." },
+  { icon: "▶", title: "Ejemplos que se ejecutan", text: "Código corto con su salida real comprobada, ejercicios con solución y proyectos sin IA." },
+  { icon: "↗", title: "Pregunta a tu chat", text: "Cada sección tiene un botón Preguntar que copia tu duda con su contexto y abre el chat." },
 ];
 ---
 
@@ -50,9 +43,13 @@ const features = [
       </ul>
     </header>
 
-    <div class="shelf">
-      {books.map((book) => <BookCard book={book} />)}
-    </div>
+    <nav class="area-nav" aria-label="Áreas">
+      {areas.map((area) => <a href={`#${area.id}`}>{area.name}</a>)}
+    </nav>
+
+    <ContinueReading />
+
+    {areas.map((area) => <Shelf area={area} />)}
 
     <section class="features" aria-label="Cómo son estos libros">
       {

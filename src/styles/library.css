@@ -5,7 +5,7 @@
 }
 
 .library-hero {
-  padding: 56px 0 40px;
+  padding: 56px 0 28px;
   text-align: center;
 }
 
@@ -57,17 +57,11 @@
   font-size: 0.85rem;
 }
 
-.shelf {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
-  gap: 24px;
-}
-
 .features {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 16px;
-  margin-top: 56px;
+  margin-top: 64px;
 }
 
 .feature {

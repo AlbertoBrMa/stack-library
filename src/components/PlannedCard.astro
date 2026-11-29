@@ -1,0 +1,15 @@
+---
+interface Props {
+  title: string;
+  summary: string;
+  step: number;
+}
+
+const { title, summary, step } = Astro.props;
+---
+
+<article class="planned-card">
+  <p class="book-stats"><span class="book-step">{step}</span>Próximamente</p>
+  <h3 class="book-title">{title}</h3>
+  {summary && <p class="book-subtitle">{summary}</p>}
+</article>

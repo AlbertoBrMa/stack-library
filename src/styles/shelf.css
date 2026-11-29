@@ -1,0 +1,125 @@
+.area-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.area-nav a {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  color: var(--ink);
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+.area-nav a:hover {
+  background: var(--blue-bg);
+  color: var(--blue);
+}
+
+.area {
+  padding-top: 32px;
+  scroll-margin-top: 16px;
+}
+
+.area-head {
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--line);
+}
+
+.area-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.7rem;
+}
+
+.area-head p {
+  margin: 4px 0 0;
+  color: var(--mute);
+}
+
+.series + .series {
+  margin-top: 20px;
+}
+
+.series-name {
+  margin: 0 0 10px;
+  color: var(--blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.series-books {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 16px;
+}
+
+.continue-reading {
+  margin-bottom: 8px;
+}
+
+.continue-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 16px;
+  padding: 18px 22px;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--spine, var(--accent));
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: var(--shadow);
+}
+
+.continue-kicker {
+  grid-column: 1;
+  color: var(--mute);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.continue-book {
+  grid-column: 1;
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.continue-chapter {
+  grid-column: 1;
+  color: var(--mute);
+}
+
+.continue-go {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  color: var(--blue);
+  font-size: 1.6rem;
+}
+
+@media (max-width: 599px) {
+  .series-books {
+    grid-template-columns: none;
+    grid-auto-columns: 78%;
+    grid-auto-flow: column;
+    margin: 0 -16px;
+    padding: 4px 16px 12px;
+    overflow-x: auto;
+    scroll-padding-inline: 16px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .series-books > * {
+    scroll-snap-align: start;
+  }
+}

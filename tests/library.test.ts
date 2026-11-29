@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { describeProgress, libraryTotals, plural } from "../src/lib/library";
+import { describeProgress, libraryTotals, pickMostRecent, plural } from "../src/lib/library";
 
 describe("describeProgress", () => {
   it("dice «Sin empezar» si no hay nada leído o el libro está vacío", () => {
@@ -23,11 +23,29 @@ describe("libraryTotals y plural", () => {
       { chapters: [1, 2], pages: 10 },
       { chapters: [1], pages: 5 },
     ];
-    expect(libraryTotals(books)).toEqual({ books: 2, chapters: 3, pages: 15 });
+    expect(libraryTotals(books, 4)).toEqual({ books: 2, planned: 4, chapters: 3, pages: 15 });
   });
 
   it("usa el singular solo con 1", () => {
     expect(plural(1, "libro", "libros")).toBe("1 libro");
     expect(plural(0, "libro", "libros")).toBe("0 libros");
+  });
+});
+
+describe("pickMostRecent", () => {
+  const pick = (marks: { last: number | null; at?: number }[]): number | undefined =>
+    pickMostRecent(marks.map((mark, i) => ({ i, mark })), (item) => item.mark)?.i;
+
+  it("elige el de fecha más reciente", () => {
+    expect(pick([{ last: 1, at: 10 }, { last: 2, at: 30 }, { last: 3, at: 20 }])).toBe(1);
+  });
+
+  it("ignora el progreso antiguo sin fecha, sin capítulo o con fecha no válida", () => {
+    expect(pick([{ last: 1 }, { last: null, at: 50 }, { last: 2, at: Number.NaN }, { last: 3, at: 5 }])).toBe(3);
+    expect(pick([{ last: 1 }])).toBeUndefined();
+  });
+
+  it("en empate se queda con el primero", () => {
+    expect(pick([{ last: 1, at: 7 }, { last: 2, at: 7 }])).toBe(0);
   });
 });

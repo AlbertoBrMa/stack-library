@@ -16,16 +16,34 @@ export function describeProgress(readCount: number, total: number): ProgressSumm
 
 export interface LibraryTotals {
   books: number;
+  planned: number;
   chapters: number;
   pages: number;
 }
 
-export function libraryTotals(books: { chapters: unknown[]; pages: number }[]): LibraryTotals {
+export function libraryTotals(books: { chapters: unknown[]; pages: number }[], planned: number): LibraryTotals {
   return {
     books: books.length,
+    planned,
     chapters: books.reduce((sum, book) => sum + book.chapters.length, 0),
     pages: books.reduce((sum, book) => sum + book.pages, 0),
   };
+}
+
+export interface ReadingMark {
+  last: number | null;
+  at?: number;
+}
+
+export function pickMostRecent<T>(items: T[], markOf: (item: T) => ReadingMark): T | undefined {
+  let best: { item: T; at: number } | undefined;
+  for (const item of items) {
+    const { last, at } = markOf(item);
+    if (last !== null && at !== undefined && Number.isFinite(at) && (best === undefined || at > best.at)) {
+      best = { item, at };
+    }
+  }
+  return best?.item;
 }
 
 export function plural(count: number, singular: string, pluralForm: string): string {
