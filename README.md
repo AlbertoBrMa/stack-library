@@ -15,6 +15,15 @@ npm run preview   # sirve dist/
 
 Para publicar en una subcarpeta: `BASE_PATH=/stack-library/ npm run build`. Cada `push` a `main` se publica en GitHub Pages con `.github/workflows/pages.yml` (en *Settings → Pages*, la fuente tiene que ser "GitHub Actions").
 
+## Con Docker
+
+```bash
+docker compose up -d --build web          # web generada servida con nginx en http://localhost:8080
+docker compose --profile dev up dev       # servidor de desarrollo con recarga en http://localhost:4321
+```
+
+Los puertos se cambian con `WEB_PORT` y `DEV_PORT`, y la subcarpeta con `BASE_PATH`. Tras editar `books/`, la imagen `web` hay que reconstruirla (`--build`); el servicio `dev` lo recoge solo.
+
 ## Comprobaciones
 
 ```bash
