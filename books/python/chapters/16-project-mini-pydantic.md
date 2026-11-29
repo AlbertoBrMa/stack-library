@@ -59,6 +59,20 @@ def comprobar(Modelo, ErrorValidacion, Mayor, Longitud):
     otro = Cliente(nombre="Luis", edad=40, direccion=Direccion(calle="Sol 2", cp="28001"))
     otro.etiquetas.append("vip")
     assert c.etiquetas == [], "los valores por defecto mutables no se deben compartir"
+    assert Cliente(nombre="Ana", edad=34.0, direccion=Direccion(calle="X", cp="28013")).edad == 34
+    for malo in ({"edad": 34.5}, {"nombre": 7}, {"edad": True}):
+        datos = {"nombre": "Ana", "edad": 34, "direccion": {"calle": "X", "cp": "28013"}} | malo
+        try:
+            Cliente(**datos)
+            raise AssertionError(f"debería fallar: {malo}")
+        except ErrorValidacion:
+            pass
+
+    class ClienteVip(Cliente):
+        nivel: int = 1
+
+    v = ClienteVip(nombre="Eva", edad=50, direccion={"calle": "X", "cp": "08001"})
+    assert v.email is None and v.etiquetas == [] and v.nivel == 1, "los valores por defecto se heredan"
 
     # Etapa 3: tipos compuestos y modelos anidados
     assert isinstance(c.direccion, Direccion) and c.direccion.cp == "28013"
@@ -99,7 +113,7 @@ Crea una clase base `Modelo`. Cuando alguien herede de ella (`class Cliente(Mode
 <details class="ej" markdown="1">
 <summary>Pista: ¿dónde engancho el código que se ejecuta al crear la subclase?</summary>
 
-En `__init_subclass__(cls, **kwargs)` (capítulo 12): Python lo llama automáticamente cada vez que se define una subclase. Ahí, `typing.get_type_hints(cls, include_extras=True)` te da los tipos (con `include_extras` para no perder los `Annotated`), y `cls.__dict__.get(nombre, _FALTA)` te dice si el campo tiene valor por defecto. Guarda todo en un atributo de clase, por ejemplo `cls._campos`.
+En `__init_subclass__(cls, **kwargs)` (capítulo 12): Python lo llama automáticamente cada vez que se define una subclase. Ahí, `typing.get_type_hints(cls, include_extras=True)` te da los tipos (con `include_extras` para no perder los `Annotated`), y `getattr(cls, nombre, _FALTA)` te dice si el campo tiene valor por defecto, buscándolo también en las clases base (el MRO del capítulo 12). No uses `cls.__dict__`, que solo ve lo definido en la propia clase y perdería los valores por defecto heredados. Guarda todo en un atributo de clase, por ejemplo `cls._campos`.
 </details>
 
 ## Etapa 2: `__init__`, obligatorios, valores por defecto y conversión simple
@@ -108,6 +122,8 @@ En `__init_subclass__(cls, **kwargs)` (capítulo 12): Python lo llama automátic
 
 - Para cada campo: si viene en `datos`, validarlo y convertirlo; si no viene y tiene valor por defecto, usar el valor por defecto; si no, apuntar el error "campo obligatorio".
 - Convertir tipos simples: `int("34")` funciona; `int("treinta")` debe convertirse en un error de validación, no en un `ValueError` suelto.
+- Convertir **sin perder información**: `34.0` vale como `int`, pero `34.5` no (`int(34.5)` daría `34` en silencio). Un `str` solo acepta cadenas: `str(7)` o `str([1, 2])` "funcionan", y precisamente por eso no sirven para validar. Es lo que hace Pydantic en su modo flexible.
+- Funcionar también con herencia: si `ClienteVip` hereda de `Cliente`, hereda sus campos **y sus valores por defecto**.
 - No compartir valores por defecto mutables entre instancias (recuerda el capítulo 4).
 - Rechazar campos que no existen en el modelo.
 
@@ -134,7 +150,7 @@ Haz que tu función de validación sea **recursiva** y entienda:
 <details class="ej" markdown="1">
 <summary>Pista: ¿cómo distingo cada caso?</summary>
 
-Con `get_origin(tipo)` y `get_args(tipo)` (capítulo 13). Para `int | None`, `get_origin` devuelve `types.UnionType`; para `Optional[int]`, `typing.Union`. Comprueba los dos. Para `list[str]`, `get_origin` es `list` y `get_args` es `(str,)`. Para saber si un tipo es un modelo: `isinstance(tipo, type) and issubclass(tipo, Modelo)`.
+Con `get_origin(tipo)` y `get_args(tipo)` (capítulo 13). Desde la 3.14, tanto `int | None` como `Optional[int]` dan `typing.Union`; hasta la 3.13, el primero daba `types.UnionType`. Si comparas con los dos (`origen in (Union, types.UnionType)`), tu código funciona en cualquier versión. Para `list[str]`, `get_origin` es `list` y `get_args` es `(str,)`. Para saber si un tipo es un modelo: `isinstance(tipo, type) and issubclass(tipo, Modelo)`.
 </details>
 
 <details class="ej" markdown="1">
@@ -164,11 +180,12 @@ Añade también `a_dict()` (que convierta los modelos anidados en diccionarios, 
 <details class="ej" markdown="1">
 <summary>Pista: ¿dónde creo los descriptores?</summary>
 
-En `__init_subclass__`, después de leer los tipos: para cada campo, `setattr(cls, nombre, Campo(nombre, tipo, defecto))`. Esto sustituye el valor por defecto que había en la clase (`etiquetas = []`) por el descriptor, así que guarda el valor por defecto dentro del descriptor. Como es un descriptor **de datos**, tiene prioridad sobre el `__dict__` de la instancia en la búsqueda de atributos.
+En `__init_subclass__`, después de leer los tipos: para cada campo, `setattr(cls, nombre, Campo(nombre, tipo, defecto))`. Esto sustituye el valor por defecto que había en la clase (`etiquetas = []`) por el descriptor, así que guarda el valor por defecto dentro del descriptor. Y en una subclase, `getattr(cls, nombre)` te devolverá el `Campo` de la clase padre (su `__get__` con `instancia=None` devuelve el propio descriptor): saca el valor por defecto de él. Como es un descriptor **de datos**, tiene prioridad sobre el `__dict__` de la instancia en la búsqueda de atributos.
 </details>
 
 ## Para ir más allá
 
+- Permite referencias adelantadas: con la versión actual, `class Nodo(Modelo): hijos: list[Nodo] = []` falla con `NameError` (lo explica la solución). Resuelve los tipos **de forma perezosa**: en `__init_subclass__` guarda solo los nombres de los campos y sus valores por defecto, y llama a `get_type_hints` (y crea los descriptores) la primera vez que se instancie el modelo, o en un método `reconstruir()` como el `model_rebuild()` de Pydantic. Para descubrir los nombres sin evaluar los tipos te sirve `annotationlib.get_annotations(cls, format=annotationlib.Format.FORWARDREF)` (capítulo 13).
 - Añade un modo estricto (`class Cliente(Modelo, estricto=True)`, leyendo el argumento en `__init_subclass__`) que no convierta `"34"` en `34`.
 - Añade `Modelo.desde_json(texto)` y `a_json()` usando el módulo `json`, con `Decimal` y fechas.
 - Genera un esquema JSON (como el que FastAPI usa para `/docs`) recorriendo los tipos: `{"type": "object", "properties": {...}, "required": [...]}`.
@@ -271,15 +288,27 @@ def _validar(tipo, valor, ruta):
             return valor.lower() in ("true", "1")
         raise ErrorValidacion([(ruta, "se esperaba un booleano")])
 
-    if tipo in (int, float, str):
-        if isinstance(valor, bool) and tipo is not str:
-            raise ErrorValidacion([(ruta, f"se esperaba {tipo.__name__}")])
-        if isinstance(valor, tipo):
+    if tipo is str:
+        if isinstance(valor, str):
             return valor
-        try:
+        raise ErrorValidacion([(ruta, "se esperaba str")])
+
+    if tipo in (int, float):
+        error = ErrorValidacion([(ruta, f"se esperaba {tipo.__name__}")])
+        if isinstance(valor, bool):
+            raise error
+        if tipo is int and isinstance(valor, float):
+            if valor.is_integer():
+                return int(valor)
+            raise ErrorValidacion([(ruta, "se esperaba un entero, no un decimal")])
+        if isinstance(valor, (int, float)):
             return tipo(valor)
-        except (TypeError, ValueError):
-            raise ErrorValidacion([(ruta, f"se esperaba {tipo.__name__}")])
+        if isinstance(valor, str):
+            try:
+                return tipo(valor)
+            except ValueError:
+                raise error from None
+        raise error
 
     if isinstance(valor, tipo):
         return valor
@@ -311,8 +340,8 @@ class Modelo:
         for nombre, tipo in tipos.items():
             if nombre.startswith("_"):
                 continue
-            defecto = cls.__dict__.get(nombre, _FALTA)
-            if isinstance(defecto, Campo):  # heredado de otro modelo
+            defecto = getattr(cls, nombre, _FALTA)  # busca también en las bases
+            if isinstance(defecto, Campo):  # el descriptor de un modelo padre
                 defecto = defecto.defecto
             campos[nombre] = Campo(nombre, tipo, defecto)
             setattr(cls, nombre, campos[nombre])
@@ -354,8 +383,6 @@ class Modelo:
         return type(self) is type(otro) and self.a_dict() == otro.a_dict()
 
 
-print(comprobar(Modelo, ErrorValidacion, Mayor, Longitud))  # => todas las pruebas superadas
-
 class Producto(Modelo):
     nombre: str
     precio: Annotated[float, Mayor(0)]
@@ -364,6 +391,8 @@ try:
     Producto(nombre="teclado", precio="-3", color="rojo")
 except ErrorValidacion as e:
     print(e)  # => color: campo desconocido; precio: debe ser mayor que 0
+
+print(comprobar(Modelo, ErrorValidacion, Mayor, Longitud))  # => todas las pruebas superadas
 ```
 
 Detalles que merece la pena mirar:
@@ -373,4 +402,9 @@ Detalles que merece la pena mirar:
 - `_validar` es recursiva y se apoya en `get_origin` y `get_args`, igual que el ejercicio `describe` del capítulo 13. Pydantic hace lo mismo, pero compila de antemano un "validador" por modelo (en Rust) para no recorrer los tipos en cada objeto.
 - Para `X | None`, se prueban las opciones en orden y se acumulan los fallos. Pydantic tiene una estrategia más elaborada ("smart mode") para elegir la mejor opción de una unión.
 - `isinstance(valor, bool)` se comprueba antes que `int`, porque `bool` hereda de `int`: sin esa comprobación, `True` se aceptaría como `1`.
+- Las conversiones son deliberadamente estrechas. `int(34.9)` y `str([1, 2])` no fallan, y por eso son peligrosas en un validador: aceptarían datos incorrectos sin avisar. Pydantic 2 hace lo mismo que esta solución: rechaza `34.9` para un `int` (error `int_from_float`) y un número para un `str` (error `string_type`).
+- `getattr(cls, nombre, _FALTA)` recorre el MRO, así que una subclase hereda los valores por defecto. Con `cls.__dict__.get(...)` solo verías los de la propia clase, y `ClienteVip` exigiría `email` y `etiquetas` como obligatorios.
+- **Referencias adelantadas.** `get_type_hints` se llama dentro de `__init_subclass__`, es decir, mientras se ejecuta la instrucción `class`, **antes** de que el nombre de la clase exista en el módulo. Por eso `class Nodo(Modelo): hijos: list[Nodo] = []` falla con `NameError: name 'Nodo' is not defined`, también en la 3.14 y la 3.15: la evaluación diferida del capítulo 13 solo funciona si nadie pide las anotaciones antes de tiempo, y aquí las pedimos enseguida. Lo mismo pasa si un modelo usa otro que se define más abajo en el archivo. Pydantic lo resuelve así: si no puede resolver un tipo al crear la clase, deja el modelo "incompleto" y lo reconstruye más tarde (en el primer uso o con `model_rebuild()`). En "Para ir más allá" tienes cómo hacerlo.
+- Usamos `__init_subclass__` y no una metaclase (como hace Pydantic con `ModelMetaclass`) porque para "hacer algo al crear cada subclase" es suficiente y mucho más sencillo (capítulo 12). Pydantic usa la metaclase porque necesita intervenir **antes** de que exista la clase, por ejemplo para revisar el espacio de nombres y separar los atributos privados, algo que `__init_subclass__`, que se ejecuta con la clase ya creada, no permite.
+- `_FALTA = object()` es el truco clásico para un "no hay valor" distinto de `None` (que sí puede ser un valor por defecto legítimo). Desde la 3.15, el built-in `sentinel("_FALTA")` (PEP 661) hace lo mismo con un `repr` legible.
 </details>

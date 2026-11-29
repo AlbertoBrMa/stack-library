@@ -94,7 +94,7 @@ De momento, no te preocupes de que la tabla se llene.
 <details class="ej" markdown="1">
 <summary>Pista: ¿cómo comparo si un hueco tiene "la misma clave"?</summary>
 
-Compara primero el hash guardado y, solo si coincide, la clave con `==`: `h_guardado == h and k_guardada == clave`. Comparar enteros es rapidísimo; `==` puede ser caro (piensa en cadenas largas). Así lo hace CPython. Y fíjate en que necesitas los dos: dos claves distintas pueden tener el mismo hash (colisión).
+Compara primero el hash guardado y, solo si coincide, la clave con `==`: `h_guardado == h and k_guardada == clave`. Comparar enteros es rapidísimo; `==` puede ser caro (piensa en cadenas largas). CPython hace lo mismo, con un paso previo todavía más barato: antes de nada, mira si la clave guardada es el mismo objeto (`is`) que la buscada (capítulo 8). Y fíjate en que necesitas los dos: dos claves distintas pueden tener el mismo hash (colisión).
 </details>
 
 <details class="ej" markdown="1">
@@ -180,9 +180,9 @@ print(timeit.timeit(lambda: d["usuario9999"], number=10_000))
 print(timeit.timeit(lambda: busca_en_pares("usuario9999"), number=100) * 100)
 ```
 
-Lo que deberías ver: tu tabla es **mucho** más rápida que la lista de pares (O(1) frente a O(n)), pero bastante más lenta que `dict` (unas decenas de veces), porque la tuya ejecuta bytecode de Python en cada paso y la de CPython está escrita en C. La complejidad es la misma; la constante, no. Es una buena lección sobre qué significa la notación O.
+Lo que deberías ver: tu tabla es **mucho** más rápida que la lista de pares (O(1) frente a O(n)), pero bastante más lenta que `dict` (en mis pruebas con 3.14 y 3.15, unas 10–15 veces), porque la tuya ejecuta bytecode de Python en cada paso y la de CPython está escrita en C. La complejidad es la misma; la constante, no. Es una buena lección sobre qué significa la notación O.
 
-Y prueba una cosa más: inserta 1 000 objetos de la clase `Choca` de las pruebas (todos con el mismo hash) y mide cuánto tarda. Acabas de reproducir el ataque de colisiones que explica por qué el hash de las cadenas es aleatorio en cada ejecución.
+Y prueba una cosa más: inserta 1 000 objetos de la clase `Choca` de las pruebas (todos con el mismo hash) y mide cuánto tarda. Acabas de reproducir, a pequeña escala, el efecto de un ataque de colisiones: cada inserción recorre todas las anteriores y el total se vuelve O(n²). `Choca` lo consigue con un `__hash__` constante; un atacante no puede cambiar el `__hash__` de tus cadenas, pero sí podría **precalcular** miles de cadenas distintas que caigan en las mismas posiciones si supiera de antemano cómo se calcula su hash. Eso es justo lo que impide la semilla aleatoria del hash de las cadenas (capítulo 8): sin conocerla, no puede preparar las colisiones.
 
 ## Para ir más allá
 
@@ -299,7 +299,8 @@ print(t)  # => TablaHash({'ana': 30, 'luis': 25})
 Detalles que merece la pena mirar:
 
 - `_buscar` devuelve el **primer hueco reutilizable** (una lápida si la hubo antes, o el hueco vacío final) para que las inserciones aprovechen las lápidas.
-- La comparación `k2 is clave or k2 == clave` es la misma optimización que hace CPython: si es el mismo objeto, ni siquiera llama a `__eq__`.
+- La comparación `k2 is clave or k2 == clave` es la misma optimización que hace CPython: si es el mismo objeto, ni siquiera llama a `__eq__`. (CPython la hace incluso antes de comparar los hashes; con claves internadas, como los nombres de atributos, casi todas las búsquedas acaban ahí.)
+- Al borrar, la tabla no encoge, igual que `dict` (capítulo 8): las entradas borradas siguen ocupando `_entradas` hasta el siguiente redimensionado.
 - `_usados` cuenta también las lápidas, para que una tabla con muchos borrados acabe redimensionándose y se limpie.
 - `__iter__` es un generador (capítulo 14) que recorre las entradas en orden de inserción.
 - Ojo: igual que `dict`, si modificas la tabla mientras la recorres, el comportamiento no está definido. `dict` lo detecta y lanza `RuntimeError`; añadir esa comprobación (con un contador de versión) es otro buen ejercicio.

@@ -135,7 +135,44 @@ datos = json.loads('{"importe": 10.10}', parse_float=Decimal)
 print(repr(datos["importe"]))  # => Decimal('10.10')
 ```
 
-Pydantic y SQLAlchemy entienden `Decimal` directamente si declaras el campo con ese tipo.
+Pydantic y SQLAlchemy entienden `Decimal` directamente si declaras el campo con ese tipo. Ojo a la salida: Pydantic v2 serializa un `Decimal` a JSON como **cadena** (`"10.10"`), precisamente para no perder precisión. Tu frontend en JavaScript recibirá un texto, no un número, y tiene que estar preparado para ello.
+
+```python
+from decimal import Decimal
+from pydantic import BaseModel
+
+class Linea(BaseModel):
+    importe: Decimal
+
+print(Linea(importe=Decimal("10.10")).model_dump_json())  # => {"importe":"10.10"}
+```
+
+### El contexto de `Decimal`
+
+`Decimal` no tiene precisión infinita: cada operación usa un **contexto** (por hilo, y por tarea en `asyncio`) que fija la precisión y el modo de redondeo por defecto. La precisión por defecto son 28 cifras significativas, y el redondeo por defecto es el del banquero (`ROUND_HALF_EVEN`), como el de `round()`. Por eso conviene pasar siempre `rounding=` a `quantize`:
+
+```python
+from decimal import Decimal, ROUND_HALF_UP, getcontext
+
+print(getcontext().prec)  # => 28
+print(Decimal(1) / Decimal(3))  # => 0.3333333333333333333333333333
+print(Decimal("2.665").quantize(Decimal("0.01")))  # => 2.66
+print(Decimal("2.665").quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))  # => 2.67
+```
+
+Y no mezcles tipos: `Decimal` se combina sin problema con `int`, pero con un `float` lanza `TypeError` (a propósito, para que el error del float no se cuele sin que te enteres):
+
+```python
+from decimal import Decimal
+
+try:
+    Decimal("19.99") * 1.21
+except TypeError:
+    print("Decimal y float no se mezclan")  # => Decimal y float no se mezclan
+print(Decimal("19.99") * 2)  # => 39.98
+```
+
+Es un fallo típico al revisar código: alguien calcula el IVA con `precio * 1.21` sobre un `Decimal` y el endpoint revienta con un 500. La solución es `precio * Decimal("1.21")`.
 
 ## Texto: `str` es Unicode, `bytes` son bytes
 
@@ -157,6 +194,39 @@ print(datos.decode("utf-8") == texto)  # => True
 UTF-8 usa **un número variable de bytes** por carácter: 1 para los caracteres ASCII (letras inglesas, números, signos básicos), 2 para la `ñ` y las vocales con tilde, 3 para el `€` y 4 para los emoji. Por eso `len()` de un `str` y de sus `bytes` no coinciden, y por eso cortar un `bytes` por la mitad puede partir un carácter.
 
 La regla de oro: **decodifica en cuanto el dato entra en tu programa, trabaja siempre con `str` y codifica justo antes de que salga.** Los frameworks como FastAPI ya lo hacen por ti con las peticiones y respuestas; donde más se nota es al leer ficheros y al hablar con sistemas externos.
+
+## `bytes`, `bytearray` y `memoryview`
+
+Cuando trabajas con datos binarios (un fichero subido, una imagen, el cuerpo de una petición, un protocolo de red), hay tres tipos que conviene distinguir:
+
+- `bytes`: **inmutable**, como `str`. Indexarlo da un entero (`b"abc"[0]` es `97`), y cortarlo da otro `bytes`.
+- `bytearray`: la versión **mutable**. Puedes cambiar bytes sueltos y añadir al final con `+=` o `extend` en tiempo amortizado constante, como una lista (capítulo 8). Es el tipo natural para ir acumulando un búfer.
+- `memoryview`: una **vista** sobre la memoria de otro objeto (un `bytes`, un `bytearray`, un `array.array`…) **sin copiarla**. Cortar una vista da otra vista sobre los mismos bytes.
+
+El problema que resuelve `memoryview` es la copia. Cortar un `bytes` copia los datos: `datos[1:]` de un millón de bytes reserva otro millón. Con una vista, el corte cuesta lo mismo sea cual sea el tamaño:
+
+```python
+import sys
+
+grande = b"x" * 1_000_000
+print(sys.getsizeof(grande[1:]) > 900_000)  # => True
+print(sys.getsizeof(memoryview(grande)[1:]) < 300)  # => True
+```
+
+Y como la vista apunta a la memoria original, si el objeto de debajo es mutable, escribir en la vista lo modifica:
+
+```python
+datos = bytearray(b"hola mundo")
+vista = memoryview(datos)
+trozo = vista[5:]  # no copia: apunta a los mismos bytes
+trozo[0] = ord("M")
+print(datos)  # => bytearray(b'hola Mundo')
+print(bytes(vista[:4]))  # => b'hola'
+```
+
+Dónde se usa en la práctica: en código que procesa ficheros grandes o protocolos a trozos (leer con `f.readinto(vista)` en un búfer reutilizado, enviar con `socket.send(vista[enviados:])` lo que falta sin copiar el resto), y por dentro de los servidores ASGI y de librerías como Starlette. Si lees código de red que hace `datos = datos[n:]` en un bucle sobre un `bytes` enorme, es una copia cuadrática esperando a aparecer en producción.
+
+Una consecuencia: mientras exista una vista sobre un `bytearray`, no puedes cambiar su tamaño (daría `BufferError`), porque la vista apunta a una memoria que se movería. Libera las vistas con `vista.release()` o usándolas en un `with`.
 
 ## Errores de codificación y mojibake
 
@@ -181,7 +251,13 @@ Cuando veas `Ã©`, `Ã±` o `â‚¬`, ya sabes qué ha pasado: texto en UTF-8 
 
 ## `open()` y la codificación por defecto
 
-Si abres un fichero de texto sin indicar `encoding`, Python usa una codificación por defecto. Hasta la 3.14, esa codificación dependía de la configuración regional del sistema: UTF-8 en Linux y macOS, pero normalmente `cp1252` en Windows. El mismo código leía bien un fichero en tu portátil con Linux y mal en el servidor Windows de un cliente. **Desde Python 3.15, el modo UTF-8 está activado por defecto (PEP 686)**, así que UTF-8 es la codificación por defecto en todas partes.
+Si abres un fichero de texto sin indicar `encoding`, Python usa una codificación por defecto. Hasta la 3.14, esa codificación dependía de la configuración regional del sistema: UTF-8 en Linux y macOS, pero normalmente `cp1252` en Windows. El mismo código leía bien un fichero en tu portátil con Linux y mal en el servidor Windows de un cliente. **Desde Python 3.15, el modo UTF-8 está activado por defecto (PEP 686)**, así que UTF-8 es la codificación por defecto en todas partes, sea cual sea la configuración del sistema.
+
+Tres detalles de ese cambio:
+
+- Se puede volver al comportamiento antiguo con `PYTHONUTF8=0` o `python -X utf8=0`. Si ves eso en un `Dockerfile` o en un servicio, alguien depende de la codificación regional.
+- Si de verdad quieres la codificación del sistema (por ejemplo, para leer un fichero que genera otro programa de Windows), pídela de forma explícita con `encoding="locale"` (3.10+).
+- Si tu código todavía tiene que funcionar en la 3.14 o anteriores, `python -X warn_default_encoding` lanza un `EncodingWarning` en cada `open()` sin `encoding`. Es la forma rápida de encontrarlos todos.
 
 Aun así, la recomendación sigue siendo **indicar siempre la codificación**: es explícito, funciona igual en cualquier versión y documenta lo que esperas.
 
@@ -227,14 +303,76 @@ print("STRASSE".casefold() == "straße".casefold())  # => True
 - Lo que una persona percibe como un carácter (un emoji con tono de piel, una bandera) pueden ser varios puntos de código. `len()` cuenta puntos de código, no "letras visibles". Ojo al limitar longitudes de campos.
 - Para comparar sin mayúsculas, `casefold()` es más correcto que `lower()`: conoce reglas como que la `ß` alemana equivale a `ss`.
 
+## t-strings: plantillas que no se convierten en texto
+
+Las f-strings son cómodas, y por eso aparecen en sitios donde son peligrosas:
+
+```py
+cursor.execute(f"SELECT * FROM usuarios WHERE nombre = '{nombre}'")  # inyección SQL
+```
+
+El problema es de diseño: una f-string se evalúa **inmediatamente** y produce un `str`. Cuando llega a `execute`, ya no hay forma de saber qué partes escribiste tú y cuáles venían del usuario. Todo es texto.
+
+Python 3.14 añade las **t-strings** (PEP 750). Se escriben igual, con `t` en lugar de `f`, pero **no producen un `str`**, sino un objeto `Template` que guarda por separado las partes fijas y los valores interpolados:
+
+```python
+from string.templatelib import Interpolation
+
+nombre = "Ana'; DROP TABLE usuarios; --"
+plantilla = t"SELECT * FROM usuarios WHERE nombre = {nombre}"
+print(type(plantilla).__name__)  # => Template
+print(plantilla.strings)  # => ('SELECT * FROM usuarios WHERE nombre = ', '')
+print(plantilla.values)  # => ("Ana'; DROP TABLE usuarios; --",)
+```
+
+Al recorrer una plantilla obtienes, en orden, cadenas (las partes que escribiste) y objetos `Interpolation` (cada `{...}`, con su `value`, el texto de la `expression` y el `format_spec`). Con eso, quien recibe la plantilla decide qué hacer con cada valor. Por ejemplo, convertirla en una consulta parametrizada:
+
+```python
+from string.templatelib import Interpolation
+
+def a_sql(plantilla):
+    partes, parametros = [], []
+    for item in plantilla:
+        if isinstance(item, Interpolation):
+            partes.append("?")
+            parametros.append(item.value)
+        else:
+            partes.append(item)
+    return "".join(partes), parametros
+
+nombre = "Ana'; DROP TABLE usuarios; --"
+sql, params = a_sql(t"SELECT * FROM usuarios WHERE nombre = {nombre}")
+print(sql)  # => SELECT * FROM usuarios WHERE nombre = ?
+```
+
+O escapar HTML solo en los valores:
+
+```python
+import html
+from string.templatelib import Interpolation
+
+def a_html(plantilla):
+    return "".join(
+        html.escape(str(i.value)) if isinstance(i, Interpolation) else i
+        for i in plantilla
+    )
+
+usuario = "<script>alert(1)</script>"
+print(a_html(t"<p>Hola, {usuario}</p>"))  # => <p>Hola, &lt;script&gt;alert(1)&lt;/script&gt;</p>
+```
+
+Lo importante es lo que **no** hace: una t-string no tiene una conversión "segura" a texto por sí sola (`str(plantilla)` te da su `repr`, no el resultado). Necesita una función que la procese, y es esa función (de tu código o de una librería de base de datos o de plantillas) la que aporta la seguridad. Si un día ves código que hace `"".join(...)` con los valores sin escapar, ha vuelto a tener el problema de la f-string.
+
 ## Resumen
 
 - Los enteros de Python no desbordan; por dentro son arrays de dígitos de 30 bits. La conversión a texto está limitada a 4300 cifras por seguridad.
 - `//` y `%` redondean hacia menos infinito, a diferencia de C, Java o JavaScript.
 - Los floats son binarios (IEEE 754): 0,1 no es exacto. Compara con `math.isclose`, nunca con `==`.
-- Para dinero, usa enteros en céntimos o `Decimal` creado desde texto, con redondeo explícito.
+- Para dinero, usa enteros en céntimos o `Decimal` creado desde texto, con redondeo explícito. El contexto por defecto tiene 28 cifras y redondeo del banquero; `Decimal` y `float` no se mezclan; Pydantic lo serializa a JSON como cadena.
 - `str` es texto Unicode y `bytes` son bytes; UTF-8 es la codificación entre ambos. Decodifica al entrar y codifica al salir.
+- `bytes` es inmutable, `bytearray` es un búfer mutable y `memoryview` da vistas sin copiar: úsala para trocear datos binarios grandes.
 - Indica siempre `encoding=` al abrir ficheros (aunque desde la 3.15 UTF-8 sea el valor por defecto), y normaliza a NFC el texto que vas a comparar.
+- Las t-strings (3.14+) producen un `Template` con las partes fijas y los valores por separado, para que una función los trate (parametrizar SQL, escapar HTML) en lugar de pegarlos a ciegas como una f-string.
 
 ## Ejercicios
 

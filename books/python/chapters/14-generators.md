@@ -124,7 +124,7 @@ Esta idea, **una función que se puede pausar y reanudar**, es la base sobre la 
 
 ## La gran ventaja: memoria constante
 
-Un generador produce los valores **de uno en uno, cuando se piden**. Nunca tiene más de uno en memoria. Compara:
+Un generador produce los valores **de uno en uno, cuando se piden**. Lo que ocupa es su marco (la posición y las variables locales), y eso no depende de cuántos valores vaya a producir: no guarda los que ya entregó ni calcula los que vienen. Compara:
 
 ```python
 import sys
@@ -257,6 +257,164 @@ print(por_dia)  # => {'lunes': 15, 'martes': 8}
 
 `batched` (desde la 3.12) es ideal para insertar en base de datos por lotes. `groupby` agrupa elementos **consecutivos** con la misma clave, así que normalmente hay que ordenar antes.
 
+Desde la 3.15 (PEP 798) puedes desempaquetar con `*` dentro de una comprensión o una expresión generadora, que es una forma legible de aplanar un nivel sin `chain.from_iterable`:
+
+```py
+# Python 3.15 o superior
+paginas = [["a", "b"], ["c"]]
+print([*p for p in paginas])     # ['a', 'b', 'c']
+print(sum(*p for p in [[1, 2], [3]]))  # 6, sin crear listas intermedias
+```
+
+## El protocolo completo: `send`, `throw` y `close`
+
+Hasta aquí has usado los generadores en un solo sentido: ellos producen, tú consumes con `next`. Pero un generador es un canal en **dos** sentidos, y conocer el resto del protocolo explica cómo funcionan `@contextmanager` (capítulo 15), las dependencias con `yield` de FastAPI y, en el fondo, las corrutinas de `asyncio` (capítulo 21).
+
+**`send(valor)`** reanuda el generador como `next`, pero además hace que la expresión `yield` en la que estaba parado **devuelva** ese valor. `next(g)` es lo mismo que `g.send(None)`. El primer envío tiene que ser `None`, porque el generador aún no ha llegado a ningún `yield` que pueda recibir nada:
+
+```python
+def media_movil():
+    total, n = 0, 0
+    valor = yield None  # aquí recibe lo que le envíes
+    while valor is not None:
+        total += valor
+        n += 1
+        valor = yield total / n
+    return n  # el valor de retorno viaja en StopIteration
+
+m = media_movil()
+next(m)  # lo lleva hasta el primer yield
+print(m.send(10), m.send(20))  # => 10.0 15.0
+try:
+    m.send(None)
+except StopIteration as fin:
+    print(fin.value)  # => 2
+```
+
+Fíjate en el `return n`: en un generador, `return` no entrega un valor a quien itera (un `for` lo ignora), sino que lo mete en la excepción `StopIteration`, en su atributo `value`. Quien sí lo recoge es `yield from`, que hace de "tubería" en los dos sentidos (reenvía `send` y `throw` al subgenerador) y al final **vale** lo que el subgenerador devolvió:
+
+```python
+def subtarea():
+    yield "paso 1"
+    return "resultado"
+
+def tarea():
+    r = yield from subtarea()
+    yield f"la subtarea devolvió {r}"
+
+print(list(tarea()))  # => ['paso 1', 'la subtarea devolvió resultado']
+```
+
+Esta pareja, `send` para meter valores y `yield from` para delegar, es literalmente cómo se implementaban las corrutinas antes de `async`/`await`. Y `await`, por dentro, usa el mismo mecanismo de reenvío que `yield from`.
+
+**`throw(excepcion)`** lanza una excepción **dentro** del generador, en el punto del `yield` en que está parado. Si el generador la captura y vuelve a hacer `yield`, ese valor es lo que devuelve `throw`:
+
+```python
+def trabajador():
+    while True:
+        try:
+            yield "trabajando"
+        except ValueError as e:
+            yield f"recuperado de {e}"
+
+t = trabajador()
+next(t)
+print(t.throw(ValueError("dato corrupto")))  # => recuperado de dato corrupto
+```
+
+Así es como `@contextmanager` hace que una excepción del bloque `with` "aparezca" en el `yield` de tu generador. (Desde la 3.15 está en desuso la forma antigua con tres argumentos, `throw(tipo, valor, traceback)`: pasa solo la excepción.)
+
+## `close`, `GeneratorExit` y la limpieza
+
+**`close()`** lanza `GeneratorExit` en el `yield` en el que está parado el generador. Si el generador tiene un `finally` o un `with` abierto, se ejecutan: es la forma de decirle "ya no quiero más valores, limpia":
+
+```python
+registro = []
+
+def lee_filas():
+    registro.append("abre conexión")
+    try:
+        yield "fila 1"
+        yield "fila 2"
+    finally:
+        registro.append("cierra conexión")
+
+g = lee_filas()
+next(g)
+g.close()
+print(registro)  # => ['abre conexión', 'cierra conexión']
+```
+
+No tienes que llamar a `close` casi nunca: CPython lo llama cuando el generador se destruye (por conteo de referencias, capítulo 7). Pero eso es un **detalle de implementación**: en otras implementaciones de Python, o si el generador queda atrapado en un ciclo de referencias, la limpieza puede retrasarse. Si el generador tiene recursos abiertos y puede que no lo consumas entero (por ejemplo, con `islice`), ciérralo tú o envuélvelo con `contextlib.closing`.
+
+Dos reglas que el intérprete hace cumplir:
+
+- Si un generador captura `GeneratorExit` y hace otro `yield`, `close()` lanza `RuntimeError("generator ignored GeneratorExit")`. Un generador al que le piden cerrar no puede seguir produciendo.
+- **PEP 479** (desde la 3.7): si una excepción `StopIteration` se escapa **dentro** del cuerpo de un generador, se convierte en `RuntimeError`. Antes, un `next()` descuidado dentro de un generador lo terminaba en silencio, como si se hubieran acabado los datos, y escondía el error:
+
+```python
+def primero_de_cada(listas):
+    for l in listas:
+        yield next(iter(l))  # con una lista vacía, next lanza StopIteration
+
+try:
+    print(list(primero_de_cada([[1], [], [3]])))
+except RuntimeError as e:
+    print(e)  # => generator raised StopIteration
+```
+
+Para terminar un generador, usa `return`, nunca `raise StopIteration`.
+
+## Generadores asíncronos
+
+Si una función es `async def` y contiene `yield`, es un **generador asíncrono**: produce valores igual que un generador, pero entre valor y valor puede hacer `await` (esperar una consulta, una respuesta de red) sin bloquear el bucle de eventos (capítulo 21). Se consume con `async for`, y el protocolo es el mismo con nombres asíncronos: `__anext__`, `asend`, `athrow` y `aclose`.
+
+```python
+import asyncio
+
+async def eventos():
+    try:
+        for i in range(3):
+            await asyncio.sleep(0)  # aquí iría una consulta o una lectura de red
+            yield f"evento {i}"
+    finally:
+        print("cierra el cursor")
+
+async def main():
+    print([e async for e in eventos()])
+    flujo = eventos()
+    print(await anext(flujo))
+    await flujo.aclose()  # ejecuta el finally ahora
+
+asyncio.run(main())
+```
+
+Salida:
+
+```text
+cierra el cursor
+['evento 0', 'evento 1', 'evento 2']
+evento 0
+cierra el cursor
+```
+
+Aquí está la diferencia importante con los generadores normales: el `finally` de un generador asíncrono puede contener `await`, así que **no se puede ejecutar** desde el recolector de basura, que es síncrono. Si abandonas uno a medias sin `aclose()`, `asyncio` intenta cerrarlo más tarde por su cuenta (con un *hook* que registra al empezar), pero en otra tarea y sin orden garantizado. Por eso, en código con recursos (conexiones, ficheros, cursores), cierra los generadores asíncronos explícitamente o usa `contextlib.aclosing`:
+
+```py
+from contextlib import aclosing
+
+async with aclosing(eventos()) as flujo:
+    async for e in flujo:
+        if e == "evento 1":
+            break  # aclose se llama igualmente al salir del with
+```
+
+Los verás en tres sitios del trabajo diario con FastAPI:
+
+- **`StreamingResponse`** y las respuestas SSE aceptan un generador asíncrono y envían cada valor según se produce. Si el cliente se desconecta, el servidor deja de iterar: la cancelación llega al `await` en el que esté parado tu generador (o se cierra con `aclose`), y tu `finally` es donde se libera lo que tenías abierto.
+- **`@asynccontextmanager`** convierte un generador asíncrono con un solo `yield` en un gestor de contexto asíncrono (capítulo 15). Es exactamente lo que usas para el **`lifespan`** de FastAPI: lo de antes del `yield` se ejecuta al arrancar, lo de después al apagar.
+- Las **dependencias con `yield`** de FastAPI declaradas con `async def` son generadores asíncronos: FastAPI los envuelve en un gestor de contexto asíncrono, obtiene el valor del `yield` (la sesión de base de datos) y, al terminar, los reanuda o les lanza dentro la excepción del endpoint.
+
 ## Resumen
 
 - Iterable: se puede recorrer (`__iter__`). Iterador: hace el recorrido (`__next__`, `StopIteration`).
@@ -264,6 +422,9 @@ print(por_dia)  # => {'lunes': 15, 'martes': 8}
 - Una función con `yield` devuelve un generador; su código se ejecuta a trozos, pausando en cada `yield` y conservando su marco.
 - Los generadores usan memoria constante: perfectos para ficheros grandes, streams y paginación.
 - Un generador solo se puede recorrer una vez.
+- `send` mete valores en el `yield`, `throw` lanza una excepción en él y `close` lanza `GeneratorExit` para que se ejecute la limpieza. `return` en un generador viaja en `StopIteration.value` y lo recoge `yield from`.
+- Una `StopIteration` que se escapa dentro de un generador se convierte en `RuntimeError` (PEP 479).
+- Los generadores asíncronos (`async def` con `yield`) se recorren con `async for` y se cierran con `aclose()`; son la base de `StreamingResponse`, `lifespan` y las dependencias asíncronas con `yield`.
 
 ## Ejercicios
 
@@ -287,18 +448,20 @@ Con un fichero real harías `with open(ruta, newline="") as f:` y le pasarías `
 </details>
 
 <details class="ej" markdown="1">
-<summary>2. ¿Qué imprime esto y por qué?</summary>
+<summary>2. Un endpoint devuelve bien los productos en la primera petición y una lista vacía en todas las siguientes, sin ningún error. ¿Qué pasa?</summary>
 
 ```python
-def gen():
-    yield 1
-    yield 2
+CATALOGO = [{"id": 1, "activo": True}, {"id": 2, "activo": False}]
+ACTIVOS = (p for p in CATALOGO if p["activo"])  # calculado una vez, al importar
 
-g = gen()
-print(list(g), list(g))  # => [1, 2] []
+def listar_activos():  # el cuerpo del endpoint
+    return list(ACTIVOS)
+
+print(listar_activos())  # => [{'id': 1, 'activo': True}]
+print(listar_activos())  # => []
 ```
 
-El primer `list(g)` agota el generador; el segundo recibe un iterador vacío.
+`ACTIVOS` es una expresión generadora creada **una sola vez**, al importar el módulo. La primera petición la agota; las siguientes reciben un iterador vacío, y `list()` devuelve `[]` sin quejarse. Es un bug típico al "optimizar" código moviendo un cálculo al nivel del módulo, y la IA lo comete con frecuencia porque los paréntesis parecen una tupla. Soluciones: crear el generador dentro de la función, en cada llamada, o guardar una lista (`ACTIVOS = [p for p in …]`) si los datos no cambian.
 </details>
 
 <details class="ej" markdown="1">
@@ -317,4 +480,30 @@ for lote in batched(usuarios(), 500):
     lotes += 1
 print(lotes)  # => 20
 ```
+</details>
+
+<details class="ej" markdown="1">
+<summary>4. Escribe un generador que lea filas de una "conexión" y garantice que se cierra aunque quien lo consuma se pare a mitad con <code>islice</code>. Comprueba cuándo se cierra.</summary>
+
+```python
+from contextlib import closing
+from itertools import islice
+
+estado = []
+
+def filas():
+    estado.append("abierta")
+    try:
+        for i in range(1_000):
+            yield i
+    finally:
+        estado.append("cerrada")
+
+with closing(filas()) as g:
+    primeras = list(islice(g, 3))
+    print(primeras, estado)  # => [0, 1, 2] ['abierta']
+print(estado)  # => ['abierta', 'cerrada']
+```
+
+`islice` deja de pedir valores tras el tercero, pero el generador sigue vivo y parado en su `yield`: la conexión sigue abierta. `closing` llama a `g.close()` al salir del `with`, lo que lanza `GeneratorExit` en el `yield` y ejecuta el `finally`. Sin `closing`, en CPython se cerraría cuando `g` dejara de tener referencias; con `closing`, el momento queda claro en el código, que es lo que quieres con recursos de verdad.
 </details>

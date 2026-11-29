@@ -90,7 +90,39 @@ print(version("pydantic"))   # la versión instalada, por ejemplo '2.14.4'
 print(requires("pydantic"))  # ['annotated-types>=0.6.0', 'pydantic-core==…', 'typing-extensions>=…', …]
 ```
 
-Las wheels con código compilado (NumPy, Pydantic, `cryptography`…) son específicas de un sistema operativo, una arquitectura y una versión de Python. Su nombre lo dice: `pydantic_core-…-cp314-cp314-manylinux_2_17_x86_64.whl` es para CPython 3.14 en Linux de 64 bits. Por eso, cuando sale una versión nueva de Python, a veces un paquete "no se instala" durante unas semanas: todavía no han publicado la wheel para esa versión, y pip intenta compilarlo desde el código fuente.
+Las wheels con código compilado (NumPy, Pydantic, `cryptography`…) son específicas de un sistema operativo, una arquitectura y una versión de Python. Su nombre lo dice, con tres **etiquetas** al final: versión de Python, ABI y plataforma.
+
+| Nombre (final) | Para qué sirve |
+|---|---|
+| `…-py3-none-any.whl` | Python puro: vale para cualquier versión 3 y cualquier sistema |
+| `…-cp314-cp314-manylinux_2_17_x86_64.whl` | CPython 3.14, Linux de 64 bits (glibc 2.17 o posterior) |
+| `…-cp314-cp314t-…whl` | CPython 3.14 **sin GIL** (capítulo 20): necesita su propia wheel |
+| `…-cp312-abi3-…whl` | **ABI estable**: compilada una vez, sirve para la 3.12 y todas las posteriores |
+| `…-cp315-abi3.abi3t-…whl` | ABI estable válida con y sin GIL, nueva en la 3.15 (PEP 803) |
+
+pip elige la wheel más específica que encaje con tu intérprete. Por eso, cuando sale una versión nueva de Python, a veces un paquete "no se instala" durante unas semanas: todavía no han publicado la wheel para esa versión, y pip intenta compilarlo desde el código fuente. Las bibliotecas que publican `abi3` no tienen ese problema, y con `abi3.abi3t` (3.15) una sola wheel cubre también las versiones sin GIL de la 3.15 en adelante.
+
+## Qué deja instalado un paquete
+
+Mira dentro de la carpeta `.dist-info` de un paquete instalado. Es texto plano, y `importlib.metadata` la lee por ti:
+
+```python
+from importlib.metadata import distribution
+
+dist = distribution("pytest")
+print(dist.metadata["Name"])  # => pytest
+scripts = {ep.name for ep in dist.entry_points if ep.group == "console_scripts"}
+print("pytest" in scripts)  # => True
+nombres = {f.name for f in dist.files}
+print({"METADATA", "RECORD", "WHEEL", "entry_points.txt"} <= nombres)  # => True
+```
+
+- `METADATA`: nombre, versión, dependencias (`Requires-Dist`), versión de Python necesaria.
+- `RECORD`: la lista de **todos** los archivos instalados, con su hash y su tamaño. `pip uninstall` la usa para saber qué borrar, y por eso desinstalar a mano borrando carpetas deja basura.
+- `WHEEL` e `INSTALLER`: con qué se construyó y quién lo instaló (`pip`, `uv`).
+- `entry_points.txt`: los **puntos de entrada**, un registro de "nombres que apuntan a funciones" que otros programas pueden consultar.
+
+Los puntos de entrada explican dos cosas que parecen magia. El grupo `console_scripts` dice, por ejemplo, `pytest = _pytest.config:_console_main`; al instalar, pip genera en `bin/` un pequeño script `pytest` que importa ese módulo y llama a esa función con el Python del entorno. Y el grupo `pytest11` es el que usa pytest para descubrir plugins: instalar `pytest-asyncio` basta para activarlo porque deja ahí una entrada, y pytest recorre el grupo al arrancar (capítulo 19).
 
 ## "externally-managed-environment"
 
@@ -106,6 +138,8 @@ Hay dos tipos de listas de dependencias, y confundirlas es la otra gran causa de
 Si solo guardas los rangos, cada `pip install` puede instalar versiones distintas según el día: tu compañero instala hoy y le entra una versión nueva de Starlette que tú no tienes. Con un lockfile, todos (y el servidor de producción) instalan **exactamente** lo mismo.
 
 El método tradicional era `pip freeze > requirements.txt`, que vuelca las versiones exactas de todo lo instalado. Funciona, pero mezcla tus dependencias con las transitivas, no distingue las de desarrollo y no tiene hashes de seguridad. Las herramientas modernas generan lockfiles mejores.
+
+Durante años, cada herramienta tuvo su formato de lockfile (`poetry.lock`, `uv.lock`, `pdm.lock`…), incompatibles entre sí. La PEP 751 (2025) definió uno estándar, **`pylock.toml`**: versiones exactas, URL y hashes de cada archivo, y marcadores para saber qué instalar en cada sistema. En las versiones actuales, uv lo genera a partir de su propio lockfile (`uv export --format pylock.toml`) y pip ya sabe instalarlo (`pip install -r pylock.toml`) y crearlo (`pip lock`), ambas cosas marcadas como experimentales en pip 26. Lo práctico hoy: trabaja con el lockfile de tu herramienta y exporta `pylock.toml` cuando otra herramienta (un escáner de seguridad, un despliegue que solo tiene pip) lo necesite.
 
 ## `pyproject.toml`
 
@@ -127,18 +161,40 @@ dev = [
     "ruff",
 ]
 
-[tool.pytest.ini_options]
+[tool.pytest]
 testpaths = ["tests"]
+strict = true
 
 [tool.ruff]
 line-length = 100
 ```
 
 - `[project]`: el nombre, la versión, la versión de Python que necesitas y las dependencias **con rangos**.
-- `[dependency-groups]`: dependencias que solo hacen falta para desarrollar (tests, linters). No se instalan en producción.
-- `[tool.…]`: la configuración de cada herramienta, en un único archivo en lugar de diez archivos sueltos.
+- `[dependency-groups]` (PEP 735): dependencias que solo hacen falta para desarrollar (tests, linters). **Ojo**: no se excluyen solas. uv instala el grupo `dev` por defecto, porque asume que estás desarrollando; en producción hay que pedirlo explícitamente (`uv sync --no-dev`). pip, desde la 25.1, los instala solo si se lo pides (`pip install --group dev`).
+- `[tool.…]`: la configuración de cada herramienta, en un único archivo en lugar de diez archivos sueltos. pytest 9 lee su tabla `[tool.pytest]` con tipos TOML de verdad (listas, booleanos); la forma antigua, `[tool.pytest.ini_options]`, sigue funcionando.
 
 Las versiones exactas no van aquí, sino en el lockfile.
+
+## Construir un paquete: sdist, wheel y backend
+
+¿Quién convierte tu carpeta en una wheel? Ni pip ni uv: lo hace un **backend de construcción**, que declaras en `pyproject.toml`:
+
+```toml
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+```
+
+Es la interfaz de la PEP 517: el *frontend* (pip, uv, `python -m build`) crea un entorno aislado, instala lo que pide `requires` y llama a funciones con nombres fijos del backend (`build_wheel`, `build_sdist`…). Así cualquier frontend funciona con cualquier backend: `setuptools`, `hatchling`, `flit-core`, `pdm-backend`, `maturin` (extensiones en Rust) o `uv_build` (el que pone `uv init --package`).
+
+De ahí salen dos formatos:
+
+- **sdist** (`.tar.gz`): el código fuente más los metadatos. Para instalarlo hay que **construirlo**, es decir, ejecutar el backend en tu máquina: puede necesitar un compilador y **ejecuta código del paquete** (por ejemplo, un `setup.py`) durante la instalación.
+- **wheel** (`.whl`): el resultado ya construido. Instalarlo es descomprimir y copiar; **no ejecuta nada** del paquete.
+
+Esa diferencia importa en seguridad y en CI: con `pip install --only-binary :all:` (o `uv pip install --no-build`) te aseguras de que nada se compila ni se ejecuta al instalar.
+
+Una aplicación que solo despliegas (una API) no necesita `[build-system]`: no la vas a publicar como paquete. uv la trata entonces como proyecto "no empaquetado" e instala solo sus dependencias. Lo necesitas si es una biblioteca, si quieres comandos propios (`[project.scripts]`) o si otros proyectos la van a instalar.
 
 ## uv
 
@@ -154,15 +210,45 @@ uv sync                     # deja el .venv exactamente como dice uv.lock
 ```
 
 - `uv add` modifica `pyproject.toml` (los rangos) **y** actualiza `uv.lock` (las versiones exactas de todo, con hashes, válidas para todos los sistemas operativos).
-- `uv sync` hace que tu `.venv` coincida **exactamente** con el lockfile: instala lo que falta y **quita lo que sobra**. Es lo que ejecutas tras hacer `git pull`, y lo que ejecutaría tu pipeline de CI o tu Dockerfile.
+- `uv sync` hace que tu `.venv` coincida **exactamente** con el lockfile: instala lo que falta y **quita lo que sobra**. Es lo que ejecutas tras hacer `git pull`. En CI y en el Dockerfile, añade `--locked` (falla si `uv.lock` no está al día con `pyproject.toml`, en lugar de regenerarlo en silencio) y, en la imagen de producción, `--no-dev`: `uv sync --locked --no-dev`.
 - `uv run` sincroniza el entorno si hace falta y ejecuta el comando con el Python del venv.
 - El archivo `.python-version` fija la versión de Python del proyecto, y uv la descarga si no la tienes.
 
 Sube a git `pyproject.toml`, `uv.lock` y `.python-version`. **No subas `.venv`**: se regenera con `uv sync`.
 
+## Herramientas y scripts sueltos: `uvx` y la PEP 723
+
+No todo es un proyecto. Para las **herramientas de línea de comandos** (`ruff`, `httpie`, `pre-commit`) no quieres instalarlas en el venv de cada proyecto ni en el Python del sistema. uv les da a cada una su propio entorno:
+
+```bash
+uvx ruff check .            # entorno temporal en caché: ejecuta y listo
+uv tool install httpie      # entorno permanente propio y el comando "http" en el PATH
+```
+
+Es lo mismo que hacía `pipx`: un venv por herramienta y un enlace a su `console_scripts`.
+
+Para **scripts sueltos**, la PEP 723 permite declarar las dependencias dentro del propio archivo, en un comentario con formato TOML:
+
+```py
+# /// script
+# requires-python = ">=3.13"
+# dependencies = ["httpx>=0.28"]
+# ///
+import httpx
+
+print(httpx.get("https://example.com").status_code)
+```
+
+`uv run informe.py` lee ese bloque, crea (o reutiliza) un entorno con esas dependencias y ejecuta el script. Es la forma limpia de compartir un script de mantenimiento sin un `requirements.txt` aparte. pip también lo entiende (`pip install --requirements-from-script informe.py`).
+
 ## Instalaciones editables
 
-Cuando desarrollas tu propio paquete, quieres que `import mi_paquete` use el código que estás editando, no una copia. Eso es una instalación **editable** (`pip install -e .`; uv lo hace por defecto con tu propio proyecto). En lugar de copiar los archivos a `site-packages`, deja allí un pequeño archivo `.pth` (o un mecanismo equivalente) que añade la carpeta de tu código a `sys.path`. Los cambios se ven al momento, sin reinstalar.
+Cuando desarrollas tu propio paquete, quieres que `import mi_paquete` use el código que estás editando, no una copia. Eso es una instalación **editable** (`pip install -e .`; uv lo hace por defecto con tu propio proyecto cuando tiene `[build-system]`). Según la PEP 660, el backend decide cómo hacerlo, y hay dos mecanismos:
+
+- Un archivo `.pth` en `site-packages` con la ruta de tu código. Al arrancar, el módulo `site` lee cada `.pth` y añade sus líneas a `sys.path`.
+- Un finder propio en `sys.meta_path` (capítulo 17), que sabe dónde está cada módulo de tu paquete sin tocar `sys.path`.
+
+Los cambios se ven al momento, sin reinstalar (salvo si cambias los metadatos, como las dependencias o los `console_scripts`). Un detalle de la 3.15: los `.pth` también podían ejecutar código con líneas que empiezan por `import`; la PEP 829 añade los archivos `.start` para eso y marca esas líneas como obsoletas. Las líneas con rutas no cambian.
 
 ## Lista de comprobación para "en mi máquina funciona"
 
@@ -179,8 +265,11 @@ Cuando algo funciona en un sitio y en otro no, revisa en este orden:
 - Los paquetes de terceros viven en `site-packages`, que el módulo `site` añade a `sys.path` al arrancar.
 - Un venv es una carpeta con un `pyvenv.cfg` y su propio `site-packages`; `activate` solo cambia el `PATH`.
 - Usa `python -m pip` (o `uv`) para instalar en el mismo Python que vas a ejecutar.
-- `pip install` resuelve dependencias, descarga wheels (o compila) y las descomprime en `site-packages`.
-- Rangos en `pyproject.toml`, versiones exactas en un lockfile. `uv sync` deja el entorno idéntico al lockfile.
+- `pip install` resuelve dependencias, descarga wheels (o compila) y las descomprime en `site-packages`. Las etiquetas del nombre de la wheel dicen para qué Python, ABI y plataforma sirve.
+- `.dist-info` guarda los metadatos, `RECORD` (lo que hay que borrar al desinstalar) y los puntos de entrada, de donde salen los comandos de `bin/` y los plugins de pytest.
+- Un backend PEP 517 construye las sdist y las wheels; instalar una sdist ejecuta código, instalar una wheel no.
+- Rangos en `pyproject.toml`, versiones exactas en un lockfile (`uv.lock`, o el estándar `pylock.toml`). `uv sync --locked --no-dev` deja producción idéntica al lockfile y sin herramientas de desarrollo.
+- `uvx` y `uv tool` aíslan las herramientas; la PEP 723 pone las dependencias de un script dentro del propio script.
 
 ## Ejercicios
 
@@ -193,7 +282,9 @@ Compara qué Python usa cada comando. `pip --version` te dice a qué Python pert
 <details class="ej" markdown="1">
 <summary>2. Tu <code>requirements.txt</code> tiene <code>fastapi</code> sin versión. El despliegue de hoy falla con un error que no tenías ayer, sin haber tocado el código. ¿Qué ha podido pasar?</summary>
 
-Sin versión fija, cada instalación coge la última versión disponible de FastAPI y de todas sus dependencias transitivas. Si ayer salió una versión nueva de alguna con un cambio incompatible, el despliegue de hoy la instala. La solución es tener un lockfile (`uv.lock`, o al menos un `requirements.txt` generado con `pip freeze` o `uv pip compile`) y usar rangos razonables en `pyproject.toml`.
+Sin versión fija, cada instalación coge la última versión disponible de FastAPI y de todas sus dependencias transitivas. Si ayer salió una versión nueva de alguna con un cambio incompatible, el despliegue de hoy la instala. La solución es tener un lockfile (`uv.lock`, un `pylock.toml` o al menos un `requirements.txt` generado con `pip freeze` o `uv pip compile`), instalar con `uv sync --locked` para que el despliegue falle si el lockfile no está al día, y usar rangos razonables en `pyproject.toml`.
+
+Ya que revisas el despliegue: si la imagen de producción lleva pytest y ruff, estás instalando también el grupo `dev`; añade `--no-dev`.
 </details>
 
 <details class="ej" markdown="1">

@@ -7,37 +7,6 @@ Usarás piezas de todo el libro: bytes y texto (capítulo 5), decoradores (capí
 !!! nota "Cómo hacer este proyecto"
     Hazlo **sin IA**. Pide ayuda solo para entender conceptos (con el botón de cada sección), no para escribir el código. Las pistas están plegadas y la solución, al final.
 
-## HTTP es texto sobre TCP
-
-Antes de programar, mira lo que viaja de verdad por la red. Una petición HTTP/1.1 es **texto** (codificado como bytes) enviado por una conexión TCP:
-
-```text
-GET /productos?categoria=libros&pagina=2 HTTP/1.1\r\n
-Host: localhost:8000\r\n
-Accept: application/json\r\n
-\r\n
-```
-
-- Primera línea: **método**, **ruta** (con la query string después de `?`) y versión.
-- Después, **cabeceras**: una por línea, `Nombre: valor`.
-- Una **línea en blanco** (`\r\n\r\n`) marca el final de las cabeceras.
-- Si hay cuerpo (en un POST, por ejemplo), va después, y la cabecera `Content-Length` dice cuántos bytes ocupa.
-
-La respuesta tiene la misma forma:
-
-```text
-HTTP/1.1 200 OK\r\n
-Content-Type: application/json\r\n
-Content-Length: 27\r\n
-Connection: close\r\n
-\r\n
-{"categoria": "libros", ...}
-```
-
-Fíjate en que `Content-Length` cuenta **bytes**, no caracteres: si el JSON tiene una `ñ`, ocupa un byte más de lo que dice `len()` sobre el texto (capítulo 5). Es un bug clásico al escribir un servidor a mano.
-
-Puedes ver esto mismo con herramientas reales: `curl -v http://localhost:8000/docs` contra una app de FastAPI te enseña las líneas que envía y recibe.
-
 ## Qué vas a construir
 
 ```py
@@ -162,6 +131,39 @@ def comprobar(App, servir):
 
 ## Etapa 1: un servidor con sockets
 
+### HTTP es texto sobre TCP
+
+Antes de abrir un socket, mira lo que viaja de verdad por la red. Una petición HTTP/1.1 es **texto** (codificado como bytes) enviado por una conexión TCP:
+
+```text
+GET /productos?categoria=libros&pagina=2 HTTP/1.1\r\n
+Host: localhost:8000\r\n
+Accept: application/json\r\n
+\r\n
+```
+
+- Primera línea: **método**, **ruta** (con la query string después de `?`) y versión.
+- Después, **cabeceras**: una por línea, `Nombre: valor`.
+- Una **línea en blanco** (`\r\n\r\n`) marca el final de las cabeceras.
+- Si hay cuerpo (en un POST, por ejemplo), va después, y la cabecera `Content-Length` dice cuántos bytes ocupa.
+
+La respuesta tiene la misma forma:
+
+```text
+HTTP/1.1 200 OK\r\n
+Content-Type: application/json\r\n
+Content-Length: 27\r\n
+Connection: close\r\n
+\r\n
+{"categoria": "libros", ...}
+```
+
+Fíjate en que `Content-Length` cuenta **bytes**, no caracteres: si el JSON tiene una `ñ`, ocupa un byte más de lo que dice `len()` sobre el texto (capítulo 5). Es un bug clásico al escribir un servidor a mano.
+
+Puedes ver esto mismo con herramientas reales: `curl -v http://localhost:8000/docs` contra una app de FastAPI te enseña las líneas que envía y recibe.
+
+### El servidor
+
 Antes de usar `asyncio`, escribe la versión más básica posible, con el módulo `socket` y sin ningún framework. No hace falta que pase las pruebas; es para que veas el mecanismo desnudo:
 
 1. Crea un socket TCP, haz `bind(("127.0.0.1", 8000))` y `listen()`.
@@ -180,7 +182,7 @@ Revisa tres cosas: que las líneas terminen en `\r\n` (no solo `\n`), que haya u
 El sistema operativo mantiene el puerto reservado un rato después de cerrar el socket. Antes del `bind`, añade `sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)`.
 </details>
 
-Haz una prueba reveladora: añade un `time.sleep(5)` antes de responder y abre la página en dos pestañas a la vez. La segunda tarda 10 segundos: tu servidor atiende **una conexión cada vez**. Lo arreglarás en la etapa 4.
+Haz una prueba reveladora: añade un `time.sleep(5)` antes de responder y lanza dos peticiones a la vez desde dos terminales, con `curl http://127.0.0.1:8000/hola`. La segunda tarda 10 segundos: tu servidor atiende **una conexión cada vez**. Lo arreglarás en la etapa 4. (No lo pruebes con dos pestañas del navegador: muchos navegadores no envían a la vez dos peticiones idénticas a la misma URL, sino que esperan a que termine la primera, y verías la espera incluso con un servidor concurrente. Si usas el navegador, pide URL distintas, como `/hola?a=1` y `/hola?a=2`.)
 
 ## Etapa 2: rutas con decoradores
 
@@ -434,4 +436,14 @@ Detalles que merece la pena mirar:
 - Las cabeceras se guardan en minúsculas porque HTTP no distingue mayúsculas en sus nombres.
 - El `except Exception` de `atender` es uno de los pocos sitios donde capturar cualquier excepción está justificado (capítulo 15): es el nivel más alto, y lo correcto es devolver un 500 en lugar de dejar al cliente sin respuesta. En un servidor real, además, se registraría el error en el log.
 - `MOTIVOS[422]` es "Unprocessable Content", el nombre actual del estándar (RFC 9110); en documentación antigua verás "Unprocessable Entity".
+- La conversión `tipo(crudo)` es deliberadamente ingenua. Funciona con `int`, `float` y `str`, pero con `bool` enseña lo contrario de lo que quieres: `bool("false")` es `True`, porque cualquier cadena no vacía es verdadera. Y con `int | None` ni siquiera es llamable. Pydantic tiene una tabla de conversiones por tipo (`"false"`, `"0"`, `"no"` → `False`) y recorre las uniones con `get_origin` y `get_args` (capítulo 13); es una buena ampliación para tu versión.
 </details>
+
+## Cómo seguir aprendiendo
+
+Has recorrido cómo ejecuta Python tu código, cómo representa y libera la memoria, cómo funcionan las estructuras de datos, los ámbitos, las funciones, las clases, los generadores, las excepciones, los imports, los entornos, los tests y la concurrencia, y lo acabas de juntar en un servidor. Algunas formas de consolidarlo:
+
+- **Usa `dis`, `sys.getsizeof`, `tracemalloc` y un perfilador en tu propio código del trabajo.** Coge un endpoint real y perfílalo (capítulo 22).
+- **Lee el código de las bibliotecas que usas.** Con lo que sabes ahora, el código fuente de Uvicorn, Starlette, FastAPI o Pydantic se entiende bastante mejor. Empieza por cómo FastAPI lee la firma de tus funciones: es tu etapa 3 con muchos más casos.
+- **Cuando la IA te genere código, explícate cada línea en voz alta** usando el vocabulario de este libro: ¿esto modifica un objeto o mueve un nombre? ¿Esto es O(n) dentro de un bucle? ¿Esto bloquea el bucle de eventos? ¿Esta tarea se puede perder?
+- **Fuentes de referencia:** la documentación oficial de Python (sobre todo el *Language Reference* y el *Data Model*), los "What's New" de cada versión, y la guía interna de CPython (*CPython Developer Guide* y el directorio `InternalDocs` del repositorio) si quieres bajar aún más.

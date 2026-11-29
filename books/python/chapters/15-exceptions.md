@@ -16,8 +16,9 @@ print(issubclass(KeyboardInterrupt, Exception))  # => False
 
 - `Exception` es la base de los errores "normales".
 - `KeyboardInterrupt` (Ctrl+C) y `SystemExit` (`sys.exit()`) heredan directamente de `BaseException`, para que un `except Exception:` no los capture y el programa se pueda parar.
+- `GeneratorExit` (la que usa `close()` para cerrar un generador, capítulo 14) y `asyncio.CancelledError` (desde la 3.8; la que cancela una tarea, capítulo 21) también heredan directamente de `BaseException`, por el mismo motivo: son señales de control, no errores.
 
-Por eso **nunca escribas `except:` a secas** (captura hasta Ctrl+C) y evita `except Exception:` salvo en el nivel más alto (por ejemplo, para registrar el error y devolver un 500).
+Por eso **nunca escribas `except:` a secas** (captura hasta Ctrl+C) y evita `except Exception:` salvo en el nivel más alto (por ejemplo, para registrar el error y devolver un 500). Y si alguna vez capturas `BaseException` (para registrar y relanzar), relanza siempre: tragarte un `CancelledError` deja una tarea que no se puede cancelar y rompe los timeouts.
 
 ## `try`, `except`, `else`, `finally`
 
@@ -44,6 +45,29 @@ print(divide(1, 0))  # => (None, ['except', 'finally'])
 - `else` sirve para dejar en el `try` **solo** la línea que puede fallar con la excepción que esperas. Si metes más código en el `try`, puedes capturar por accidente un error de otra línea.
 - `finally` se ejecuta pase lo que pase: aunque haya un `return` dentro del `try`, aunque se lance otra excepción. Es para limpiar.
 
+Desde la 3.14 (PEP 758), si capturas varios tipos y **no** usas `as`, puedes omitir los paréntesis: `except KeyError, ValueError:`. Con `as` siguen siendo obligatorios (`except (KeyError, ValueError) as e:`). En código que tenga que funcionar en versiones anteriores, deja los paréntesis.
+
+### El nombre de la excepción desaparece al salir
+
+Un detalle que conecta con el capítulo 10: al terminar un bloque `except ... as e`, Python **borra** el nombre `e`, como si hiciera `del e`. Lo hace porque la excepción guarda el traceback, el traceback guarda los marcos, y los marcos guardan sus variables locales, entre ellas `e`: sin el borrado, se formaría un ciclo de referencias que mantendría vivo todo eso hasta que pasara el recolector de ciclos (capítulo 7).
+
+```python
+def ultimo_error():
+    error = None
+    try:
+        1 / 0
+    except ZeroDivisionError as error:
+        pass
+    return error  # error ya no existe, ni siquiera el None de antes
+
+try:
+    ultimo_error()
+except UnboundLocalError:
+    print("error fue borrado")  # => error fue borrado
+```
+
+Si necesitas la excepción después del bloque, guárdala en otro nombre dentro del `except`: `fallo = e`.
+
 ## Encadenamiento: `raise ... from`
 
 Cuando capturas una excepción y lanzas otra, Python guarda la original. Hay dos formas:
@@ -69,6 +93,26 @@ except ErrorDeServicio as e:
 Con `from e`, el traceback dice "*The above exception was the direct cause of the following exception*": la causa queda documentada. Sin `from`, Python también la guarda (en `__context__`), pero el mensaje es "*During handling of the above exception, another exception occurred*", que sugiere un fallo accidental dentro del `except`. Si quieres **ocultar** la original a propósito, usa `from None`.
 
 Este patrón (traducir errores de bajo nivel a errores de tu dominio) es muy útil en capas de servicio: tu API no debería saber que por debajo hay un `KeyError` o un `psycopg.OperationalError`.
+
+## Añadir contexto: `add_note`
+
+A veces no quieres cambiar el tipo de la excepción, solo añadirle información que tienes tú y no tenía quien la lanzó: qué fila del CSV se estaba importando, qué usuario hizo la petición. Desde la 3.11, cualquier excepción tiene `add_note()`:
+
+```python
+def importa_fila(numero, fila):
+    try:
+        return int(fila["edad"])
+    except ValueError as e:
+        e.add_note(f"importando la fila {numero} de clientes.csv")
+        raise  # misma excepción, mismo tipo, con una nota más
+
+try:
+    importa_fila(42, {"edad": "treinta"})
+except ValueError as e:
+    print(e.__notes__)  # => ['importando la fila 42 de clientes.csv']
+```
+
+Las notas se guardan en la lista `__notes__` y el traceback las imprime debajo del mensaje. Frente a `raise OtroError(...) from e`, tiene la ventaja de que quien captura `ValueError` más arriba lo sigue capturando: no cambias el contrato, solo añades contexto. Es ideal en bucles de importación y procesos por lotes, donde el mensaje original ("invalid literal for int()") no dice qué dato lo provocó.
 
 ## Tus propias excepciones
 
@@ -132,7 +176,18 @@ except* TypeError as grupo:
     print(len(grupo.exceptions))  # => 1
 ```
 
-Lo verás en el capítulo 21 con `asyncio`.
+Cada bloque `except*` recibe un `ExceptionGroup` con **solo** las excepciones de su tipo, y se pueden ejecutar varios bloques para un mismo grupo (aquí, los dos). Si queda alguna sin capturar, se relanza en un grupo con las que sobran.
+
+Por dentro, `except*` se apoya en dos métodos del grupo que también puedes usar tú, por ejemplo al registrar errores:
+
+```python
+grupo = ExceptionGroup("fallos", [ValueError("a"), TypeError("b"), ValueError("c")])
+valores, resto = grupo.split(ValueError)
+print(len(valores.exceptions), [type(e).__name__ for e in resto.exceptions])  # => 2 ['TypeError']
+print(grupo.subgroup(KeyError))  # => None
+```
+
+`split(tipo)` parte el grupo en dos (lo que encaja y lo que no; cualquiera puede ser `None`), y `subgroup(tipo)` devuelve solo la parte que encaja. Ambos aceptan también una función que decide para cada excepción, y respetan los grupos anidados. Lo verás en el capítulo 21 con `asyncio.TaskGroup`.
 
 ## El problema de los recursos
 
@@ -153,7 +208,9 @@ Funciona, pero es fácil olvidarlo. Para eso existe `with`.
 `with` usa un **gestor de contexto**: cualquier objeto con dos métodos:
 
 - `__enter__(self)`: se llama al entrar. Lo que devuelva se asigna a la variable de `as`.
-- `__exit__(self, tipo, valor, traceback)`: se llama al salir, **siempre**, haya excepción o no. Si hubo una, recibe sus datos; si no, recibe tres `None`. Si devuelve `True`, la excepción se **suprime**.
+- `__exit__(self, tipo, valor, traceback)`: se llama al salir, haya excepción o no, **siempre que `__enter__` haya terminado bien**. Si hubo una excepción, recibe sus datos; si no, recibe tres `None`. Si devuelve un valor verdadero, la excepción se **suprime**.
+
+Lo de "siempre que `__enter__` haya terminado bien" importa: si `__enter__` lanza una excepción, `__exit__` no se ejecuta, porque el recurso no llegó a "abrirse". Por eso un `__enter__` que adquiere varias cosas tiene que limpiar él mismo lo que ya adquirió si falla a mitad (o usar `ExitStack`, más abajo).
 
 ```python
 class Transaccion:
@@ -209,9 +266,36 @@ print("consulta" in tiempos)  # => True
 
 El `try/finally` alrededor del `yield` es importante: si el bloque `with` lanza una excepción, esta se relanza **dentro del generador**, en el punto del `yield`. Sin `finally`, el código de limpieza no se ejecutaría.
 
+Por dentro, `@contextmanager` crea un objeto con `__enter__` y `__exit__` que maneja tu generador con el protocolo del capítulo 14: `__enter__` llama a `next()` y devuelve lo que entregue el `yield`; `__exit__`, si no hubo excepción, vuelve a llamar a `next()` (y espera que el generador termine); si la hubo, la lanza dentro con `gen.throw(excepcion)`. Si tu generador la captura y no la relanza, `__exit__` devuelve `True` y la excepción queda suprimida. Por eso puedes escribir una transacción así:
+
+```python
+from contextlib import contextmanager
+
+@contextmanager
+def transaccion(log):
+    log.append("BEGIN")
+    try:
+        yield
+    except Exception:
+        log.append("ROLLBACK")
+        raise  # sin este raise, la excepción desaparecería
+    else:
+        log.append("COMMIT")
+
+log = []
+try:
+    with transaccion(log):
+        raise ValueError("fallo")
+except ValueError:
+    pass
+print(log)  # => ['BEGIN', 'ROLLBACK']
+```
+
+El `raise` del `except` es la diferencia entre un gestor correcto y uno que se traga los errores en silencio, un fallo que aparece a menudo en código generado.
+
 **Las dependencias de FastAPI con `yield` funcionan igual**: lo de antes del `yield` se ejecuta antes del endpoint (abrir la sesión de base de datos) y lo de después, al terminar (cerrarla). Ahora sabes exactamente por qué.
 
-`contextlib` tiene más utilidades: `suppress` (ignorar una excepción concreta), `ExitStack` (gestionar un número variable de recursos) y versiones asíncronas (`asynccontextmanager`).
+`contextlib` tiene más utilidades. `suppress` ignora una excepción concreta:
 
 ```python
 from contextlib import suppress
@@ -222,13 +306,67 @@ with suppress(KeyError):
 print("sigue")  # => sigue
 ```
 
+## `ExitStack`: un número variable de recursos
+
+¿Y si tienes que abrir una lista de ficheros, o una conexión por cada base de datos configurada, y no sabes cuántas hasta ejecutar? No puedes escribir un número variable de `with` anidados. `ExitStack` es un gestor de contexto que **apila** otros: cada `enter_context(cm)` llama a `cm.__enter__()` y apunta su `__exit__`; al salir del `with`, los cierra todos en orden inverso, aunque alguno falle:
+
+```python
+from contextlib import ExitStack
+
+class Recurso:
+    def __init__(self, nombre, log):
+        self.nombre, self.log = nombre, log
+    def __enter__(self):
+        self.log.append(f"abre {self.nombre}")
+        return self
+    def __exit__(self, tipo, valor, tb):
+        self.log.append(f"cierra {self.nombre}")
+
+log = []
+with ExitStack() as pila:
+    recursos = [pila.enter_context(Recurso(n, log)) for n in ("a", "b", "c")]
+print(log)  # => ['abre a', 'abre b', 'abre c', 'cierra c', 'cierra b', 'cierra a']
+```
+
+Y resuelve el problema de antes: si abrir el tercer recurso falla, los dos primeros, que ya están en la pila, se cierran igualmente. Además, `pila.callback(func, *args)` apunta cualquier función de limpieza, y `pila.pop_all()` traspasa los recursos a otra pila (útil para abrir varias cosas en un constructor y solo "quedártelas" si todas se abrieron bien).
+
+## `async with`
+
+Hay recursos cuya apertura o cierre necesitan esperar a la red: una conexión a la base de datos, un cliente HTTP, una sesión asíncrona de SQLAlchemy. `__enter__` y `__exit__` son síncronos y no pueden hacer `await`, así que existe la versión asíncrona del protocolo: `__aenter__` y `__aexit__`, que son corrutinas, y se usan con `async with` dentro de una función `async def`:
+
+```python
+import asyncio
+
+class Conexion:
+    async def __aenter__(self):
+        await asyncio.sleep(0)  # aquí iría el handshake con la base de datos
+        print("conectada")
+        return self
+
+    async def __aexit__(self, tipo, valor, tb):
+        await asyncio.sleep(0)  # y aquí, devolver la conexión al pool
+        print("cerrada")
+
+async def main():
+    async with Conexion():
+        print("consulta")
+
+asyncio.run(main())
+```
+
+Imprime `conectada`, `consulta` y `cerrada`. Las reglas son las mismas que con `with`, y `contextlib` tiene la pareja asíncrona de cada herramienta: `@asynccontextmanager` (con un generador asíncrono, capítulo 14; es lo que usas para el `lifespan` de FastAPI) y `AsyncExitStack`.
+
 ## Resumen
 
 - Una excepción es un objeto que deshace la pila de llamadas hasta encontrar un `except` que encaje.
 - Captura excepciones concretas; nunca `except:` a secas.
 - `else` para el código que va si no hubo error; `finally` para limpiar siempre.
-- `raise NuevoError(...) from e` traduce errores conservando la causa.
-- `with` llama a `__enter__` y garantiza `__exit__`; `@contextmanager` lo crea a partir de un generador.
+- `raise NuevoError(...) from e` traduce errores conservando la causa; `e.add_note(...)` añade contexto sin cambiar el tipo.
+- El nombre de `except ... as e` se borra al salir del bloque.
+- `GeneratorExit` y `CancelledError` heredan de `BaseException`: no te las tragues.
+- `except*` reparte un `ExceptionGroup` con `split`/`subgroup`; desde la 3.14 puedes escribir `except A, B:` sin paréntesis si no usas `as`.
+- `with` llama a `__enter__` y garantiza `__exit__` si `__enter__` terminó bien; `@contextmanager` lo crea a partir de un generador usando `next` y `throw`.
+- `ExitStack` gestiona un número variable de recursos; `async with` usa `__aenter__` y `__aexit__`.
 
 ## Ejercicios
 

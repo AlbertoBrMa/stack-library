@@ -1,6 +1,6 @@
 # Medir antes de optimizar
 
-Este último capítulo junta todo lo anterior en una habilidad práctica: encontrar por qué algo es lento o gasta memoria, y arreglarlo. La regla de oro es sencilla y casi todo el mundo la incumple: **no optimices lo que no has medido**. La intuición sobre dónde está el cuello de botella falla muchísimo, también la de los programadores con experiencia (y la de las IA).
+Este capítulo cierra la parte teórica del libro juntando todo lo anterior en una habilidad práctica: encontrar por qué algo es lento o gasta memoria, y arreglarlo. La regla de oro es sencilla y casi todo el mundo la incumple: **no optimices lo que no has medido**. La intuición sobre dónde está el cuello de botella falla muchísimo, también la de los programadores con experiencia (y la de las IA).
 
 ## El orden correcto
 
@@ -12,7 +12,7 @@ Cuando algo va lento, en este orden:
 4. Solo entonces, **micro-optimizaciones** de Python.
 5. Si sigue sin bastar, **saca la parte caliente de Python**: NumPy, Polars, una extensión en Rust o C.
 
-En una API web típica, el paso 3 resuelve la gran mayoría de los problemas. El código Python casi nunca es el culpable; la base de datos y la red, casi siempre.
+En una API web típica, el paso 3 resuelve la gran mayoría de los problemas: el código Python rara vez es el primer culpable; la base de datos y la red, casi siempre. Rara vez no es nunca: serializar respuestas enormes, validar listas de miles de modelos o hashear contraseñas sí aparecen en los perfiles.
 
 ## Cronometrar: `perf_counter` y `timeit`
 
@@ -79,9 +79,54 @@ Desde la terminal: `python -m cProfile -s cumulative mi_script.py`. Las columnas
 - `tottime`: tiempo dentro de la función, sin contar las que llama.
 - `cumtime`: tiempo total, incluidas las que llama. Ordena por esta para ver qué rama del programa es la cara.
 
-`cProfile` tiene un inconveniente: mide **cada** llamada, lo que ralentiza el programa y distorsiona un poco los resultados. Para eso existen los perfiladores **por muestreo**: miran cada pocos milisegundos qué está ejecutando el programa y hacen estadística. Apenas lo ralentizan, así que se pueden usar incluso en producción. Python 3.15 incluye uno en la biblioteca estándar (PEP 799): `python -m profiling.sampling`. Antes de la 3.15, la herramienta habitual es `py-spy`, que se instala con `pip` y puede incluso engancharse a un proceso que ya está corriendo.
+En la 3.15 el perfilador cambia de casa (PEP 799): ahora vive en `profiling.tracing`, y `cProfile` se mantiene como alias (`cProfile.Profile is profiling.tracing.Profile`), así que el código anterior sigue funcionando. El módulo `profile`, la versión antigua en Python puro, está obsoleto y desaparece en la 3.17.
 
-Para visualizar perfiles, los **flame graphs** (gráficos de llama) son la forma más clara: cada barra es una función, su anchura es el tiempo, y las que llama van encima. La barra ancha es tu problema.
+`cProfile` tiene un inconveniente: es un perfilador **determinista** (de *tracing*): mide **cada** llamada, lo que ralentiza el programa y distorsiona los resultados, sobre todo en código con muchas funciones pequeñas. No lo usarías en producción.
+
+## Perfiladores por muestreo
+
+Un perfilador **por muestreo** no intercepta las llamadas: mira muchas veces por segundo qué está ejecutando el programa (la pila de cada hilo) y hace estadística. Si una función aparece en el 40 % de las muestras, se lleva más o menos el 40 % del tiempo. Apenas lo ralentiza, así que se puede usar incluso en producción, y puede **engancharse a un proceso que ya está corriendo**: justo lo que necesitas cuando una API se pone lenta y no quieres reiniciarla.
+
+Python 3.15 trae uno en la biblioteca estándar, `profiling.sampling` (llamado Tachyon), que puede muestrear a frecuencias muy altas con un coste mínimo:
+
+```bash
+python -m profiling.sampling run --flamegraph app.py                 # lanza y perfila
+python -m profiling.sampling attach --mode cpu --flamegraph 12345    # proceso ya en marcha
+python -m profiling.sampling attach --live 12345                     # vista tipo "top"
+python -m profiling.sampling dump 12345                              # pila actual de cada hilo
+```
+
+Antes de la 3.15, la herramienta habitual es `py-spy` (`py-spy record -o perfil.svg --pid 12345`), que hace lo mismo desde fuera.
+
+¿Cómo lee un proceso la pila de otro sin que este colabore? Leyendo su memoria con los permisos de depuración del sistema operativo (en Linux, `ptrace`; de ahí que pueda hacer falta `sudo`, o la capacidad `SYS_PTRACE` en Docker). CPython publica dónde están sus estructuras internas para que las herramientas no tengan que adivinarlo, y la 3.14 dio un paso más con la PEP 768: `sys.remote_exec(pid, script)`, que pide a otro proceso de Python que ejecute un script en el siguiente punto seguro, y `python -m pdb -p PID`, que abre el depurador en un proceso en marcha. Sobre esa misma base funcionan `python -m asyncio ps` (capítulo 21) y el `attach` del perfilador. Se puede desactivar con `PYTHON_DISABLE_REMOTE_DEBUG` o `-X disable-remote-debug`.
+
+Para visualizar perfiles, los **flame graphs** (gráficos de llama) son la forma más clara: cada barra es una función, su anchura es el tiempo, y las que llama van encima. La barra ancha es tu problema. `profiling.sampling` los genera con `--flamegraph`; también exporta para el Firefox Profiler (`--gecko`) o como mapa de calor por línea (`--heatmap`).
+
+## Tiempo de reloj y tiempo de CPU
+
+Hay dos preguntas distintas: "¿por qué tarda este endpoint?" y "¿qué está quemando la CPU?". La primera se mide en **tiempo de reloj** (*wall time*), que incluye las esperas; la segunda, en **tiempo de CPU**, que solo cuenta cuando el proceso está calculando:
+
+```python
+import time
+
+def espera_bd():
+    time.sleep(0.1)  # simula esperar a la base de datos
+
+reloj, cpu = time.perf_counter(), time.process_time()
+espera_bd()
+reloj, cpu = time.perf_counter() - reloj, time.process_time() - cpu
+print(reloj >= 0.1)  # => True
+print(cpu < 0.05)  # => True
+```
+
+Una décima de segundo de reloj, casi nada de CPU. En una API, ambas importan: si el endpoint tarda pero apenas gasta CPU, el problema son las esperas (consultas, red); si gasta mucha CPU, es cálculo, y además está quitándole el bucle de eventos a las demás peticiones. Por eso `profiling.sampling` tiene `--mode wall` (por defecto), `--mode cpu` y también `--mode gil`, que muestra quién tiene el GIL (capítulo 20).
+
+### Perfilar código asíncrono
+
+Con asyncio, un perfilador "normal" confunde. Mientras una corrutina espera, su marco no está en la pila: ves `select()` y el bucle de eventos, no tu endpoint. Y `cProfile` suma las esperas al tiempo de las corrutinas, porque mide reloj entre la entrada y la salida. Dos remedios:
+
+- Para saber **qué bloquea el bucle**, perfila en modo CPU: lo que aparezca es cálculo o llamadas bloqueantes ejecutándose en el hilo del bucle, justo lo que no debería estar ahí. El modo de depuración de asyncio (capítulo 21) te da además el nombre de la tarea culpable.
+- Para saber **en qué espera cada petición**, `profiling.sampling run --async-aware` reconstruye las pilas por tarea (la cadena de `await` que viste con `python -m asyncio pstree`), no por hilo. Aun así, para "esta petición tardó 2 s, ¿en qué?", lo habitual en producción son las trazas (OpenTelemetry), que miden cada consulta y cada llamada externa.
 
 ## Medir memoria
 
@@ -101,6 +146,30 @@ print(pico_kb > 0)  # => True
 ```
 
 (En Linux, `ru_maxrss` viene en KB; en macOS, en bytes.)
+
+Para una fuga (la memoria de un worker crece petición tras petición), compara dos fotos de `tracemalloc`: la diferencia te dice qué línea ha reservado lo que no se libera.
+
+```python
+import tracemalloc
+
+cache = []
+
+def endpoint_con_fuga():
+    cache.append("x" * 10_000)  # nadie vacía esta lista
+
+tracemalloc.start()
+antes = tracemalloc.take_snapshot()
+for _ in range(100):
+    endpoint_con_fuga()
+despues = tracemalloc.take_snapshot()
+tracemalloc.stop()
+
+mayor = despues.compare_to(antes, "lineno")[0]
+print(mayor.size_diff > 900_000)  # => True
+print("cache.append" in mayor.traceback.format()[-1])  # => True
+```
+
+La línea que más ha crecido es el `append` sobre una lista global: el patrón clásico de una caché sin límite. En producción, cuando no puedes tocar el código, herramientas externas como `memray` hacen lo mismo con menos esfuerzo.
 
 ## Optimizaciones que sí merecen la pena
 
@@ -165,20 +234,15 @@ Si después de todo, el cuello de botella es cálculo puro en Python, la soluci�
 - **Procesos** o Python **sin GIL** para repartir el trabajo entre núcleos (capítulo 20).
 - **Cython**, o extensiones en **Rust** con **PyO3**, para escribir la parte crítica en un lenguaje compilado. Muchas bibliotecas modernas (Pydantic v2, Polars, `ruff`, `uv`) están hechas así.
 
-## Cómo seguir aprendiendo
-
-Has recorrido cómo ejecuta Python tu código, cómo representa y libera la memoria, cómo funcionan las estructuras de datos, los ámbitos, las funciones, las clases, los generadores, las excepciones, los imports y la concurrencia. Algunas formas de consolidarlo:
-
-- **Usa `dis`, `sys.getsizeof`, `tracemalloc` y `cProfile` en tu propio código del trabajo.** Coge un endpoint real y perfílalo.
-- **Lee el código de las bibliotecas que usas.** Con lo que sabes ahora, el código fuente de FastAPI o de Pydantic se entiende bastante mejor. Empieza por cómo FastAPI lee la firma de tus funciones.
-- **Cuando la IA te genere código, explícate cada línea en voz alta** usando el vocabulario de este libro: ¿esto modifica un objeto o mueve un nombre? ¿Esto es O(n) dentro de un bucle? ¿Esto bloquea el bucle de eventos?
-- **Fuentes de referencia:** la documentación oficial de Python (sobre todo el *Language Reference* y el *Data Model*), los "What's New" de cada versión, y la guía interna de CPython (*CPython Developer Guide* y el directorio `InternalDocs` del repositorio) si quieres bajar aún más.
+Con esto termina la parte teórica. Solo queda ponerlo todo junto en el proyecto final (capítulo 23).
 
 ## Resumen
 
 - Mide antes de optimizar: la intuición falla.
 - Orden: perfilar → algoritmo y estructuras → E/S → micro-optimizaciones → salir de Python.
-- `perf_counter` y `timeit` para cronometrar; `cProfile` o un perfilador por muestreo para saber dónde se va el tiempo.
+- `perf_counter` y `timeit` para cronometrar; `cProfile` (`profiling.tracing` en la 3.15) mide cada llamada, y un perfilador por muestreo (`profiling.sampling` en la 3.15, `py-spy` antes) apenas molesta y se engancha a procesos en marcha.
+- Distingue tiempo de reloj (incluye esperas) y tiempo de CPU (cálculo); en código asíncrono, el modo CPU encuentra lo que bloquea el bucle.
+- La 3.14 abrió una puerta oficial para inspeccionar procesos en marcha (PEP 768): `sys.remote_exec`, `pdb -p`, `asyncio ps` y el `attach` del perfilador.
 - En backends, el culpable más habitual es la E/S en bucles (el problema N+1).
 - Para cálculo intensivo, usa bibliotecas en C o Rust en lugar de exprimir Python.
 
@@ -219,5 +283,5 @@ Probablemente la diferencia sea menor de lo que esperabas, porque CPython tiene 
 <details class="ej" markdown="1">
 <summary>3. Elige un endpoint real de tu trabajo y perfílalo. ¿Dónde se va el tiempo?</summary>
 
-No hay solución única. Lanza tu aplicación con `py-spy` (`py-spy record -o perfil.svg -- uvicorn app:app`) o con `python -m profiling.sampling` si usas la 3.15, haz unas cuantas peticiones y abre el flame graph. Si no tienes claro cómo interpretarlo, pregunta usando el botón de esta sección y describe lo que ves.
+No hay solución única. Con la 3.15, arranca la aplicación como siempre, busca su PID y engánchate con `python -m profiling.sampling attach --flamegraph <PID>` mientras le lanzas unas cuantas peticiones (con `--mode cpu` si sospechas que algo bloquea el bucle). Con versiones anteriores, `py-spy record -o perfil.svg -- uvicorn app:app` hace lo mismo. Abre el flame graph y busca la barra ancha. Si casi todo el tiempo de reloj se va en esperas y apenas hay CPU, la respuesta no está en tu código Python, sino en las consultas: mira cuántas haces (ejercicio 1). Si no tienes claro cómo interpretarlo, pregunta usando el botón de esta sección y describe lo que ves.
 </details>

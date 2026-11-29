@@ -39,6 +39,8 @@ print(hasattr(Usuario, "email"))  # => False
 
 Fíjate en el último `print`: anotar `email: str` en una clase **no crea el atributo**. Solo apunta "aquí habrá un `email` de tipo `str`". Es la clase decorada con `@dataclass`, o la que hereda de `BaseModel` en Pydantic, la que lee ese diccionario y genera el `__init__` que asigna los atributos.
 
+Un detalle que cambió en la 3.14: aunque `Usuario.__annotations__` sigue devolviendo el diccionario, ese diccionario ya **no está guardado** en `Usuario.__dict__`. Lo que guarda la clase es una función que sabe construirlo, y el diccionario se calcula la primera vez que lo pides. La siguiente sección explica por qué.
+
 ## Cuándo se evalúan: el gran cambio de la 3.14
 
 Una anotación es una expresión de Python (`int`, `list[str]`, `Usuario | None`…), así que alguien tiene que evaluarla en algún momento. Cuándo se hace ha cambiado, y eso explica cosas que habrás visto en código ajeno.
@@ -58,18 +60,19 @@ Cuando Python ejecuta el `def` y evalúa `-> Nodo`, la clase `Nodo` aún no ha t
 
 **Desde Python 3.14, la evaluación es diferida (PEP 649 y PEP 749).** El compilador ya no evalúa las anotaciones al definir: las mete en una función oculta, `__annotate__`, que solo se ejecuta la primera vez que alguien pide `__annotations__`. Para entonces, normalmente, todos los nombres ya existen. Las referencias adelantadas funcionan sin comillas ni trucos:
 
-```py
+```python
 # Python 3.14 o superior
 class Nodo:
     def hijo(self) -> Nodo:  # funciona: se evalúa más tarde
         ...
 
-print(Nodo.hijo.__annotations__)  # {'return': <class '__main__.Nodo'>}
+print(Nodo.hijo.__annotations__)  # => {'return': <class '__main__.Nodo'>}
+print(callable(Nodo.hijo.__annotate__))  # => True
 ```
 
 Y si una anotación nombra algo que **nunca** llega a existir, el nuevo módulo `annotationlib` permite leerla sin que falle, en varios formatos:
 
-```py
+```python
 # Python 3.14 o superior
 import annotationlib
 
@@ -78,18 +81,34 @@ class Pedido:
     total: int
 
 F = annotationlib.Format
-print(annotationlib.get_annotations(Pedido, format=F.STRING))
-# {'cliente': 'Cliente', 'total': 'int'}
-print(annotationlib.get_annotations(Pedido, format=F.FORWARDREF))
-# {'cliente': ForwardRef('Cliente', ...), 'total': <class 'int'>}
-# Pedido.__annotations__ lanzaría NameError
+print(annotationlib.get_annotations(Pedido, format=F.STRING))  # => {'cliente': 'Cliente', 'total': 'int'}
+refs = annotationlib.get_annotations(Pedido, format=F.FORWARDREF)
+print(type(refs["cliente"]).__name__, refs["total"])  # => ForwardRef <class 'int'>
+try:
+    Pedido.__annotations__  # formato VALUE: evalúa de verdad
+except NameError as e:
+    print(e)  # => name 'Cliente' is not defined
 ```
 
-Consecuencia práctica: en código nuevo para 3.14 o superior, ya no necesitas ni las comillas ni `from __future__ import annotations`. Y si mantienes código que lo usa, ahora sabes por qué está ahí.
+Los tres formatos responden a tres necesidades distintas:
+
+- `VALUE` (el de `__annotations__`): evalúa las expresiones y devuelve los objetos reales. Falla si algún nombre no existe.
+- `FORWARDREF`: evalúa lo que puede y deja un `ForwardRef` en lo que no. Es el que necesita una biblioteca que quiere los tipos ya, pero tolera que alguno se resuelva más tarde.
+- `STRING`: devuelve el texto tal como lo escribiste. Útil para documentación y para generar código.
+
+¿Cómo consigue `FORWARDREF` no fallar? `annotationlib` llama a la función `__annotate__` con unos globales "falsos" que, en lugar de lanzar `NameError`, devuelven un objeto marcador por cada nombre desconocido. Es un truco ingenioso, y es un detalle de implementación: lo que tienes garantizado es la API de `get_annotations`.
+
+`inspect.signature` también acepta el formato desde la 3.14, para inspeccionar funciones con anotaciones que aún no se pueden resolver: `inspect.signature(f, annotation_format=annotationlib.Format.STRING)`.
+
+Consecuencias prácticas:
+
+- En código nuevo para 3.14 o superior ya no necesitas ni las comillas ni `from __future__ import annotations`. Si mantienes código que lo usa, ahora sabes por qué está ahí.
+- Si un módulo **mantiene** `from __future__ import annotations`, en ese módulo las anotaciones siguen siendo cadenas, también en la 3.14 y la 3.15: el `__future__` manda. PEP 749 prevé retirarlo a largo plazo, cuando ya no haya versiones con soporte que lo necesiten; por ahora sigue funcionando sin avisos.
+- La evaluación diferida solo ayuda si nadie pide las anotaciones demasiado pronto. Una biblioteca que las lee **al crear la clase** (en un decorador, en `__init_subclass__` o en una metaclase) las evalúa en ese momento, y una referencia a algo que se define más abajo vuelve a fallar. Lo comprobarás en el proyecto del capítulo 16, y es el motivo de que Pydantic tenga `model_rebuild()`.
 
 ## Cómo lee los tipos una biblioteca
 
-Las bibliotecas que trabajan con anotaciones no suelen leer `__annotations__` a pelo, porque tendrían que lidiar con cadenas, con referencias adelantadas y con las diferencias entre versiones. Usan `typing.get_type_hints()`, que resuelve todo eso y devuelve los tipos ya evaluados:
+Las bibliotecas que trabajan con anotaciones no suelen leer `__annotations__` a pelo, porque tendrían que lidiar con cadenas, con referencias adelantadas y con las diferencias entre versiones. Tienen dos herramientas: `annotationlib.get_annotations()`, que es la forma recomendada desde la 3.14 de leer las anotaciones de un objeto concreto (con el formato que elijas), y `typing.get_type_hints()`, que existe desde hace mucho, evalúa las cadenas, recorre las clases base y devuelve los tipos ya resueltos:
 
 ```python
 from typing import get_type_hints
@@ -127,7 +146,7 @@ limite int 20
 
 `list[int]`, `dict[str, float]` o `int | None` también son objetos que se pueden inspeccionar. Dos funciones de `typing` los descomponen:
 
-- `get_origin(t)`: el tipo "contenedor" (`list`, `dict`, `Union`…).
+- `get_origin(t)`: el tipo "contenedor" (`list`, `dict`, `Union`…). Desde la 3.14, `int | None` y `Optional[int]` son el mismo tipo de objeto (`typing.Union` y `types.UnionType` pasaron a ser la misma clase), y `get_origin` devuelve `typing.Union` para los dos. Hasta la 3.13 eran distintos y había que comprobar ambos, como verás en código que tiene que funcionar en versiones anteriores.
 - `get_args(t)`: los parámetros (`(int,)`, `(str, float)`…).
 
 ```python
@@ -195,9 +214,101 @@ print(primero(["a", "b"]))  # => a
 ```
 
 - `Literal[...]`: solo esos valores concretos. Pydantic y FastAPI lo convierten en un `enum` en la documentación.
-- `TypedDict`: la forma de un diccionario (qué claves y de qué tipo). En tiempo de ejecución sigue siendo un `dict` normal.
-- `Protocol`: tipado **estructural**. Cualquier clase con un método `total()` que devuelva un `float` encaja, aunque no herede de nada. Es la versión formal del "duck typing" (si camina como un pato…).
-- `def primero[T](...)`: una función **genérica** (sintaxis de la 3.12). `T` es una variable de tipo: el comprobador entiende que, si le pasas `list[str]`, devuelve `str`.
+- `TypedDict`: la forma de un diccionario (qué claves y de qué tipo). En tiempo de ejecución sigue siendo un `dict` normal. Desde la 3.15 (PEP 728) admite `closed=True`, que le dice al comprobador que no puede haber más claves que las declaradas, y `extra_items=T`, que permite claves extra de un tipo concreto.
+- `Protocol`: tipado **estructural**. Cualquier clase con un método `total()` que devuelva un `float` encaja, aunque no herede de nada. Es la versión formal del "duck typing" (si camina como un pato…). Ojo: quien lo comprueba es mypy o Pyright; en ejecución, el ejemplo funcionaría igual sin el `Protocol` (lo ves en la sección siguiente).
+- `def primero[T](...)`: una función **genérica** (sintaxis de la 3.12, PEP 695). `T` es una variable de tipo: el comprobador entiende que, si le pasas `list[str]`, devuelve `str`.
+
+## Genéricos y alias: la sintaxis moderna
+
+La sintaxis de PEP 695 no es solo azúcar: crea objetos reales en ejecución. `primero[T]` guarda su variable de tipo en `__type_params__`, y desde la 3.13 (PEP 696) una variable de tipo puede tener **valor por defecto**, que el comprobador usa cuando no puede deducirla:
+
+```python
+def primero[T = str](elementos: list[T]) -> T:
+    return elementos[0]
+
+t = primero.__type_params__[0]
+print(t.__name__, t.__default__)  # => T <class 'str'>
+```
+
+La sentencia **`type`** (también de la 3.12) define un **alias de tipo**, un nombre para un tipo largo. Su valor se evalúa de forma perezosa, así que puede referirse a sí mismo, algo que con una asignación normal es imposible:
+
+```python
+type Json = dict[str, Json] | list[Json] | str | int | float | bool | None
+type Par[T] = tuple[T, T]
+
+print(type(Json).__name__, Json.__name__)  # => TypeAliasType Json
+print(Json.__value__ is not None)  # => True
+```
+
+`Json` no es el tipo `dict | list | …`, sino un objeto `TypeAliasType` que lo envuelve; el valor se calcula al pedir `__value__`. Pydantic entiende estos alias (los desenvuelve al construir el validador y el esquema), y es la forma moderna de nombrar tipos que repites en varios modelos. Si lees código que usa `Json: TypeAlias = …` o `TypeVar("T")` a mano, es la forma anterior a la 3.12 de lo mismo.
+
+## Tipos como valores: `TypeForm`
+
+Hay funciones que reciben **un tipo** como argumento: `describe(tipo)` en los ejercicios de este capítulo, `TypeAdapter(list[int])` en Pydantic, la función `_validar(tipo, valor)` del capítulo 16. ¿Cómo se anota ese parámetro? `type[T]` solo vale para clases: no admite `int | None` ni `list[str]`, que no son clases. Desde la 3.15 (PEP 747) existe `TypeForm`, que significa "cualquier expresión de tipo válida":
+
+```py
+# Python 3.15 o superior
+from typing import Any, TypeForm
+
+def valida[T](tipo: TypeForm[T], valor: Any) -> T: ...
+
+edad = valida(int | None, "34")  # el comprobador deduce: int | None
+```
+
+En ejecución, `TypeForm(x)` devuelve `x` sin hacer nada; su valor es para el comprobador, que ahora puede seguir el tipo desde el argumento hasta el resultado. Es exactamente la firma que necesitan las bibliotecas de validación.
+
+## `Protocol` frente a clases abstractas
+
+Python tiene dos formas de decir "esto es lo que espero de un objeto", y conviene distinguirlas porque resuelven problemas distintos.
+
+Una **clase base abstracta** (`abc.ABC`) es tipado **nominal**: para encajar, tienes que heredar de ella. A cambio, Python la hace cumplir en ejecución: no puedes crear una instancia de una subclase que no implemente los métodos abstractos, y la base puede aportar métodos ya hechos:
+
+```python
+from abc import ABC, abstractmethod
+
+class Repositorio(ABC):
+    @abstractmethod
+    def obtener(self, id): ...
+
+    def obtener_o_falla(self, id):  # método concreto heredado
+        resultado = self.obtener(id)
+        if resultado is None:
+            raise LookupError(id)
+        return resultado
+
+class RepoIncompleto(Repositorio):
+    pass
+
+try:
+    RepoIncompleto()
+except TypeError as e:
+    print("abstract" in str(e))  # => True
+```
+
+Por dentro, `ABCMeta` (la metaclase de `ABC`, capítulo 12) calcula al crear la clase el conjunto `__abstractmethods__`, y `object.__new__` se niega a crear instancias si no está vacío.
+
+Un **`Protocol`** es tipado **estructural**: encaja cualquier clase con los métodos adecuados, sin heredar. Es ideal para describir lo que necesitas de código que no controlas (una sesión de base de datos, un cliente HTTP de otra biblioteca). Pero en ejecución, por defecto, **no comprueba nada**. Si quieres usar `isinstance`, tienes que marcarlo con `@runtime_checkable`, y aun así solo comprueba que **existen** atributos con esos nombres, no sus firmas ni sus tipos:
+
+```python
+from typing import Protocol, runtime_checkable
+
+@runtime_checkable
+class ConTotal(Protocol):
+    def total(self) -> float: ...
+
+class Factura:
+    def total(self):
+        return 99.5
+
+class Engañosa:
+    total = "no es un método"
+
+print(isinstance(Factura(), ConTotal), isinstance(Engañosa(), ConTotal))  # => True True
+```
+
+Sin `@runtime_checkable`, `isinstance` lanza `TypeError`. Y desde la 3.15 está **en desuso** hacer `isinstance` con un protocolo que hereda de uno `runtime_checkable` sin estar marcado él también: márcalos todos explícitamente.
+
+Regla práctica: `Protocol` para describir dependencias en las firmas (y que el comprobador estático haga el trabajo); `ABC` cuando quieres una jerarquía propia, con métodos compartidos y que Python impida instancias incompletas.
 
 ## mypy frente a Pydantic
 
@@ -274,9 +385,11 @@ FastAPI hace esto mismo con muchísimo más cuidado: distingue parámetros de ru
 
 - Python no comprueba las anotaciones: son metadatos que leen otras herramientas.
 - Se guardan en `__annotations__`. Anotar un atributo de clase no lo crea.
-- Hasta la 3.13 se evaluaban al definir (de ahí las comillas y `from __future__ import annotations`); desde la 3.14 se evalúan de forma diferida y existe `annotationlib`.
-- `get_type_hints`, `inspect.signature`, `get_origin` y `get_args` permiten a las bibliotecas leer y recorrer los tipos.
+- Hasta la 3.13 se evaluaban al definir (de ahí las comillas y `from __future__ import annotations`); desde la 3.14 se evalúan de forma diferida con `__annotate__`, y `annotationlib` las lee en formato `VALUE`, `FORWARDREF` o `STRING`.
+- `annotationlib.get_annotations`, `get_type_hints`, `inspect.signature`, `get_origin` y `get_args` permiten a las bibliotecas leer y recorrer los tipos.
 - `Optional[X]` es `X | None`, no "parámetro opcional". `Annotated` añade metadatos al tipo.
+- `def f[T = str]`, `type Alias = …` y `TypeForm` (3.15) son la sintaxis moderna de genéricos, alias y "tipos como valores".
+- `ABC` es nominal y se hace cumplir en ejecución; `Protocol` es estructural y lo comprueba el analizador estático (`@runtime_checkable` solo mira que existan los nombres).
 - mypy comprueba tu código antes de ejecutarlo; Pydantic valida los datos mientras se ejecuta. Se complementan.
 
 ## Ejercicios
@@ -312,7 +425,7 @@ print(describe(dict[str, list[float]]))  # => diccionario de str a lista de floa
 print(describe(int | None))  # => int o nada
 ```
 
-Es el mismo recorrido recursivo que hacen Pydantic o FastAPI para generar esquemas.
+Es el mismo recorrido recursivo que hacen Pydantic o FastAPI para generar esquemas. La comprobación `origen in (Union, types.UnionType)` cubre también la 3.13 y anteriores; desde la 3.14 los dos nombres son la misma clase y bastaría con `origen is Union`.
 </details>
 
 <details class="ej" markdown="1">

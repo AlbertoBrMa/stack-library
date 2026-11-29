@@ -20,7 +20,7 @@ Una lista de CPython es un **array dinámico**: un bloque contiguo de memoria co
 - `lista[i]` es O(1): la posición `i` está en `inicio + i × 8 bytes`, una simple suma.
 - `lista.append(x)`: si queda hueco, O(1). Si no, hay que reservar un bloque más grande y copiar todos los punteros: O(n).
 
-Para que `append` no sea O(n) a menudo, la lista **reserva de más**: cuando se llena, crece bastante más de lo que necesita en ese momento. Lo puedes ver:
+Para que `append` no sea O(n) a menudo, la lista **reserva de más**: cuando se llena, no crece en uno, sino en proporción a su tamaño. En CPython, la capacidad nueva es aproximadamente el tamaño necesario más un 12,5 % (un octavo) y unos pocos huecos extra, redondeado a múltiplo de 4. Parece poco, pero basta con que el crecimiento sea **proporcional** para que el coste se reparta. Lo puedes ver:
 
 ```python
 import sys
@@ -38,7 +38,7 @@ for i in range(20):
 print(tamaños)  # => [1, 5, 9, 17]
 ```
 
-La lista solo cambió de tamaño al meter los elementos 1, 5, 9 y 17. Entre medias, los `append` usan hueco ya reservado. Gracias a esto, el coste **amortizado** de `append` es O(1): aunque alguno sea caro, la media es constante.
+La lista solo cambió de tamaño al meter los elementos 1, 5, 9 y 17. Entre medias, los `append` usan hueco ya reservado. Gracias a esto, el coste **amortizado** de `append` es O(1): aunque alguno sea caro, la media es constante. (Con listas más grandes, los saltos se notan más: en mis pruebas, al pasar de 1789 elementos la capacidad sube a 2016.)
 
 Lo que sí es caro en una lista:
 
@@ -66,7 +66,7 @@ Diccionarios y conjuntos son **tablas hash**. La idea es brillante:
 
 ¿Y si dos claves caen en la misma posición? Es una **colisión**. CPython usa *direccionamiento abierto*: prueba otras posiciones siguiendo una secuencia pseudoaleatoria que depende del hash, hasta encontrar la clave o un hueco vacío. Como en cada posición comprueba si es la clave buscada con `==`, el resultado es correcto aunque haya colisiones; solo tarda algo más.
 
-Para que haya pocas colisiones, la tabla **nunca se llena más de dos tercios**. Cuando se acerca a ese límite, se crea una tabla mayor y se recolocan todas las claves. Igual que con las listas, ese coste se amortiza.
+Para que haya pocas colisiones, la tabla de un diccionario **nunca se llena más de dos tercios** (la de un `set`, algo menos: en torno al 60 %, y además prueba primero unas cuantas posiciones contiguas antes de saltar). Cuando se acerca a ese límite, se crea una tabla mayor y se recolocan todas las claves. Igual que con las listas, ese coste se amortiza.
 
 ## El contrato de `__hash__` y `__eq__`
 
@@ -117,7 +117,27 @@ d["m"] = 3
 print(list(d))  # => ['z', 'a', 'm']
 ```
 
-Además, las instancias de una misma clase suelen **compartir** el array de claves de su `__dict__` (*key-sharing dictionaries*), así que mil objetos `Usuario` no guardan mil veces las cadenas `"nombre"` y `"email"`. Por eso conviene asignar todos los atributos en `__init__`, siempre en el mismo orden.
+Dos refinamientos más de las últimas versiones:
+
+- Si **todas** las claves son cadenas (lo más habitual: JSON, `**kwargs`, atributos), desde la 3.11 las entradas no guardan el hash, porque cada cadena ya lleva el suyo dentro (lo verás en el apartado de cadenas). Por eso `sys.getsizeof({"a": 1})` da 184 bytes y `sys.getsizeof({1: 1})`, 224, en mis pruebas con 3.14 y 3.15.
+- Las instancias de una misma clase **comparten** el array de claves de sus atributos (*key-sharing dictionaries*), y desde la 3.11–3.13 guardan los valores en línea, sin crear un `__dict__` (capítulo 6). Así, mil objetos `Usuario` no guardan mil veces las cadenas `"nombre"` y `"email"`. Por eso conviene asignar todos los atributos en `__init__`, siempre en el mismo orden.
+
+### Un diccionario no encoge al borrar
+
+Al borrar una clave, CPython marca su hueco en el array de índices como "borrado" (la lápida que programarás en el capítulo 9) y deja la entrada vacía. La tabla **no se reduce**: solo se reorganiza cuando, al insertar, se agota el espacio, y entonces calcula el tamaño nuevo a partir de las claves vivas.
+
+```python
+import sys
+
+d = {i: i for i in range(100_000)}
+antes = sys.getsizeof(d)
+for i in range(99_990):
+    del d[i]
+print(len(d), sys.getsizeof(d) == antes)  # => 10 True
+print(sys.getsizeof(dict(d)) < 1000)  # => True
+```
+
+Diez claves ocupando más de 5 MB. En una caché de proceso que se llena en un pico de tráfico y luego se vacía borrando claves, esa memoria se queda reservada. Si te importa, reconstruye el diccionario (`d = dict(d)`, que crea uno del tamaño justo) o vacíalo con `d.clear()`, que sí libera la tabla.
 
 ## Conjuntos
 
@@ -147,9 +167,11 @@ Este es probablemente el cambio de rendimiento más habitual y más fácil que e
 
 Las cadenas de Python son Unicode y son inmutables. Por dentro, desde Python 3.3 (PEP 393), CPython elige el **ancho mínimo** que necesita la cadena entera:
 
-- 1 byte por carácter si todos son Latin-1 (incluye `ñ` y `é`),
-- 2 bytes si alguno está en el plano básico (como `€`),
-- 4 bytes si hay algún carácter fuera de él (como los emoji).
+- 1 byte por carácter si todos están por debajo de U+0100, es decir, en Latin-1 (incluye `ñ` y `é`),
+- 2 bytes si alguno pasa de U+00FF pero no de U+FFFF, el plano básico (como `€`),
+- 4 bytes si hay algún carácter por encima de U+FFFF (como los emoji).
+
+Dentro del primer grupo hay además un caso especial: las cadenas **solo ASCII** usan una cabecera más pequeña, porque su UTF-8 coincide byte a byte con su contenido y no hace falta guardarlo aparte. En mis pruebas con 3.14 y 3.15, `sys.getsizeof("a")` da 42 bytes y `sys.getsizeof("ñ")`, 61.
 
 ```python
 import sys
@@ -177,6 +199,91 @@ print(texto == texto2)  # => True
 
 (CPython tiene una optimización que a veces hace rápido el `+=`, pero no está garantizada. Usa `join`.)
 
+## Cadenas como claves: hash cacheado e internado
+
+Casi todas las claves de diccionario de un programa real son cadenas: nombres de atributos, campos de JSON, cabeceras HTTP. CPython tiene dos trucos para que buscarlas sea barato.
+
+**El hash se calcula una sola vez.** Como una cadena es inmutable, su hash no puede cambiar, así que CPython lo guarda dentro del propio objeto la primera vez que lo calcula. Calcular el hash de una cadena de 10 MB cuesta milisegundos; la segunda vez, nada:
+
+```python
+import time
+
+s = "x" * 10_000_000
+t = time.perf_counter()
+hash(s)
+primera = time.perf_counter() - t
+t = time.perf_counter()
+hash(s)
+segunda = time.perf_counter() - t
+print(segunda < primera / 10)  # => True
+```
+
+**Algunas cadenas están internadas.** *Internar* una cadena es guardar una única copia en una tabla global y reutilizarla siempre. CPython interna automáticamente los nombres que aparecen en tu código (variables, atributos, funciones, claves literales con aspecto de identificador). Las cadenas que creas en tiempo de ejecución (leídas de un JSON, construidas con `join`) no se internan, salvo que lo pidas con `sys.intern`:
+
+```python
+import sys
+
+a = "".join(["usu", "ario"])
+b = "usuario"
+print(a == b, a is b)  # => True False
+print(sys.intern(a) is b)  # => True
+```
+
+¿Para qué sirve? Al buscar una clave, la tabla hash mira primero si la clave guardada es **el mismo objeto** (`is`) que la buscada; solo si no lo es compara los hashes y, si coinciden, llama a `==`. Si la clave buscada es el mismo objeto que la guardada, la comparación es inmediata, sin recorrer caracteres. Es lo que pasa en cada `obj.atributo`: el nombre del código y la clave del atributo son la misma cadena internada.
+
+Tú casi nunca necesitarás `sys.intern`. Tiene sentido cuando cargas millones de registros con muy pocos valores distintos repetidos (códigos de país, estados, nombres de columna): internarlos ahorra memoria (una copia en lugar de millones) y acelera las comparaciones. Como siempre que hay identidad de por medio, **nunca uses `is` para comparar cadenas**: el internado es un detalle de implementación (capítulo 2).
+
+## Ordenar: Timsort, estabilidad y `key`
+
+`sorted()` y `list.sort()` usan **Timsort**: un algoritmo que busca tramos ya ordenados en los datos (*runs*) y los fusiona. Por eso es O(n log n) en general, pero casi O(n) con datos que ya vienen casi ordenados, algo muy habitual en la práctica (una lista ordenada a la que añades unos pocos elementos al final). Desde la 3.11, la estrategia para decidir qué tramos fusionar es *Powersort*, más eficiente en algunos casos; para ti no cambia nada.
+
+Lo que sí es una **garantía del lenguaje** es que la ordenación es **estable**: dos elementos que comparan igual conservan su orden relativo. Eso permite ordenar por varios criterios en pasadas sucesivas, o confiar en que el orden previo se respeta:
+
+```python
+pedidos = [("ana", 3), ("luis", 1), ("eva", 3), ("bea", 1)]
+por_prioridad = sorted(pedidos, key=lambda p: p[1])
+print(por_prioridad)  # => [('luis', 1), ('bea', 1), ('ana', 3), ('eva', 3)]
+```
+
+`luis` sigue antes que `bea`, y `ana` antes que `eva`, como estaban. Y `key=` se calcula **una vez por elemento** (no una vez por comparación), así que una clave cara solo se paga n veces.
+
+## `bisect`, `heapq` y `deque`: cuándo una lista no basta
+
+Tres módulos de la biblioteca estándar cubren los casos en los que una lista o un diccionario hacen el trabajo mal.
+
+**`bisect`: buscar en una lista ordenada.** Búsqueda binaria, O(log n). Sirve para mantener una lista ordenada al insertar (`bisect.insort`) o para clasificar un valor en tramos:
+
+```python
+import bisect
+
+umbrales = [0, 18, 65]
+categorias = ["menor", "adulto", "senior"]
+print(categorias[bisect.bisect_right(umbrales, 30) - 1])  # => adulto
+```
+
+Ojo: `insort` encuentra la posición en O(log n), pero insertar en una lista sigue siendo O(n) por el desplazamiento. Para muchísimas inserciones, otra estructura es mejor.
+
+**`heapq`: sacar siempre el menor.** Mantiene una lista como un **montículo binario**: un árbol guardado en el array donde cada padre es menor que sus hijos (el hijo de la posición `i` está en `2i + 1` y `2i + 2`). Meter y sacar el mínimo es O(log n); convertir una lista entera con `heapify`, O(n). Es lo que necesitas para colas de prioridad o para quedarte con "los 10 mayores" sin ordenarlo todo:
+
+```python
+import heapq
+
+print(heapq.nlargest(2, [5, 1, 9, 3]))  # => [9, 5]
+```
+
+Desde la 3.14, además, hay versiones para montículos de máximos (`heapq.heappush_max`, `heapq.heappop_max`…); antes había que guardar los valores con el signo cambiado.
+
+**`deque`: una cola de verdad.** Por dentro no es un array, sino una **lista doblemente enlazada de bloques** de 64 elementos. Por eso añadir y quitar por los dos extremos es O(1), pero acceder a `cola[i]` en medio es O(n). Con `maxlen`, descarta automáticamente por el otro lado, perfecto para "los últimos N eventos":
+
+```python
+from collections import deque
+
+ultimos = deque(maxlen=3)
+for evento in range(5):
+    ultimos.append(evento)
+print(list(ultimos))  # => [2, 3, 4]
+```
+
 ## Tabla de costes
 
 | Operación | `list` | `dict` / `set` |
@@ -195,6 +302,9 @@ print(texto == texto2)  # => True
 - Las claves deben ser hashables y cumplir que objetos iguales tengan el mismo hash.
 - Los diccionarios mantienen el orden de inserción (garantizado desde 3.7).
 - Las cadenas usan 1, 2 o 4 bytes por carácter según su contenido; concatena con `join`.
+- Un diccionario no encoge al borrar claves: reconstrúyelo con `dict(d)` si importa la memoria.
+- Las cadenas guardan su hash tras calcularlo una vez, y los nombres del código están internados: buscar atributos y claves de texto es barato.
+- La ordenación (Timsort) es estable y aprovecha los tramos ya ordenados. `bisect` busca en listas ordenadas, `heapq` da el mínimo en O(log n) y `deque` es O(1) por los dos extremos.
 
 ## Ejercicios
 
@@ -231,4 +341,36 @@ heapq.heappush(tareas, (1, "cobrar pedido"))
 heapq.heappush(tareas, (3, "generar informe"))
 print(heapq.heappop(tareas))  # => (1, 'cobrar pedido')
 ```
+
+Las tuplas se comparan elemento a elemento, así que la prioridad decide. Si dos tareas empatan en prioridad, se compararía el segundo elemento; si fueran objetos sin orden definido, fallaría. El truco habitual es meter un contador creciente en medio, `(prioridad, n, tarea)`, que además hace la cola estable (a igual prioridad, sale antes la que entró antes).
+</details>
+
+<details class="ej" markdown="1">
+<summary>4. Un proveedor de pagos reenvía a veces el mismo webhook. Quieres ignorar los eventos repetidos, pero el proceso vive semanas y no puedes guardar todos los ids. ¿Qué estructura usas?</summary>
+
+Necesitas dos cosas: comprobar "¿lo he visto?" en O(1), que es un `set`, y olvidar los más antiguos, que es una cola con límite, una `deque` con `maxlen`. Juntas: el `set` para buscar y la `deque` para saber cuál sacar del `set` cuando se llena.
+
+```python
+from collections import deque
+
+class Deduplicador:
+    def __init__(self, capacidad):
+        self.vistos = set()
+        self.orden = deque()
+        self.capacidad = capacidad
+
+    def es_nuevo(self, evento_id):
+        if evento_id in self.vistos:
+            return False
+        self.vistos.add(evento_id)
+        self.orden.append(evento_id)
+        if len(self.orden) > self.capacidad:
+            self.vistos.discard(self.orden.popleft())
+        return True
+
+d = Deduplicador(capacidad=2)
+print([d.es_nuevo(e) for e in ["a", "b", "a", "c", "a"]])  # => [True, True, False, True, True]
+```
+
+El último `"a"` vuelve a ser "nuevo" porque ya se olvidó: la capacidad es el compromiso entre memoria y ventana de deduplicación. En producción, con varios procesos, esta estructura vive en cada proceso por separado; para deduplicar entre todos necesitas algo compartido (una restricción única en la base de datos o Redis).
 </details>

@@ -29,11 +29,80 @@ Cuando ejecutas `pytest`, hace algo parecido a esto:
 3. Dentro de cada módulo, **recoge** las funciones que empiezan por `test` y los métodos `test*` de las clases que empiezan por `Test`.
 4. **Ejecuta** cada test, resolviendo antes sus fixtures, y anota el resultado.
 
+### `rootdir` y el modo de importación
+
+Antes de nada, pytest decide el **`rootdir`**: normalmente, la carpeta del archivo de configuración (`pyproject.toml` con `[tool.pytest]`, `pytest.ini`…). Los identificadores de los tests (`tests/test_api.py::test_alta`) y la caché `.pytest_cache` se calculan desde ahí.
+
+El paso 2 tiene miga, porque un archivo de test no pertenece a ningún paquete instalado. Con el modo por defecto, `--import-mode=prepend`, pytest busca la primera carpeta hacia arriba que no tenga `__init__.py` y la **mete al principio de `sys.path`** (capítulo 17) antes de importar el test. Dos consecuencias que verás en proyectos reales:
+
+- Tus tests pueden importar tu código **aunque no esté instalado**, solo porque está junto a ellos. Todo pasa en local y en producción falla un import. Es el clásico "en los tests funciona".
+- Dos archivos `tests/usuarios/test_api.py` y `tests/pedidos/test_api.py` sin `__init__.py` chocan: los dos se llamarían `test_api` en `sys.modules`.
+
+La documentación de pytest recomienda para proyectos nuevos `--import-mode=importlib`, que importa cada test sin tocar `sys.path`, junto con instalar tu proyecto en el entorno (uv lo hace solo, capítulo 18) o declarar dónde está el código con `pythonpath = ["src"]` en la configuración.
+
+### `conftest.py` y los hooks
+
+Cada carpeta puede tener un `conftest.py`. pytest lo importa antes que los tests de esa carpeta, y lo que define (fixtures y *hooks*) vale para esa carpeta y todas las de debajo. Así, la fixture `db` de `tests/conftest.py` está disponible en todo `tests/`, y una de `tests/api/conftest.py` puede sobrescribirla solo para la API.
+
+Los **hooks** son la otra mitad. pytest es un conjunto de plugins (la recolección, la captura de salida y la reescritura de `assert` son plugins internos) unidos con **pluggy**: cada fase llama a un hook con nombre fijo (`pytest_collection_modifyitems`, `pytest_runtest_setup`…) y pluggy ejecuta todas sus implementaciones. Tu `conftest.py` es un plugin más:
+
+```py
+# tests/conftest.py
+def pytest_collection_modifyitems(config, items):
+    # los tests marcados como "lento" se ejecutan al final
+    items.sort(key=lambda item: item.get_closest_marker("lento") is not None)
+```
+
+Los plugins instalados (`pytest-asyncio`, `pytest-cov`…) se registran igual, a través del grupo de puntos de entrada `pytest11` que viste en el capítulo 18.
+
 ## La reescritura de `assert`
 
 Con un `assert` normal, si `assert total == 30` falla, solo sabes que falló. pytest, en cambio, te dice `assert 25 == 30` y te enseña de dónde salió cada valor. ¿Cómo, si Python no guarda esa información?
 
-pytest instala un **gancho de importación** (un *import hook*, una pieza del sistema de imports del capítulo 17) que intercepta la carga de tus archivos de test. Antes de compilarlos, **reescribe el AST** (capítulo 1): cada `assert` se transforma en código que guarda los valores intermedios en variables y, si la condición falla, construye un mensaje detallado con ellas. Por eso esa magia solo funciona en los archivos de test (y en los `conftest.py`), y no en el resto de tu código.
+pytest instala un **gancho de importación** (un *import hook*, una pieza del sistema de imports del capítulo 17) que intercepta la carga de tus archivos de test. Antes de compilarlos, **reescribe el AST** (capítulo 1): cada `assert` se transforma en código que guarda los valores intermedios en variables y, si la condición falla, construye un mensaje detallado con ellas. Por eso esa magia solo funciona en los archivos de test, en los `conftest.py` y en los plugins, y no en el resto de tu código. Si tienes un módulo de ayudantes con `assert` (por ejemplo, `tests/ayudantes.py` con `def comprueba_respuesta(r): assert r.status_code == 200`), sus fallos saldrán sin detalles hasta que lo registres con `pytest.register_assert_rewrite("tests.ayudantes")` en el `conftest.py`, antes de importarlo. El código reescrito se guarda en `__pycache__` con un nombre propio de pytest, para no tener que reescribirlo en cada ejecución.
+
+## `pytest.raises`: comprobar que algo falla
+
+Que una función lance la excepción correcta es comportamiento, y también se prueba:
+
+```python
+import pytest
+
+def retirar(saldo, importe):
+    if importe > saldo:
+        raise ValueError(f"saldo insuficiente: {saldo} < {importe}")
+    return saldo - importe
+
+with pytest.raises(ValueError, match="insuficiente") as info:
+    retirar(10, 50)
+print(info.type.__name__)  # => ValueError
+print(info.value.args[0])  # => saldo insuficiente: 10 < 50
+```
+
+`match` es una expresión regular que se busca en `str(excepcion)`. Por dentro, `pytest.raises` es un gestor de contexto (capítulo 15) cuyo `__exit__` decide qué hacer. En miniatura:
+
+```python
+class Espera:
+    def __init__(self, tipo):
+        self.tipo, self.valor = tipo, None
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, tipo, valor, traza):
+        if tipo is None:
+            raise AssertionError(f"no se lanzó {self.tipo.__name__}")
+        if not issubclass(tipo, self.tipo):
+            return False  # otra excepción: que siga su camino
+        self.valor = valor
+        return True  # la esperada: se suprime
+
+with Espera(ZeroDivisionError) as e:
+    1 / 0
+print(type(e.valor).__name__)  # => ZeroDivisionError
+```
+
+De ahí sale una trampa: las líneas que van **después** de la que lanza, dentro del `with`, no se ejecutan nunca. Pon en el bloque solo la llamada que debe fallar y las comprobaciones, fuera.
 
 ## Fixtures: inyección de dependencias por nombre
 
@@ -62,7 +131,23 @@ def db():
     conexion.borrar_todo()  # limpieza, pase lo que pase
 ```
 
-Y el parámetro `scope` decide cuánto vive el resultado: `"function"` (por defecto, una vez por test), `"module"`, `"session"` (una sola vez para toda la ejecución, útil para cosas caras como arrancar una base de datos en Docker).
+Y el parámetro `scope` decide cuánto vive el resultado: `"function"` (por defecto, una vez por test), `"class"`, `"module"`, `"package"` y `"session"` (una sola vez para toda la ejecución, útil para cosas caras como arrancar una base de datos en Docker).
+
+### Las fixtures que trae pytest
+
+Antes de escribir una fixture, mira si ya existe (`pytest --fixtures` las lista todas). Las que más usarás:
+
+```py
+def test_exporta_csv(tmp_path, monkeypatch, capsys, caplog):
+    monkeypatch.setenv("APP_ENTORNO", "test")      # se deshace al terminar el test
+    ruta = tmp_path / "pedidos.csv"                  # carpeta nueva y vacía para este test
+    exportar(ruta)
+    assert ruta.read_text().startswith("id,")
+    assert "exportados" in capsys.readouterr().out   # lo que imprimió por pantalla
+    assert "pedido sin cliente" in caplog.text       # lo que registró con logging
+```
+
+Son fixtures normales con limpieza: `monkeypatch` restaura los valores originales al terminar y `capsys` cambia `sys.stdout` por un búfer durante el test.
 
 ## Un sistema de fixtures en 30 líneas
 
@@ -141,7 +226,11 @@ def test_precio_con_iva(precio, esperado):
     assert precio_con_iva(precio) == esperado
 ```
 
-pytest genera un test independiente por cada tupla, con su propio resultado. Si falla el tercero, sabes exactamente con qué datos.
+pytest genera un test independiente por cada tupla, con su propio resultado. Si falla el tercero, sabes exactamente con qué datos. Por dentro, `parametrize` es solo una marca que guarda los datos en la función; en la recolección, pytest la lee y crea un elemento por combinación (`test_precio_con_iva[100-121.0]`…).
+
+`parametrize` necesita los datos **antes** de ejecutar nada. Cuando salen del propio test (las filas de una respuesta, por ejemplo), pytest 9 trae integrados los **subtests**: pides la fixture `subtests` y, en el bucle, cada bloque `with subtests.test(id=p["id"]):` informa de su resultado por separado, sin que un fallo detenga los demás.
+
+Y si activas `strict = true` en la configuración (pytest 9), un marcador mal escrito (`@pytest.mark.lentto`) o una opción desconocida en `[tool.pytest]` dejan de ser un aviso y pasan a ser un error: lo que quieres en un proyecto con CI.
 
 ## Mocks: objetos que lo aceptan todo
 
@@ -204,9 +293,38 @@ except TypeError:
 
 `create_autospec` (o `Mock(spec=Pasarela)`, o `patch(..., autospec=True)`) crea un mock que solo acepta los atributos que existen en la clase real y, en el caso de `autospec`, comprueba también la firma de cada llamada. **Usa siempre mocks con especificación.**
 
+## Mocks de código asíncrono: `AsyncMock`
+
+En una API con FastAPI, lo que sustituyes suele ser asíncrono: un `httpx.AsyncClient`, una sesión asíncrona de base de datos. Un `Mock` normal no sirve: llamarlo devuelve otro `Mock`, que no se puede esperar con `await`. `AsyncMock` devuelve una corrutina que, al esperarla, da su `return_value`, y con especificación se elige solo:
+
+```python
+import asyncio
+from unittest.mock import Mock, create_autospec
+
+class ClienteClima:
+    async def temperatura(self, ciudad: str) -> float: ...
+
+async def aviso_calor(cliente, ciudad):
+    grados = await cliente.temperatura(ciudad)
+    return "calor" if grados >= 35 else "normal"
+
+cliente = create_autospec(ClienteClima, instance=True)
+cliente.temperatura.return_value = 38.0
+print(type(cliente.temperatura).__name__)  # => AsyncMock
+print(asyncio.run(aviso_calor(cliente, "Sevilla")))  # => calor
+cliente.temperatura.assert_awaited_once_with("Sevilla")
+
+try:
+    asyncio.run(aviso_calor(Mock(), "Sevilla"))
+except TypeError:
+    print("un Mock normal no se puede esperar")  # => un Mock normal no se puede esperar
+```
+
+`autospec` ve que `temperatura` es una función `async def` y crea un `AsyncMock`; `patch` hace lo mismo cuando el objetivo es asíncrono. Fíjate en `assert_awaited_once_with`: comprueba que se **esperó**, no solo que se llamó. Un `cliente.temperatura(ciudad)` sin `await` crea la corrutina y no la ejecuta nunca (capítulo 21); `assert_called_once_with` pasaría igual, y `assert_awaited_once_with`, no.
+
 ## `patch`: sustituir y restaurar
 
-`unittest.mock.patch` reemplaza un atributo de un módulo u objeto **durante un bloque** y lo restaura al salir. Por dentro es un gestor de contexto (capítulo 15) que hace `getattr` para guardar el valor original, `setattr` para poner el mock, y vuelve a hacer `setattr` con el original en `__exit__`.
+`unittest.mock.patch` reemplaza un atributo de un módulo u objeto **durante un bloque** y lo restaura al salir. Por dentro es un gestor de contexto (capítulo 15) que hace `getattr` para guardar el valor original, `setattr` para poner el mock, y vuelve a hacer `setattr` con el original en `__exit__`. (Con un matiz: si el atributo no estaba en el propio objeto, sino que lo heredaba de su clase, al salir hace `delattr` para que vuelva a verse el heredado.)
 
 Recuerda la regla del capítulo 17: **se parchea donde se usa, no donde se define.** Aquí lo vemos con dos módulos creados a mano:
 
@@ -283,6 +401,14 @@ def carrito():
 def test_suma(carrito, importe):
     carrito["total"] += importe
     assert carrito["total"] == importe  # cada test recibe un carrito nuevo
+
+def test_integradas(tmp_path, monkeypatch, capsys):
+    monkeypatch.setenv("APP_ENTORNO", "test")
+    (tmp_path / "datos.txt").write_text("hola")
+    print("leído:", (tmp_path / "datos.txt").read_text())
+    assert capsys.readouterr().out == "leído: hola\\n"
+    with pytest.raises(KeyError):
+        {}["falta"]
 '''
 
 with tempfile.TemporaryDirectory() as carpeta:
@@ -292,14 +418,18 @@ with tempfile.TemporaryDirectory() as carpeta:
 print(codigo == pytest.ExitCode.OK)  # => True
 ```
 
-Fíjate en el comentario del `assert`: como la fixture tiene `scope="function"` (el valor por defecto), cada uno de los dos tests parametrizados recibe un carrito nuevo. Si la fixture fuera de `scope="module"`, el segundo test vería el total del primero y fallaría. Estado compartido entre tests: otra fuente clásica de tests que pasan o fallan según el orden.
+Fíjate en el comentario del `assert`: como la fixture tiene `scope="function"` (el valor por defecto), cada uno de los dos tests parametrizados recibe un carrito nuevo. Si la fixture fuera de `scope="module"`, el segundo test vería el total del primero y fallaría. Estado compartido entre tests: otra fuente clásica de tests que pasan o fallan según el orden. El segundo test usa tres fixtures integradas y `pytest.raises`; ninguna necesita importarse, porque las registra el propio pytest como plugins.
 
 ## Resumen
 
 - `assert` desaparece con `python -O`: úsalo en tests, nunca para validar en producción.
 - pytest descubre los tests importando los archivos `test_*.py` y reescribe sus `assert` con un gancho de importación para dar mensajes detallados.
-- Las fixtures se inyectan por nombre leyendo la firma del test; las de `yield` funcionan como gestores de contexto.
-- `Mock` crea atributos al vuelo y registra las llamadas; usa siempre `spec` o `autospec`.
+- El modo de importación por defecto (`prepend`) toca `sys.path` y puede ocultar errores de import; `importlib` es lo recomendado para proyectos nuevos.
+- pytest es un conjunto de plugins unidos por hooks de pluggy; `conftest.py` es un plugin local cuyas fixtures valen para su carpeta y las de debajo.
+- `pytest.raises` es un gestor de contexto que suprime la excepción esperada; `match` comprueba el mensaje.
+- Las fixtures se inyectan por nombre leyendo la firma del test; las de `yield` funcionan como gestores de contexto. `tmp_path`, `monkeypatch`, `capsys` y `caplog` vienen de serie.
+- `Mock` crea atributos al vuelo y registra las llamadas; usa siempre `spec` o `autospec`, que además elige `AsyncMock` para lo asíncrono.
+- pytest 9 integra los subtests y la opción `strict`.
 - `patch` sustituye un atributo y lo restaura al salir; se parchea donde se usa el nombre.
 - Prueba comportamiento y casos límite, mockea solo las fronteras y comprueba que tus tests pueden fallar.
 

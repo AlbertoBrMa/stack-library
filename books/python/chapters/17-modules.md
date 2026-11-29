@@ -51,7 +51,9 @@ for ruta in sys.path:
     print(ruta)
 ```
 
-Como la carpeta de tu script va primero, si creas un archivo llamado `random.py`, `json.py` o `requests.py` en tu proyecto, **tapará** al módulo real. Cualquier `import random`, incluido el de otras bibliotecas, cargará el tuyo. Es un error muy común en principiantes y muy desconcertante. Las versiones recientes de Python intentan avisarte en el mensaje de error cuando sospechan que pasa esto.
+Como la carpeta de tu script va primero, si creas un archivo llamado `random.py`, `json.py` o `requests.py` en tu proyecto, **tapará** al módulo real. Cualquier `import random`, incluido el de otras bibliotecas, cargará el tuyo. Es un error muy común en principiantes y muy desconcertante. Desde la 3.13, si luego falla un atributo, el mensaje te da la pista: `module 'random' has no attribute 'randint' (consider renaming '…/random.py' since it has the same name as the standard library module named 'random'…)`.
+
+Si ejecutas con `python -m paquete.modulo`, la primera entrada es la carpeta actual en lugar de la del script. Y con la opción `-P` (o la variable `PYTHONSAFEPATH`, desde la 3.11) Python no añade ninguna de las dos: es una buena defensa en scripts de sistema y contenedores.
 
 ## `import x` frente a `from x import y`
 
@@ -110,20 +112,141 @@ El mensaje de error lo dice claro: *partially initialized module*. Las solucione
 
 Como importar ejecuta el módulo, **todo lo que esté a nivel superior se ejecuta al importar**: conexiones a base de datos, lecturas de ficheros, llamadas de red… Por eso es mala práctica hacer trabajo pesado o con efectos secundarios a nivel de módulo. Hace que importar sea lento, que los tests sean difíciles (importar el módulo ya intenta conectarse a la base de datos) y que el orden de los imports importe.
 
-Lo correcto es poner ese trabajo en funciones que se llaman explícitamente (por ejemplo, en el evento de arranque de tu aplicación) y, para scripts, usar `if __name__ == "__main__":` (capítulo 1).
+Lo correcto es poner ese trabajo en funciones que se llaman explícitamente (en FastAPI, en el `lifespan` de la aplicación) y, para scripts, usar `if __name__ == "__main__":` (capítulo 1).
+
+## `python -m` y el módulo que se importa dos veces
+
+El archivo que ejecutas no se registra con su nombre, sino como `__main__`. Si `tareas.py` se ejecuta con `python tareas.py` (o `python -m tareas`) y otro módulo hace `import tareas`, en `sys.modules` acaban **dos** módulos distintos con el mismo código: `__main__` y `tareas`. Se ejecuta dos veces, y sus variables globales, sus clases y sus excepciones están duplicadas:
+
+```py
+# tareas.py
+class ErrorTarea(Exception): ...
+
+if __name__ == "__main__":
+    import worker          # worker.py hace "from tareas import ErrorTarea"
+    worker.lanza()         # lanza tareas.ErrorTarea…
+    # …y un "except ErrorTarea" aquí no la captura: es __main__.ErrorTarea, otra clase
+```
+
+Regla práctica: el módulo que ejecutas como programa debe ser pequeño, un punto de entrada que importa el resto y no es importado por nadie. Es lo que hace `uvicorn app.main:app`: importa tu módulo con su nombre real, sin ejecutarlo como `__main__`.
+
+## El import por dentro: finders, loaders y specs
+
+Los pasos de `import x` que viste antes los hace una maquinaria escrita casi toda en Python (`importlib`), y puedes engancharte a ella. Las piezas:
+
+- **`sys.meta_path`**: la lista de *finders*. Python les pregunta en orden "¿sabes dónde está el módulo `x`?". De serie hay tres: `BuiltinImporter` (módulos compilados dentro del intérprete, como `sys`), `FrozenImporter` (módulos congelados, como los de arranque) y `PathFinder` (el que recorre `sys.path`).
+- Un finder responde con un **`ModuleSpec`**: la ficha del módulo (nombre, de dónde sale, qué *loader* lo carga, si es un paquete).
+- El **loader** crea el objeto módulo y ejecuta su código (`exec_module`).
+
+```python
+import json
+import sys
+
+nombres = {getattr(f, "__name__", type(f).__name__) for f in sys.meta_path}
+print({"BuiltinImporter", "FrozenImporter", "PathFinder"} <= nombres)  # => True
+
+spec = json.__spec__
+print(spec.name)  # => json
+print(spec.origin.endswith("__init__.py"))  # => True
+print(spec.submodule_search_locations is not None)  # => True
+```
+
+`json` es un paquete (tiene `submodule_search_locations`) y su código sale de `json/__init__.py`. Uso `<=` sobre un conjunto porque algunas herramientas añaden sus propios finders a `sys.meta_path`.
+
+Para ver que no hay magia, aquí tienes un finder que sirve módulos desde un diccionario en memoria. Es, en pequeño, lo que hacen pytest para reescribir los `assert` (capítulo 19) o las instalaciones editables (capítulo 18):
+
+```python
+import importlib.abc
+import importlib.util
+import sys
+
+FUENTES = {"saludos": "def hola(nombre):\n    return f'hola, {nombre}'\n"}
+
+class FinderEnMemoria(importlib.abc.MetaPathFinder, importlib.abc.Loader):
+    def find_spec(self, nombre, ruta, objetivo=None):
+        if nombre not in FUENTES:
+            return None  # no es mío: que pruebe el siguiente finder
+        return importlib.util.spec_from_loader(nombre, self)
+
+    def create_module(self, spec):
+        return None  # None: crea un módulo normal
+
+    def exec_module(self, modulo):
+        exec(FUENTES[modulo.__name__], modulo.__dict__)
+
+sys.meta_path.insert(0, FinderEnMemoria())
+import saludos
+
+print(saludos.hola("Ana"))  # => hola, Ana
+print(type(saludos.__spec__.loader).__name__)  # => FinderEnMemoria
+sys.meta_path.pop(0)
+```
+
+### Los `.pyc` y cuándo se invalidan
+
+`PathFinder` encuentra `modelos.py`, pero el loader no siempre lo compila: mira antes en `__pycache__/modelos.cpython-314.pyc` (el nombre lleva la versión, porque el bytecode cambia entre versiones). La cabecera del `.pyc` guarda un número mágico de la versión y la **fecha de modificación y el tamaño** del `.py` del que salió. Si no coinciden con los del `.py` actual, recompila. Por eso un `.pyc` nunca "se queda viejo" al editar, pero sí puede pasar si copias ficheros conservando fechas raras; para esos casos existen los `.pyc` basados en hash (PEP 552).
+
+```python
+import importlib.util
+
+ruta = importlib.util.cache_from_source("app/modelos.py")
+print(ruta.startswith("app/__pycache__/modelos.cpython-"))  # => True
+print(len(importlib.util.MAGIC_NUMBER))  # => 4
+```
+
+### Paquetes sin `__init__.py`
+
+Si una carpeta no tiene `__init__.py`, `PathFinder` la acepta igualmente como **paquete de espacio de nombres** (PEP 420): un paquete sin código propio cuyas partes pueden estar repartidas en varias carpetas de `sys.path`. Así distintos paquetes instalados pueden aportar módulos a un mismo `empresa.*`. La contrapartida: si olvidas el `__init__.py`, todo parece funcionar, pero algunas herramientas (descubrimiento de tests, empaquetado, análisis de tipos) se comportan distinto. En tu propio código, pon siempre `__init__.py`.
+
+### `__getattr__` de módulo (PEP 562)
+
+Un módulo puede definir una función `__getattr__(nombre)`, que se llama cuando no encuentra un atributo, igual que en las clases (capítulo 12). Se usa para cargar cosas pesadas solo cuando se piden o para avisar de nombres obsoletos sin romper a quien los usa:
+
+```python
+import sys
+import types
+import warnings
+
+ajustes = types.ModuleType("ajustes")
+exec(
+    "import warnings\n"
+    "TIMEOUT = 30\n"
+    "def __getattr__(nombre):\n"
+    "    if nombre == 'TIEMPO_MAXIMO':  # nombre antiguo\n"
+    "        warnings.warn('usa TIMEOUT', DeprecationWarning, stacklevel=2)\n"
+    "        return TIMEOUT\n"
+    "    raise AttributeError(nombre)\n",
+    ajustes.__dict__,
+)
+sys.modules["ajustes"] = ajustes
+
+with warnings.catch_warnings(record=True) as avisos:
+    warnings.simplefilter("always")
+    valor = ajustes.TIEMPO_MAXIMO
+print(valor)  # => 30
+print(avisos[0].category.__name__)  # => DeprecationWarning
+```
 
 ## Imports perezosos (3.15)
 
-Python 3.15 añade los **imports perezosos explícitos** (PEP 810). Con la palabra `lazy`, el módulo no se carga en el momento del import, sino la primera vez que usas el nombre:
+Python 3.15 añade los **imports perezosos explícitos** (PEP 810). Con la palabra `lazy`, el módulo no se carga en el momento del import: el nombre queda ligado a un objeto intermediario (`types.LazyImportType`) y el import de verdad ocurre la primera vez que usas el nombre:
 
 ```py
 lazy import json
+lazy from pathlib import Path
 
 def exporta(datos):
     return json.dumps(datos)  # json se carga aquí, la primera vez
 ```
 
-Es muy útil en herramientas de línea de comandos y aplicaciones con muchos módulos, donde cada comando solo usa una parte: el arranque se vuelve mucho más rápido. Antes de la 3.15, el truco equivalente era importar dentro de la función.
+Es muy útil en herramientas de línea de comandos y aplicaciones con muchos módulos, donde cada comando solo usa una parte: el arranque se vuelve mucho más rápido. Detalles que conviene saber (comprobados con la 3.15):
+
+- Solo se permite en el nivel superior del módulo. Dentro de una función, de una clase o de un bloque `try` es un `SyntaxError` (`lazy import not allowed inside functions`). Tampoco vale con `from x import *`.
+- **Los errores también se retrasan.** `lazy import no_existe` no falla al importar, sino al primer uso, con el `ModuleNotFoundError` de siempre. En una API, eso puede convertir un fallo de arranque en un fallo en la primera petición que use ese módulo.
+- Si tu código tiene que funcionar también en versiones anteriores, define `__lazy_modules__ = ["json", "pathlib"]` al principio del módulo: la 3.15 trata esos imports normales como perezosos y las versiones anteriores ignoran la variable.
+- Con `-X lazy_imports=all` (o `PYTHON_LAZY_IMPORTS=all`) se vuelven perezosos todos los imports del programa; sirve para medir cuánto ganarías.
+
+Antes de la 3.15, los trucos equivalentes son importar dentro de la función o el `__getattr__` de módulo que acabas de ver.
 
 ## Paquetes: `__init__.py` e imports relativos
 
@@ -147,7 +270,10 @@ Así, quien use el paquete escribe `from app.servicios import cobrar` sin conoce
 - `sys.path` empieza por la carpeta de tu script: no llames a tus archivos como módulos existentes.
 - `from x import y` copia la referencia en el momento del import; parchea en los tests donde se usa el nombre.
 - Los imports circulares fallan porque el módulo está registrado antes de terminar de ejecutarse.
-- No hagas trabajo pesado a nivel de módulo; usa `lazy import` (3.15) o imports dentro de funciones para retrasar cargas.
+- El script que ejecutas es `__main__`: si alguien lo importa con su nombre, existe dos veces.
+- Los finders de `sys.meta_path` devuelven un `ModuleSpec` y el loader ejecuta el código; puedes añadir tus propios finders.
+- Los `.pyc` se recompilan cuando cambian la fecha o el tamaño del `.py`; una carpeta sin `__init__.py` es un paquete de espacio de nombres.
+- No hagas trabajo pesado a nivel de módulo; usa `lazy import` (3.15, con los errores retrasados al primer uso), `__getattr__` de módulo o imports dentro de funciones para retrasar cargas.
 
 ## Ejercicios
 
@@ -160,7 +286,9 @@ Así, quien use el paquete escribe `from app.servicios import cobrar` sin conoce
 <details class="ej" markdown="1">
 <summary>2. ¿Cuántas veces se imprime "cargando" si tres módulos distintos hacen <code>import utils</code> y <code>utils.py</code> tiene un <code>print("cargando")</code> suelto?</summary>
 
-Una. La primera importación ejecuta el módulo y lo guarda en `sys.modules`; las otras dos lo encuentran allí. (Salvo que lo ejecutes también como script: `python utils.py` lo carga como `__main__`, y un `import utils` posterior lo cargaría otra vez con el nombre `utils`.)
+Una. La primera importación ejecuta el módulo y lo guarda en `sys.modules`; las otras dos lo encuentran allí. (Salvo que lo ejecutes también como script: `python utils.py` lo carga como `__main__`, y un `import utils` posterior lo cargaría otra vez con el nombre `utils`, como viste en la sección de `python -m`.)
+
+Con la 3.15 hay un caso más: si los tres hicieran `lazy import utils`, "cargando" se imprimiría también una sola vez, pero no al importar, sino la primera vez que alguno usara `utils.algo`.
 </details>
 
 <details class="ej" markdown="1">
@@ -180,5 +308,5 @@ contador.suma()
 print(contador.valor)  # => 2
 ```
 
-Esto es, a grandes rasgos, lo que hace el sistema de importación: crear un módulo, ejecutar su código en su diccionario y registrarlo.
+Esto es, a grandes rasgos, lo que hace el sistema de importación: crear un módulo, ejecutar su código en su diccionario y registrarlo. La diferencia con el finder de la sección "El import por dentro" es que aquí te saltas la búsqueda: metes el módulo directamente en `sys.modules`, que es el paso 1, y `import` ya no pregunta a ningún finder.
 </details>

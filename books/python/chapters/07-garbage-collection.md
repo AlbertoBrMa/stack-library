@@ -6,11 +6,11 @@ En C liberas la memoria a mano con `free`. En Python nunca lo haces, y aun así 
 
 Recuerda que cada objeto lleva en su cabecera un contador, `ob_refcnt`. La regla es sencilla:
 
-- Cuando algo empieza a apuntar al objeto (un nombre, una posición de una lista, un atributo, un argumento…), el contador **sube**.
+- Cuando algo empieza a apuntar al objeto (un nombre, una posición de una lista, un atributo, un argumento…), el contador **sube**. (Salvo cuando el intérprete puede demostrar que no hace falta, como verás ahora.)
 - Cuando deja de apuntar, el contador **baja**.
 - Cuando llega a **cero**, el objeto se destruye **inmediatamente**: se liberan sus referencias a otros objetos (lo que puede provocar más destrucciones en cadena) y su memoria vuelve a pymalloc.
 
-Puedes ver el contador con `sys.getrefcount`. Ojo: el propio hecho de pasar el objeto como argumento añade una referencia temporal, así que el número siempre sale uno más alto de lo que esperas. Por eso es mejor mirar **diferencias**:
+Puedes ver el contador con `sys.getrefcount`, pero el número absoluto engaña. Tradicionalmente salía uno más alto de lo esperado, porque pasar el objeto como argumento añadía una referencia temporal. Desde la 3.14 ni siquiera eso es fijo: el intérprete **toma prestadas** referencias cuando puede demostrar que es seguro (el `LOAD_FAST_BORROW` del capítulo 1), sin tocar el contador. En mis pruebas con 3.14 y 3.15, `sys.getrefcount` de una lista recién creada da 2 a nivel de módulo, pero **1** dentro de una función. Las notas de la 3.14 lo advierten: los valores pueden ser distintos de los de versiones anteriores. Por eso es mejor mirar **diferencias**:
 
 ```python
 import sys
@@ -117,18 +117,96 @@ print(encontrados >= 2)  # => True
 
 Recorrer todos los objetos del programa cada poco sería carísimo. El recolector se apoya en una observación empírica: **la mayoría de los objetos mueren jóvenes** (variables temporales, resultados intermedios…). Los que sobreviven un rato suelen vivir mucho (configuración, cachés, módulos).
 
-Así que divide los objetos en **generaciones**. Los nuevos entran en la generación joven, que se revisa a menudo; los que sobreviven pasan a generaciones más viejas, que se revisan con menos frecuencia. Los umbrales se consultan así:
+Así que divide los objetos en tres **generaciones** (0, 1 y 2). Los nuevos entran en la 0, que se revisa a menudo; los que sobreviven a una revisión pasan a la siguiente, que se revisa con menos frecuencia. Los umbrales se consultan así:
 
 ```python
 import gc
 
-print(len(gc.get_threshold()))  # => 3
-print(gc.get_threshold()[0])  # => 2000
+print(gc.get_threshold())  # => (2000, 10, 10)
 ```
 
-Los detalles internos del recolector han cambiado en las últimas versiones (se ha trabajado en hacerlo incremental, para repartir el trabajo y evitar pausas largas), pero la idea de "revisar mucho lo joven y poco lo viejo" se mantiene.
+Se leen así: la generación 0 se revisa cuando el número de contenedores creados menos los destruidos desde la última revisión supera 2000; la 1, cada 10 revisiones de la 0; y la 2 (la completa, la cara), cada 10 de la 1, y solo si los objetos pendientes de revisar son al menos un 25 % de los que ya viven en ella, para que un programa con muchos objetos longevos no pague recorridos completos constantes.
 
-Puedes desactivarlo con `gc.disable()`. Algunas empresas lo hacen en servicios muy concretos para evitar pausas, asumiendo que el código no crea ciclos o reiniciando procesos a menudo. Es una optimización avanzada; no la hagas sin medir.
+### Una historia de versiones que conviene conocer
+
+El recolector es un buen ejemplo de "detalle de implementación que cambia":
+
+- La 3.14.0 trajo un **recolector incremental**, con solo dos generaciones (joven y vieja), que revisaba la vieja a trozos para recortar las pausas largas en un orden de magnitud. En él, `gc.collect(1)` hacía "un incremento" en lugar de revisar la generación 1.
+- Por informes de **mucha más presión de memoria en producción**, se revirtió: desde la **3.14.5**, y en la 3.15, vuelve el recolector generacional de la 3.13.
+
+Así que, si ves comportamientos de memoria distintos entre un servicio en 3.14.2 y otro en 3.14.6, no es tu imaginación. Y si alguna vez lees que "Python tiene un GC incremental", comprueba de qué versión habla.
+
+!!! nota "Free-threaded"
+    En la compilación sin GIL, el recolector no es generacional: cada recolección detiene todos los hilos y revisa todos los objetos contenedores. Lo verás en el capítulo 20.
+
+## El recolector en producción
+
+En la mayoría de servicios no necesitas tocar nada del recolector. Pero hay cuatro herramientas que conviene conocer para cuando sí.
+
+### Medir las pausas: `gc.callbacks`
+
+Antes de cambiar nada, mide. `gc.callbacks` es una lista de funciones a las que CPython llama al empezar (`"start"`) y al terminar (`"stop"`) cada recolección, con información sobre la generación y lo recogido:
+
+```python
+import gc
+import time
+
+pausas = []
+
+def medir(fase, info):
+    if fase == "start":
+        medir.inicio = time.perf_counter()
+    else:
+        pausas.append((info["generation"], time.perf_counter() - medir.inicio))
+
+gc.callbacks.append(medir)
+gc.collect()
+gc.callbacks.remove(medir)
+print(pausas[-1][0])  # => 2
+```
+
+En un servicio real, enviarías esas duraciones a tus métricas. Si las recolecciones de la generación 2 tardan cientos de milisegundos, tienes un problema de latencia; si tardan microsegundos, olvídate del GC y busca en otro sitio.
+
+### `gc.freeze()` y los workers con `fork`
+
+Gunicorn con `--preload` (o cualquier servidor que cargue la aplicación y luego haga `fork` para crear los workers) se apoya en el *copy-on-write*: los workers comparten la memoria del proceso padre hasta que alguien escribe en ella. El recolector rompe eso: cuando recorre la generación 2, **escribe** en la cabecera de cada objeto (para sus cálculos), y el sistema tiene que copiar página tras página a cada worker.
+
+`gc.freeze()` (3.7+) mueve todos los objetos que existen en ese momento a una generación permanente que el recolector ignora. Llamado en el padre justo antes del `fork`, después de importar todo, evita esas copias:
+
+```python
+import gc
+
+gc.freeze()
+print(gc.get_freeze_count() > 0)  # => True
+gc.unfreeze()
+```
+
+En Gunicorn se suele poner en el *hook* `pre_fork` o al final del módulo que se precarga. Este mismo problema llevó a Instagram a desactivar el recolector en sus servidores (y de ahí salió `gc.freeze()`), y es uno de los motivos de los inmortales del capítulo 2.
+
+### Desactivar o ajustar
+
+Puedes desactivarlo con `gc.disable()`. Algunas empresas lo hacen en servicios muy concretos para evitar pausas, asumiendo que el código no crea ciclos o reiniciando procesos a menudo. Un término medio es subir el primer umbral (`gc.set_threshold(10_000, 10, 10)`) para que las revisiones sean menos frecuentes. Las dos son optimizaciones avanzadas; no las hagas sin las mediciones del apartado anterior.
+
+### Excepciones guardadas que retienen memoria
+
+Una excepción guarda su *traceback*, el *traceback* guarda los marcos, y los marcos guardan **todas sus variables locales**. Si guardas excepciones en una lista (para un informe de errores, un reintento, un log en memoria), mantienes vivos todos los datos que había en esas funciones:
+
+```python
+errores = []
+
+def procesa(datos):
+    grande = [0] * 1_000_000
+    try:
+        datos["falta"]
+    except KeyError as e:
+        errores.append(e)
+
+procesa({})
+marco = errores[0].__traceback__.tb_frame
+print("grande" in marco.f_locals)  # => True
+```
+
+La lista de un millón de elementos sigue viva mientras `errores` exista. Si solo necesitas el texto, guarda `traceback.format_exc()` o `repr(e)`; si necesitas la excepción, quítale el *traceback* con `e.with_traceback(None)`.
 
 ## Referencias débiles
 
@@ -170,26 +248,57 @@ print(len(cache))  # => 0
 
 También son la forma correcta de romper ciclos padre-hijo: el hijo guarda una referencia **débil** al padre, así el ciclo no existe.
 
+### `weakref.finalize`: la alternativa a `__del__`
+
+Si de verdad necesitas una red de seguridad que libere algo cuando un objeto muera (un fichero temporal, un recurso de una librería en C), `weakref.finalize` es mejor que `__del__`: registra una función que se llama cuando el objeto muere **o** al salir del programa, lo que ocurra antes, y nunca más de una vez. Como la función no recibe el objeto (solo los argumentos que le das), no puede "resucitarlo" ni crear ciclos con él.
+
+```python
+import weakref
+
+class Temporal:
+    pass
+
+def borrar(ruta):
+    print(f"borrando {ruta}")
+
+t = Temporal()
+fin = weakref.finalize(t, borrar, "/tmp/informe.csv")
+print(fin.alive)  # => True
+del t  # imprime "borrando /tmp/informe.csv"
+print(fin.alive)  # => False
+```
+
+Sigue sin sustituir a `with`: es la red, no el mecanismo principal. Pero si escribes una clase que envuelve un recurso, el patrón habitual es `with` para el uso normal y `finalize` por si alguien se olvida.
+
 ## Fugas de memoria en Python
 
 Si hay recolector, ¿puede haber fugas? Sí, pero casi nunca son "memoria perdida": son **objetos que sigues referenciando sin darte cuenta**. Las causas típicas:
 
 - Una caché o un diccionario global que solo crece (`cache[clave] = resultado` sin límite ni caducidad).
-- `functools.lru_cache` sin `maxsize` en una función que recibe muchos argumentos distintos.
+- `functools.cache`, o `lru_cache(maxsize=None)`, en una función que recibe muchos argumentos distintos: no tienen límite. (Ojo: `@lru_cache` a secas **sí** tiene límite, 128 entradas por defecto.) Y `lru_cache` sobre un **método** guarda `self` en sus claves y mantiene vivas las instancias; lo verás en el capítulo 11.
 - Listas de *listeners* o *callbacks* a las que añades y nunca quitas.
 - Variables de clase mutables que acumulan datos de todas las instancias.
+- Excepciones guardadas con su *traceback*, como viste en el apartado anterior.
 
 ```python
-from functools import lru_cache
+from functools import cache, lru_cache
 
-@lru_cache(maxsize=1000)  # con límite: como mucho 1000 resultados
-def precio_con_iva(precio):
-    return round(precio * 1.21, 2)
+@lru_cache  # sin argumentos: límite por defecto de 128
+def total_con_iva(centimos):
+    return centimos * 121 // 100
 
-for p in range(5000):
-    precio_con_iva(p)
-print(precio_con_iva.cache_info().currsize)  # => 1000
+@cache  # sin límite: crece con cada argumento distinto
+def total_con_iva_sin_limite(centimos):
+    return centimos * 121 // 100
+
+for c in range(5000):
+    total_con_iva(c)
+    total_con_iva_sin_limite(c)
+print(total_con_iva.cache_info().currsize)  # => 128
+print(total_con_iva_sin_limite.cache_info().currsize)  # => 5000
 ```
+
+(Los importes van en céntimos enteros, como viste en el capítulo 5. El `// 100` trunca; en un caso real, el redondeo lo decide el negocio.)
 
 Para encontrar fugas, la herramienta es `tracemalloc` comparando *snapshots* (capítulo 6). Y si quieres saber quién mantiene vivo a un objeto, `gc.get_referrers(obj)` te devuelve los objetos que lo referencian.
 
@@ -197,9 +306,11 @@ Para encontrar fugas, la herramienta es `tracemalloc` comparando *snapshots* (ca
 
 - El conteo de referencias libera cada objeto en el instante en que nadie lo referencia.
 - Los ciclos de referencias no llegan nunca a cero; los recoge el recolector de `gc`.
-- El recolector usa generaciones: revisa mucho lo nuevo y poco lo viejo.
-- `weakref` permite apuntar a algo sin mantenerlo vivo: útil para cachés y para romper ciclos.
-- Las "fugas" en Python suelen ser referencias que olvidaste que tenías, como cachés sin límite.
+- `sys.getrefcount` da valores orientativos: desde la 3.14, el intérprete toma prestadas referencias sin tocar el contador. Mira diferencias.
+- El recolector usa generaciones: revisa mucho lo nuevo y poco lo viejo. El incremental de la 3.14.0–3.14.4 se revirtió; la 3.14.5+ y la 3.15 usan el generacional.
+- En producción: mide las pausas con `gc.callbacks`, usa `gc.freeze()` antes de hacer `fork` de los workers y no guardes excepciones con su *traceback*.
+- `weakref` permite apuntar a algo sin mantenerlo vivo: útil para cachés y para romper ciclos. `weakref.finalize` es la red de seguridad correcta, no `__del__`.
+- Las "fugas" en Python suelen ser referencias que olvidaste que tenías, como cachés sin límite (`@cache`, no `@lru_cache`, que limita a 128 por defecto).
 
 ## Ejercicios
 
@@ -242,6 +353,14 @@ El padre mantiene vivas a las hijas (referencia fuerte), pero las hijas no manti
 
 1. Confirmar que crece sin límite (no es fragmentación que se estabiliza).
 2. Activar `tracemalloc`, tomar un snapshot, dejar pasar tráfico, tomar otro y comparar con `compare_to`: las líneas que más crecen son las sospechosas.
-3. Buscar en esas líneas cachés globales, listas que solo crecen, `lru_cache` sin `maxsize`, callbacks que no se desregistran.
+3. Buscar en esas líneas cachés globales, listas que solo crecen, `@cache` o `lru_cache(maxsize=None)`, callbacks que no se desregistran, excepciones guardadas en listas.
 4. Si sospechas de un objeto concreto, `gc.get_referrers` te dice quién lo retiene.
+</details>
+
+<details class="ej" markdown="1">
+<summary>4. Despliegas una API con Gunicorn, <code>--preload</code> y 8 workers. Justo tras arrancar, los workers comparten casi toda la memoria con el padre, pero a los pocos minutos cada uno ocupa cientos de MB propios, aunque no hayan cargado nada nuevo. ¿Qué está pasando y qué pruebas?</summary>
+
+Con `--preload`, el padre importa la aplicación (modelos, configuración, librerías) y después hace `fork`. Los workers empiezan compartiendo esas páginas gracias al *copy-on-write*. Pero cada vez que el recolector de un worker recorre la generación 2, escribe en la cabecera de recolección de cada objeto heredado, y el sistema copia esas páginas al worker. Lo mismo pasa, en menor medida, al cambiar contadores de referencias de objetos no inmortales.
+
+La prueba es llamar a `gc.freeze()` en el padre justo antes del `fork` (por ejemplo, en el *hook* `pre_fork` de Gunicorn o al final del módulo precargado). Los objetos importados pasan a la generación permanente y el recolector no los vuelve a tocar. Mide la memoria **compartida** de cada worker (por ejemplo, la columna PSS de `smem`, o `Pss` en `/proc/<pid>/smaps_rollup`) antes y después del cambio, no solo el RSS, que cuenta las páginas compartidas en cada worker como si fueran suyas.
 </details>

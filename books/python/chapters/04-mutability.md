@@ -161,6 +161,86 @@ La copia superficial tiene su propio diccionario exterior, pero comparte la list
 
 ¿Por qué no usar siempre `deepcopy`? Porque es lento (recorre todo el árbol de objetos) y a veces no es lo que quieres: puede haber objetos que deberían compartirse, como una conexión a base de datos. `deepcopy` gestiona bien los ciclos (un objeto que se contiene a sí mismo) gracias a un diccionario `memo` que recuerda lo ya copiado.
 
+## Cómo copia `copy` por dentro
+
+¿Cómo sabe `copy.copy` copiar un objeto de una clase que acabas de escribir? Por orden, mira:
+
+1. Si el tipo es uno de los inmutables conocidos (`int`, `str`, `tuple`…), no copia nada: devuelve el mismo objeto. Copiar algo que no puede cambiar no aporta nada.
+2. Si la clase define `__copy__` (o `__deepcopy__(self, memo)` para la copia profunda), lo usa.
+3. Si no, usa el mismo mecanismo que `pickle`: `__reduce_ex__`, que describe cómo reconstruir el objeto (su clase y su estado, normalmente el `__dict__`). Crea un objeto nuevo de la misma clase sin llamar a `__init__` y le pone ese estado.
+
+El paso 3 explica un error que verás alguna vez: `deepcopy` de algo que contiene un *lock*, un socket o una conexión falla con el mismo mensaje que `pickle`, porque esos objetos no saben describirse:
+
+```python
+import copy
+import threading
+
+try:
+    copy.deepcopy({"lock": threading.Lock()})
+except TypeError as e:
+    print(e)  # => cannot pickle '_thread.lock' object
+```
+
+Cuando una clase tiene partes que deben **compartirse** (una conexión, un cliente HTTP) y partes que deben **copiarse** (una caché, una lista de pendientes), define tú `__deepcopy__`. Pasa siempre el `memo` a las copias internas, para no romper la detección de ciclos:
+
+```python
+import copy
+
+class Servicio:
+    def __init__(self, conexion, pendientes):
+        self.conexion = conexion
+        self.pendientes = pendientes
+
+    def __deepcopy__(self, memo):
+        # la conexión se comparte; los pendientes se copian de verdad
+        return Servicio(self.conexion, copy.deepcopy(self.pendientes, memo))
+
+s = Servicio(conexion=object(), pendientes=[["a"]])
+s2 = copy.deepcopy(s)
+print(s2.conexion is s.conexion)  # => True
+print(s2.pendientes[0] is s.pendientes[0])  # => False
+```
+
+## `copy.replace`: "igual, pero con esto cambiado"
+
+Con datos inmutables, lo que haces casi siempre no es copiar, sino crear una **variante**: "esta configuración, pero con `debug=True`". Desde la 3.13, `copy.replace(obj, **cambios)` lo hace de forma uniforme para las *dataclasses*, las *namedtuples*, los objetos de `datetime` y cualquier clase que defina `__replace__`:
+
+```python
+import copy
+from dataclasses import dataclass
+
+@dataclass(frozen=True)
+class Config:
+    debug: bool
+    puerto: int
+
+base = Config(debug=False, puerto=8000)
+nueva = copy.replace(base, debug=True)
+print(nueva)  # => Config(debug=True, puerto=8000)
+print(base.debug)  # => False
+```
+
+En una *dataclass*, `copy.replace` vuelve a llamar a `__init__` (y a `__post_init__`), así que tus validaciones se ejecutan también en la variante. Es una copia **superficial**: los campos que no cambias se comparten.
+
+En Pydantic, el equivalente es `modelo.model_copy(update={...})`, y tiene dos trampas que conviene conocer:
+
+- Es **superficial** por defecto: una lista del modelo original y la de la copia son el mismo objeto. Para una copia independiente, `model_copy(deep=True)`.
+- **No valida** lo que pasas en `update`. Si pones `{"edad": "treinta"}` en un campo `int`, la copia lo acepta tal cual. Si los datos vienen de fuera, valida con `Modelo.model_validate({**modelo.model_dump(), **cambios})`.
+
+```python
+from pydantic import BaseModel
+
+class Usuario(BaseModel):
+    nombre: str
+    edad: int
+    roles: list[str] = []
+
+u = Usuario(nombre="Ana", edad=30, roles=["admin"])
+print(u.model_copy().roles is u.roles)  # => True
+print(u.model_copy(deep=True).roles is u.roles)  # => False
+print(repr(u.model_copy(update={"edad": "treinta"}).edad))  # => 'treinta'
+```
+
 ## Modificar una colección mientras la recorres
 
 Otro error típico: borrar elementos de una lista mientras la recorres.
@@ -194,10 +274,12 @@ La solución es recorrer una copia de las claves: `for k in list(d):`.
 ## Resumen
 
 - Inmutables: números, cadenas, tuplas, `frozenset`, `frozendict`. Mutables: listas, diccionarios, conjuntos y casi todos tus objetos.
-- Solo los objetos hashables (en la práctica, inmutables "hasta el fondo") sirven como claves de diccionario.
+- Solo los objetos hashables sirven como claves de diccionario. Los contenedores integrados son hashables solo si son inmutables hasta el fondo (una tupla con una lista dentro no lo es). Las instancias de tus clases son hashables por identidad aunque sean mutables, salvo que definas `__eq__` (capítulo 8).
 - `+=` modifica en su sitio si el tipo lo permite.
 - Los valores por defecto se evalúan una vez: usa `None` o `default_factory`.
 - Copia superficial: contenedor nuevo, contenido compartido. Copia profunda: todo nuevo.
+- `copy` usa `__copy__`/`__deepcopy__` si existen y, si no, el mecanismo de `pickle`; por eso falla con locks y conexiones. Define `__deepcopy__` cuando parte del objeto deba compartirse.
+- `copy.replace` (3.13+) crea variantes de objetos inmutables; en Pydantic, `model_copy` es superficial y no valida el `update`.
 - No modifiques una colección mientras la recorres.
 
 ## Ejercicios
@@ -235,4 +317,26 @@ print(base["debug"], nueva["debug"])  # => False True
 ```
 
 Ojo: es una copia superficial. Si `config` contiene listas o diccionarios anidados, siguen compartidos.
+</details>
+
+<details class="ej" markdown="1">
+<summary>4. Un endpoint de FastAPI recibe un <code>Pedido</code> de Pydantic, hace <code>borrador = pedido.model_copy()</code>, añade una línea con <code>borrador.lineas.append(...)</code> para calcular un total provisional y descarta el borrador. Después, el pedido original guardado en base de datos tiene una línea de más. ¿Por qué? ¿Cómo lo arreglas?</summary>
+
+`model_copy()` es una copia superficial: `borrador.lineas` es **la misma lista** que `pedido.lineas`, así que el `append` modifica el original. Tres arreglos posibles, de más a menos recomendable:
+
+- No mutar: calcula con una lista nueva, `lineas = [*pedido.lineas, nueva]`, o con `pedido.model_copy(update={"lineas": [*pedido.lineas, nueva]})`.
+- `pedido.model_copy(deep=True)`, si de verdad necesitas un objeto independiente que vas a modificar.
+- Si el borrador viene de datos externos, reconstrúyelo con `model_validate` para que se valide.
+
+```python
+from pydantic import BaseModel
+
+class Pedido(BaseModel):
+    lineas: list[str]
+
+pedido = Pedido(lineas=["pan"])
+borrador = pedido.model_copy()
+borrador.lineas.append("leche")
+print(pedido.lineas)  # => ['pan', 'leche']
+```
 </details>
