@@ -1,4 +1,3 @@
-/** Rutas internas respetando `base` (por ejemplo, /stack-library/ en GitHub Pages). */
 export function url(path = ""): string {
   const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   return `${base}/${path.replace(/^\//, "")}`;

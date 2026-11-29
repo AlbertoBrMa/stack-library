@@ -1,4 +1,5 @@
 ---
+import { IDS } from "../lib/dom-names";
 import type { Chapter } from "../lib/books";
 import { chapterUrl } from "../lib/paths";
 
@@ -14,7 +15,7 @@ const { bookId, chapter, previous, next } = Astro.props;
 
 <footer class="chapter-footer">
   <label class="read-toggle">
-    <input type="checkbox" id="read-check" data-chapter={chapter.number} />
+    <input type="checkbox" id={IDS.readCheck} data-chapter={chapter.number} />
     Marcar como leído
   </label>
   <nav class="chapter-nav" aria-label="Capítulos">

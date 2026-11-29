@@ -1,10 +1,11 @@
+import { IDS } from "../lib/dom-names";
 import { byId } from "./dom";
 
 const DRAWER_CLASS = "drawer-open";
 
 export function initDrawer(): void {
-  const button = byId("menu-btn", HTMLButtonElement);
-  const overlay = byId("drawer-overlay", HTMLDivElement);
+  const button = byId(IDS.menuButton, HTMLButtonElement);
+  const overlay = byId(IDS.drawerOverlay, HTMLDivElement);
   if (!button || !overlay) {
     return;
   }

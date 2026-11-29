@@ -1,4 +1,5 @@
 ---
+import { IDS } from "../lib/dom-names";
 import type { Book } from "../lib/books";
 import { bookUrl } from "../lib/paths";
 import PartList from "./PartList.astro";
@@ -11,7 +12,7 @@ interface Props {
 const { book, currentChapter } = Astro.props;
 ---
 
-<aside id="sidebar" class="sidebar" aria-label="Índice del libro">
+<aside id={IDS.sidebar} class="sidebar" aria-label="Índice del libro">
   <a class="toc-cover" href={bookUrl(book.id)}>Portada</a>
   <nav class="toc">
     <PartList bookId={book.id} parts={book.parts} currentChapter={currentChapter} />

@@ -1,13 +1,17 @@
-<dialog id="ask-dialog" class="ask-dialog" aria-labelledby="ask-heading">
+---
+import { IDS } from "../lib/dom-names";
+---
+
+<dialog id={IDS.askDialog} class="ask-dialog" aria-labelledby={IDS.askHeading}>
   <form method="dialog" class="ask-form">
-    <h2 id="ask-heading">Preguntar a una IA</h2>
-    <p id="ask-context" class="ask-context"></p>
-    <div id="ask-selection-box" class="ask-selection" hidden>
+    <h2 id={IDS.askHeading}>Preguntar a una IA</h2>
+    <p id={IDS.askContext} class="ask-context"></p>
+    <div id={IDS.askSelectionBox} class="ask-selection" hidden>
       <p>Fragmento seleccionado:</p>
-      <blockquote id="ask-selection"></blockquote>
+      <blockquote id={IDS.askSelection}></blockquote>
     </div>
     <label for="ask-question">¿Qué no te ha quedado claro?</label>
-    <textarea id="ask-question" rows="3" placeholder="Opcional. Si lo dejas vacío, se pide otra explicación más sencilla."></textarea>
+    <textarea id={IDS.askQuestion} rows="3" placeholder="Opcional. Si lo dejas vacío, se pide otra explicación más sencilla."></textarea>
     <div class="ask-actions">
       <button type="button" class="btn btn-primary" data-target="chatgpt">Abrir en ChatGPT</button>
       <button type="button" class="btn btn-primary" data-target="claude">Abrir en Claude</button>

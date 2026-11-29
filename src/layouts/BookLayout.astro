@@ -1,4 +1,5 @@
 ---
+import { IDS } from "../lib/dom-names";
 import "../styles/layout.css";
 import "../styles/content.css";
 import "../styles/widgets.css";
@@ -20,7 +21,7 @@ const { book, title, chapter } = Astro.props;
 
 <BaseLayout title={title} accent={book.meta.color} description={book.meta.subtitle}>
   <div
-    id="book-root"
+    id={IDS.bookRoot}
     data-book={book.id}
     data-book-title={book.meta.title}
     data-topic={book.meta.topic}
@@ -33,13 +34,13 @@ const { book, title, chapter } = Astro.props;
     <Topbar bookTitle={book.meta.title} total={book.chapters.length} />
     <div class="layout">
       <Sidebar book={book} currentChapter={chapter?.number} />
-      <div id="drawer-overlay" class="drawer-overlay" hidden></div>
-      <main id="content" class="content">
+      <div id={IDS.drawerOverlay} class="drawer-overlay" hidden></div>
+      <main id={IDS.content} class="content">
         <slot />
       </main>
     </div>
     <AskDialog />
-    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <div id={IDS.toast} class="toast" role="status" aria-live="polite" hidden></div>
   </div>
 </BaseLayout>
 

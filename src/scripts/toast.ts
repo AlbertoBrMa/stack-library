@@ -1,10 +1,11 @@
+import { IDS } from "../lib/dom-names";
 import { byId } from "./dom";
 
 const TOAST_MS = 6000;
 let hideTimer: number | undefined;
 
 export function showToast(message: string): void {
-  const toast = byId("toast", HTMLDivElement);
+  const toast = byId(IDS.toast, HTMLDivElement);
   if (!toast) {
     return;
   }

@@ -1,3 +1,4 @@
+import { IDS, SELECTORS } from "../lib/dom-names";
 import { type AskContext, buildPrompt, type ChatTarget, chatUrl, FULL_SECTION_CHARS } from "../lib/ask";
 import { copyText } from "./clipboard";
 import { type BookContext, byId } from "./dom";
@@ -21,7 +22,7 @@ function currentSelection(): Selection | null {
   const text = selection?.toString().trim() ?? "";
   const sectionOf = (node: Node | null | undefined): HTMLElement | null | undefined => {
     const element = node instanceof Element ? node : node?.parentElement;
-    return element?.closest<HTMLElement>("section.sec");
+    return element?.closest<HTMLElement>(SELECTORS.section);
   };
   const section = sectionOf(selection?.anchorNode);
   const sameSection = section && section === sectionOf(selection?.focusNode);
@@ -33,7 +34,7 @@ function trackSelection(): void {
   document.addEventListener("selectionchange", () => {
     lastSelection = currentSelection();
   });
-  for (const button of document.querySelectorAll<HTMLButtonElement>(".ask-btn")) {
+  for (const button of document.querySelectorAll<HTMLButtonElement>(SELECTORS.askButton)) {
     button.addEventListener("pointerdown", () => {
       lastSelection = currentSelection() ?? lastSelection;
     });
@@ -41,11 +42,11 @@ function trackSelection(): void {
 }
 
 function sectionText(section: HTMLElement): string {
-  const body = section.querySelector(".sec-body")?.cloneNode(true);
+  const body = section.querySelector(SELECTORS.sectionBody)?.cloneNode(true);
   if (!(body instanceof HTMLElement)) {
     return "";
   }
-  for (const button of body.querySelectorAll(".copy-btn")) {
+  for (const button of body.querySelectorAll(SELECTORS.copyButton)) {
     button.remove();
   }
   return body.textContent.replace(/\n{3,}/g, "\n\n").trim();
@@ -84,10 +85,10 @@ function send(context: AskContext, target: string): void {
 
 function openDialog(book: BookContext, dialog: HTMLDialogElement, section: HTMLElement): void {
   const selection = lastSelection?.section === section ? lastSelection.text : "";
-  const contextLine = byId("ask-context", HTMLParagraphElement);
-  const selectionBox = byId("ask-selection-box", HTMLDivElement);
-  const selectionQuote = byId("ask-selection", HTMLQuoteElement);
-  const question = byId("ask-question", HTMLTextAreaElement);
+  const contextLine = byId(IDS.askContext, HTMLParagraphElement);
+  const selectionBox = byId(IDS.askSelectionBox, HTMLDivElement);
+  const selectionQuote = byId(IDS.askSelection, HTMLQuoteElement);
+  const question = byId(IDS.askQuestion, HTMLTextAreaElement);
   if (contextLine) {
     contextLine.textContent = `Capítulo ${String(book.chapter)}: ${book.chapterTitle} · ${section.dataset["title"] ?? ""}`;
   }
@@ -110,7 +111,7 @@ function bindDialogButtons(book: BookContext, dialog: HTMLDialogElement): void {
       if (!section) {
         return;
       }
-      const question = byId("ask-question", HTMLTextAreaElement)?.value ?? "";
+      const question = byId(IDS.askQuestion, HTMLTextAreaElement)?.value ?? "";
       send(buildContext(book, section, dialog.dataset["selection"] ?? "", question), button.dataset["target"] ?? "copy");
       dialog.close();
     });
@@ -118,15 +119,15 @@ function bindDialogButtons(book: BookContext, dialog: HTMLDialogElement): void {
 }
 
 export function initAsk(book: BookContext): void {
-  const dialog = byId("ask-dialog", HTMLDialogElement);
+  const dialog = byId(IDS.askDialog, HTMLDialogElement);
   if (!dialog) {
     return;
   }
   trackSelection();
   bindDialogButtons(book, dialog);
-  for (const button of document.querySelectorAll<HTMLButtonElement>(".ask-btn")) {
+  for (const button of document.querySelectorAll<HTMLButtonElement>(SELECTORS.askButton)) {
     button.addEventListener("click", () => {
-      const section = button.closest<HTMLElement>("section.sec");
+      const section = button.closest<HTMLElement>(SELECTORS.section);
       if (section) {
         openDialog(book, dialog, section);
       }

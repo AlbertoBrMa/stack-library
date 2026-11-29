@@ -1,3 +1,4 @@
+import { CLASSES } from "../lib/dom-names";
 import { copyText } from "./clipboard";
 
 const FEEDBACK_MS = 1500;
@@ -8,7 +9,7 @@ const LABEL_FAILED = "No se pudo copiar";
 function addCopyButton(pre: HTMLPreElement): void {
   const button = document.createElement("button");
   button.type = "button";
-  button.className = "copy-btn";
+  button.className = CLASSES.copyButton;
   button.textContent = LABEL_IDLE;
   let timer: number | undefined;
   button.addEventListener("click", () => {

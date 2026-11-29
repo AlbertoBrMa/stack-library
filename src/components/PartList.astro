@@ -1,4 +1,5 @@
 ---
+import { CLASSES } from "../lib/dom-names";
 import type { Part } from "../lib/books";
 import { chapterUrl } from "../lib/paths";
 
@@ -19,13 +20,13 @@ const { bookId, parts, currentChapter } = Astro.props;
         {part.chapters.map((chapter) => (
           <li>
             <a
-              class="toc-link"
+              class={CLASSES.tocLink}
               href={chapterUrl(bookId, chapter.slug)}
               data-chapter={chapter.number}
               aria-current={chapter.number === currentChapter ? "page" : undefined}
             >
               <span class="toc-num">{chapter.number}</span>
-              <span class="toc-title">{chapter.title}</span>
+              <span class={CLASSES.tocTitle}>{chapter.title}</span>
             </a>
           </li>
         ))}

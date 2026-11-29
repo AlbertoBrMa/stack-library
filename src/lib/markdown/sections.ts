@@ -1,11 +1,7 @@
-/**
- * Plugin de rehype: envuelve cada `##` y su contenido en <section class="sec"> con un id estable
- * (sin tildes) y el botón «Preguntar», y deja en file.data la lista de secciones con su texto.
- */
-
 import type { Element, ElementContent, Root, RootContent } from "hast";
 import { toString } from "hast-util-to-string";
 import type { VFile } from "vfile";
+import { CLASSES, IDS } from "../dom-names";
 import { slugify, uniqueSlug } from "../text";
 
 export interface SectionInfo {
@@ -21,26 +17,8 @@ declare module "vfile" {
   }
 }
 
-// Ids fijos de la página: una sección no puede llamarse igual o los anclajes y el JS irían a otro elemento.
-const RESERVED_IDS = [
-  "book-root",
-  "content",
-  "sidebar",
-  "menu-btn",
-  "drawer-overlay",
-  "search-input",
-  "search-results",
-  "read-counter",
-  "read-check",
-  "continue-btn",
-  "ask-dialog",
-  "ask-heading",
-  "ask-context",
-  "ask-selection",
-  "ask-selection-box",
-  "ask-question",
-  "toast",
-];
+// Una sección no puede llamarse igual que un id fijo de la página: los anclajes y el JS irían a otro elemento.
+const RESERVED_IDS = Object.values(IDS);
 
 function element(tagName: string, properties: Element["properties"], children: ElementContent[]): Element {
   return { type: "element", tagName, properties, children };
@@ -63,13 +41,13 @@ function plainText(nodes: ElementContent[]): string {
 }
 
 function buildSection(heading: Element, body: ElementContent[], slug: string, title: string): Element {
-  const anchor = element("a", { className: ["sec-anchor"], href: `#${slug}` }, heading.children);
-  const button = element("button", { type: "button", className: ["ask-btn"] }, [
+  const anchor = element("a", { className: [CLASSES.sectionAnchor], href: `#${slug}` }, heading.children);
+  const button = element("button", { type: "button", className: [CLASSES.askButton] }, [
     { type: "text", value: "Preguntar" },
   ]);
-  return element("section", { className: ["sec"], id: slug, dataTitle: title }, [
-    element("div", { className: ["sec-head"] }, [element("h2", {}, [anchor]), button]),
-    element("div", { className: ["sec-body"] }, body),
+  return element("section", { className: [CLASSES.section], id: slug, dataTitle: title }, [
+    element("div", { className: [CLASSES.sectionHead] }, [element("h2", {}, [anchor]), button]),
+    element("div", { className: [CLASSES.sectionBody] }, body),
   ]);
 }
 
@@ -104,6 +82,6 @@ export function rehypeSections() {
     const introContent = asContent(intro);
     file.data.sections = sections;
     file.data.introText = plainText(introContent);
-    tree.children = [element("div", { className: ["chapter-intro"] }, introContent), ...wrapped];
+    tree.children = [element("div", { className: [CLASSES.chapterIntro] }, introContent), ...wrapped];
   };
 }

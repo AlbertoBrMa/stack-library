@@ -1,5 +1,3 @@
-/** Construcción de la pregunta del botón «Preguntar» y de las URLs de cada chat. */
-
 export const FULL_SECTION_CHARS = 6000;
 export const URL_SECTION_CHARS = 2500;
 export const MAX_URL_CHARS = 8000;

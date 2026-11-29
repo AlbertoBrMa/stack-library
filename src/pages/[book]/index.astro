@@ -1,4 +1,5 @@
 ---
+import { IDS } from "../../lib/dom-names";
 import type { GetStaticPaths } from "astro";
 import PartList from "../../components/PartList.astro";
 import BookLayout from "../../layouts/BookLayout.astro";
@@ -25,7 +26,7 @@ const first = book.chapters[0];
     <p class="cover-subtitle">{book.meta.subtitle}</p>
     <div class="cover-actions">
       {first && <a class="btn btn-primary" href={chapterUrl(book.id, first.slug)}>Empezar</a>}
-      <a class="btn" id="continue-btn" href="#" hidden>Continuar</a>
+      <a class="btn" id={IDS.continueButton} href="#" hidden>Continuar</a>
     </div>
     <div class="how-to">
       <h2>Cómo usar este libro</h2>

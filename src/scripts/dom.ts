@@ -1,3 +1,5 @@
+import { IDS } from "../lib/dom-names";
+
 export interface BookContext {
   root: HTMLElement;
   bookId: string;
@@ -21,7 +23,7 @@ function positiveInt(value: string | undefined): number | null {
 }
 
 export function readBookContext(): BookContext | null {
-  const root = byId("book-root", HTMLDivElement);
+  const root = byId(IDS.bookRoot, HTMLDivElement);
   if (!root) {
     return null;
   }

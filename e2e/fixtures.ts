@@ -3,7 +3,6 @@ import { test as base, expect, type Page } from "@playwright/test";
 export const BOOK = "/python/";
 export const CHAPTER = "/python/cap-02/";
 
-/** Falla el test si la página registra errores de JavaScript o en la consola. */
 export const test = base.extend<{ errors: string[] }>({
   errors: async ({ page }, use) => {
     const errors: string[] = [];
