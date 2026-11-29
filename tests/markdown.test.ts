@@ -6,6 +6,7 @@ import { renderChapter } from "../src/lib/markdown/render";
 describe("splitTitle", () => {
   it("separa el título del cuerpo", () => {
     expect(splitTitle("c.md", "\n# Título\n\nTexto")).toEqual({ title: "Título", body: "\nTexto" });
+    expect(splitTitle("c.md", "# Dependencias con `yield`\n").title).toBe("Dependencias con yield");
   });
 
   it("falla diciendo qué archivo revisar si falta el título", () => {

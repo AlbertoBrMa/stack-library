@@ -72,6 +72,9 @@ export function preprocessMarkdown(source: string): string {
   return output.join("\n");
 }
 
+// El título se usa como texto plano (índice, <title>, búsqueda): el código en línea pierde las comillas.
+const INLINE_CODE = /`([^`]+)`/g;
+
 export function splitTitle(file: string, source: string): { title: string; body: string } {
   const lines = source.replace(/^\uFEFF/, "").split(/\r?\n/);
   const first = lines.findIndex((line) => line.trim() !== "");
@@ -79,5 +82,6 @@ export function splitTitle(file: string, source: string): { title: string; body:
   if (heading?.startsWith("# ") !== true || heading.slice(2).trim() === "") {
     throw new BuildError(file, "la primera línea tiene que ser el título del capítulo («# Título»)");
   }
-  return { title: heading.slice(2).trim(), body: lines.slice(first + 1).join("\n") };
+  const title = heading.slice(2).trim().replace(INLINE_CODE, "$1");
+  return { title, body: lines.slice(first + 1).join("\n") };
 }
