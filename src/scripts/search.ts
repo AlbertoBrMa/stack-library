@@ -1,10 +1,20 @@
-import { search, type SearchEntry, type SearchHit } from "../lib/search";
+import { IDS } from "../lib/dom-names";
+import { MIN_QUERY_CHARS, SEARCH_ENTRY_TEXT_KEYS, search, type SearchEntry, type SearchHit } from "../lib/search";
 import { type BookContext, byId } from "./dom";
 
 const INPUT_DELAY_MS = 120;
+const RESULT_LINK = "a.search-result";
+
+function isEntry(value: unknown): value is SearchEntry {
+  if (typeof value !== "object" || value === null) {
+    return false;
+  }
+  const entry = value as Record<string, unknown>;
+  return typeof entry["chapter"] === "number" && SEARCH_ENTRY_TEXT_KEYS.every((key) => typeof entry[key] === "string");
+}
 
 function isEntryList(value: unknown): value is SearchEntry[] {
-  return Array.isArray(value);
+  return Array.isArray(value) && value.every(isEntry);
 }
 
 async function fetchIndex(url: string): Promise<SearchEntry[]> {
@@ -13,7 +23,10 @@ async function fetchIndex(url: string): Promise<SearchEntry[]> {
     throw new Error(`Índice de búsqueda no disponible (${String(response.status)})`);
   }
   const data: unknown = await response.json();
-  return isEntryList(data) ? data : [];
+  if (!isEntryList(data)) {
+    throw new Error("Índice de búsqueda con un formato inesperado");
+  }
+  return data;
 }
 
 function hitUrl(context: BookContext, hit: SearchHit): string {
@@ -56,46 +69,71 @@ function showError(box: HTMLElement, error: unknown): void {
   box.hidden = false;
 }
 
-export function initSearch(context: BookContext): void {
-  const input = byId("search-input", HTMLInputElement);
-  const box = byId("search-results", HTMLDivElement);
-  if (!input || !box) {
+interface SearchState {
+  index: Promise<SearchEntry[]> | null;
+  dismissed: boolean;
+}
+
+function runQuery(context: BookContext, input: HTMLInputElement, box: HTMLElement, state: SearchState): void {
+  const query = input.value.trim();
+  if (query.length < MIN_QUERY_CHARS) {
+    box.hidden = true;
     return;
   }
-  let index: Promise<SearchEntry[]> | null = null;
-  let timer: number | undefined;
-  const run = (): void => {
-    const query = input.value.trim();
-    index ??= fetchIndex(context.searchUrl);
-    index
-      .then((entries) => {
-        if (input.value.trim() !== query) {
-          return;
-        }
-        const hits = search(entries, query);
-        if (hits.length === 0 && query.length < 2) {
-          box.hidden = true;
-          return;
-        }
-        renderResults(box, context, hits, query);
-      })
-      .catch((error: unknown) => {
-        index = null;
+  const isCurrent = (): boolean => !state.dismissed && input.value.trim() === query;
+  state.index ??= fetchIndex(context.searchUrl);
+  state.index
+    .then((entries) => {
+      if (isCurrent()) {
+        renderResults(box, context, search(entries, query), query);
+      }
+    })
+    .catch((error: unknown) => {
+      state.index = null;
+      if (isCurrent()) {
         showError(box, error);
-      });
+      } else {
+        console.error("Error en la búsqueda", error);
+      }
+    });
+}
+
+function bindClosing(input: HTMLInputElement, box: HTMLElement, state: SearchState): void {
+  const close = (): void => {
+    state.dismissed = true;
+    box.hidden = true;
   };
-  input.addEventListener("input", () => {
-    window.clearTimeout(timer);
-    timer = window.setTimeout(run, INPUT_DELAY_MS);
-  });
   input.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
-      box.hidden = true;
+      close();
+    }
+  });
+  box.addEventListener("click", (event) => {
+    if (event.target instanceof Element && event.target.closest(RESULT_LINK)) {
+      close();
     }
   });
   document.addEventListener("click", (event) => {
     if (event.target instanceof Node && !input.parentElement?.contains(event.target)) {
-      box.hidden = true;
+      close();
     }
   });
+}
+
+export function initSearch(context: BookContext): void {
+  const input = byId(IDS.searchInput, HTMLInputElement);
+  const box = byId(IDS.searchResults, HTMLDivElement);
+  if (!input || !box) {
+    return;
+  }
+  const state: SearchState = { index: null, dismissed: false };
+  let timer: number | undefined;
+  input.addEventListener("input", () => {
+    state.dismissed = false;
+    window.clearTimeout(timer);
+    timer = window.setTimeout(() => {
+      runQuery(context, input, box, state);
+    }, INPUT_DELAY_MS);
+  });
+  bindClosing(input, box, state);
 }

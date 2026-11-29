@@ -53,3 +53,16 @@ test("una selección deshecha no se envía", async ({ page, errors }) => {
   await expect(page.locator("#ask-selection-box")).toBeHidden();
   expect(errors).toEqual([]);
 });
+
+test("la búsqueda no descarga el índice sin consulta y se cierra al elegir un resultado", async ({ page, errors }) => {
+  const requests: string[] = [];
+  page.on("request", (request) => requests.push(request.url()));
+  await page.goto(CHAPTER);
+  await page.locator("#search-input").fill("a");
+  await page.waitForTimeout(300);
+  expect(requests.filter((url) => url.endsWith("search.json"))).toEqual([]);
+  await page.locator("#search-input").fill("todo es un objeto");
+  await page.locator(".search-result").first().click();
+  await expect(page.locator("#search-results")).toBeHidden();
+  expect(errors).toEqual([]);
+});

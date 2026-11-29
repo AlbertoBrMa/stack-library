@@ -9,6 +9,8 @@ export interface SearchEntry {
   text: string;
 }
 
+export const SEARCH_ENTRY_TEXT_KEYS = ["chapterSlug", "chapterTitle", "section", "sectionTitle", "text"] as const;
+
 export interface SearchHit {
   entry: SearchEntry;
   before: string;
