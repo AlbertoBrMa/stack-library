@@ -1,0 +1,107 @@
+.library {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+}
+
+.library-hero {
+  padding: 56px 0 40px;
+  text-align: center;
+}
+
+.hero-shelf {
+  width: 120px;
+  margin-bottom: 12px;
+}
+
+.library-kicker {
+  margin: 0;
+  color: var(--blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.library-hero h1 {
+  margin: 0.15em 0 0.3em;
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 7vw, 3.4rem);
+  line-height: 1.1;
+}
+
+.library-lead {
+  max-width: 34em;
+  margin: 0 auto 24px;
+  color: var(--mute);
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+}
+
+.library-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.library-stats li {
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--mute);
+  font-size: 0.85rem;
+}
+
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+  gap: 24px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 16px;
+  margin-top: 56px;
+}
+
+.feature {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--blue-bg);
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.feature h2 {
+  margin: 12px 0 6px;
+  font-size: 1rem;
+}
+
+.feature p {
+  margin: 0;
+  color: var(--mute);
+  font-size: 0.9rem;
+}
+
+.library-footer {
+  margin-top: 40px;
+  color: var(--mute);
+  font-size: 0.85rem;
+  text-align: center;
+}

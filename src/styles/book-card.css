@@ -1,0 +1,155 @@
+.book-card {
+  container-type: inline-size;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-top: 6px solid var(--spine);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+.book-layout {
+  display: grid;
+  height: 100%;
+}
+
+.book-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: color-mix(in srgb, var(--spine) 12%, var(--card));
+}
+
+.book-art svg {
+  width: 100%;
+  max-width: 360px;
+}
+
+.book-monogram {
+  color: var(--spine);
+  font: 700 5rem var(--font-serif);
+}
+
+.book-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+}
+
+.book-stats {
+  margin: 0;
+  color: var(--mute);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.book-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  line-height: 1.15;
+}
+
+.book-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.book-title a:hover {
+  color: var(--spine);
+}
+
+.book-subtitle {
+  margin: 0;
+  color: var(--mute);
+  font-family: var(--font-serif);
+  font-size: 1rem;
+}
+
+.book-parts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: part;
+}
+
+.book-parts li {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  font-size: 0.8rem;
+  counter-increment: part;
+}
+
+.book-parts li::before {
+  content: counter(part, upper-roman) ". ";
+  color: var(--mute);
+}
+
+.book-progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.progress-track {
+  flex: 1;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--line);
+}
+
+.progress-fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--spine);
+  transition: width 0.3s ease;
+}
+
+.progress-label {
+  flex: none;
+  color: var(--mute);
+  font-size: 0.8rem;
+}
+
+.book-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.book-actions .btn-primary {
+  border-color: var(--spine);
+  background: var(--spine);
+}
+
+.book-continue {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@container (min-width: 720px) {
+  .book-layout {
+    grid-template-columns: 5fr 6fr;
+  }
+
+  .book-art {
+    padding: 32px;
+  }
+
+  .book-body {
+    padding: 32px 36px;
+  }
+}

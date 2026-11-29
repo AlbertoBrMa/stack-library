@@ -28,6 +28,10 @@ export const CLASSES = {
   copyButton: "copy-btn",
   tocLink: "toc-link",
   tocTitle: "toc-title",
+  bookCard: "book-card",
+  progressFill: "progress-fill",
+  progressLabel: "progress-label",
+  continueLink: "book-continue",
 } as const;
 
 export const SELECTORS = {
@@ -37,4 +41,8 @@ export const SELECTORS = {
   copyButton: `.${CLASSES.copyButton}`,
   tocLink: `.${CLASSES.tocLink}`,
   tocTitle: `.${CLASSES.tocTitle}`,
+  bookCard: `.${CLASSES.bookCard}`,
+  progressFill: `.${CLASSES.progressFill}`,
+  progressLabel: `.${CLASSES.progressLabel}`,
+  continueLink: `.${CLASSES.continueLink}`,
 } as const;
