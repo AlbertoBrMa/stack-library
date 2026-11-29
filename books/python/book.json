@@ -1,0 +1,14 @@
+{
+  "title": "Python por dentro",
+  "subtitle": "Qué hace CPython con tu código: objetos, números y texto, memoria, recolección de basura, estructuras de datos, ámbitos, clases, tipado, generadores, imports, entornos, tests, el GIL y asyncio. De lo más básico a lo avanzado, con ejemplos ejecutables, ejercicios y tres proyectos.",
+  "topic": "cómo funciona Python por dentro (CPython)",
+  "note": "Ejemplos probados con CPython 3.13 y 3.14 y revisados con 3.15; se indican las diferencias entre versiones cuando importan. La salida esperada de cada ejemplo va en el comentario # =>. Algunos ejemplos necesitan pydantic y pytest instalados.",
+  "order": 1,
+  "parts": [
+    {"name": "Cómo se ejecuta tu código", "chapters": [1, 2, 3, 4, 5]},
+    {"name": "La memoria", "chapters": [6, 7, 8, 9]},
+    {"name": "El lenguaje por dentro", "chapters": [10, 11, 12, 13, 14, 15, 16]},
+    {"name": "Módulos, entornos y tests", "chapters": [17, 18, 19]},
+    {"name": "Concurrencia y rendimiento", "chapters": [20, 21, 22, 23]}
+  ]
+}

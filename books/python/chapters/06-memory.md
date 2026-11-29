@@ -1,0 +1,249 @@
+# Cómo pide y guarda memoria Python
+
+Este es uno de los capítulos centrales del libro: qué pasa en memoria cuando creas objetos. Vamos de fuera hacia dentro: primero la memoria de un proceso en general, después cómo la organiza CPython y, por último, cómo medirla tú mismo.
+
+## La memoria de un proceso: pila y montón
+
+Cuando el sistema operativo arranca un programa, le da un espacio de memoria dividido, a grandes rasgos, en:
+
+- **El código** del programa (en nuestro caso, el ejecutable de CPython).
+- **La pila** (*stack*): memoria rápida y ordenada que crece y decrece con las llamadas a funciones. Cada llamada reserva un trozo para sus variables locales, y se libera al volver. Es pequeña (unos pocos MB).
+- **El montón** (*heap*): memoria grande para datos que viven lo que haga falta. Se pide y se devuelve explícitamente (en C, con `malloc` y `free`).
+
+En C o en Rust decides tú qué va en la pila y qué en el montón. **En Python, todos los objetos viven en el montón.** Siempre. Un `int`, una lista, una función: todos. Lo que tienes en la "pila" de CPython son, sobre todo, referencias a esos objetos.
+
+!!! nota "Dos pilas distintas"
+    No confundas la pila del sistema (la de C, donde CPython ejecuta sus propias funciones) con la pila de valores del bytecode que viste en el capítulo 1. Desde la 3.11, las llamadas entre funciones Python ya no usan la pila de C de forma recursiva, lo que las hace más baratas.
+
+## Los marcos de ejecución
+
+Cada vez que llamas a una función, CPython crea un **marco** (*frame*) con todo lo que la función necesita para ejecutarse:
+
+- el objeto código que está ejecutando,
+- sus variables locales (el array al que accede `LOAD_FAST`),
+- la pila de valores del bytecode,
+- la instrucción por la que va,
+- un enlace al marco de quien la llamó.
+
+Esa cadena de marcos es lo que ves en un *traceback*: cada línea es un marco. Puedes inspeccionarla:
+
+```python
+import sys
+
+def nivel_2():
+    marco = sys._getframe()
+    nombres = []
+    while marco:
+        nombres.append(marco.f_code.co_name)
+        marco = marco.f_back
+    return nombres
+
+def nivel_1():
+    return nivel_2()
+
+pila = nivel_1()
+print(pila[:3])  # => ['nivel_2', 'nivel_1', '<module>']
+```
+
+Cuando la función termina, su marco se descarta y sus variables locales sueltan sus referencias. Si nadie más apuntaba a esos objetos, se liberan (capítulo 7). Así es como "desaparecen" las variables locales.
+
+Hay un límite de profundidad para evitar llenar la memoria con marcos: `sys.getrecursionlimit()`, por defecto 1000. Si lo superas, `RecursionError`.
+
+## Tres capas de reserva
+
+Pedir memoria al sistema operativo es caro, y Python crea y destruye objetos pequeños **constantemente** (cada suma de enteros grandes crea un objeto nuevo). Si cada objeto hiciera un `malloc` y un `free`, sería lentísimo. Por eso CPython organiza la memoria en capas:
+
+1. **Sistema operativo.** Da grandes trozos de memoria al proceso.
+2. **Asignador general** (`malloc` de la biblioteca de C). Lo usa CPython para objetos grandes.
+3. **pymalloc**, el asignador propio de CPython, optimizado para objetos **pequeños, de 512 bytes o menos**, que son la inmensa mayoría.
+
+Encima de esto, algunos tipos tienen sus propios trucos: listas de objetos libres (*free lists*) que guardan, por ejemplo, floats o tuplas recién liberados para reutilizarlos sin pasar por ningún asignador.
+
+## pymalloc: arenas, pools y bloques
+
+pymalloc organiza la memoria en tres niveles, como un almacén:
+
+- **Arena**: un trozo grande pedido al sistema (en versiones actuales de 64 bits, 1 MiB). Es la única unidad que se pide y se devuelve al sistema operativo.
+- **Pool**: una arena se divide en pools (16 KiB en versiones actuales). **Cada pool solo contiene bloques de un único tamaño.**
+- **Bloque**: el hueco donde va un objeto. Los tamaños van en saltos de 16 bytes: 16, 32, 48… hasta 512.
+
+Cuando creas un objeto de 40 bytes, pymalloc redondea a la clase de 48, busca un pool de bloques de 48 con hueco libre y te da uno. Al liberarlo, el bloque vuelve a la lista de huecos libres de su pool. No hay llamada al sistema operativo en ninguno de los dos pasos: por eso es rápido.
+
+Puedes ver el estado de pymalloc (la salida es larga):
+
+```py
+import sys
+sys._debugmallocstats()
+```
+
+Y puedes desactivarlo para depurar con herramientas como Valgrind, usando la variable de entorno `PYTHONMALLOC=malloc`.
+
+!!! nota "Free-threaded"
+    En la compilación sin GIL, CPython usa otro asignador, **mimalloc**, en lugar de pymalloc, porque necesita que varios hilos puedan reservar memoria a la vez de forma segura.
+
+## Por qué tu proceso no "devuelve" la memoria
+
+Esto sorprende a mucha gente con servicios en producción: creas una lista enorme, la borras, y el proceso sigue ocupando lo mismo según `top` o el panel de Docker.
+
+```py
+datos = [str(i) for i in range(5_000_000)]  # el proceso sube
+del datos                                    # el proceso... apenas baja
+```
+
+Los objetos sí se liberaron, pero sus bloques vuelven a pymalloc, no al sistema operativo. **Una arena solo se devuelve al sistema cuando todos sus bloques están libres.** Si en cada arena queda aunque sea un objeto vivo (algo muy fácil cuando se mezclan objetos que viven poco con otros que viven mucho), la arena entera se queda. Es la **fragmentación**.
+
+No es una fuga de memoria: esa memoria se reutilizará para los siguientes objetos. Pero sí explica por qué un worker que procesa una vez un archivo enorme se queda "gordo". Soluciones habituales en producción:
+
+- Procesar en trozos (*streaming*, generadores: capítulo 14) en lugar de cargarlo todo.
+- Hacer el trabajo pesado en un proceso hijo que muere al terminar.
+- Reiniciar workers periódicamente (`max_requests` en Gunicorn, por ejemplo).
+
+## Cuánto ocupa un objeto
+
+`sys.getsizeof(obj)` devuelve el tamaño del objeto en sí, **sin contar los objetos a los que apunta**:
+
+```python
+import sys
+
+vacia = []
+llena = [list(range(1000))]
+print(sys.getsizeof(vacia) == sys.getsizeof([[]]) - 8)  # => True
+print(sys.getsizeof(llena) == sys.getsizeof([[]]))  # => True
+```
+
+Una lista con una lista enorme dentro "ocupa" lo mismo que una con una lista vacía: un puntero. Para medir el total hay que recorrer el contenido:
+
+```python
+import sys
+
+def tamaño_total(obj, vistos=None):
+    """Suma aproximada de obj y todo lo que contiene."""
+    if vistos is None:
+        vistos = set()
+    if id(obj) in vistos:
+        return 0
+    vistos.add(id(obj))
+    total = sys.getsizeof(obj)
+    if isinstance(obj, dict):
+        total += sum(tamaño_total(k, vistos) + tamaño_total(v, vistos) for k, v in obj.items())
+    elif isinstance(obj, (list, tuple, set, frozenset)):
+        total += sum(tamaño_total(x, vistos) for x in obj)
+    return total
+
+usuario = {"nombre": "Ana", "roles": ["admin", "editor"]}
+print(tamaño_total(usuario) > sys.getsizeof(usuario))  # => True
+```
+
+El conjunto `vistos` evita contar dos veces un objeto compartido y entrar en bucles infinitos con ciclos.
+
+Algunas cifras orientativas en CPython 3.13 y 3.14 de 64 bits:
+
+```python
+import sys
+
+print(sys.getsizeof(0))  # => 28
+print(sys.getsizeof(""))  # => 41
+print(sys.getsizeof([]))  # => 56
+print(sys.getsizeof({}))  # => 64
+```
+
+En los contenedores (tuplas, listas, diccionarios), `getsizeof` incluye también una pequeña cabecera extra que usa el recolector de ciclos (capítulo 7), y estas cifras cambian un poco entre versiones. No hace falta memorizarlas. La idea útil es el orden de magnitud: **cada objeto de Python cuesta decenas de bytes como mínimo**. Diez millones de objetos pequeños son, fácilmente, cientos de MB.
+
+## Medir de verdad: `tracemalloc`
+
+Para saber qué parte de tu código está reservando memoria, usa `tracemalloc`, de la biblioteca estándar. Registra cada reserva junto con la línea que la hizo:
+
+```python
+import tracemalloc
+
+tracemalloc.start()
+
+def carga():
+    return [{"id": i, "nombre": f"usuario{i}"} for i in range(10_000)]
+
+datos = carga()
+actual, pico = tracemalloc.get_traced_memory()
+print(actual > 1_000_000)  # => True
+
+top = tracemalloc.take_snapshot().statistics("lineno")[0]
+print(top.traceback[0].lineno > 0)  # => True
+tracemalloc.stop()
+```
+
+En un caso real harías `for s in snapshot.statistics("lineno")[:10]: print(s)` para ver las diez líneas que más memoria reservan. También puedes tomar dos *snapshots* (antes y después de una petición) y compararlas con `snapshot2.compare_to(snapshot1, "lineno")` para cazar fugas.
+
+## `__slots__`: objetos más ligeros
+
+Cada instancia normal de una clase tiene un diccionario `__dict__` para sus atributos. Es flexible (puedes añadir atributos cuando quieras) pero cuesta memoria. Con `__slots__` declaras los atributos de antemano y Python los guarda en posiciones fijas, sin diccionario:
+
+```python
+import sys
+
+class PuntoNormal:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+class PuntoSlots:
+    __slots__ = ("x", "y")
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+a = PuntoNormal(1, 2)
+b = PuntoSlots(1, 2)
+print(hasattr(a, "__dict__"), hasattr(b, "__dict__"))  # => True False
+print(sys.getsizeof(b) < sys.getsizeof(a) + sys.getsizeof(a.__dict__))  # => True
+```
+
+Merece la pena cuando creas **muchísimas** instancias (millones de puntos, filas, nodos). La contrapartida: no puedes añadir atributos nuevos. Las dataclasses lo hacen fácil con `@dataclass(slots=True)`. Volveremos a esto en el capítulo 12.
+
+## Resumen
+
+- Todos los objetos de Python viven en el montón; en los marcos de ejecución hay referencias a ellos.
+- CPython usa pymalloc para objetos de hasta 512 bytes: arenas → pools de un solo tamaño → bloques.
+- La memoria liberada vuelve a pymalloc, no al sistema operativo, salvo que una arena quede vacía del todo.
+- `sys.getsizeof` no cuenta el contenido; `tracemalloc` te dice qué línea reserva memoria.
+- `__slots__` ahorra memoria cuando hay muchas instancias.
+
+## Ejercicios
+
+<details class="ej" markdown="1">
+<summary>1. Un endpoint lee un CSV de 2 GB entero con <code>f.read()</code>, lo procesa y responde. Tras la petición, el contenedor sigue usando 3 GB. ¿Hay una fuga?</summary>
+
+Probablemente no. Los objetos se liberaron, pero la memoria se quedó en el proceso por fragmentación de arenas, y cadenas tan grandes pasan por `malloc`, que tampoco siempre devuelve la memoria al sistema. Para confirmarlo, repite la petición: si la memoria no sigue subiendo, no es una fuga. La solución es no cargarlo entero: lee línea a línea (`for linea in f:`) o con el módulo `csv`, que procesa de forma incremental.
+</details>
+
+<details class="ej" markdown="1">
+<summary>2. ¿Por qué <code>sys.getsizeof(lista)</code> no cambia si cambias los elementos por otros mucho más grandes?</summary>
+
+Porque la lista solo guarda punteros, y un puntero ocupa 8 bytes apunte a lo que apunte. `getsizeof` mide la estructura de la lista (cabecera más array de punteros), no los objetos referenciados.
+</details>
+
+<details class="ej" markdown="1">
+<summary>3. Usa <code>tracemalloc</code> para comparar cuánta memoria reservan 100 000 instancias de <code>PuntoNormal</code> frente a <code>PuntoSlots</code>.</summary>
+
+```python
+import tracemalloc
+
+class PuntoNormal:
+    def __init__(self, x, y):
+        self.x, self.y = x, y
+
+class PuntoSlots:
+    __slots__ = ("x", "y")
+    def __init__(self, x, y):
+        self.x, self.y = x, y
+
+def mide(cls):
+    tracemalloc.start()
+    objetos = [cls(i, i) for i in range(100_000)]
+    actual, _ = tracemalloc.get_traced_memory()
+    tracemalloc.stop()
+    return actual
+
+print(mide(PuntoSlots) < mide(PuntoNormal))  # => True
+```
+
+La diferencia exacta depende de la versión, porque CPython ha optimizado mucho los `__dict__` de las instancias en las últimas versiones.
+</details>
