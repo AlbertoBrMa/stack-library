@@ -13,7 +13,7 @@ npm run build     # genera dist/
 npm run preview   # sirve dist/
 ```
 
-Para publicar en una subcarpeta (por ejemplo, GitHub Pages de un repositorio): `BASE_PATH=/stack-library/ npm run build`.
+Para publicar en una subcarpeta: `BASE_PATH=/stack-library/ npm run build`. Cada `push` a `main` se publica en GitHub Pages con `.github/workflows/pages.yml` (en *Settings → Pages*, la fuente tiene que ser "GitHub Actions").
 
 ## Comprobaciones
 
@@ -22,4 +22,4 @@ npm run verify    # ESLint, astro check, Vitest y build
 npm run e2e       # Playwright en escritorio y móvil (la primera vez: npx playwright install chromium)
 ```
 
-Los ejemplos de Python de los capítulos se comprueban con `tools/check_examples.py` (ver `CLAUDE.md`). El entorno Python de desarrollo se crea con `uv venv .venv && uv pip install -r requirements-dev.txt`.
+Los ejemplos de Python de los capítulos se comprueban con `python tools/check_examples.py .venv/bin/python books/python/chapters/*.md` (sus tests: `.venv/bin/python -m pytest`). El entorno Python de desarrollo se crea con `uv venv .venv && uv pip install -r requirements-dev.txt`.
