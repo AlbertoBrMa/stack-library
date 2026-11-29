@@ -1,0 +1,10 @@
+.git
+.venv
+node_modules
+dist
+.astro
+test-results
+playwright-report
+.mypy_cache
+.ruff_cache
+.pytest_cache
