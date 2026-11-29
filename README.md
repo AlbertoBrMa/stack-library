@@ -1,6 +1,6 @@
 # stack-library
 
-Biblioteca personal de libros-guía técnicos en español, escritos en Markdown (`books/`) y publicados como web estática con [Astro](https://astro.build).
+Biblioteca personal de libros-guía técnicos en español, escritos en Markdown (`books/`) y publicados como web estática con [Astro](https://astro.build). La portada los ordena en áreas y series según `books/library.json`, que también lista los libros previstos.
 
 ## Uso
 
