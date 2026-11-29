@@ -20,6 +20,10 @@ select = [
     "ANN",
 ]
 
+[tool.ruff.lint.per-file-ignores]
+# Los tests usan assert por diseño y comparan con valores literales.
+"tools/tests/**" = ["S101", "PLR2004"]
+
 [tool.ruff.lint.mccabe]
 max-complexity = 10
 
@@ -29,5 +33,10 @@ max-nested-blocks = 4
 
 [tool.mypy]
 strict = true
+mypy_path = "tools"
 python_version = "3.13"
 exclude = ["^\\.venv/", "^dist/", "^node_modules/"]
+
+[tool.pytest.ini_options]
+testpaths = ["tools/tests"]
+pythonpath = ["tools"]

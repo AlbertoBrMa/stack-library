@@ -1,49 +1,119 @@
-"""Ejecuta los bloques ```python de cada capítulo y comprueba las salidas anotadas con '# =>'."""
-import io
+"""Ejecuta los bloques ```python de cada capítulo y comprueba las salidas anotadas con '# =>'.
+
+Uso: python tools/check_examples.py <intérprete> <archivos.md...>
+Termina con código 1 si algún capítulo falla.
+"""
+
+import logging
 import re
+import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
-PY = sys.argv[1]
-files = sys.argv[2:]
+logger = logging.getLogger("check_examples")
 
-LINE = re.compile(r"^(\s*)print\((.*)\)\s+# => (.*)$")
+CHECKED_PRINT = re.compile(r"^(\s*)print\((.*)\)\s+# => (.*)$")
+PYTHON_BLOCK = re.compile(r"^```python\n(.*?)^```", re.S | re.M)
+MISMATCH_PREFIX = "MISMATCH"
+SCRIPT_NAME = "chk_run.py"
+TIMEOUT_SECONDS = 300
+STDERR_TAIL_CHARS = 1500
+USAGE = "Uso: python tools/check_examples.py <intérprete> <archivos.md...>\n"
 
-HARNESS = '''
-import io as __io, contextlib as __cl
-__fails = []
-def __chk(n, exp, fn):
-    buf = __io.StringIO()
-    with __cl.redirect_stdout(buf):
+# Nombres raros para no chocar con los de los capítulos; sin __ delante, que Python los
+# transformaría (name mangling) si un print comprobado está dentro de una clase.
+HARNESS = """
+import io as _io_chk_, contextlib as _cl_chk_
+_fails_chk_ = []
+def _chk_(n, exp, fn):
+    buf = _io_chk_.StringIO()
+    with _cl_chk_.redirect_stdout(buf):
         fn()
     got = buf.getvalue().rstrip("\\n")
     if got != exp:
-        __fails.append((n, exp, got))
-'''
+        _fails_chk_.append((n, exp, got))
+"""
 
-for f in files:
-    text = Path(f).read_text()
-    blocks = re.findall(r"^```python\n(.*?)^```", text, re.S | re.M)
-    out = [HARNESS]
-    for bi, b in enumerate(blocks):
-        out.append(f"# ---- bloque {bi}")
-        for ln in b.splitlines():
-            m = LINE.match(ln)
-            if m:
-                ind, args, exp = m.groups()
-                out.append(f"{ind}__chk({bi}, {exp!r}, lambda: print({args}))")
-            else:
-                out.append(ln)
-    out.append("for f in __fails: print('MISMATCH bloque', f[0], '| esperado:', repr(f[1]), '| obtenido:', repr(f[2]))")
-    src = "\n".join(out)
-    tmp = Path("/tmp/chk_run.py")
-    tmp.write_text(src)
-    r = subprocess.run([PY, "-I", str(tmp)], capture_output=True, text=True, timeout=300, cwd="/tmp")
-    mism = [l for l in r.stdout.splitlines() if l.startswith("MISMATCH")]
-    status = "OK" if r.returncode == 0 and not mism else "FALLO"
-    print(f"== {Path(f).name}: {len(blocks)} bloques -> {status}")
-    for l in mism:
-        print("  ", l)
-    if r.returncode != 0:
-        print("  STDERR:", r.stderr[-1500:])
+REPORT = (
+    "for f in _fails_chk_: "
+    f"print('{MISMATCH_PREFIX} bloque', f[0], '| esperado:', repr(f[1]), '| obtenido:', repr(f[2]))"
+)
+
+
+def instrument_line(block_index: int, line: str) -> str:
+    match = CHECKED_PRINT.match(line)
+    if match is None:
+        return line
+    indent, args, expected = match.groups()
+    return f"{indent}_chk_({block_index}, {expected!r}, lambda: print({args}))"
+
+
+def build_script(blocks: list[str]) -> str:
+    lines = [HARNESS]
+    for index, block in enumerate(blocks):
+        lines.append(f"# ---- bloque {index}")
+        lines.extend(instrument_line(index, line) for line in block.splitlines())
+    lines.append(REPORT)
+    return "\n".join(lines)
+
+
+def run_script(interpreter: str, source: str) -> subprocess.CompletedProcess[str]:
+    with tempfile.TemporaryDirectory() as workdir:
+        script = Path(workdir) / SCRIPT_NAME
+        script.write_text(source, encoding="utf-8")
+        # El intérprete y los capítulos los elige quien ejecuta la herramienta sobre su propio repo.
+        return subprocess.run(  # noqa: S603
+            [interpreter, "-I", str(script)],
+            capture_output=True,
+            text=True,
+            timeout=TIMEOUT_SECONDS,
+            cwd=workdir,
+            check=False,
+        )
+
+
+def report(name: str, block_count: int, result: subprocess.CompletedProcess[str]) -> bool:
+    mismatches = [line for line in result.stdout.splitlines() if line.startswith(MISMATCH_PREFIX)]
+    ok = result.returncode == 0 and not mismatches
+    sys.stdout.write(f"== {name}: {block_count} bloques -> {'OK' if ok else 'FALLO'}\n")
+    for line in mismatches:
+        sys.stdout.write(f"   {line}\n")
+    if result.returncode != 0:
+        sys.stdout.write(f"  STDERR: {result.stderr[-STDERR_TAIL_CHARS:]}\n")
+    return ok
+
+
+def check_chapter(interpreter: str, chapter: Path) -> bool:
+    try:
+        blocks = PYTHON_BLOCK.findall(chapter.read_text(encoding="utf-8"))
+        result = run_script(interpreter, build_script(blocks))
+    except (OSError, UnicodeDecodeError, subprocess.TimeoutExpired):
+        logger.exception("== %s: no se ha podido comprobar", chapter.name)
+        return False
+    return report(chapter.name, len(blocks), result)
+
+
+def resolve_interpreter(name: str) -> str | None:
+    # Los capítulos se ejecutan en un directorio temporal: una ruta relativa dejaría de valer allí.
+    # absolute() y no resolve(): resolver el enlace de .venv/bin/python saldría del entorno virtual.
+    found = shutil.which(name)
+    return str(Path(found).absolute()) if found else None
+
+
+def main(argv: list[str]) -> int:
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    if len(argv) < 2:  # noqa: PLR2004 - intérprete y al menos un capítulo
+        sys.stderr.write(USAGE)
+        return 2
+    interpreter = resolve_interpreter(argv[0])
+    if interpreter is None:
+        logger.error("No se encuentra el intérprete: %s", argv[0])
+        return 2
+    results = [check_chapter(interpreter, Path(name)) for name in argv[1:]]
+    return 0 if all(results) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
