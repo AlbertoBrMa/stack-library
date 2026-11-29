@@ -5,6 +5,8 @@ const ADMONITION = /^!!! ([\w-]+)(?: "(.*)")?\s*$/;
 const FENCE_OPEN = /^ {0,3}(`{3,}|~{3,})/;
 const FENCE_CLOSE = /^ {0,3}(`{3,}|~{3,})\s*$/;
 const MARKDOWN_ATTR = /\s+markdown="1"/;
+const SUMMARY = /<summary>(.*?)<\/summary>/g;
+const INLINE_CODE = /`([^`]+)`/g;
 const INDENT = "    ";
 
 function escapeHtml(text: string): string {
@@ -40,6 +42,22 @@ function renderAdmonition(kind: string, title: string | undefined, body: string[
   return [`<div class="admonition ${kind}">`, ...heading, "", ...body, "", "</div>", ""];
 }
 
+// Dentro de una etiqueta HTML el Markdown no se procesa: el código en línea de los enunciados se pasa a <code>.
+function renderSummaryCode(line: string): string {
+  return line.replace(SUMMARY, (_tag, inner: string) => {
+    const html = inner.replace(INLINE_CODE, (_code, code: string) => `<code>${escapeHtml(code)}</code>`);
+    return `<summary>${html}</summary>`;
+  });
+}
+
+function rewriteHtmlLine(line: string): string {
+  const trimmed = line.trimStart();
+  if (trimmed.startsWith("<details")) {
+    return line.replace(MARKDOWN_ATTR, "");
+  }
+  return trimmed.includes("<summary>") ? renderSummaryCode(line) : line;
+}
+
 // Una valla solo se cierra con el mismo carácter y al menos la misma longitud (CommonMark).
 function nextFence(open: string | null, line: string): string | null {
   if (open === null) {
@@ -65,15 +83,13 @@ export function preprocessMarkdown(source: string): string {
       index = next;
       continue;
     }
-    const isDetails = fence === null && line.trimStart().startsWith("<details");
-    output.push(isDetails ? line.replace(MARKDOWN_ATTR, "") : line);
+    output.push(fence === null ? rewriteHtmlLine(line) : line);
     index += 1;
   }
   return output.join("\n");
 }
 
 // El título se usa como texto plano (índice, <title>, búsqueda): el código en línea pierde las comillas.
-const INLINE_CODE = /`([^`]+)`/g;
 
 export function splitTitle(file: string, source: string): { title: string; body: string } {
   const lines = source.replace(/^\uFEFF/, "").split(/\r?\n/);

@@ -37,6 +37,13 @@ describe("preprocessMarkdown", () => {
   it("quita markdown=\"1\" de los <details>", () => {
     expect(preprocessMarkdown('<details class="ej" markdown="1">')).toBe('<details class="ej">');
   });
+
+  it("convierte el código en línea de un <summary> en <code> escapado", () => {
+    expect(preprocessMarkdown("<summary>1. ¿Por qué `receive()` y `list[int] < 3`?</summary>")).toBe(
+      "<summary>1. ¿Por qué <code>receive()</code> y <code>list[int] &lt; 3</code>?</summary>",
+    );
+    expect(preprocessMarkdown("```\n<summary>`x`</summary>\n```")).toBe("```\n<summary>`x`</summary>\n```");
+  });
 });
 
 describe("renderChapter", () => {
