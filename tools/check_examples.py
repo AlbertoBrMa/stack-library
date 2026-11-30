@@ -17,6 +17,7 @@ logger = logging.getLogger("check_examples")
 CHECKED_PRINT = re.compile(r"^(\s*)print\((.*)\)\s+# => (.*)$")
 PYTHON_BLOCK = re.compile(r"^```python\n(.*?)^```", re.S | re.M)
 MISMATCH_PREFIX = "MISMATCH"
+EXPECTATION_MARK = "# =>"
 SCRIPT_NAME = "chk_run.py"
 TIMEOUT_SECONDS = 300
 STDERR_TAIL_CHARS = 1500
@@ -59,6 +60,16 @@ def build_script(blocks: list[str]) -> str:
     return "\n".join(lines)
 
 
+# Un "# =>" fuera de un print de una sola línea no se puede comprobar: se trata como fallo.
+def unchecked_expectations(blocks: list[str]) -> list[str]:
+    return [
+        f"bloque {index}: {line.strip()}"
+        for index, block in enumerate(blocks)
+        for line in block.splitlines()
+        if EXPECTATION_MARK in line and CHECKED_PRINT.match(line) is None
+    ]
+
+
 def run_script(interpreter: str, source: str) -> subprocess.CompletedProcess[str]:
     with tempfile.TemporaryDirectory() as workdir:
         script = Path(workdir) / SCRIPT_NAME
@@ -74,12 +85,15 @@ def run_script(interpreter: str, source: str) -> subprocess.CompletedProcess[str
         )
 
 
-def report(name: str, block_count: int, result: subprocess.CompletedProcess[str]) -> bool:
+def report(name: str, blocks: list[str], result: subprocess.CompletedProcess[str]) -> bool:
     mismatches = [line for line in result.stdout.splitlines() if line.startswith(MISMATCH_PREFIX)]
-    ok = result.returncode == 0 and not mismatches
-    sys.stdout.write(f"== {name}: {block_count} bloques -> {'OK' if ok else 'FALLO'}\n")
+    unchecked = unchecked_expectations(blocks)
+    ok = result.returncode == 0 and not mismatches and not unchecked
+    sys.stdout.write(f"== {name}: {len(blocks)} bloques -> {'OK' if ok else 'FALLO'}\n")
     for line in mismatches:
         sys.stdout.write(f"   {line}\n")
+    for line in unchecked:
+        sys.stdout.write(f"   SIN COMPROBAR {line}\n")
     if result.returncode != 0:
         sys.stdout.write(f"  STDERR: {result.stderr[-STDERR_TAIL_CHARS:]}\n")
     return ok
@@ -92,7 +106,7 @@ def check_chapter(interpreter: str, chapter: Path) -> bool:
     except (OSError, UnicodeDecodeError, subprocess.TimeoutExpired):
         logger.exception("== %s: no se ha podido comprobar", chapter.name)
         return False
-    return report(chapter.name, len(blocks), result)
+    return report(chapter.name, blocks, result)
 
 
 def resolve_interpreter(name: str) -> str | None:

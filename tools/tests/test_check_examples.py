@@ -48,3 +48,11 @@ def test_main_checks_prints_inside_classes(tmp_path: Path) -> None:
 def test_main_rejects_bad_arguments() -> None:
     assert check_examples.main([]) == 2
     assert check_examples.main(["no-existe-este-interprete", "x.md"]) == 2
+
+
+def test_main_fails_on_expectations_it_cannot_check(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    code = "print(\n    1 + 1,\n)  # => 2"
+    assert check_examples.main([sys.executable, write_chapter(tmp_path, code)]) == 1
+    assert "SIN COMPROBAR bloque 0: )  # => 2" in capsys.readouterr().out
