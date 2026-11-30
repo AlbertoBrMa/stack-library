@@ -13,3 +13,7 @@ playwright-report/
 tools/typescript/.work/
 .env
 .env.*
+
+# Instrucciones locales de Claude Code: no se versionan.
+CLAUDE.md
+.claude/
