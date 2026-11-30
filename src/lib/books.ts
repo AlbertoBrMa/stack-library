@@ -23,6 +23,8 @@ const bookMetaSchema = z.object({
   note: z.string().default(""),
   color: z.string().regex(/^#[0-9a-fA-F]{6}$/, "tiene que tener la forma #rrggbb").default(DEFAULT_COLOR),
   order: z.number().int().default(DEFAULT_ORDER),
+  // Comentario con el que los ejemplos anotan su salida esperada (# => en Python, // => en JavaScript).
+  outputMark: z.string().trim().min(1).default("# =>"),
   parts: z.array(z.object({ name: z.string().min(1), chapters: z.array(z.number().int()) })).default([]),
 });
 

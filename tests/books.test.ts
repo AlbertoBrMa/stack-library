@@ -12,7 +12,7 @@ function chapter(number: number): Chapter {
 describe("parseMeta", () => {
   it("aplica los valores por defecto", () => {
     const meta = parseMeta("book.json", '{"title": "Libro"}');
-    expect(meta).toMatchObject({ title: "Libro", color: DEFAULT_COLOR, parts: [], subtitle: "" });
+    expect(meta).toMatchObject({ title: "Libro", color: DEFAULT_COLOR, parts: [], subtitle: "", outputMark: "# =>" });
   });
 
   it("falla con el archivo y el motivo si el JSON está mal formado", () => {
