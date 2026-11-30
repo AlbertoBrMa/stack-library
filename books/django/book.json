@@ -1,0 +1,15 @@
+{
+  "title": "Django por dentro",
+  "subtitle": "Qué hace Django con cada petición: el arranque y el registro de apps, middleware, URLs y vistas, async con asgiref, el ORM con sus QuerySets perezosos, transacciones y migraciones, plantillas, formularios, admin, seguridad, APIs con DRF y Ninja, tareas, tests y producción. Comparado con lo que ya sabes de FastAPI y SQLAlchemy; con ejemplos ejecutables, ejercicios y tres proyectos.",
+  "topic": "cómo funciona Django por dentro (ORM, middleware, vistas, DRF)",
+  "note": "Escrito con Django 6.1, Django REST Framework 3.18 y Django Ninja 1.8 sobre CPython 3.14 y 3.15. Los ejemplos ejecutables arrancan Django dentro del propio script con settings.configure() y SQLite en memoria; lo que solo existe en PostgreSQL va en bloques sin ejecutar, comprobados a mano con PostgreSQL 18.",
+  "color": "#0c4b33",
+  "order": 4,
+  "parts": [
+    {"name": "Cómo funciona Django", "chapters": [1, 2, 3, 4, 5, 6]},
+    {"name": "El ORM de Django por dentro", "chapters": [7, 8, 9, 10, 11, 12, 13, 14]},
+    {"name": "La web clásica de Django", "chapters": [15, 16, 17, 18, 19]},
+    {"name": "APIs con Django", "chapters": [20, 21, 22]},
+    {"name": "Producción y ecosistema", "chapters": [23, 24, 25, 26, 27]}
+  ]
+}
