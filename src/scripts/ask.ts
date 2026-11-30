@@ -21,8 +21,9 @@ function currentSelection(): Selection | null {
   const selection = document.getSelection();
   const text = selection?.toString().trim() ?? "";
   const sectionOf = (node: Node | null | undefined): HTMLElement | null | undefined => {
+    // Solo cuenta el texto del libro (no un pósit ni la cabecera de la sección).
     const element = node instanceof Element ? node : node?.parentElement;
-    return element?.closest<HTMLElement>(SELECTORS.section);
+    return element?.closest(SELECTORS.sectionBody)?.closest<HTMLElement>(SELECTORS.section);
   };
   const section = sectionOf(selection?.anchorNode);
   const sameSection = section && section === sectionOf(selection?.focusNode);

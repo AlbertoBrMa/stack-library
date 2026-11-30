@@ -1,13 +1,19 @@
 ---
+import AccountButton from "../components/AccountButton.astro";
 import ContinueReading from "../components/ContinueReading.astro";
+import LibrarySearch from "../components/LibrarySearch.astro";
 import Shelf from "../components/Shelf.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { libraryTotals, plural } from "../lib/library";
+import { NOTES_PAGE } from "../lib/notes";
+import { url } from "../lib/paths";
 import { loadShelves } from "../lib/shelves";
+import { parseFirebaseConfig, storageSentence } from "../lib/sync-config";
 import "../styles/library.css";
 import "../styles/shelf.css";
 
 const areas = await loadShelves();
+const syncConfig = parseFirebaseConfig(import.meta.env.PUBLIC_FIREBASE_CONFIG as string | undefined);
 const entries = areas.flatMap((area) => area.series.flatMap((series) => series.entries));
 const books = entries.flatMap((entry) => (entry.kind === "book" ? [entry.book] : []));
 const totals = libraryTotals(books, entries.length - books.length);
@@ -26,6 +32,7 @@ const features = [
 
 <BaseLayout title="Mi biblioteca técnica">
   <main class="library">
+    <div class="page-account"><AccountButton /></div>
     <header class="library-hero">
       <svg class="hero-shelf" viewBox="0 0 120 64" aria-hidden="true">
         <rect x="8" y="14" width="14" height="46" rx="2" fill="var(--accent)"></rect>
@@ -47,6 +54,8 @@ const features = [
       {areas.map((area) => <a href={`#${area.id}`}>{area.name}</a>)}
     </nav>
 
+    <LibrarySearch books={books} />
+
     <ContinueReading />
 
     {areas.map((area) => <Shelf area={area} />)}
@@ -65,10 +74,16 @@ const features = [
       }
     </section>
 
-    <footer class="library-footer">Funciona sin conexión. Tu progreso se guarda solo en este navegador.</footer>
+    <footer class="library-footer">
+      <a href={url(NOTES_PAGE)}>Mis apuntes</a> · Funciona sin conexión. Tu progreso y tus apuntes: {storageSentence(syncConfig)}
+    </footer>
   </main>
   <script>
     import { initLibrary } from "../scripts/library";
     initLibrary();
+  </script>
+  <script>
+    import { initLibrarySearch } from "../scripts/library-search";
+    initLibrarySearch();
   </script>
 </BaseLayout>

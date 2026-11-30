@@ -1,0 +1,35 @@
+---
+import AccountButton from "../components/AccountButton.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { loadBooks } from "../lib/books";
+import { IDS } from "../lib/dom-names";
+import { buildCatalog, scriptJson } from "../lib/notes";
+import { url } from "../lib/paths";
+import { parseFirebaseConfig, storageSentence } from "../lib/sync-config";
+import "../styles/notes.css";
+
+const catalog = buildCatalog(await loadBooks());
+---
+
+<BaseLayout title="Mis apuntes" description="Los apuntes que has dejado en las secciones de los libros">
+  <main class="notes-page">
+    <a class="notes-back" href={url()}>← Biblioteca</a>
+    <div class="page-account"><AccountButton /></div>
+    <h1>Mis apuntes</h1>
+    <p class="notes-lead">Todo lo que has anotado en los libros, por capítulo. {storageSentence(parseFirebaseConfig(import.meta.env.PUBLIC_FIREBASE_CONFIG as string | undefined))}</p>
+    <div id={IDS.notesEmpty} class="notes-empty" hidden>
+      <p><strong>Todavía no tienes apuntes.</strong></p>
+      <p>
+        Abre un capítulo y pulsa <strong>Apunte</strong> en la cabecera de cualquier sección (o al principio del
+        capítulo): aparece un pósit donde escribir. Guárdalo con el botón o con Ctrl+Enter y saldrá aquí.
+      </p>
+    </div>
+    <div id={IDS.notesList} class="notes-list"></div>
+  </main>
+  <script is:inline type="application/json" id={IDS.notesCatalog} set:html={scriptJson(catalog)} />
+  <script>
+    import { initNotesPage } from "../scripts/notes-page";
+
+    initNotesPage();
+  </script>
+</BaseLayout>

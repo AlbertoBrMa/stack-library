@@ -40,13 +40,23 @@ function plainText(nodes: ElementContent[]): string {
     .trim();
 }
 
+function textButton(className: string, label: string): Element {
+  return element("button", { type: "button", className: [className] }, [{ type: "text", value: label }]);
+}
+
+// El botón de apunte va fuera del cuerpo de la sección: así no entra en el texto que se envía a la IA ni en la búsqueda.
+function noteButton(): Element {
+  return textButton(CLASSES.noteButton, "Apunte");
+}
+
 function buildSection(heading: Element, body: ElementContent[], slug: string, title: string): Element {
   const anchor = element("a", { className: [CLASSES.sectionAnchor], href: `#${slug}` }, heading.children);
-  const button = element("button", { type: "button", className: [CLASSES.askButton] }, [
-    { type: "text", value: "Preguntar" },
+  const tools = element("div", { className: [CLASSES.sectionTools] }, [
+    textButton(CLASSES.askButton, "Preguntar"),
+    noteButton(),
   ]);
   return element("section", { className: [CLASSES.section], id: slug, dataTitle: title }, [
-    element("div", { className: [CLASSES.sectionHead] }, [element("h2", {}, [anchor]), button]),
+    element("div", { className: [CLASSES.sectionHead] }, [element("h2", {}, [anchor]), tools]),
     element("div", { className: [CLASSES.sectionBody] }, body),
   ]);
 }
@@ -82,6 +92,7 @@ export function rehypeSections() {
     const introContent = asContent(intro);
     file.data.sections = sections;
     file.data.introText = plainText(introContent);
-    tree.children = [element("div", { className: [CLASSES.chapterIntro] }, introContent), ...wrapped];
+    const introTools = element("div", { className: [CLASSES.introTools] }, [noteButton()]);
+    tree.children = [element("div", { className: [CLASSES.chapterIntro] }, [introTools, ...introContent]), ...wrapped];
   };
 }

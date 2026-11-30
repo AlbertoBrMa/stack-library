@@ -1,7 +1,9 @@
 ---
 import { IDS } from "../lib/dom-names";
 import type { Book } from "../lib/books";
-import { bookUrl } from "../lib/paths";
+import { NOTES_PAGE } from "../lib/notes";
+import { bookUrl, url } from "../lib/paths";
+import "../styles/notes.css";
 import PartList from "./PartList.astro";
 
 interface Props {
@@ -17,4 +19,5 @@ const { book, currentChapter } = Astro.props;
   <nav class="toc">
     <PartList bookId={book.id} parts={book.parts} currentChapter={currentChapter} />
   </nav>
+  <a class="toc-notes" href={url(NOTES_PAGE)}>Mis apuntes</a>
 </aside>
