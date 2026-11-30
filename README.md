@@ -31,4 +31,4 @@ npm run verify    # ESLint, astro check, Vitest y build
 npm run e2e       # Playwright en escritorio y móvil (la primera vez: npx playwright install chromium)
 ```
 
-Los ejemplos de Python de los capítulos se comprueban con `python tools/check_examples.py .venv/bin/python books/python/chapters/*.md` (sus tests: `.venv/bin/python -m pytest`). El entorno Python de desarrollo se crea con `uv venv .venv && uv pip install -r requirements-dev.txt`.
+Los ejemplos de Python de los capítulos se comprueban con `python tools/check_examples.py .venv/bin/python books/python/chapters/*.md` (sus tests: `.venv/bin/python -m pytest`). El entorno Python de desarrollo se crea con `uv venv .venv && uv pip install -r requirements-dev.txt`. Los de JavaScript, con `node tools/check_examples_js.ts node books/javascript/chapters/*.md` (cada bloque ```` ```js ```` es un programa ESM que se ejecuta en su propio proceso; sus tests van con `npm test`).
