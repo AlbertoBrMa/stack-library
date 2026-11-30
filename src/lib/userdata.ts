@@ -36,6 +36,8 @@ export type LegacyChapters = (chapter: number) => string | null;
 export const MAX_NOTE_CHARS = 4000;
 const CHAPTER_KEY = /^[a-z0-9-]{1,64}$/;
 const LEGACY_NUMBER = /^[1-9][0-9]{0,3}$/;
+/** Margen para relojes algo adelantados; más allá, una hora se recorta (si no, ganaría siempre). */
+const MAX_CLOCK_SKEW_MS = 24 * 60 * 60 * 1000;
 
 export function emptyProgress(): Progress {
   return { read: [], last: null };
@@ -72,13 +74,13 @@ function chapterOf(value: unknown, legacy: LegacyChapters | undefined): string |
   return typeof number === "number" && Number.isInteger(number) && number > 0 ? (legacy?.(number) ?? null) : null;
 }
 
-function timesByChapter(value: unknown, legacy: LegacyChapters | undefined): Record<string, number> {
+function timesByChapter(value: unknown, legacy: LegacyChapters | undefined, clamp: (at: number) => number): Record<string, number> {
   const changes: Record<string, number> = {};
   for (const [raw, at] of Object.entries(isRecord(value) ? value : {})) {
     const chapter = chapterOf(raw, legacy);
     // Un número antiguo y su clave pueden coincidir en el mismo capítulo: gana la hora más reciente.
     if (chapter !== null && isTime(at)) {
-      changes[chapter] = Math.max(changes[chapter] ?? 0, at);
+      changes[chapter] = Math.max(changes[chapter] ?? 0, clamp(at));
     }
   }
   return changes;
@@ -90,14 +92,15 @@ function timesByChapter(value: unknown, legacy: LegacyChapters | undefined): Rec
  * leídos sin hora de cambio (guardados antes de que existiera) les da la de su última visita, para
  * que una copia que nunca los tocó no los desmarque al combinar.
  */
-export function toProgress(value: unknown, legacy?: LegacyChapters): Progress {
+export function toProgress(value: unknown, legacy?: LegacyChapters, now: number = Date.now()): Progress {
   if (!isRecord(value)) {
     return emptyProgress();
   }
+  const clamp = (time: number): number => Math.min(time, now + MAX_CLOCK_SKEW_MS);
   const rawRead: unknown[] = Array.isArray(value["read"]) ? value["read"] : [];
   const read = [...new Set(rawRead.map((item) => chapterOf(item, legacy)).filter((key) => key !== null))].sort();
-  const changes = timesByChapter(value["changes"], legacy);
-  const at = isTime(value["at"]) ? value["at"] : undefined;
+  const changes = timesByChapter(value["changes"], legacy, clamp);
+  const at = isTime(value["at"]) ? clamp(value["at"]) : undefined;
   for (const chapter of read) {
     changes[chapter] ??= at ?? 1;
   }
@@ -116,14 +119,14 @@ function noteKeyOf(raw: string, legacy: LegacyChapters | undefined): string | nu
 }
 
 /** Apuntes válidos de lo que haya guardado; los inválidos se descartan uno a uno. */
-export function toNotes(value: unknown, legacy?: LegacyChapters): Notes {
+export function toNotes(value: unknown, legacy?: LegacyChapters, now: number = Date.now()): Notes {
   const notes: Notes = {};
   for (const [raw, note] of Object.entries(isRecord(value) ? value : {})) {
     const key = noteKeyOf(raw, legacy);
     if (key === null || !isNote(note)) {
       continue;
     }
-    const at = note.at;
+    const at = Math.min(note.at, now + MAX_CLOCK_SKEW_MS);
     // Un apunte antiguo (por número) y uno nuevo pueden caer en la misma clave: gana el más reciente.
     if (at >= (notes[key]?.at ?? 0)) {
       notes[key] = { text: note.text, at };
