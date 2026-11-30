@@ -3,6 +3,7 @@ import { type Chapter, groupParts, loadBooks, parseMeta } from "../src/lib/books
 import { DEFAULT_COLOR, OTHER_CHAPTERS_PART } from "../src/lib/config";
 import { BuildError } from "../src/lib/errors";
 import { chapterSlug, countWords, slugify, uniqueSlug } from "../src/lib/text";
+import { REAL_BOOKS_TIMEOUT_MS } from "./timeouts";
 
 function chapter(number: number): Chapter {
   return { number, slug: chapterSlug(number), title: `C${String(number)}`, html: "", sections: [], introText: "", words: 0 };
@@ -60,5 +61,5 @@ describe("loadBooks", () => {
     expect(book?.chapters.map((c) => c.number)).toEqual(Array.from({ length: 23 }, (_, i) => i + 1));
     expect(book?.parts).toHaveLength(5);
     expect(book?.coverSvg.startsWith("<svg")).toBe(true);
-  }, 60_000);
+  }, REAL_BOOKS_TIMEOUT_MS);
 });

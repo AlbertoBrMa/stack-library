@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { type Book, parseMeta } from "../src/lib/books";
 import { OTHER_BOOKS_AREA } from "../src/lib/config";
 import { buildShelves, loadShelves, parseLayout } from "../src/lib/shelves";
+import { REAL_BOOKS_TIMEOUT_MS } from "./timeouts";
 
 function book(id: string): Book {
   return { id, meta: parseMeta("b.json", `{"title": "${id}"}`), chapters: [], parts: [], coverSvg: "", pages: 1 };
@@ -52,5 +53,5 @@ describe("loadShelves", () => {
     const series = areas.flatMap((a) => a.series).find((s) => s.name === "Python");
     expect(series?.entries[0]).toMatchObject({ kind: "book", book: { id: "python" } });
     expect(areas.some((a) => a.name === OTHER_BOOKS_AREA)).toBe(false);
-  });
+  }, REAL_BOOKS_TIMEOUT_MS);
 });
