@@ -28,7 +28,7 @@
 }
 
 .brand-logo {
-  color: var(--accent);
+  color: var(--accent-text);
   font-size: 1.3rem;
 }
 
@@ -131,7 +131,7 @@
 
 .is-read .toc-num::after {
   content: " ✓";
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .content {

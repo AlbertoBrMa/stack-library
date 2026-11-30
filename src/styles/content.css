@@ -16,7 +16,7 @@
 
 .chapter-kicker {
   margin: 0;
-  color: var(--accent);
+  color: var(--accent-text);
   font: 700 0.8rem var(--font-sans);
   letter-spacing: 0.08em;
   text-transform: uppercase;
