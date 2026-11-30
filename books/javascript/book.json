@@ -1,0 +1,15 @@
+{
+  "title": "JavaScript por dentro",
+  "subtitle": "Cómo funciona de verdad el lenguaje que usas cada día: V8 y su JIT, valores y coerción, objetos y hidden classes, el recolector, closures, this, prototipos, módulos, Proxy, el bucle de eventos, las promesas, async/await y los workers, hasta lo que hacen las herramientas con tu código. Con ejemplos que se ejecutan, ejercicios y tres proyectos.",
+  "topic": "cómo funciona JavaScript por dentro (ECMAScript y el motor V8)",
+  "note": "Escrito con ECMAScript 2026 y Node 26 LTS (V8 14.6) como referencia; los ejemplos se han probado también con Node 24 LTS. Lo que solo existe en Node 26 (como Temporal) se indica en el texto.",
+  "color": "#a16207",
+  "order": 6,
+  "outputMark": "// =>",
+  "parts": [
+    {"name": "Cómo se ejecuta JavaScript", "chapters": [1, 2, 3, 4, 5]},
+    {"name": "El lenguaje por dentro", "chapters": [6, 7, 8, 9, 10, 11, 12, 13]},
+    {"name": "Asincronía", "chapters": [14, 15, 16, 17, 18]},
+    {"name": "JavaScript en el mundo real", "chapters": [19, 20, 21, 22, 23, 24]}
+  ]
+}

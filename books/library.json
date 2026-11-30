@@ -32,7 +32,7 @@
         {
           "name": "JavaScript y TypeScript",
           "books": [
-            {"planned": "JavaScript por dentro", "summary": "Event loop, prototipos, closures y cómo lo ejecuta el motor."},
+            {"book": "javascript"},
             {"planned": "TypeScript", "summary": "El sistema de tipos: inferencia, genéricos, tipos condicionales."},
             {"planned": "Node.js", "summary": "libuv, streams, módulos y el servidor por dentro."},
             {"planned": "React por dentro", "summary": "Render, reconciliación, hooks y estado."},
