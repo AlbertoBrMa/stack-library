@@ -1,0 +1,35 @@
+---
+import type { Book } from "../lib/books";
+import { IDS } from "../lib/dom-names";
+import { bookUrl, searchIndexUrl } from "../lib/paths";
+import type { LibraryBook } from "../lib/search";
+import "../styles/library-search.css";
+
+interface Props {
+  books: Book[];
+}
+
+const { books } = Astro.props;
+const searchable: LibraryBook[] = books.map((book) => ({
+  id: book.id,
+  title: book.meta.title,
+  color: book.meta.color,
+  bookUrl: bookUrl(book.id),
+  searchUrl: searchIndexUrl(book.id),
+}));
+---
+
+<section class="library-search" id={IDS.librarySearch} aria-label="Buscar en la biblioteca" data-books={JSON.stringify(searchable)}>
+  <label class="library-search-label" for={IDS.librarySearchInput}>Buscar en toda la biblioteca</label>
+  <input
+    class="library-search-input"
+    type="search"
+    id={IDS.librarySearchInput}
+    placeholder="Un concepto, una función, un error…"
+    autocomplete="off"
+    aria-controls={IDS.librarySearchResults}
+    aria-describedby={IDS.librarySearchStatus}
+  />
+  <p class="library-search-status" id={IDS.librarySearchStatus} role="status"></p>
+  <div class="library-search-results" id={IDS.librarySearchResults} hidden></div>
+</section>

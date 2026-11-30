@@ -1,0 +1,130 @@
+.library-search {
+  max-width: 720px;
+  margin: 0 auto 32px;
+  scroll-margin-top: 16px;
+}
+
+.library-search-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--mute);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.library-search-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.library-search-input:focus {
+  border-color: var(--blue);
+  outline: 2px solid var(--blue-bg);
+}
+
+.library-search-status {
+  margin: 8px 0 0;
+  color: var(--mute);
+  font-size: 0.9rem;
+}
+
+.library-search-status:empty {
+  display: none;
+}
+
+.library-search-results {
+  display: grid;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.ls-group {
+  --book-text: var(--book);
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--book, var(--accent));
+  border-radius: 10px;
+  background: var(--card);
+}
+
+@media (prefers-color-scheme: dark) {
+  .ls-group {
+    /* Los colores de libro oscuros no se leen sobre fondo oscuro: el texto usa una versión aclarada. */
+    --book-text: color-mix(in srgb, var(--book) 45%, #ffffff);
+  }
+}
+
+.ls-book {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin: 0;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-soft);
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+}
+
+.ls-book a {
+  color: var(--book-text);
+  text-decoration: none;
+}
+
+.ls-book a:hover,
+.ls-book a:focus-visible {
+  text-decoration: underline;
+}
+
+.ls-count {
+  color: var(--mute);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.library-search .search-result {
+  display: block;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 0.88rem;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.library-search .search-result:last-child {
+  border-bottom: 0;
+}
+
+.library-search .search-result:hover,
+.library-search .search-result:focus {
+  background: var(--bg-soft);
+}
+
+.library-search .search-result:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: -2px;
+}
+
+.library-search .search-result strong {
+  display: block;
+  color: var(--blue);
+}
+
+.library-search mark {
+  border-radius: 2px;
+  background: var(--mark);
+  color: inherit;
+}

@@ -77,6 +77,12 @@
   background: var(--bg-soft);
 }
 
+.search-all {
+  color: var(--accent-text);
+  font-weight: 600;
+  background: var(--bg-soft);
+}
+
 .search-result strong {
   display: block;
   color: var(--blue);

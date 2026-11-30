@@ -6,6 +6,10 @@ export const IDS = {
   drawerOverlay: "drawer-overlay",
   searchInput: "search-input",
   searchResults: "search-results",
+  librarySearch: "buscar",
+  librarySearchInput: "library-search-input",
+  librarySearchStatus: "library-search-status",
+  librarySearchResults: "library-search-results",
   readCounter: "read-counter",
   readCheck: "read-check",
   continueButton: "continue-btn",
@@ -20,6 +24,9 @@ export const IDS = {
   continueReadingLink: "continue-reading-link",
   continueReadingBook: "continue-reading-book",
   continueReadingChapter: "continue-reading-chapter",
+  notesCatalog: "notes-catalog",
+  notesList: "notes-list",
+  notesEmpty: "notes-empty",
 } as const;
 
 export const CLASSES = {
@@ -36,6 +43,11 @@ export const CLASSES = {
   progressFill: "progress-fill",
   progressLabel: "progress-label",
   continueLink: "book-continue",
+  searchResult: "search-result",
+  sectionTools: "sec-tools",
+  introTools: "intro-tools",
+  noteButton: "note-btn",
+  note: "note",
 } as const;
 
 export const SELECTORS = {
@@ -49,4 +61,7 @@ export const SELECTORS = {
   progressFill: `.${CLASSES.progressFill}`,
   progressLabel: `.${CLASSES.progressLabel}`,
   continueLink: `.${CLASSES.continueLink}`,
+  searchResult: `a.${CLASSES.searchResult}`,
+  noteButton: `.${CLASSES.noteButton}`,
+  noteBar: `.${CLASSES.sectionHead}, .${CLASSES.introTools}`,
 } as const;
