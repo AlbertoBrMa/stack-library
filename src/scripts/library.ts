@@ -2,7 +2,7 @@ import { IDS, SELECTORS } from "../lib/dom-names";
 import { describeProgress, pickMostRecent } from "../lib/library";
 import { chapterSlug } from "../lib/text";
 import { byId } from "./dom";
-import { loadProgress, type Progress, progressKey } from "./storage";
+import { loadProgress, onDataChange, type Progress } from "./storage";
 
 interface CardState {
   card: HTMLElement;
@@ -82,9 +82,7 @@ function renderAll(cards: HTMLElement[]): void {
 export function initLibrary(): void {
   const cards = [...document.querySelectorAll<HTMLElement>(SELECTORS.bookCard)].filter((card) => card.dataset["book"]);
   renderAll(cards);
-  window.addEventListener("storage", (event) => {
-    if (event.key === null || cards.some((card) => event.key === progressKey(card.dataset["book"] ?? ""))) {
-      renderAll(cards);
-    }
+  onDataChange(() => {
+    renderAll(cards);
   });
 }

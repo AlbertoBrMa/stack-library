@@ -1,6 +1,8 @@
 import { IDS, SELECTORS } from "../lib/dom-names";
+import { initAutoRead } from "./auto-read";
 import { type BookContext, byId } from "./dom";
-import { loadProgress, type Progress, progressKey, saveProgress } from "./storage";
+import { setRead } from "../lib/userdata";
+import { loadProgress, onDataChange, type Progress, saveProgress } from "./storage";
 
 function chapterLink(root: HTMLElement, chapter: number): HTMLAnchorElement | null {
   return root.querySelector<HTMLAnchorElement>(`${SELECTORS.tocLink}[data-chapter="${String(chapter)}"]`);
@@ -36,11 +38,8 @@ function showContinue(context: BookContext, progress: Progress): void {
 function bindReadCheck(context: BookContext, chapter: number): void {
   const check = byId(IDS.readCheck, HTMLInputElement);
   check?.addEventListener("change", () => {
-    const progress = loadProgress(context.bookId);
-    const others = progress.read.filter((n) => n !== chapter);
-    progress.read = check.checked ? [...others, chapter].sort((a, b) => a - b) : others;
+    const progress = setRead(loadProgress(context.bookId), chapter, check.checked, Date.now());
     saveProgress(context.bookId, progress);
-    render(context, progress);
   });
 }
 
@@ -51,11 +50,12 @@ export function initProgress(context: BookContext): void {
     progress.at = Date.now();
     saveProgress(context.bookId, progress);
     bindReadCheck(context, context.chapter);
+    initAutoRead(context.bookId, context.chapter);
   }
   render(context, progress);
   showContinue(context, progress);
-  window.addEventListener("storage", (event) => {
-    if (event.key === progressKey(context.bookId)) {
+  onDataChange((bookId) => {
+    if (bookId === null || bookId === context.bookId) {
       render(context, loadProgress(context.bookId));
     }
   });

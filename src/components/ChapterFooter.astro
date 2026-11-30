@@ -18,6 +18,7 @@ const { bookId, chapter, previous, next } = Astro.props;
     <input type="checkbox" id={IDS.readCheck} data-chapter={chapter.number} />
     Marcar como leído
   </label>
+  <p class="read-hint">Se marca solo cuando llegas al final del capítulo.</p>
   <nav class="chapter-nav" aria-label="Capítulos">
     {
       previous && (
