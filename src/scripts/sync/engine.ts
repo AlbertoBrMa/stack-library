@@ -15,14 +15,17 @@ export interface LocalStore {
 
 /** Los datos del usuario en la nube, un documento por libro. */
 export interface RemoteStore {
-  loadAll: () => Promise<Map<string, BookData>>;
   /**
    * Combina `data` con lo que haya en la nube en ese momento y guarda el resultado (en una
    * transacción): así nunca se pisa un cambio de otro dispositivo que aún no se había visto.
    */
   save: (bookId: string, data: BookData) => Promise<void>;
-  /** Llama a `listener` con cada documento que cambia en la nube; devuelve cómo dejar de escuchar. */
-  watch: (listener: (bookId: string, data: BookData) => void) => () => void;
+  /**
+   * Escucha los documentos de la nube: la primera llamada a `listener` trae todos (`initial`) y
+   * las siguientes, solo los que cambian. Una sola escucha en lugar de leer todo y después
+   * escuchar: Firestore cobra cada documento leído. Devuelve cómo dejar de escuchar.
+   */
+  watch: (listener: (docs: Map<string, BookData>, initial: boolean) => void, onError: (error: unknown) => void) => () => void;
 }
 
 export type SyncStatus = "syncing" | "synced" | "error";
@@ -46,6 +49,7 @@ export class SyncEngine {
   private pending = 0;
   private failed = false;
   private stopped = false;
+  private resolveStart: (() => void) | null = null;
 
   constructor(
     private readonly local: LocalStore,
@@ -53,32 +57,50 @@ export class SyncEngine {
     private readonly onStatus: (status: SyncStatus) => void,
   ) {}
 
-  async start(): Promise<void> {
-    await this.track(async () => {
-      const remote = await this.remote.loadAll();
-      const books = new Set([...this.local.books(), ...remote.keys()]);
-      await Promise.all([...books].map((bookId) => this.reconcile(bookId, remote.get(bookId))));
+  /** Empieza a sincronizar; la promesa se cumple cuando se ha combinado todo por primera vez. */
+  start(): Promise<void> {
+    // Los cambios locales se escuchan desde ya: si la nube tarda (sin conexión) o falla, se suben
+    // igualmente en cuanto se pueda, y la transacción de `save` los combina con lo que haya.
+    this.unsubscribers.push(
+      this.local.onLocalChange((bookId) => {
+        this.schedule(bookId);
+      }),
+    );
+    return new Promise((resolve) => {
+      this.resolveStart = resolve;
+      const fail = (error: unknown): void => {
+        console.error("No se ha podido escuchar los cambios de la nube", error);
+        this.onStatus("error");
+        resolve();
+      };
+      try {
+        this.unsubscribers.push(
+          this.remote.watch((docs, initial) => {
+            if (initial) {
+              void this.reconcileAll(docs).then(resolve);
+              return;
+            }
+            for (const [bookId, data] of docs) {
+              void this.track(() => this.reconcile(bookId, data));
+            }
+          }, fail),
+        );
+      } catch (error) {
+        fail(error);
+      }
     });
-    if (this.stopped) {
-      return;
-    }
-    try {
-      this.unsubscribers.push(
-        this.remote.watch((bookId, data) => {
-          void this.track(() => this.reconcile(bookId, data));
-        }),
-        this.local.onLocalChange((bookId) => {
-          this.schedule(bookId);
-        }),
-      );
-    } catch (error) {
-      console.error("No se ha podido empezar a escuchar cambios", error);
-      this.onStatus("error");
-    }
+  }
+
+  private async reconcileAll(docs: Map<string, BookData>): Promise<void> {
+    const books = new Set([...this.local.books(), ...docs.keys()]);
+    await this.track(async () => {
+      await Promise.all([...books].map((bookId) => this.reconcile(bookId, docs.get(bookId))));
+    });
   }
 
   stop(): void {
     this.stopped = true;
+    this.resolveStart?.();
     for (const unsubscribe of this.unsubscribers.splice(0)) {
       unsubscribe();
     }

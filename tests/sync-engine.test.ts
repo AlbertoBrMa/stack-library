@@ -9,11 +9,10 @@ const empty = (): BookData => ({ progress: { read: [], last: null }, notes: {} }
 class FakeCloud {
   docs = new Map<string, BookData>();
   writes = 0;
-  private readonly listeners = new Set<(bookId: string, data: BookData) => void>();
+  private readonly listeners = new Set<(docs: Map<string, BookData>, initial: boolean) => void>();
 
   store(): RemoteStore {
     return {
-      loadAll: () => Promise.resolve(new Map([...this.docs].map(([id, data]) => [id, this.reordered(data)]))),
       // Como la transacción de Firestore: combina con lo que haya en la nube antes de guardar.
       save: (bookId, incoming) => {
         this.writes += 1;
@@ -22,13 +21,18 @@ class FakeCloud {
         this.docs.set(bookId, structuredClone(data));
         for (const listener of this.listeners) {
           queueMicrotask(() => {
-            listener(bookId, this.reordered(data));
+            listener(new Map([[bookId, this.reordered(data)]]), false);
           });
         }
         return Promise.resolve();
       },
+      // Como onSnapshot: la primera entrega trae todos los documentos.
       watch: (listener) => {
         this.listeners.add(listener);
+        const all = new Map([...this.docs].map(([id, data]) => [id, this.reordered(data)]));
+        queueMicrotask(() => {
+          listener(all, true);
+        });
         return () => this.listeners.delete(listener);
       },
     };
