@@ -20,5 +20,27 @@ services:
     ports:
       - "${DEV_PORT:-4321}:4321"
 
+  # PostgreSQL para comprobar los ejemplos de los libros (docker compose --profile db up -d).
+  # Solo escuchan en localhost: son bases de datos de pruebas, con una contraseña conocida.
+  db:
+    profiles: [db]
+    image: postgres:19-alpine
+    command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements", "-c", "track_io_timing=on"]
+    environment:
+      POSTGRES_PASSWORD: libro
+      POSTGRES_DB: libro
+    ports:
+      - "127.0.0.1:55433:5432"
+
+  db18:
+    profiles: [db]
+    image: postgres:18-alpine
+    command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements", "-c", "track_io_timing=on"]
+    environment:
+      POSTGRES_PASSWORD: libro
+      POSTGRES_DB: libro
+    ports:
+      - "127.0.0.1:55432:5432"
+
 volumes:
   dev_node_modules:
