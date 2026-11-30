@@ -1,0 +1,16 @@
+{
+  "title": "TypeScript por dentro",
+  "subtitle": "Por qué el compilador acepta o rechaza tu código: el compilador y su paso a la versión en Go, tsconfig, el tipado estructural, la inferencia, el análisis de flujo, los genéricos, los tipos condicionales y de plantilla, los límites del checker y TypeScript en el mundo real, de los módulos a React. Con ejemplos cuyos tipos y salidas se comprueban, ejercicios y tres proyectos.",
+  "topic": "cómo funciona TypeScript por dentro (el compilador y el sistema de tipos)",
+  "note": "Escrito con TypeScript 7.0 como referencia; los ejemplos se han comprobado también con TypeScript 6.0 y se ejecutan con Node 26 y Node 24, que borran los tipos.",
+  "color": "#4338ca",
+  "order": 7,
+  "outputMark": "// =>",
+  "errorMark": "// error:",
+  "parts": [
+    {"name": "Cómo funciona TypeScript", "chapters": [1, 2, 3, 4]},
+    {"name": "El sistema de tipos", "chapters": [5, 6, 7, 8, 9, 10, 11, 12]},
+    {"name": "Programar con tipos", "chapters": [13, 14, 15, 16, 17, 18]},
+    {"name": "TypeScript en el mundo real", "chapters": [19, 20, 21, 22, 23, 24]}
+  ]
+}

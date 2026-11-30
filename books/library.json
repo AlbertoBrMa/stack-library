@@ -33,7 +33,7 @@
           "name": "JavaScript y TypeScript",
           "books": [
             {"book": "javascript"},
-            {"planned": "TypeScript", "summary": "El sistema de tipos: inferencia, genéricos, tipos condicionales."},
+            {"book": "typescript"},
             {"planned": "Node.js", "summary": "libuv, streams, módulos y el servidor por dentro."},
             {"planned": "React por dentro", "summary": "Render, reconciliación, hooks y estado."},
             {"planned": "Next.js", "summary": "Renderizado en servidor, rutas y caché."}

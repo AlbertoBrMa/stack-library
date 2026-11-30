@@ -1,0 +1,20 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: los tipos como conjuntos de valores. Dentro de unknown, el conjunto string contiene &quot;hola&quot; y el conjunto number contiene 42; juntos forman la unión string | number, y never es el conjunto vacío">
+  <rect x="24" y="22" width="452" height="290" rx="16" fill="none" stroke="var(--mute)" stroke-width="2" stroke-dasharray="8 6"/>
+  <g font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="var(--ink)">
+    <text x="44" y="52" fill="var(--mute)">unknown</text>
+    <circle cx="170" cy="178" r="92" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="3"/>
+    <text x="170" y="122" text-anchor="middle">string</text>
+    <circle cx="348" cy="178" r="78" fill="var(--bg)" stroke="var(--yel)" stroke-width="3"/>
+    <circle cx="348" cy="178" r="78" fill="var(--yel)" opacity="0.18"/>
+    <text x="348" y="138" text-anchor="middle">number</text>
+    <circle cx="138" cy="190" r="6" fill="var(--blue)"/>
+    <text x="152" y="196" font-weight="400">"hola"</text>
+    <circle cx="326" cy="196" r="6" fill="var(--yel)"/>
+    <text x="340" y="202" font-weight="400">42</text>
+    <circle cx="434" cy="56" r="11" fill="none" stroke="var(--mute)" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="414" y="61" text-anchor="end" fill="var(--mute)">never</text>
+  </g>
+  <path d="M80 278 Q80 290 100 290 L240 290 Q258 290 259 304 Q260 290 278 290 L404 290 Q424 290 424 278" fill="none" stroke="var(--blue)" stroke-width="3"/>
+  <text x="259" y="346" font-family="ui-monospace, monospace" font-size="18" font-weight="700" text-anchor="middle" fill="var(--ink)">string | number</text>
+  <text x="259" y="380" font-family="ui-monospace, monospace" font-size="15" text-anchor="middle" fill="var(--mute)">T extends U ? X : Y</text>
+</svg>
