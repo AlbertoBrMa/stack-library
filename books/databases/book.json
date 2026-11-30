@@ -1,0 +1,15 @@
+{
+  "title": "Bases de datos relacionales por dentro",
+  "subtitle": "Qué hace PostgreSQL con tus datos y tus consultas: páginas y tuplas, buffer pool, WAL, índices B-tree y compañía, el planificador y sus estadísticas, joins, MVCC, aislamiento, bloqueos, VACUUM, conexiones, replicación y cambios de esquema sin parada. Con ejemplos que se ejecutan contra un PostgreSQL de verdad, ejercicios y tres proyectos.",
+  "topic": "cómo funciona una base de datos relacional por dentro (PostgreSQL)",
+  "note": "Escrito con PostgreSQL 19 como referencia y comprobado también con PostgreSQL 18, sobre CPython 3.14 y 3.15 con psycopg 3. Los ejemplos se ejecutan contra un servidor real: arráncalo con docker compose --profile db up -d (o define LIBRO_PG_DSN). Los proyectos son Python puro.",
+  "color": "#b45309",
+  "order": 5,
+  "parts": [
+    {"name": "Cómo guarda los datos", "chapters": [1, 2, 3, 4, 5]},
+    {"name": "Índices", "chapters": [6, 7, 8, 9]},
+    {"name": "El planificador", "chapters": [10, 11, 12, 13, 14]},
+    {"name": "Transacciones y concurrencia", "chapters": [15, 16, 17, 18, 19, 20]},
+    {"name": "Operación y escala", "chapters": [21, 22, 23, 24, 25, 26]}
+  ]
+}

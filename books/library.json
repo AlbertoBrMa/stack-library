@@ -69,7 +69,7 @@
       "series": [
         {
           "books": [
-            {"planned": "Bases de datos relacionales por dentro", "summary": "Índices B-tree, planes de consulta, transacciones y MVCC con PostgreSQL."},
+            {"book": "databases"},
             {"planned": "SQL a fondo", "summary": "Joins, funciones de ventana, CTE y pensar en conjuntos."},
             {"planned": "Redis y NoSQL", "summary": "Modelos de datos, cuándo sí y cuándo no."}
           ]
