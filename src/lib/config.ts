@@ -27,4 +27,6 @@ export const SHIKI_LANGS: BundledLanguage[] = [
   "html",
   "css",
   "yaml",
+  "c",
+  "asm",
 ];
