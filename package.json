@@ -13,7 +13,8 @@
     "lint": "eslint .",
     "test": "vitest run",
     "e2e": "astro build && playwright test",
-    "verify": "npm run lint && npm run check && npm run test && npm run build"
+    "verify": "npm run lint && npm run check && npm run test && npm run build",
+    "keys": "node tools/update_chapter_keys.ts"
   },
   "dependencies": {
     "@shikijs/rehype": "^4.6.0",

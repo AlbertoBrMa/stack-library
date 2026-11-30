@@ -4,8 +4,9 @@
 
 // Los capítulos se identifican por su clave: el nombre del fichero sin el número
 // (`02-objects.md` → `objects`). Así, al insertar capítulos y renumerar, el progreso y los apuntes
-// siguen en su capítulo. Versiones anteriores de la web guardaban el número: `LegacyChapters`
-// traduce esos números con la numeración actual (ver src/scripts/chapter-keys.ts).
+// siguen en su capítulo. `ChapterAliases` traduce lo que se guardó con otro nombre: el número que
+// usaban versiones anteriores de la web y las claves de capítulos renombrados (`renamed` en
+// book.json). Ver src/scripts/chapter-keys.ts.
 
 export interface Progress {
   read: string[];
@@ -30,8 +31,12 @@ export interface BookData {
   notes: Notes;
 }
 
-/** Traduce un número de capítulo guardado por una versión antigua a su clave actual. */
-export type LegacyChapters = (chapter: number) => string | null;
+/**
+ * Clave actual de un capítulo guardado con otro nombre: un número (versiones antiguas) o una clave
+ * de un capítulo renombrado. null: no hay traducción (un número desconocido se descarta; una clave
+ * se queda como está).
+ */
+export type ChapterAliases = (chapter: number | string) => string | null;
 
 export const MAX_NOTE_CHARS = 4000;
 const CHAPTER_KEY = /^[a-z0-9-]{1,64}$/;
@@ -65,19 +70,25 @@ export function isNote(value: unknown): value is Note {
   return isRecord(value) && typeof value["text"] === "string" && isTime(value["at"]);
 }
 
-/** Clave de capítulo de un valor guardado: una clave, o un número antiguo que se sepa traducir. */
-function chapterOf(value: unknown, legacy: LegacyChapters | undefined): string | null {
-  if (isChapterKey(value)) {
-    return value;
-  }
+/** Número de capítulo de una versión antigua (como número o, en claves de objeto, como texto). */
+function legacyNumber(value: unknown): number | null {
   const number = typeof value === "string" && LEGACY_NUMBER.test(value) ? Number(value) : value;
-  return typeof number === "number" && Number.isInteger(number) && number > 0 ? (legacy?.(number) ?? null) : null;
+  return typeof number === "number" && Number.isInteger(number) && number > 0 ? number : null;
 }
 
-function timesByChapter(value: unknown, legacy: LegacyChapters | undefined, clamp: (at: number) => number): Record<string, number> {
+/** Clave de capítulo de un valor guardado: una clave (o su nombre nuevo, si se renombró) o un número antiguo traducido. */
+function chapterOf(value: unknown, aliases: ChapterAliases | undefined): string | null {
+  if (isChapterKey(value)) {
+    return aliases?.(value) ?? value;
+  }
+  const number = legacyNumber(value);
+  return number === null ? null : (aliases?.(number) ?? null);
+}
+
+function timesByChapter(value: unknown, aliases: ChapterAliases | undefined, clamp: (at: number) => number): Record<string, number> {
   const changes: Record<string, number> = {};
   for (const [raw, at] of Object.entries(isRecord(value) ? value : {})) {
-    const chapter = chapterOf(raw, legacy);
+    const chapter = chapterOf(raw, aliases);
     // Un número antiguo y su clave pueden coincidir en el mismo capítulo: gana la hora más reciente.
     if (chapter !== null && isTime(at)) {
       changes[chapter] = Math.max(changes[chapter] ?? 0, clamp(at));
@@ -92,19 +103,19 @@ function timesByChapter(value: unknown, legacy: LegacyChapters | undefined, clam
  * leídos sin hora de cambio (guardados antes de que existiera) les da la de su última visita, para
  * que una copia que nunca los tocó no los desmarque al combinar.
  */
-export function toProgress(value: unknown, legacy?: LegacyChapters, now: number = Date.now()): Progress {
+export function toProgress(value: unknown, aliases?: ChapterAliases, now: number = Date.now()): Progress {
   if (!isRecord(value)) {
     return emptyProgress();
   }
   const clamp = (time: number): number => Math.min(time, now + MAX_CLOCK_SKEW_MS);
   const rawRead: unknown[] = Array.isArray(value["read"]) ? value["read"] : [];
-  const read = [...new Set(rawRead.map((item) => chapterOf(item, legacy)).filter((key) => key !== null))].sort();
-  const changes = timesByChapter(value["changes"], legacy, clamp);
+  const read = [...new Set(rawRead.map((item) => chapterOf(item, aliases)).filter((key) => key !== null))].sort();
+  const changes = timesByChapter(value["changes"], aliases, clamp);
   const at = isTime(value["at"]) ? clamp(value["at"]) : undefined;
   for (const chapter of read) {
     changes[chapter] ??= at ?? 1;
   }
-  const progress: Progress = { read, last: chapterOf(value["last"], legacy), changes };
+  const progress: Progress = { read, last: chapterOf(value["last"], aliases), changes };
   if (at !== undefined) {
     progress.at = at;
   }
@@ -112,17 +123,17 @@ export function toProgress(value: unknown, legacy?: LegacyChapters, now: number 
 }
 
 /** Clave de un apunte guardado (traduciendo el número de capítulo antiguo), o null si no vale. */
-function noteKeyOf(raw: string, legacy: LegacyChapters | undefined): string | null {
+function noteKeyOf(raw: string, aliases: ChapterAliases | undefined): string | null {
   const slash = raw.indexOf("/");
-  const chapter = slash > 0 ? chapterOf(raw.slice(0, slash), legacy) : null;
+  const chapter = slash > 0 ? chapterOf(raw.slice(0, slash), aliases) : null;
   return chapter === null ? null : noteKey(chapter, raw.slice(slash + 1));
 }
 
 /** Apuntes válidos de lo que haya guardado; los inválidos se descartan uno a uno. */
-export function toNotes(value: unknown, legacy?: LegacyChapters, now: number = Date.now()): Notes {
+export function toNotes(value: unknown, aliases?: ChapterAliases, now: number = Date.now()): Notes {
   const notes: Notes = {};
   for (const [raw, note] of Object.entries(isRecord(value) ? value : {})) {
-    const key = noteKeyOf(raw, legacy);
+    const key = noteKeyOf(raw, aliases);
     if (key === null || !isNote(note)) {
       continue;
     }

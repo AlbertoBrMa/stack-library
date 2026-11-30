@@ -1,13 +1,19 @@
 ---
-// En cada página: la clave de cada capítulo de cada libro según su número actual. La usan los
-// datos guardados por versiones antiguas de la web, que identificaban los capítulos por número
-// (src/scripts/chapter-keys.ts).
+// En cada página: para cada libro, la clave de cada capítulo según su número actual y los
+// capítulos renombrados. Sirve para trasladar los datos que los lectores guardaron con otro nombre
+// (src/scripts/chapter-keys.ts): el número que usaban versiones antiguas de la web o la clave
+// antigua de un capítulo renombrado.
 import { loadBooks } from "../lib/books";
 import { IDS } from "../lib/dom-names";
 import { scriptJson } from "../lib/notes";
 
 const books = await loadBooks();
-const keys = Object.fromEntries(books.map((book) => [book.id, Object.fromEntries(book.chapters.map((c) => [c.number, c.key]))]));
+const registry = Object.fromEntries(
+  books.map((book) => [
+    book.id,
+    { numbers: Object.fromEntries(book.chapters.map((c) => [c.number, c.key])), renamed: book.meta.renamed },
+  ]),
+);
 ---
 
-<script is:inline type="application/json" id={IDS.chapterKeys} set:html={scriptJson(keys)} />
+<script is:inline type="application/json" id={IDS.chapterKeys} set:html={scriptJson(registry)} />

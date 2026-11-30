@@ -15,8 +15,11 @@ import {
 const NOW = 1_000_000;
 const DAY = 24 * 60 * 60 * 1000;
 // Numeración actual de un libro: los datos antiguos guardaban estos números.
-const LEGACY: Record<number, string> = { 1: "execution", 2: "objects", 3: "names" };
-const legacy = (n: number): string | null => LEGACY[n] ?? null;
+const NUMBERS: Record<number, string> = { 1: "execution", 2: "objects", 3: "names" };
+// Además, un capítulo renombrado: «objetos» se llama ahora «objects».
+const RENAMED: Record<string, string> = { objetos: "objects" };
+const legacy = (chapter: number | string): string | null =>
+  (typeof chapter === "number" ? NUMBERS[chapter] : RENAMED[chapter]) ?? null;
 
 describe("progreso", () => {
   it("marca y desmarca apuntando cuándo, sin tocar el original", () => {
@@ -100,5 +103,12 @@ describe("datos antiguos mezclados con nuevos", () => {
     expect(notes).toEqual({ "objects/s": { text: "nuevo", at: 50 } });
     const progress = toProgress({ read: [], last: null, changes: { objects: 90, "2": 40 } }, legacy, NOW);
     expect(progress.changes).toEqual({ objects: 90 });
+  });
+});
+
+describe("capítulos renombrados", () => {
+  it("el progreso y los apuntes guardados con la clave antigua pasan a la nueva", () => {
+    expect(toProgress({ read: ["objetos", "names"], last: "objetos" }, legacy, NOW)).toMatchObject({ read: ["names", "objects"], last: "objects" });
+    expect(toNotes({ "objetos/s": { text: "a", at: 1 } }, legacy, NOW)).toEqual({ "objects/s": { text: "a", at: 1 } });
   });
 });

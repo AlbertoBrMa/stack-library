@@ -29,6 +29,9 @@ const bookMetaSchema = z.object({
   // Comentario con el que los ejemplos anotan un error del compilador esperado (// error: en TypeScript).
   errorMark: z.string().trim().min(1).optional(),
   parts: z.array(z.object({ name: z.string().min(1), chapters: z.array(z.number().int()) })).default([]),
+  // Capítulos renombrados (clave antigua → clave actual) o eliminados (→ null): los datos que los
+  // lectores guardaron con el nombre antiguo se trasladan al nuevo. Ver tests/chapter-keys.test.ts.
+  renamed: z.record(z.string(), z.string().nullable()).default({}),
 });
 
 export type BookMeta = z.infer<typeof bookMetaSchema>;
@@ -158,6 +161,19 @@ async function readCover(file: string): Promise<string> {
 // admite este formato.
 const BOOK_ID = /^[a-z0-9-]{1,64}$/;
 
+// Un renombrado tiene que salir de una clave que ya no existe y llevar a una que sí.
+export function checkRenamed(file: string, meta: BookMeta, chapters: Chapter[]): void {
+  const keys = new Set(chapters.map((chapter) => chapter.key));
+  for (const [from, to] of Object.entries(meta.renamed)) {
+    if (!isChapterKey(from) || keys.has(from)) {
+      throw new BuildError(file, `«renamed»: «${from}» no es la clave de un capítulo que ya no existe`);
+    }
+    if (to !== null && !keys.has(to)) {
+      throw new BuildError(file, `«renamed»: «${from}» lleva a «${to}», que no es ningún capítulo del libro`);
+    }
+  }
+}
+
 export async function loadBook(dir: string): Promise<Book> {
   if (!BOOK_ID.test(path.basename(dir))) {
     throw new BuildError(dir, "el nombre de la carpeta del libro solo puede tener minúsculas, números y guiones");
@@ -165,6 +181,7 @@ export async function loadBook(dir: string): Promise<Book> {
   const metaFile = path.join(dir, BOOK_META_FILE);
   const meta = parseMeta(metaFile, await readText(metaFile));
   const chapters = await loadChapters(path.join(dir, CHAPTERS_DIR));
+  checkRenamed(metaFile, meta, chapters);
   const words = chapters.reduce((total, chapter) => total + chapter.words, 0);
   return {
     id: path.basename(dir),

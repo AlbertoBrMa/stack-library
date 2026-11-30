@@ -5,7 +5,7 @@ import { type Auth, getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithP
 import { collection, doc, type DocumentData, type Firestore, getFirestore, onSnapshot, runTransaction, serverTimestamp } from "firebase/firestore";
 import type { FirebaseConfig } from "../../lib/sync-config";
 import { type BookData, mergeBookData, toNotes, toProgress } from "../../lib/userdata";
-import { legacyChapters } from "../chapter-keys";
+import { chapterAliases } from "../chapter-keys";
 import type { RemoteStore } from "./engine";
 
 export interface SyncUser {
@@ -27,8 +27,8 @@ const USERS = "users";
 const BOOKS = "books";
 
 function toBookData(bookId: string, data: DocumentData | undefined): BookData {
-  const legacy = legacyChapters(bookId);
-  return { progress: toProgress(data?.["progress"], legacy), notes: toNotes(data?.["notes"], legacy) };
+  const aliases = chapterAliases(bookId);
+  return { progress: toProgress(data?.["progress"], aliases), notes: toNotes(data?.["notes"], aliases) };
 }
 
 async function popupSignIn(auth: Auth): Promise<boolean> {
