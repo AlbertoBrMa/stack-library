@@ -1,0 +1,133 @@
+.account {
+  position: relative;
+  flex: none;
+  font-family: var(--font-sans);
+}
+
+.account-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font: 600 0.85rem var(--font-sans);
+  cursor: pointer;
+}
+
+.account-btn:hover,
+.account-btn:focus-visible {
+  border-color: var(--accent);
+}
+
+.account-avatar {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--bg-soft);
+  color: var(--accent-text);
+}
+
+.account.is-signed-in .account-avatar {
+  background: var(--accent);
+  color: #fff;
+}
+
+.account-dot {
+  display: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.account[data-status="synced"] .account-dot {
+  display: inline-block;
+  background: #2e9d5b;
+}
+
+.account[data-status="syncing"] .account-dot {
+  display: inline-block;
+  background: var(--yel);
+}
+
+.account[data-status="error"] .account-dot {
+  display: inline-block;
+  background: #c8483b;
+}
+
+.account-menu {
+  inset: auto;
+  position: fixed;
+  top: calc(var(--topbar-h, 56px) + 6px);
+  right: 12px;
+  width: min(320px, calc(100vw - 24px));
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.account-menu p {
+  margin: 0 0 10px;
+}
+
+.account-menu p:empty {
+  display: none;
+}
+
+.account-who {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.account-status,
+.account-help {
+  color: var(--mute);
+}
+
+.account-signin,
+.account-signout {
+  width: 100%;
+  padding: 0.55em 1em;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font: 600 0.9rem var(--font-sans);
+  cursor: pointer;
+}
+
+.account-signout {
+  background: transparent;
+  color: var(--accent-text);
+}
+
+@media (max-width: 599px) {
+  .account-label {
+    display: none;
+  }
+
+  .account-btn {
+    padding: 4px;
+  }
+}
+
+/* Fuera de los libros (portada, apuntes) no hay barra superior: el botón va arriba a la derecha. */
+.page-account {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+}
+
+.page-account .account-menu {
+  top: 56px;
+}

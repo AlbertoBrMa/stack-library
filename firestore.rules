@@ -1,0 +1,28 @@
+rules_version = '2';
+
+// Reglas de Firestore para la sincronización de la biblioteca: cada usuario solo puede leer y
+// escribir sus propios datos (users/<uid>/books/<libro>), y cada documento tiene que tener la forma
+// que escribe la web. Publícalas en la consola de Firebase (Firestore → Reglas) o con
+// `firebase deploy --only firestore:rules`.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/books/{bookId} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid
+        && bookId.matches('^[a-z0-9-]{1,64}$')
+        && request.resource.data.keys().hasOnly(['progress', 'notes', 'updated'])
+        && request.resource.data.updated == request.time
+        && request.resource.data.progress is map
+        && request.resource.data.progress.keys().hasOnly(['read', 'last', 'at', 'changes'])
+        && request.resource.data.progress.read is list
+        && request.resource.data.progress.read.size() <= 500
+        && (!('changes' in request.resource.data.progress)
+            || request.resource.data.progress.changes.size() <= 500)
+        // Un libro tiene unas pocas decenas de secciones: 2000 apuntes es un techo holgado que,
+        // con el límite de 1 MiB por documento de Firestore, acota lo que puede ocupar una cuenta.
+        && request.resource.data.notes is map
+        && request.resource.data.notes.size() <= 2000;
+    }
+  }
+}

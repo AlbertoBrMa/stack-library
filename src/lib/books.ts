@@ -141,7 +141,14 @@ async function readCover(file: string): Promise<string> {
   return content.replace(XML_DECLARATION, "").trim();
 }
 
+// El id es la URL, la clave del progreso guardado y el documento de la nube: firestore.rules solo
+// admite este formato.
+const BOOK_ID = /^[a-z0-9-]{1,64}$/;
+
 export async function loadBook(dir: string): Promise<Book> {
+  if (!BOOK_ID.test(path.basename(dir))) {
+    throw new BuildError(dir, "el nombre de la carpeta del libro solo puede tener minúsculas, números y guiones");
+  }
   const metaFile = path.join(dir, BOOK_META_FILE);
   const meta = parseMeta(metaFile, await readText(metaFile));
   const chapters = await loadChapters(path.join(dir, CHAPTERS_DIR));

@@ -1,0 +1,34 @@
+---
+// Botón de cuenta para sincronizar entre dispositivos. Solo se pinta si el build tiene
+// PUBLIC_FIREBASE_CONFIG; sin ella, la web funciona igual, guardando todo en el navegador.
+import { ACCOUNT } from "../lib/account-names";
+import { parseFirebaseConfig } from "../lib/sync-config";
+import "../styles/account.css";
+
+const config = parseFirebaseConfig(import.meta.env.PUBLIC_FIREBASE_CONFIG as string | undefined);
+---
+
+{
+  config && (
+    <div class={ACCOUNT.root} data-config={JSON.stringify(config)}>
+      <button type="button" class={ACCOUNT.button} popovertarget={ACCOUNT.menuId} aria-label="Cuenta y sincronización">
+        <span class={ACCOUNT.avatar} aria-hidden="true">☁</span>
+        <span class={ACCOUNT.label}>Entrar</span>
+        <span class={ACCOUNT.dot} aria-hidden="true" />
+      </button>
+      <div id={ACCOUNT.menuId} class={ACCOUNT.menu} popover>
+        <p class={ACCOUNT.who} hidden />
+        <p class={ACCOUNT.status} role="status" />
+        <p class={ACCOUNT.help}>Inicia sesión para guardar tu progreso y tus apuntes en tu cuenta y tenerlos en todos tus dispositivos.</p>
+        <button type="button" class={ACCOUNT.signIn}>Iniciar sesión con Google</button>
+        <button type="button" class={ACCOUNT.signOut} hidden>Cerrar sesión</button>
+      </div>
+    </div>
+  )
+}
+
+<script>
+  import { initAccount } from "../scripts/sync/account";
+
+  initAccount();
+</script>

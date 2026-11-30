@@ -1,5 +1,6 @@
 ---
 import { IDS } from "../lib/dom-names";
+import AccountButton from "./AccountButton.astro";
 import { url } from "../lib/paths";
 
 interface Props {
@@ -21,4 +22,5 @@ const { bookTitle, total } = Astro.props;
     <div id={IDS.searchResults} class="search-results" hidden></div>
   </div>
   <span id={IDS.readCounter} class="read-counter" title="Capítulos leídos">0/{total} leídos</span>
+  <AccountButton />
 </header>
