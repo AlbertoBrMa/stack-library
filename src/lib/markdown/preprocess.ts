@@ -89,7 +89,18 @@ export function preprocessMarkdown(source: string): string {
   return output.join("\n");
 }
 
-// El título se usa como texto plano (índice, <title>, búsqueda): el código en línea pierde las comillas.
+// El título se usa como texto plano (índice, <title>, búsqueda): el código en línea pierde las comillas
+// y el énfasis con asteriscos (*closures*, **x**) sus marcas. Solo fuera del código y con asteriscos
+// que no tocan letras, para no romper *args, **kwargs ni 2 ** 3. Los guiones bajos se dejan: son de nombres.
+const EMPHASIS = /(?<![\w*])(\*{1,2})(?=\S)(.+?)(?<=\S)\1(?![\w*])/g;
+const CODE_SPAN = /(`[^`]+`)/;
+
+function plainTitle(text: string): string {
+  return text
+    .split(CODE_SPAN)
+    .map((part, index) => (index % 2 === 1 ? part.slice(1, -1) : part.replace(EMPHASIS, "$2")))
+    .join("");
+}
 
 export function splitTitle(file: string, source: string): { title: string; body: string } {
   const lines = source.replace(/^\uFEFF/, "").split(/\r?\n/);
@@ -98,6 +109,6 @@ export function splitTitle(file: string, source: string): { title: string; body:
   if (heading?.startsWith("# ") !== true || heading.slice(2).trim() === "") {
     throw new BuildError(file, "la primera línea tiene que ser el título del capítulo («# Título»)");
   }
-  const title = heading.slice(2).trim().replace(INLINE_CODE, "$1");
+  const title = plainTitle(heading.slice(2).trim());
   return { title, body: lines.slice(first + 1).join("\n") };
 }

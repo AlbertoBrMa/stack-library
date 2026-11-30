@@ -7,6 +7,10 @@ describe("splitTitle", () => {
   it("separa el título del cuerpo", () => {
     expect(splitTitle("c.md", "\n# Título\n\nTexto")).toEqual({ title: "Título", body: "\nTexto" });
     expect(splitTitle("c.md", "# Dependencias con `yield`\n").title).toBe("Dependencias con yield");
+    expect(splitTitle("c.md", "# Ámbitos y *closures* y **más**").title).toBe("Ámbitos y closures y más");
+    expect(splitTitle("c.md", "# `__slots__` y a * b").title).toBe("__slots__ y a * b");
+    expect(splitTitle("c.md", "# Parámetros *args y **kwargs").title).toBe("Parámetros *args y **kwargs");
+    expect(splitTitle("c.md", "# `*args` y `**kwargs`, 2 ** 3 y a*b*c").title).toBe("*args y **kwargs, 2 ** 3 y a*b*c");
   });
 
   it("falla diciendo qué archivo revisar si falta el título", () => {
