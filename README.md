@@ -15,6 +15,19 @@ npm run preview   # sirve dist/
 
 Para publicar en una subcarpeta: `BASE_PATH=/stack-library/ npm run build`. Cada `push` a `main` se publica en GitHub Pages con `.github/workflows/pages.yml` (en *Settings → Pages*, la fuente tiene que ser "GitHub Actions").
 
+## Cuentas y sincronización (opcional)
+
+Sin configuración, el progreso y los apuntes se guardan solo en el navegador. Para que cualquiera pueda iniciar sesión con Google y tenerlos en todos sus dispositivos, la web usa Firebase (plan gratuito Spark):
+
+1. Crea un proyecto en la [consola de Firebase](https://console.firebase.google.com).
+2. *Authentication → Sign-in method*: activa **Google**. En *Settings → Authorized domains*, añade el dominio donde se publica la web (por ejemplo, `tu-usuario.github.io`); `localhost` ya viene incluido.
+3. *Firestore Database*: crea la base de datos en modo producción y, en *Reglas*, pega el contenido de `firestore.rules` (cada usuario solo puede leer y escribir lo suyo).
+4. *Configuración del proyecto → Tus apps*: registra una app web y copia su objeto `firebaseConfig` como JSON en una sola línea. No es secreto: lo protegen las reglas.
+5. Pásalo en la variable `PUBLIC_FIREBASE_CONFIG`:
+   - en GitHub, en *Settings → Secrets and variables → Actions → Variables*;
+   - en local, en un fichero `.env` (ignorado por git), por ejemplo `PUBLIC_FIREBASE_CONFIG='{"apiKey":"…","authDomain":"…","projectId":"…","appId":"…"}'`;
+   - con Docker, como variable de entorno al ejecutar `docker compose up -d --build web`.
+
 ## Con Docker
 
 ```bash
