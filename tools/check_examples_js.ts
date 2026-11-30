@@ -19,10 +19,10 @@ const JS_FENCE = /^\s*```js\b/;
 const UNWRAPPABLE = /\bconsole\.log\(|\bawait\b|\byield\b/;
 const RESERVED_FILE = /^(chk-|bloque-)/;
 const CHECKED_LOG = /^(\s*)console\.log\((.*)\);?\s+\/\/ => (.*)$/;
-const EXPECTATION_MARK = "// =>";
+export const EXPECTATION_MARK = "// =>";
 const FILE_DIRECTIVE = /^\/\/ archivo: (\S+)\s*$/;
 const FLAGS_DIRECTIVE = /^\/\/ node: (.+)$/;
-const HARNESS_FILE = "chk-harness.mjs";
+export const HARNESS_FILE = "chk-harness.mjs";
 const RESULT_FILE = "chk-result.json";
 const TIMEOUT_MS = 60_000;
 const STDERR_TAIL_CHARS = 1500;
@@ -32,7 +32,7 @@ const USAGE = "Uso: node tools/check_examples_js.ts <node> <archivos.md...>\n";
 // con el mismo formato que console.log (util.format) y, al salir, guarda qué falló y qué no llegó
 // a ejecutarse. Un console.log dentro de un callback que nunca se llama cuenta como fallo.
 // Los workers heredan --import: solo el hilo principal instala el arnés y escribe el resultado.
-const HARNESS = `
+export const HARNESS = `
 import { format } from "node:util";
 import { writeFileSync } from "node:fs";
 import { isMainThread } from "node:worker_threads";
@@ -73,7 +73,7 @@ export interface PreparedBlock {
 }
 
 // Una línea comprobable: un solo console.log, sin await ni yield en sus argumentos.
-function matchChecked(line: string): RegExpExecArray | null {
+export function matchChecked(line: string): RegExpExecArray | null {
   const match = CHECKED_LOG.exec(line);
   return match !== null && !UNWRAPPABLE.test(match[2] ?? "") ? match : null;
 }
@@ -123,7 +123,7 @@ export function countJsFences(markdown: string): number {
   return markdown.split(/\r?\n/).filter((line) => JS_FENCE.test(line)).length;
 }
 
-function safeRelativePath(file: string): string | null {
+export function safeRelativePath(file: string): string | null {
   const clean = normalize(file);
   const escapes = clean === ".." || clean.startsWith("../") || clean === ".";
   return isAbsolute(clean) || escapes || RESERVED_FILE.test(clean) ? null : clean;
@@ -146,15 +146,22 @@ function describeResult(index: number, result: BlockResult): string[] {
   return [...mismatches, ...notRun];
 }
 
-function runBlock(node: string, workdir: string, index: number, block: PreparedBlock): string[] {
-  const script = `bloque-${index}.mjs`;
-  writeFileSync(join(workdir, script), block.source);
+export interface Script {
+  name: string;
+  source: string;
+  flags: string[];
+  checkedLines: number[];
+}
+
+// Ejecuta un programa con el arnés cargado y devuelve los problemas encontrados.
+export function runScript(node: string, workdir: string, index: number, script: Script): string[] {
+  writeFileSync(join(workdir, script.name), script.source);
   rmSync(join(workdir, RESULT_FILE), { force: true });
-  const run = spawnSync(node, [...block.flags, "--import", `./${HARNESS_FILE}`, script], {
+  const run = spawnSync(node, [...script.flags, "--import", `./${HARNESS_FILE}`, script.name], {
     cwd: workdir,
     encoding: "utf8",
     timeout: TIMEOUT_MS,
-    env: { ...process.env, CHK_LINES: JSON.stringify(block.checkedLines) },
+    env: { ...process.env, CHK_LINES: JSON.stringify(script.checkedLines) },
   });
   const result = readResult(workdir);
   const problems = result === null ? [] : describeResult(index, result);
@@ -165,7 +172,11 @@ function runBlock(node: string, workdir: string, index: number, block: PreparedB
   return problems;
 }
 
-function writeAuxFile(path: string, source: string, index: number): string[] {
+function runBlock(node: string, workdir: string, index: number, block: PreparedBlock): string[] {
+  return runScript(node, workdir, index, { ...block, name: `bloque-${index}.mjs` });
+}
+
+export function writeAuxFile(path: string, source: string, index: number): string[] {
   try {
     mkdirSync(dirname(path), { recursive: true });
     writeFileSync(path, source);
