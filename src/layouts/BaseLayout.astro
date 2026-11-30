@@ -1,4 +1,5 @@
 ---
+import ChapterKeys from "../components/ChapterKeys.astro";
 import "../styles/base.css";
 
 interface Props {
@@ -22,5 +23,6 @@ const accentStyle = accent ? `--accent: ${accent};` : undefined;
   </head>
   <body>
     <slot />
+    <ChapterKeys />
   </body>
 </html>

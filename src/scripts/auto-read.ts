@@ -18,7 +18,7 @@ interface AutoReadState {
   done: boolean;
 }
 
-function tryMark(bookId: string, chapter: number, state: AutoReadState): void {
+function tryMark(bookId: string, chapter: string, state: AutoReadState): void {
   const ready = state.visible && state.scrolled && Date.now() - state.started >= AUTO_READ_MIN_MS;
   if (state.done || state.manual || !ready) {
     return;
@@ -26,14 +26,14 @@ function tryMark(bookId: string, chapter: number, state: AutoReadState): void {
   state.done = true;
   const progress = loadProgress(bookId);
   // Si ya está leído, o el lector lo desmarcó alguna vez (tiene hora de cambio), no se toca.
-  if (progress.read.includes(chapter) || progress.changes?.[String(chapter)] !== undefined) {
+  if (progress.read.includes(chapter) || progress.changes?.[chapter] !== undefined) {
     return;
   }
   saveProgress(bookId, setRead(progress, chapter, true, Date.now()));
   showToast("Capítulo marcado como leído. Puedes desmarcarlo al final del capítulo.");
 }
 
-export function initAutoRead(bookId: string, chapter: number): void {
+export function initAutoRead(bookId: string, chapter: string): void {
   const check = byId(IDS.readCheck, HTMLInputElement);
   if (!check || !("IntersectionObserver" in window)) {
     return;

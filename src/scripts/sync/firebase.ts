@@ -5,6 +5,7 @@ import { type Auth, getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithP
 import { collection, doc, type DocumentData, type Firestore, getDocs, getFirestore, onSnapshot, runTransaction, serverTimestamp } from "firebase/firestore";
 import type { FirebaseConfig } from "../../lib/sync-config";
 import { type BookData, mergeBookData, toNotes, toProgress } from "../../lib/userdata";
+import { legacyChapters } from "../chapter-keys";
 import type { RemoteStore } from "./engine";
 
 export interface SyncUser {
@@ -25,8 +26,9 @@ export interface Cloud {
 const USERS = "users";
 const BOOKS = "books";
 
-function toBookData(data: DocumentData | undefined): BookData {
-  return { progress: toProgress(data?.["progress"]), notes: toNotes(data?.["notes"]) };
+function toBookData(bookId: string, data: DocumentData | undefined): BookData {
+  const legacy = legacyChapters(bookId);
+  return { progress: toProgress(data?.["progress"], legacy), notes: toNotes(data?.["notes"], legacy) };
 }
 
 async function popupSignIn(auth: Auth): Promise<boolean> {
@@ -47,13 +49,13 @@ function remoteStore(db: Firestore, uid: string): RemoteStore {
   return {
     loadAll: async () => {
       const snapshot = await getDocs(books);
-      return new Map(snapshot.docs.map((d) => [d.id, toBookData(d.data())]));
+      return new Map(snapshot.docs.map((d) => [d.id, toBookData(d.id, d.data())]));
     },
     save: async (bookId, data) => {
       const ref = doc(books, bookId);
       await runTransaction(db, async (transaction) => {
         const current = await transaction.get(ref);
-        const merged = current.exists() ? mergeBookData(data, toBookData(current.data())) : data;
+        const merged = current.exists() ? mergeBookData(data, toBookData(bookId, current.data())) : data;
         transaction.set(ref, { ...merged, updated: serverTimestamp() });
       });
     },
@@ -64,7 +66,7 @@ function remoteStore(db: Firestore, uid: string): RemoteStore {
           for (const change of snapshot.docChanges()) {
             // Los cambios propios aún sin confirmar ya están aquí: no hace falta combinarlos.
             if (change.type !== "removed" && !change.doc.metadata.hasPendingWrites) {
-              listener(change.doc.id, toBookData(change.doc.data()));
+              listener(change.doc.id, toBookData(change.doc.id, change.doc.data()));
             }
           }
         },

@@ -9,6 +9,8 @@ export interface BookContext {
   bookUrl: string;
   searchUrl: string;
   chapter: number | null;
+  /** Clave estable del capítulo (ver Chapter.key en src/lib/books.ts). */
+  chapterKey: string | null;
   chapterTitle: string;
 }
 
@@ -37,6 +39,7 @@ export function readBookContext(): BookContext | null {
     bookUrl: data["bookUrl"] ?? "/",
     searchUrl: data["searchUrl"] ?? "",
     chapter: positiveInt(data["chapter"]),
+    chapterKey: data["chapterKey"] ?? null,
     chapterTitle: data["chapterTitle"] ?? "",
   };
 }

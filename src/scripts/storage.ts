@@ -1,4 +1,5 @@
 import { type BookData, type Notes, type Progress, toNotes, toProgress } from "../lib/userdata";
+import { legacyChapters } from "./chapter-keys";
 
 export type { Progress } from "../lib/userdata";
 
@@ -47,7 +48,7 @@ function write(key: string, value: unknown, change: DataChange): void {
 }
 
 export function loadProgress(bookId: string): Progress {
-  return read(progressKey(bookId), toProgress);
+  return read(progressKey(bookId), (value) => toProgress(value, legacyChapters(bookId)));
 }
 
 export function saveProgress(bookId: string, progress: Progress, source: DataChange["source"] = "local"): void {
@@ -55,7 +56,7 @@ export function saveProgress(bookId: string, progress: Progress, source: DataCha
 }
 
 export function loadNotes(bookId: string): Notes {
-  return read(notesKey(bookId), toNotes);
+  return read(notesKey(bookId), (value) => toNotes(value, legacyChapters(bookId)));
 }
 
 export function saveNotes(bookId: string, notes: Notes, source: DataChange["source"] = "local"): void {

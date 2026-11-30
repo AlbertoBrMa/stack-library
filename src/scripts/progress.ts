@@ -4,21 +4,23 @@ import { type BookContext, byId } from "./dom";
 import { setRead } from "../lib/userdata";
 import { loadProgress, onDataChange, type Progress, saveProgress } from "./storage";
 
-function chapterLink(root: HTMLElement, chapter: number): HTMLAnchorElement | null {
-  return root.querySelector<HTMLAnchorElement>(`${SELECTORS.tocLink}[data-chapter="${String(chapter)}"]`);
+function chapterLink(root: HTMLElement, chapter: string): HTMLAnchorElement | null {
+  return [...root.querySelectorAll<HTMLAnchorElement>(SELECTORS.tocLink)].find((link) => link.dataset["key"] === chapter) ?? null;
 }
 
 function render(context: BookContext, progress: Progress): void {
   const counter = byId(IDS.readCounter, HTMLSpanElement);
   if (counter) {
-    counter.textContent = `${String(progress.read.length)}/${String(context.total)} leídos`;
+    // Solo cuentan los capítulos que siguen en el libro (un capítulo borrado no suma).
+    const existing = new Set([...context.root.querySelectorAll<HTMLAnchorElement>(SELECTORS.tocLink)].map((link) => link.dataset["key"]));
+    counter.textContent = `${String(progress.read.filter((key) => existing.has(key)).length)}/${String(context.total)} leídos`;
   }
   for (const link of context.root.querySelectorAll<HTMLAnchorElement>(SELECTORS.tocLink)) {
-    link.classList.toggle("is-read", progress.read.includes(Number(link.dataset["chapter"])));
+    link.classList.toggle("is-read", progress.read.includes(link.dataset["key"] ?? ""));
   }
   const check = byId(IDS.readCheck, HTMLInputElement);
-  if (check && context.chapter !== null) {
-    check.checked = progress.read.includes(context.chapter);
+  if (check && context.chapterKey !== null) {
+    check.checked = progress.read.includes(context.chapterKey);
   }
 }
 
@@ -35,7 +37,7 @@ function showContinue(context: BookContext, progress: Progress): void {
 }
 
 // Se relee el progreso guardado justo antes de modificarlo: otra pestaña puede haberlo cambiado.
-function bindReadCheck(context: BookContext, chapter: number): void {
+function bindReadCheck(context: BookContext, chapter: string): void {
   const check = byId(IDS.readCheck, HTMLInputElement);
   check?.addEventListener("change", () => {
     const progress = setRead(loadProgress(context.bookId), chapter, check.checked, Date.now());
@@ -45,12 +47,12 @@ function bindReadCheck(context: BookContext, chapter: number): void {
 
 export function initProgress(context: BookContext): void {
   const progress = loadProgress(context.bookId);
-  if (context.chapter !== null) {
-    progress.last = context.chapter;
+  if (context.chapterKey !== null) {
+    progress.last = context.chapterKey;
     progress.at = Date.now();
     saveProgress(context.bookId, progress);
-    bindReadCheck(context, context.chapter);
-    initAutoRead(context.bookId, context.chapter);
+    bindReadCheck(context, context.chapterKey);
+    initAutoRead(context.bookId, context.chapterKey);
   }
   render(context, progress);
   showContinue(context, progress);

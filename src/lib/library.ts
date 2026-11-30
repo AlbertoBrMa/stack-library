@@ -31,7 +31,7 @@ export function libraryTotals(books: { chapters: unknown[]; pages: number }[], p
 }
 
 export interface ReadingMark {
-  last: number | null;
+  last: string | null;
   at?: number;
 }
 

@@ -29,6 +29,7 @@ const { book, title, chapter } = Astro.props;
     data-book-url={bookUrl(book.id)}
     data-search-url={searchIndexUrl(book.id)}
     data-chapter={chapter?.number}
+    data-chapter-key={chapter?.key}
     data-chapter-title={chapter?.title}
   >
     <Topbar bookTitle={book.meta.title} total={book.chapters.length} />

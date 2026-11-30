@@ -12,6 +12,7 @@ import {
   WORDS_PER_A4_PAGE,
 } from "./config";
 import { BuildError } from "./errors";
+import { isChapterKey } from "./userdata";
 import { renderChapter } from "./markdown/render";
 import type { SectionInfo } from "./markdown/sections";
 import { chapterSlug, countWords } from "./text";
@@ -34,6 +35,9 @@ export type BookMeta = z.infer<typeof bookMetaSchema>;
 
 export interface Chapter {
   number: number;
+  /** Nombre del fichero sin el número (`02-objects.md` → `objects`): identifica el capítulo al
+   * guardar el progreso y los apuntes, y no cambia al renumerar. */
+  key: string;
   slug: string;
   title: string;
   html: string;
@@ -56,7 +60,7 @@ export interface Book {
   pages: number;
 }
 
-const CHAPTER_NUMBER = /^(\d+)-.*\.md$/;
+const CHAPTER_NUMBER = /^(\d+)-(.*)\.md$/;
 const XML_DECLARATION = /^\s*<\?xml[^>]*\?>\s*/;
 
 async function readText(file: string): Promise<string> {
@@ -82,10 +86,11 @@ export function parseMeta(file: string, raw: string): BookMeta {
   return result.data;
 }
 
-async function loadChapter(file: string, chapterNumber: number): Promise<Chapter> {
+async function loadChapter(file: string, chapterNumber: number, key: string): Promise<Chapter> {
   const rendered = await renderChapter(file, await readText(file));
   return {
     number: chapterNumber,
+    key,
     slug: chapterSlug(chapterNumber),
     title: rendered.title,
     html: rendered.html,
@@ -104,17 +109,25 @@ async function loadChapters(dir: string): Promise<Chapter[]> {
     if (!match) {
       throw new BuildError(path.join(dir, name), "el nombre debe empezar por el número (01-nombre.md)");
     }
-    return { file: path.join(dir, name), number: Number(match[1]) };
+    const key = match[2] ?? "";
+    if (!isChapterKey(key)) {
+      throw new BuildError(path.join(dir, name), "tras el número, el nombre solo puede tener minúsculas, números y guiones");
+    }
+    return { file: path.join(dir, name), number: Number(match[1]), key };
   });
   numbered.sort((a, b) => a.number - b.number);
   const repeated = numbered.find((item, i) => numbered[i - 1]?.number === item.number);
   if (repeated) {
     throw new BuildError(repeated.file, `el número ${repeated.number} está repetido`);
   }
+  const sameKey = numbered.find((item, i) => numbered.findIndex((other) => other.key === item.key) !== i);
+  if (sameKey) {
+    throw new BuildError(sameKey.file, `otro capítulo ya se llama «${sameKey.key}» (sin contar el número)`);
+  }
   if (numbered.length === 0) {
     throw new BuildError(dir, "no hay capítulos (*.md)");
   }
-  return Promise.all(numbered.map(({ file, number }) => loadChapter(file, number)));
+  return Promise.all(numbered.map(({ file, number, key }) => loadChapter(file, number, key)));
 }
 
 export function groupParts(file: string, meta: BookMeta, chapters: Chapter[]): Part[] {

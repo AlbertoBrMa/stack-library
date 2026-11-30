@@ -7,6 +7,7 @@ import { isRecord, MAX_NOTE_CHARS, type Note, type Notes, parseNoteKey, visibleN
 export const NOTES_PAGE = "apuntes/";
 export const INTRO_TITLE = "Introducción";
 export const MISSING_SECTION = "Sección desaparecida";
+export const MISSING_CHAPTER = "Capítulo desaparecido";
 
 export interface CatalogSection {
   slug: string;
@@ -15,6 +16,7 @@ export interface CatalogSection {
 
 export interface CatalogChapter {
   number: number;
+  key: string;
   title: string;
   url: string;
   sections: CatalogSection[];
@@ -36,7 +38,8 @@ export interface NoteEntry {
 }
 
 export interface ChapterNotes {
-  number: number;
+  /** null si el capítulo ya no está en el libro. */
+  number: number | null;
   title: string;
   url: string;
   notes: NoteEntry[];
@@ -76,6 +79,7 @@ export function buildCatalog(books: Book[]): CatalogBook[] {
     url: bookUrl(book.id),
     chapters: book.chapters.map((chapter) => ({
       number: chapter.number,
+      key: chapter.key,
       title: chapter.title,
       url: chapterUrl(book.id, chapter.slug),
       sections: chapter.sections.map(({ slug, title }) => ({ slug, title })),
@@ -93,6 +97,7 @@ function isCatalogChapter(value: unknown): value is CatalogChapter {
   return (
     isRecord(value) &&
     typeof value["number"] === "number" &&
+    typeof value["key"] === "string" &&
     typeof value["title"] === "string" &&
     typeof value["url"] === "string" &&
     Array.isArray(value["sections"])
@@ -134,33 +139,35 @@ function entryFor(chapter: CatalogChapter | undefined, fallbackUrl: string, key:
     : { key, title: MISSING_SECTION, href: url, missing: true, note };
 }
 
-function chapterNotes(book: CatalogBook, number: number, entries: [string, Note][]): ChapterNotes {
-  const chapter = book.chapters.find((item) => item.number === number);
+function chapterNotes(book: CatalogBook, key: string, entries: [string, Note][]): ChapterNotes {
+  const chapter = book.chapters.find((item) => item.key === key);
   const section = (key: string): string => parseNoteKey(key)?.section ?? "";
   const sorted = [...entries].sort(([a], [b]) => sectionOrder(chapter, section(a)) - sectionOrder(chapter, section(b)));
   return {
-    number,
-    title: chapter?.title ?? `Capítulo ${String(number)}`,
+    number: chapter?.number ?? null,
+    title: chapter?.title ?? MISSING_CHAPTER,
     url: chapter?.url ?? book.url,
     notes: sorted.map(([key, note]) => entryFor(chapter, book.url, key, note)),
   };
 }
 
 function bookNotes(book: CatalogBook, notes: Notes): BookNotes | null {
-  const byChapter = new Map<number, [string, Note][]>();
+  const byChapter = new Map<string, [string, Note][]>();
   for (const entry of visibleNotes(notes)) {
-    const chapter = parseNoteKey(entry[0])?.chapter ?? 0;
+    const chapter = parseNoteKey(entry[0])?.chapter ?? "";
     byChapter.set(chapter, [...(byChapter.get(chapter) ?? []), entry]);
   }
   if (byChapter.size === 0) {
     return null;
   }
-  const chapters = [...byChapter.keys()].sort((a, b) => a - b);
+  // En el orden del libro; los capítulos que ya no están, al final.
+  const position = (key: string): number => book.chapters.find((item) => item.key === key)?.number ?? Number.MAX_SAFE_INTEGER;
+  const chapters = [...byChapter.keys()].sort((a, b) => position(a) - position(b));
   return {
     id: book.id,
     title: book.title,
     url: book.url,
-    chapters: chapters.map((number) => chapterNotes(book, number, byChapter.get(number) ?? [])),
+    chapters: chapters.map((key) => chapterNotes(book, key, byChapter.get(key) ?? [])),
   };
 }
 

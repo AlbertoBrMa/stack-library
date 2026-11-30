@@ -1,5 +1,6 @@
 export const IDS = {
   bookRoot: "book-root",
+  chapterKeys: "chapter-keys",
   content: "content",
   sidebar: "sidebar",
   menuButton: "menu-btn",

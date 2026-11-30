@@ -23,6 +23,7 @@ const { bookId, parts, currentChapter } = Astro.props;
               class={CLASSES.tocLink}
               href={chapterUrl(bookId, chapter.slug)}
               data-chapter={chapter.number}
+              data-key={chapter.key}
               aria-current={chapter.number === currentChapter ? "page" : undefined}
             >
               <span class="toc-num">{chapter.number}</span>

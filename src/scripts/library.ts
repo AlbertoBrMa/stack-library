@@ -1,6 +1,5 @@
 import { IDS, SELECTORS } from "../lib/dom-names";
 import { describeProgress, pickMostRecent } from "../lib/library";
-import { chapterSlug } from "../lib/text";
 import { byId } from "./dom";
 import { loadProgress, onDataChange, type Progress } from "./storage";
 
@@ -9,26 +8,27 @@ interface CardState {
   progress: Progress;
 }
 
-function chapterTitles(card: HTMLElement): Record<string, string> {
+/** Capítulos de la tarjeta: clave → [ruta, título]. */
+function cardChapters(card: HTMLElement): Map<string, [string, string]> {
   try {
     const parsed: unknown = JSON.parse(card.dataset["chapters"] ?? "{}");
-    return typeof parsed === "object" && parsed !== null ? (parsed as Record<string, string>) : {};
+    const entries = typeof parsed === "object" && parsed !== null ? Object.entries(parsed) : [];
+    return new Map(entries.filter((entry): entry is [string, [string, string]] => Array.isArray(entry[1]) && entry[1].length === 2));
   } catch (error) {
     console.error("Lista de capítulos no válida en la tarjeta del libro", error);
-    return {};
+    return new Map();
   }
 }
 
-function lastChapter(card: HTMLElement, last: number | null): { url: string; title: string } | null {
-  const title = last === null ? undefined : chapterTitles(card)[String(last)];
-  if (last === null || title === undefined) {
-    return null;
-  }
-  return { url: `${card.dataset["bookUrl"] ?? ""}${chapterSlug(last)}/`, title };
+function lastChapter(card: HTMLElement, last: string | null): { url: string; title: string } | null {
+  const chapter = last === null ? undefined : cardChapters(card).get(last);
+  return chapter ? { url: `${card.dataset["bookUrl"] ?? ""}${chapter[0]}/`, title: chapter[1] } : null;
 }
 
 function renderCard({ card, progress }: CardState): void {
-  const summary = describeProgress(new Set(progress.read).size, Number(card.dataset["total"]) || 0);
+  // Solo cuentan los capítulos que siguen en el libro.
+  const chapters = cardChapters(card);
+  const summary = describeProgress(progress.read.filter((key) => chapters.has(key)).length, Number(card.dataset["total"]) || 0);
   const fill = card.querySelector<HTMLElement>(SELECTORS.progressFill);
   const label = card.querySelector<HTMLElement>(SELECTORS.progressLabel);
   if (fill) {
@@ -56,7 +56,9 @@ function renderContinueReading(states: CardState[]): void {
   const link = byId(IDS.continueReadingLink, HTMLAnchorElement);
   const book = byId(IDS.continueReadingBook, HTMLSpanElement);
   const chapter = byId(IDS.continueReadingChapter, HTMLSpanElement);
-  const recent = pickMostRecent(states, (state) => state.progress);
+  // Solo cuentan los libros cuyo último capítulo sigue existiendo.
+  const resolvable = states.filter((state) => lastChapter(state.card, state.progress.last) !== null);
+  const recent = pickMostRecent(resolvable, (state) => state.progress);
   const next = recent ? lastChapter(recent.card, recent.progress.last) : null;
   if (!section || !link || !book || !chapter || !recent || !next) {
     section?.setAttribute("hidden", "");

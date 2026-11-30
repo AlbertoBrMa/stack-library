@@ -2,9 +2,14 @@
 // de otro dispositivo. Cada dato lleva la hora de su último cambio y, al combinar, gana el más
 // reciente; así desmarcar un capítulo o borrar un apunte también viaja entre dispositivos.
 
+// Los capítulos se identifican por su clave: el nombre del fichero sin el número
+// (`02-objects.md` → `objects`). Así, al insertar capítulos y renumerar, el progreso y los apuntes
+// siguen en su capítulo. Versiones anteriores de la web guardaban el número: `LegacyChapters`
+// traduce esos números con la numeración actual (ver src/scripts/chapter-keys.ts).
+
 export interface Progress {
-  read: number[];
-  last: number | null;
+  read: string[];
+  last: string | null;
   /** Hora (ms) en que se abrió por última vez `last`. */
   at?: number;
   /** Hora (ms) del último cambio de leído/no leído de cada capítulo. */
@@ -25,29 +30,58 @@ export interface BookData {
   notes: Notes;
 }
 
+/** Traduce un número de capítulo guardado por una versión antigua a su clave actual. */
+export type LegacyChapters = (chapter: number) => string | null;
+
 export const MAX_NOTE_CHARS = 4000;
+const CHAPTER_KEY = /^[a-z0-9-]{1,64}$/;
+const LEGACY_NUMBER = /^[1-9][0-9]{0,3}$/;
 
 export function emptyProgress(): Progress {
   return { read: [], last: null };
 }
 
-/** La sección vacía es la introducción del capítulo. */
-export function noteKey(chapter: number, section: string): string {
-  return `${String(chapter)}/${section}`;
+export function isChapterKey(value: unknown): value is string {
+  return typeof value === "string" && CHAPTER_KEY.test(value) && !LEGACY_NUMBER.test(value);
 }
 
-export function parseNoteKey(key: string): { chapter: number; section: string } | null {
+/** La sección vacía es la introducción del capítulo. */
+export function noteKey(chapter: string, section: string): string {
+  return `${chapter}/${section}`;
+}
+
+export function parseNoteKey(key: string): { chapter: string; section: string } | null {
   const slash = key.indexOf("/");
-  const chapter = Number(key.slice(0, slash));
-  return slash > 0 && Number.isInteger(chapter) && chapter > 0 ? { chapter, section: key.slice(slash + 1) } : null;
+  const chapter = key.slice(0, slash);
+  return slash > 0 && isChapterKey(chapter) ? { chapter, section: key.slice(slash + 1) } : null;
 }
 
 export const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === "object" && value !== null;
 const isTime = (value: unknown): value is number => typeof value === "number" && Number.isFinite(value);
-const isChapter = (value: unknown): value is number => Number.isInteger(value) && Number(value) > 0;
 
 export function isNote(value: unknown): value is Note {
   return isRecord(value) && typeof value["text"] === "string" && isTime(value["at"]);
+}
+
+/** Clave de capítulo de un valor guardado: una clave, o un número antiguo que se sepa traducir. */
+function chapterOf(value: unknown, legacy: LegacyChapters | undefined): string | null {
+  if (isChapterKey(value)) {
+    return value;
+  }
+  const number = typeof value === "string" && LEGACY_NUMBER.test(value) ? Number(value) : value;
+  return typeof number === "number" && Number.isInteger(number) && number > 0 ? (legacy?.(number) ?? null) : null;
+}
+
+function timesByChapter(value: unknown, legacy: LegacyChapters | undefined): Record<string, number> {
+  const changes: Record<string, number> = {};
+  for (const [raw, at] of Object.entries(isRecord(value) ? value : {})) {
+    const chapter = chapterOf(raw, legacy);
+    // Un número antiguo y su clave pueden coincidir en el mismo capítulo: gana la hora más reciente.
+    if (chapter !== null && isTime(at)) {
+      changes[chapter] = Math.max(changes[chapter] ?? 0, at);
+    }
+  }
+  return changes;
 }
 
 /**
@@ -56,47 +90,63 @@ export function isNote(value: unknown): value is Note {
  * leídos sin hora de cambio (guardados antes de que existiera) les da la de su última visita, para
  * que una copia que nunca los tocó no los desmarque al combinar.
  */
-export function toProgress(value: unknown): Progress {
+export function toProgress(value: unknown, legacy?: LegacyChapters): Progress {
   if (!isRecord(value)) {
     return emptyProgress();
   }
-  const read = [...new Set(Array.isArray(value["read"]) ? value["read"].filter(isChapter) : [])].sort((a, b) => a - b);
-  const rawChanges = isRecord(value["changes"]) ? value["changes"] : {};
-  const changes = Object.fromEntries(Object.entries(rawChanges).filter(([key, at]) => isChapter(Number(key)) && isTime(at))) as Record<string, number>;
+  const rawRead: unknown[] = Array.isArray(value["read"]) ? value["read"] : [];
+  const read = [...new Set(rawRead.map((item) => chapterOf(item, legacy)).filter((key) => key !== null))].sort();
+  const changes = timesByChapter(value["changes"], legacy);
   const at = isTime(value["at"]) ? value["at"] : undefined;
   for (const chapter of read) {
-    changes[String(chapter)] ??= at ?? 1;
+    changes[chapter] ??= at ?? 1;
   }
-  const progress: Progress = { read, last: isChapter(value["last"]) ? value["last"] : null, changes };
+  const progress: Progress = { read, last: chapterOf(value["last"], legacy), changes };
   if (at !== undefined) {
     progress.at = at;
   }
   return progress;
 }
 
+/** Clave de un apunte guardado (traduciendo el número de capítulo antiguo), o null si no vale. */
+function noteKeyOf(raw: string, legacy: LegacyChapters | undefined): string | null {
+  const slash = raw.indexOf("/");
+  const chapter = slash > 0 ? chapterOf(raw.slice(0, slash), legacy) : null;
+  return chapter === null ? null : noteKey(chapter, raw.slice(slash + 1));
+}
+
 /** Apuntes válidos de lo que haya guardado; los inválidos se descartan uno a uno. */
-export function toNotes(value: unknown): Notes {
-  if (!isRecord(value)) {
-    return {};
+export function toNotes(value: unknown, legacy?: LegacyChapters): Notes {
+  const notes: Notes = {};
+  for (const [raw, note] of Object.entries(isRecord(value) ? value : {})) {
+    const key = noteKeyOf(raw, legacy);
+    if (key === null || !isNote(note)) {
+      continue;
+    }
+    const at = note.at;
+    // Un apunte antiguo (por número) y uno nuevo pueden caer en la misma clave: gana el más reciente.
+    if (at >= (notes[key]?.at ?? 0)) {
+      notes[key] = { text: note.text, at };
+    }
   }
-  return Object.fromEntries(Object.entries(value).filter(([key, note]) => parseNoteKey(key) !== null && isNote(note))) as Notes;
+  return notes;
 }
 
 /** Marca o desmarca un capítulo y apunta cuándo, sin modificar el original. */
-export function setRead(progress: Progress, chapter: number, read: boolean, now: number): Progress {
-  const others = progress.read.filter((n) => n !== chapter);
+export function setRead(progress: Progress, chapter: string, read: boolean, now: number): Progress {
+  const others = progress.read.filter((key) => key !== chapter);
   return {
     ...progress,
-    read: read ? [...others, chapter].sort((a, b) => a - b) : others,
-    changes: { ...progress.changes, [String(chapter)]: now },
+    read: read ? [...others, chapter].sort() : others,
+    changes: { ...progress.changes, [chapter]: now },
   };
 }
 
-const changedAt = (progress: Progress, chapter: number): number => progress.changes?.[String(chapter)] ?? 0;
+const changedAt = (progress: Progress, chapter: string): number => progress.changes?.[chapter] ?? 0;
 
 // Gana la copia que cambió el capítulo más tarde. Sin hora de cambio en ninguna de las dos (datos
 // de antes de sincronizar), basta con que una lo tenga leído.
-function isReadAfterMerge(local: Progress, remote: Progress, chapter: number): boolean {
+function isReadAfterMerge(local: Progress, remote: Progress, chapter: string): boolean {
   const localAt = changedAt(local, chapter);
   const remoteAt = changedAt(remote, chapter);
   if (localAt === remoteAt) {
@@ -106,14 +156,14 @@ function isReadAfterMerge(local: Progress, remote: Progress, chapter: number): b
 }
 
 export function mergeProgress(local: Progress, remote: Progress): Progress {
-  const changed = [...Object.keys(local.changes ?? {}), ...Object.keys(remote.changes ?? {})].map(Number);
+  const changed = [...Object.keys(local.changes ?? {}), ...Object.keys(remote.changes ?? {})];
   const chapters = new Set([...local.read, ...remote.read, ...changed]);
-  const read = [...chapters].filter((chapter) => isReadAfterMerge(local, remote, chapter)).sort((a, b) => a - b);
+  const read = [...chapters].filter((chapter) => isReadAfterMerge(local, remote, chapter)).sort();
   const changes: Record<string, number> = {};
   for (const chapter of chapters) {
     const at = Math.max(changedAt(local, chapter), changedAt(remote, chapter));
     if (at > 0) {
-      changes[String(chapter)] = at;
+      changes[chapter] = at;
     }
   }
   const newest = (remote.at ?? 0) > (local.at ?? 0) ? remote : local;
@@ -139,11 +189,11 @@ export function mergeNotes(local: Notes, remote: Notes): Notes {
   return merged;
 }
 
-/** Apuntes con texto (sin los borrados), en orden de capítulo. */
+/** Apuntes con texto (sin los borrados), por clave. */
 export function visibleNotes(notes: Notes): [string, Note][] {
   return Object.entries(notes)
     .filter(([, note]) => note.text.trim() !== "")
-    .sort(([a], [b]) => (parseNoteKey(a)?.chapter ?? 0) - (parseNoteKey(b)?.chapter ?? 0));
+    .sort(([a], [b]) => a.localeCompare(b));
 }
 
 // JSON con las claves ordenadas: la nube puede devolver los mismos datos con otro orden de claves,

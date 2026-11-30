@@ -12,7 +12,8 @@ interface Props {
 
 const { book, step } = Astro.props;
 const href = bookUrl(book.id);
-const chapterTitles = JSON.stringify(Object.fromEntries(book.chapters.map((c) => [c.number, c.title])));
+// Por clave de capítulo: [ruta del capítulo, título].
+const chapterTitles = JSON.stringify(Object.fromEntries(book.chapters.map((c) => [c.key, [c.slug, c.title]])));
 const stats = `${plural(book.chapters.length, "capítulo", "capítulos")} · ~${String(book.pages)} págs.`;
 ---
 

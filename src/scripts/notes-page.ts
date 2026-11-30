@@ -45,7 +45,8 @@ function renderChapter(chapter: ChapterNotes): HTMLElement {
   const list = document.createElement("ul");
   list.className = "notes-items";
   list.append(...chapter.notes.map(renderEntry));
-  block.append(heading("h3", link(chapter.url, `${String(chapter.number)}. ${chapter.title}`)), list);
+  const title = chapter.number === null ? chapter.title : `${String(chapter.number)}. ${chapter.title}`;
+  block.append(heading("h3", link(chapter.url, title)), list);
   return block;
 }
 

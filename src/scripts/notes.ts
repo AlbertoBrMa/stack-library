@@ -17,7 +17,7 @@ interface Host {
   editor: NoteEditor | null;
 }
 
-function findHosts(chapter: number): Host[] {
+function findHosts(chapter: string): Host[] {
   return [...document.querySelectorAll<HTMLButtonElement>(SELECTORS.noteButton)].flatMap((button) => {
     const bar = button.closest<HTMLElement>(SELECTORS.noteBar);
     const section = button.closest<HTMLElement>(SELECTORS.section);
@@ -48,7 +48,7 @@ class NotesController {
 
   constructor(
     private readonly bookId: string,
-    chapter: number,
+    chapter: string,
   ) {
     this.hosts = findHosts(chapter);
   }
@@ -116,8 +116,8 @@ class NotesController {
 }
 
 export function initNotes(context: BookContext): void {
-  if (context.chapter === null) {
+  if (context.chapterKey === null) {
     return;
   }
-  new NotesController(context.bookId, context.chapter).start();
+  new NotesController(context.bookId, context.chapterKey).start();
 }

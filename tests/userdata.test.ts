@@ -4,75 +4,94 @@ import {
   mergeProgress,
   noteKey,
   parseNoteKey,
-  sameData,
   type Progress,
+  sameData,
   setRead,
   toNotes,
   toProgress,
   visibleNotes,
 } from "../src/lib/userdata";
 
+// Numeración actual de un libro: los datos antiguos guardaban estos números.
+const LEGACY: Record<number, string> = { 1: "execution", 2: "objects", 3: "names" };
+const legacy = (n: number): string | null => LEGACY[n] ?? null;
+
 describe("progreso", () => {
   it("marca y desmarca apuntando cuándo, sin tocar el original", () => {
-    const start: Progress = { read: [3], last: 3 };
-    const marked = setRead(start, 1, true, 100);
-    expect(marked).toEqual({ read: [1, 3], last: 3, changes: { "1": 100 } });
-    expect(setRead(marked, 3, false, 200)).toMatchObject({ read: [1], changes: { "1": 100, "3": 200 } });
-    expect(start.read).toEqual([3]);
+    const start: Progress = { read: ["names"], last: "names" };
+    const marked = setRead(start, "execution", true, 100);
+    expect(marked).toEqual({ read: ["execution", "names"], last: "names", changes: { execution: 100 } });
+    expect(setRead(marked, "names", false, 200)).toMatchObject({ read: ["execution"], changes: { execution: 100, names: 200 } });
+    expect(start.read).toEqual(["names"]);
   });
 
   it("al combinar gana el cambio más reciente de cada capítulo, también al desmarcar", () => {
-    const pc = setRead(setRead({ read: [], last: 2, at: 50 }, 1, true, 100), 2, true, 100);
-    const movil = setRead({ read: [1, 2], last: 5, at: 90, changes: { "1": 100, "2": 100 } }, 2, false, 300);
-    expect(mergeProgress(pc, movil)).toEqual({ read: [1], last: 5, at: 90, changes: { "1": 100, "2": 300 } });
+    const pc = setRead(setRead({ read: [], last: "objects", at: 50 }, "execution", true, 100), "objects", true, 100);
+    const movil = setRead({ read: ["execution", "objects"], last: "gil", at: 90, changes: { execution: 100, objects: 100 } }, "objects", false, 300);
+    expect(mergeProgress(pc, movil)).toEqual({ read: ["execution"], last: "gil", at: 90, changes: { execution: 100, objects: 300 } });
     expect(mergeProgress(movil, pc)).toEqual(mergeProgress(pc, movil));
   });
 
   it("los datos sin horas de cambio (de antes de sincronizar) se suman", () => {
-    expect(mergeProgress({ read: [1], last: null }, { read: [2], last: null }).read).toEqual([1, 2]);
+    expect(mergeProgress({ read: ["a"], last: null }, { read: ["b"], last: null }).read).toEqual(["a", "b"]);
   });
 
-  it("el progreso antiguo, sin horas de cambio, no lo desmarca una copia que nunca lo tocó", () => {
-    const antiguo = toProgress({ read: [1, 2], last: 2, at: 500 });
-    expect(antiguo.changes).toEqual({ "1": 500, "2": 500 });
-    const nube = setRead({ read: [], last: null }, 2, false, 100);
-    expect(mergeProgress(antiguo, nube).read).toEqual([1, 2]);
+  it("el progreso antiguo, por número, se traduce a claves y no lo desmarca una copia que nunca lo tocó", () => {
+    const antiguo = toProgress({ read: [1, 2, 7], last: 2, at: 500 }, legacy);
+    expect(antiguo).toEqual({ read: ["execution", "objects"], last: "objects", at: 500, changes: { execution: 500, objects: 500 } });
+    const nube = setRead({ read: [], last: null }, "objects", false, 100);
+    expect(mergeProgress(antiguo, nube).read).toEqual(["execution", "objects"]);
   });
 
-  it("valida lo que llega de fuera", () => {
-    expect(toProgress({ read: [1], last: null, changes: { "1": 5 } })).toEqual({ read: [1], last: null, changes: { "1": 5 } });
-    // Se queda con lo válido en lugar de tirarlo todo.
-    expect(toProgress({ read: ["1", 2], last: "x", changes: { "2": 7, "3": "ayer" } })).toEqual({ read: [2], last: null, changes: { "2": 7 } });
+  it("valida lo que llega de fuera y se queda con lo válido", () => {
+    expect(toProgress({ read: ["a"], last: null, changes: { a: 5 } })).toEqual({ read: ["a"], last: null, changes: { a: 5 } });
+    expect(toProgress({ read: ["A!", 2, "b"], last: 9, changes: { b: 7, c: "ayer" } })).toEqual({
+      read: ["b"],
+      last: null,
+      changes: { b: 7 },
+    });
     expect(toProgress("basura")).toEqual({ read: [], last: null });
   });
+
 });
 
 describe("apuntes", () => {
   it("las claves guardan capítulo y sección, con la introducción como sección vacía", () => {
-    expect(parseNoteKey(noteKey(4, "utf-8-byte-a-byte"))).toEqual({ chapter: 4, section: "utf-8-byte-a-byte" });
-    expect(parseNoteKey(noteKey(4, ""))).toEqual({ chapter: 4, section: "" });
-    expect(parseNoteKey("x/y")).toBeNull();
+    expect(parseNoteKey(noteKey("text-encoding", "utf-8"))).toEqual({ chapter: "text-encoding", section: "utf-8" });
+    expect(parseNoteKey(noteKey("text-encoding", ""))).toEqual({ chapter: "text-encoding", section: "" });
+    expect(parseNoteKey("X/y")).toBeNull();
+    expect(parseNoteKey("4/y")).toBeNull();
   });
 
   it("al combinar gana el más reciente y los borrados viajan como texto vacío", () => {
-    const local = { "1/a": { text: "mío", at: 10 }, "1/b": { text: "viejo", at: 10 } };
-    const remote = { "1/a": { text: "otro", at: 5 }, "1/b": { text: "", at: 20 }, "2/": { text: "nuevo", at: 1 } };
+    const local = { "a/x": { text: "mío", at: 10 }, "a/y": { text: "viejo", at: 10 } };
+    const remote = { "a/x": { text: "otro", at: 5 }, "a/y": { text: "", at: 20 }, "b/": { text: "nuevo", at: 1 } };
     const merged = mergeNotes(local, remote);
-    expect(merged).toEqual({ "1/a": { text: "mío", at: 10 }, "1/b": { text: "", at: 20 }, "2/": { text: "nuevo", at: 1 } });
-    expect(visibleNotes(merged).map(([key]) => key)).toEqual(["1/a", "2/"]);
+    expect(merged).toEqual({ "a/x": { text: "mío", at: 10 }, "a/y": { text: "", at: 20 }, "b/": { text: "nuevo", at: 1 } });
+    expect(visibleNotes(merged).map(([key]) => key)).toEqual(["a/x", "b/"]);
   });
 
-  it("valida lo que llega de fuera", () => {
-    expect(toNotes({ "3/x": { text: "a", at: 1 }, x: { text: "b", at: 1 }, "4/y": { text: 1, at: 1 } })).toEqual({ "3/x": { text: "a", at: 1 } });
+  it("se queda con los válidos y traduce los números antiguos", () => {
+    const raw = { "a/x": { text: "a", at: 1 }, "X/y": { text: "b", at: 1 }, "a/z": { text: 1, at: 1 }, "2/s": { text: "c", at: 7 } };
+    expect(toNotes(raw, legacy)).toEqual({ "a/x": { text: "a", at: 1 }, "objects/s": { text: "c", at: 7 } });
     expect(toNotes(null)).toEqual({});
   });
 });
 
 describe("comparar datos", () => {
   it("no distingue el orden de las claves", () => {
-    const a = { progress: { read: [1], last: 1, changes: { "1": 5, "2": 6 } }, notes: { "1/a": { text: "x", at: 1 } } };
-    const b = { notes: { "1/a": { at: 1, text: "x" } }, progress: { changes: { "2": 6, "1": 5 }, last: 1, read: [1] } };
+    const a = { progress: { read: ["a"], last: "a", changes: { a: 5, b: 6 } }, notes: { "a/x": { text: "x", at: 1 } } };
+    const b = { notes: { "a/x": { at: 1, text: "x" } }, progress: { changes: { b: 6, a: 5 }, last: "a", read: ["a"] } };
     expect(sameData(a, b)).toBe(true);
-    expect(sameData(a, { ...a, progress: { ...a.progress, read: [2] } })).toBe(false);
+    expect(sameData(a, { ...a, progress: { ...a.progress, read: ["b"] } })).toBe(false);
+  });
+});
+
+describe("datos antiguos mezclados con nuevos", () => {
+  it("si un número antiguo y una clave caen en el mismo capítulo, gana lo más reciente", () => {
+    const notes = toNotes({ "objects/s": { text: "nuevo", at: 50 }, "2/s": { text: "viejo", at: 10 } }, legacy);
+    expect(notes).toEqual({ "objects/s": { text: "nuevo", at: 50 } });
+    const progress = toProgress({ read: [], last: null, changes: { objects: 90, "2": 40 } }, legacy);
+    expect(progress.changes).toEqual({ objects: 90 });
   });
 });

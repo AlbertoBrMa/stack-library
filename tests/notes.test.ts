@@ -7,6 +7,7 @@ import {
   hasNote,
   INTRO_TITLE,
   isCatalog,
+  MISSING_CHAPTER,
   MISSING_SECTION,
   scriptJson,
   setNote,
@@ -21,6 +22,7 @@ const catalog: CatalogBook[] = [
     chapters: [
       {
         number: 2,
+        key: "objects",
         title: "Objetos",
         url: "/python/cap-02/",
         sections: [
@@ -36,40 +38,40 @@ const catalog: CatalogBook[] = [
 describe("setNote y deleteNote", () => {
   it("guardan con la hora y sin modificar el original", () => {
     const before: Notes = {};
-    const after = setNote(before, "2/uno", "hola\nmundo", 10);
-    expect(after).toEqual({ "2/uno": { text: "hola\nmundo", at: 10 } });
+    const after = setNote(before, "objects/uno", "hola\nmundo", 10);
+    expect(after).toEqual({ "objects/uno": { text: "hola\nmundo", at: 10 } });
     expect(before).toEqual({});
-    expect(hasNote(after, "2/uno")).toBe(true);
+    expect(hasNote(after, "objects/uno")).toBe(true);
   });
 
   it("borrar deja una lápida con texto vacío", () => {
-    const notes = deleteNote({ "2/uno": { text: "hola", at: 1 } }, "2/uno", 20);
-    expect(notes).toEqual({ "2/uno": { text: "", at: 20 } });
-    expect(hasNote(notes, "2/uno")).toBe(false);
+    const notes = deleteNote({ "objects/uno": { text: "hola", at: 1 } }, "objects/uno", 20);
+    expect(notes).toEqual({ "objects/uno": { text: "", at: 20 } });
+    expect(hasNote(notes, "objects/uno")).toBe(false);
   });
 
   it("un texto en blanco es un borrado y el texto se recorta al máximo", () => {
-    expect(setNote({}, "2/uno", "   \n", 5)["2/uno"]).toEqual({ text: "", at: 5 });
-    expect(setNote({}, "2/uno", "x".repeat(MAX_NOTE_CHARS + 10), 5)["2/uno"]?.text).toHaveLength(MAX_NOTE_CHARS);
+    expect(setNote({}, "objects/uno", "   \n", 5)["objects/uno"]).toEqual({ text: "", at: 5 });
+    expect(setNote({}, "objects/uno", "x".repeat(MAX_NOTE_CHARS + 10), 5)["objects/uno"]?.text).toHaveLength(MAX_NOTE_CHARS);
   });
 });
 
 describe("groupNotes", () => {
   const store: Record<string, Notes> = {
     python: {
-      [noteKey(2, "dos")]: { text: "segunda", at: 3 },
-      [noteKey(2, "uno")]: { text: "primera", at: 2 },
-      [noteKey(2, "")]: { text: "intro", at: 1 },
-      [noteKey(2, "vieja")]: { text: "perdida", at: 4 },
-      [noteKey(2, "borrada")]: { text: "", at: 5 },
-      [noteKey(9, "x")]: { text: "capítulo que ya no está", at: 6 },
+      [noteKey("objects", "dos")]: { text: "segunda", at: 3 },
+      [noteKey("objects", "uno")]: { text: "primera", at: 2 },
+      [noteKey("objects", "")]: { text: "intro", at: 1 },
+      [noteKey("objects", "vieja")]: { text: "perdida", at: 4 },
+      [noteKey("objects", "borrada")]: { text: "", at: 5 },
+      [noteKey("gone", "x")]: { text: "capítulo que ya no está", at: 6 },
     },
   };
   const groups = groupNotes(catalog, (bookId) => store[bookId] ?? {});
 
   it("agrupa por libro y capítulo, sin libros vacíos ni lápidas", () => {
     expect(groups.map((book) => book.id)).toEqual(["python"]);
-    expect(groups[0]?.chapters.map((chapter) => chapter.number)).toEqual([2, 9]);
+    expect(groups[0]?.chapters.map((chapter) => chapter.number)).toEqual([2, null]);
   });
 
   it("ordena la introducción primero, luego las secciones y al final las desaparecidas", () => {
@@ -87,6 +89,7 @@ describe("groupNotes", () => {
   it("un capítulo que ya no existe enlaza al libro", () => {
     const chapter = groups[0]?.chapters[1];
     expect(chapter?.url).toBe("/python/");
+    expect(chapter?.title).toBe(MISSING_CHAPTER);
     expect(chapter?.notes[0]).toMatchObject({ title: MISSING_SECTION, href: "/python/", missing: true });
   });
 });

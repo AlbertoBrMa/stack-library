@@ -6,7 +6,7 @@ import { chapterSlug, countWords, slugify, uniqueSlug } from "../src/lib/text";
 import { REAL_BOOKS_TIMEOUT_MS } from "./timeouts";
 
 function chapter(number: number): Chapter {
-  return { number, slug: chapterSlug(number), title: `C${String(number)}`, html: "", sections: [], introText: "", words: 0 };
+  return { number, key: `c${String(number)}`, slug: chapterSlug(number), title: `C${String(number)}`, html: "", sections: [], introText: "", words: 0 };
 }
 
 describe("parseMeta", () => {

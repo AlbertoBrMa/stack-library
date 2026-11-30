@@ -33,19 +33,19 @@ describe("libraryTotals y plural", () => {
 });
 
 describe("pickMostRecent", () => {
-  const pick = (marks: { last: number | null; at?: number }[]): number | undefined =>
+  const pick = (marks: { last: string | null; at?: number }[]): number | undefined =>
     pickMostRecent(marks.map((mark, i) => ({ i, mark })), (item) => item.mark)?.i;
 
   it("elige el de fecha más reciente", () => {
-    expect(pick([{ last: 1, at: 10 }, { last: 2, at: 30 }, { last: 3, at: 20 }])).toBe(1);
+    expect(pick([{ last: "c1", at: 10 }, { last: "c2", at: 30 }, { last: "c3", at: 20 }])).toBe(1);
   });
 
   it("ignora el progreso antiguo sin fecha, sin capítulo o con fecha no válida", () => {
-    expect(pick([{ last: 1 }, { last: null, at: 50 }, { last: 2, at: Number.NaN }, { last: 3, at: 5 }])).toBe(3);
-    expect(pick([{ last: 1 }])).toBeUndefined();
+    expect(pick([{ last: "c1" }, { last: null, at: 50 }, { last: "c2", at: Number.NaN }, { last: "c3", at: 5 }])).toBe(3);
+    expect(pick([{ last: "c1" }])).toBeUndefined();
   });
 
   it("en empate se queda con el primero", () => {
-    expect(pick([{ last: 1, at: 7 }, { last: 2, at: 7 }])).toBe(0);
+    expect(pick([{ last: "c1", at: 7 }, { last: "c2", at: 7 }])).toBe(0);
   });
 });
