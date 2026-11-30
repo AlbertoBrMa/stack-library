@@ -86,6 +86,12 @@
   font-weight: 600;
 }
 
+.note-draft {
+  margin: 0 0 6px;
+  color: var(--mute);
+  font-size: 0.85em;
+}
+
 .note-input {
   display: block;
   width: 100%;

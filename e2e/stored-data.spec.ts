@@ -1,5 +1,22 @@
 import { BOOK, CHAPTER, expect, test } from "./fixtures";
 
+const SECTION = "section#is-frente-a";
+
+test("un apunte a medio escribir se recupera al volver al capítulo y se descarta al cancelar", async ({ page, errors }) => {
+  await page.goto(CHAPTER);
+  const section = page.locator(SECTION);
+  await section.getByRole("button", { name: /^Apunte/ }).click();
+  await section.locator("textarea").fill("Sin guardar todavía");
+  await page.goto(BOOK);
+  await page.goto(CHAPTER);
+  await expect(section.locator("textarea")).toHaveValue("Sin guardar todavía");
+  await expect(section.locator(".note-draft")).toBeVisible();
+  await section.getByRole("button", { name: "Cancelar" }).click();
+  await page.reload();
+  await expect(section.locator("textarea")).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
 test("el progreso guardado por capítulo (formato antiguo) se traduce a la clave de cada capítulo", async ({ page, errors }, info) => {
   test.skip(info.project.name === "mobile", "el contador se oculta en móvil");
   await page.goto(BOOK);

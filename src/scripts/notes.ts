@@ -2,6 +2,7 @@ import { SELECTORS } from "../lib/dom-names";
 import { deleteNote, hasNote, INTRO_TITLE, setNote } from "../lib/notes";
 import { noteKey, type Notes } from "../lib/userdata";
 import type { BookContext } from "./dom";
+import { clearDraft, loadDraft, saveDraft } from "./note-drafts";
 import { buildNoteEditor, buildNoteView, type NoteEditor } from "./notes-editor";
 import { loadNotes, onDataChange, saveNotes } from "./storage";
 
@@ -60,6 +61,17 @@ class NotesController {
       });
     }
     this.render();
+    // Los borradores sin guardar de una visita anterior se reabren donde estaban.
+    for (const host of this.hosts) {
+      if (loadDraft(this.bookId, host.key) !== null) {
+        this.open(host, false);
+      }
+    }
+    window.addEventListener("beforeunload", (event) => {
+      if (this.hosts.some((host) => host.editor !== null && loadDraft(this.bookId, host.key) !== null)) {
+        event.preventDefault();
+      }
+    });
     onDataChange((bookId) => {
       if (bookId === null || bookId === this.bookId) {
         this.render();
@@ -88,18 +100,29 @@ class NotesController {
     }
   }
 
-  private open(host: Host): void {
+  private open(host: Host, focus = true): void {
     const notes = loadNotes(this.bookId);
     const existing = hasNote(notes, host.key) ? (notes[host.key] ?? null) : null;
-    const editor = buildNoteEditor(host.title, existing, {
-      onSave: (text) => { this.write(host, (current) => setNote(current, host.key, text, Date.now())); },
-      onCancel: () => { this.close(host); },
-      onDelete: () => { this.write(host, (current) => deleteNote(current, host.key, Date.now())); },
+    const actions = {
+      onSave: (text: string): void => { this.write(host, (current) => setNote(current, host.key, text, Date.now())); },
+      onCancel: (): void => { this.close(host); },
+      onDelete: (): void => { this.write(host, (current) => deleteNote(current, host.key, Date.now())); },
+    };
+    const editor = buildNoteEditor(host.title, existing, actions, loadDraft(this.bookId, host.key));
+    // Solo hay borrador si el texto difiere de lo guardado: así no se avisa ni se reabre sin motivo.
+    editor.textarea.addEventListener("input", () => {
+      if (editor.textarea.value === (existing?.text ?? "")) {
+        clearDraft(this.bookId, host.key);
+      } else {
+        saveDraft(this.bookId, host.key, editor.textarea.value);
+      }
     });
     host.editor = editor;
     place(host, editor.element);
     renderButton(host, existing !== null);
-    editor.textarea.focus();
+    if (focus) {
+      editor.textarea.focus();
+    }
   }
 
   // Se releen los apuntes justo antes de guardar: otra pestaña puede haber cambiado otros.
@@ -108,7 +131,9 @@ class NotesController {
     this.close(host);
   }
 
+  // Guardar, borrar o cancelar descarta el borrador: cancelar es tirarlo a propósito.
   private close(host: Host): void {
+    clearDraft(this.bookId, host.key);
     host.editor = null;
     this.render();
     host.button.focus();

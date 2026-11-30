@@ -82,14 +82,16 @@ function buildTextarea(id: string, text: string, counter: HTMLElement, actions: 
   return textarea;
 }
 
-export function buildNoteEditor(title: string, existing: Note | null, actions: EditorActions): NoteEditor {
+/** `draft`: texto sin guardar de una visita anterior, que sustituye al guardado y se avisa. */
+export function buildNoteEditor(title: string, existing: Note | null, actions: EditorActions, draft: string | null = null): NoteEditor {
   editorCount += 1;
   const id = `note-input-${String(editorCount)}`;
   const form = make("form", `${CLASSES.note} note-editing`);
   const label = make("label", "note-label", `Apunte · ${title}`);
   label.htmlFor = id;
-  const counter = make("span", "note-count", counterText(existing?.text.length ?? 0));
-  const textarea = buildTextarea(id, existing?.text ?? "", counter, actions);
+  const text = draft ?? existing?.text ?? "";
+  const counter = make("span", "note-count", counterText(text.length));
+  const textarea = buildTextarea(id, text, counter, actions);
   const buttons = make("div", "note-buttons");
   const save = make("button", "btn btn-primary note-save", "Guardar");
   save.type = "submit";
@@ -100,6 +102,9 @@ export function buildNoteEditor(title: string, existing: Note | null, actions: E
   const footer = make("div", "note-footer");
   footer.append(counter, buttons);
   form.append(label, textarea, footer);
+  if (draft !== null) {
+    label.after(make("p", "note-draft", "Borrador recuperado: aún no está guardado."));
+  }
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     actions.onSave(textarea.value);
