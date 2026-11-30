@@ -7,7 +7,7 @@
       "series": [
         {
           "books": [
-            {"planned": "Cómo funciona un ordenador", "summary": "CPU, memoria y caché, binario y cómo se ejecuta un programa."},
+            {"book": "computer"},
             {"planned": "Sistemas operativos", "summary": "Procesos, hilos, memoria virtual, ficheros y señales."},
             {"planned": "Redes", "summary": "IP, TCP, DNS y TLS: qué pasa al escribir una URL."},
             {"planned": "Estructuras de datos y algoritmos", "summary": "Complejidad, árboles, grafos, hashing y ordenación."}
