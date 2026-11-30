@@ -43,6 +43,9 @@ jobs:
       - run: npm ci
       # Los ejemplos de JavaScript se ejecutan con el mismo Node que genera la web.
       - run: node tools/check_examples_js.ts node books/javascript/chapters/*.md
+      # Los de TypeScript pasan tsc 7 (en su propio package.json) y luego se ejecutan con Node.
+      - run: npm ci --prefix tools/typescript
+      - run: node tools/check_examples_ts.ts node tools/typescript/node_modules/.bin/tsc books/typescript/chapters/*.md
       - run: npm run lint
       - run: npm run check
       - run: npm test
