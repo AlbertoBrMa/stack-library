@@ -25,6 +25,8 @@ const bookMetaSchema = z.object({
   order: z.number().int().default(DEFAULT_ORDER),
   // Comentario con el que los ejemplos anotan su salida esperada (# => en Python, // => en JavaScript).
   outputMark: z.string().trim().min(1).default("# =>"),
+  // Comentario con el que los ejemplos anotan un error del compilador esperado (// error: en TypeScript).
+  errorMark: z.string().trim().min(1).optional(),
   parts: z.array(z.object({ name: z.string().min(1), chapters: z.array(z.number().int()) })).default([]),
 });
 

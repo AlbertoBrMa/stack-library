@@ -13,6 +13,8 @@ describe("parseMeta", () => {
   it("aplica los valores por defecto", () => {
     const meta = parseMeta("book.json", '{"title": "Libro"}');
     expect(meta).toMatchObject({ title: "Libro", color: DEFAULT_COLOR, parts: [], subtitle: "", outputMark: "# =>" });
+    expect(meta.errorMark).toBeUndefined();
+    expect(parseMeta("book.json", '{"title": "L", "errorMark": "// error:"}').errorMark).toBe("// error:");
   });
 
   it("falla con el archivo y el motivo si el JSON está mal formado", () => {
