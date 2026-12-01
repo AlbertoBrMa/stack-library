@@ -17,6 +17,7 @@ logger = logging.getLogger("check_examples")
 CHECKED_PRINT = re.compile(r"^(\s*)print\((.*)\)\s+# => (.*)$")
 PYTHON_BLOCK = re.compile(r"^```python\n(.*?)^```", re.S | re.M)
 MISMATCH_PREFIX = "MISMATCH"
+NOT_RUN_PREFIX = "NO EJECUTADO"
 EXPECTATION_MARK = "# =>"
 SCRIPT_NAME = "chk_run.py"
 TIMEOUT_SECONDS = 300
@@ -28,7 +29,9 @@ USAGE = "Uso: python tools/check_examples.py <intérprete> <archivos.md...>\n"
 HARNESS = """
 import io as _io_chk_, contextlib as _cl_chk_
 _fails_chk_ = []
-def _chk_(n, exp, fn):
+_ran_chk_ = set()
+def _chk_(n, i, exp, fn):
+    _ran_chk_.add(i)
     buf = _io_chk_.StringIO()
     with _cl_chk_.redirect_stdout(buf):
         fn()
@@ -41,22 +44,32 @@ REPORT = (
     "for f in _fails_chk_: "
     f"print('{MISMATCH_PREFIX} bloque', f[0], '| esperado:', repr(f[1]), '| obtenido:', repr(f[2]))"
 )
+# Un print anotado que nunca llega a ejecutarse (en una rama o una función sin llamar) daría por
+# buena una salida que nadie ha comprobado: es un fallo.
+NOT_RUN_REPORT = (
+    "for _i_chk_, (_b_chk_, _l_chk_) in _checked_chk_.items():\n"
+    f"    if _i_chk_ not in _ran_chk_: print('{NOT_RUN_PREFIX} bloque', _b_chk_, '|', _l_chk_)"
+)
 
 
-def instrument_line(block_index: int, line: str) -> str:
+def instrument_line(block_index: int, line: str, check_id: int = 0) -> str:
     match = CHECKED_PRINT.match(line)
     if match is None:
         return line
     indent, args, expected = match.groups()
-    return f"{indent}_chk_({block_index}, {expected!r}, lambda: print({args}))"
+    return f"{indent}_chk_({block_index}, {check_id}, {expected!r}, lambda: print({args}))"
 
 
 def build_script(blocks: list[str]) -> str:
     lines = [HARNESS]
+    checked: dict[int, tuple[int, str]] = {}
     for index, block in enumerate(blocks):
         lines.append(f"# ---- bloque {index}")
-        lines.extend(instrument_line(index, line) for line in block.splitlines())
-    lines.append(REPORT)
+        for line in block.splitlines():
+            if CHECKED_PRINT.match(line):
+                checked[len(checked)] = (index, line.strip())
+            lines.append(instrument_line(index, line, len(checked) - 1))
+    lines.extend([REPORT, f"_checked_chk_ = {checked!r}", NOT_RUN_REPORT])
     return "\n".join(lines)
 
 
@@ -86,7 +99,8 @@ def run_script(interpreter: str, source: str) -> subprocess.CompletedProcess[str
 
 
 def report(name: str, blocks: list[str], result: subprocess.CompletedProcess[str]) -> bool:
-    mismatches = [line for line in result.stdout.splitlines() if line.startswith(MISMATCH_PREFIX)]
+    prefixes = (MISMATCH_PREFIX, NOT_RUN_PREFIX)
+    mismatches = [line for line in result.stdout.splitlines() if line.startswith(prefixes)]
     unchecked = unchecked_expectations(blocks)
     ok = result.returncode == 0 and not mismatches and not unchecked
     sys.stdout.write(f"== {name}: {len(blocks)} bloques -> {'OK' if ok else 'FALLO'}\n")
