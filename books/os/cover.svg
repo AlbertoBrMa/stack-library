@@ -1,0 +1,35 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: tres procesos arriba hacen llamadas al sistema al kernel, que reparte el planificador, la memoria y los ficheros sobre el hardware de abajo: CPU, RAM y disco">
+  <g font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">
+    <rect x="40" y="34" width="120" height="64" rx="10" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="3"/>
+    <rect x="190" y="34" width="120" height="64" rx="10" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="3"/>
+    <rect x="340" y="34" width="120" height="64" rx="10" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="3"/>
+    <text x="100" y="73" font-size="18" fill="var(--ink)">python</text>
+    <text x="250" y="73" font-size="18" fill="var(--ink)">nginx</text>
+    <text x="400" y="73" font-size="18" fill="var(--ink)">bash</text>
+  </g>
+  <g stroke="var(--yel)" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M100 104 V146 M92 136 L100 148 L108 136"/>
+    <path d="M250 104 V146 M242 136 L250 148 L258 136"/>
+    <path d="M400 104 V146 M392 136 L400 148 L408 136"/>
+  </g>
+  <text x="264" y="131" font-family="ui-monospace, monospace" font-size="15" text-anchor="start" fill="var(--mute)">syscall</text>
+  <rect x="24" y="156" width="452" height="112" rx="14" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+  <text x="44" y="186" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="var(--ink)">kernel</text>
+  <g font-family="ui-monospace, monospace" font-size="15" text-anchor="middle" fill="var(--ink)">
+    <rect x="44" y="200" width="128" height="48" rx="8" fill="var(--yel)" opacity="0.25"/>
+    <rect x="186" y="200" width="128" height="48" rx="8" fill="var(--yel)" opacity="0.25"/>
+    <rect x="328" y="200" width="128" height="48" rx="8" fill="var(--yel)" opacity="0.25"/>
+    <text x="108" y="229">planificador</text>
+    <text x="250" y="229">memoria</text>
+    <text x="392" y="229">ficheros</text>
+  </g>
+  <path d="M24 296 H476" stroke="var(--mute)" stroke-width="2" stroke-dasharray="6 6"/>
+  <g font-family="ui-monospace, monospace" font-size="17" font-weight="700" text-anchor="middle" fill="var(--mute)">
+    <rect x="60" y="316" width="96" height="56" rx="6" fill="none" stroke="var(--mute)" stroke-width="2"/>
+    <rect x="202" y="316" width="96" height="56" rx="6" fill="none" stroke="var(--mute)" stroke-width="2"/>
+    <rect x="344" y="316" width="96" height="56" rx="6" fill="none" stroke="var(--mute)" stroke-width="2"/>
+    <text x="108" y="350">CPU</text>
+    <text x="250" y="350">RAM</text>
+    <text x="392" y="350">disco</text>
+  </g>
+</svg>

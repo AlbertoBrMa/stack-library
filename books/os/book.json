@@ -1,0 +1,16 @@
+{
+  "title": "Sistemas operativos",
+  "subtitle": "Qué hace el sistema operativo entre tu programa y el hardware: las llamadas al sistema, los procesos y los hilos, el planificador, las señales, la memoria virtual y malloc, la concurrencia y sus cerrojos, los ficheros y la caché de páginas, la E/S eficiente, los permisos y el aislamiento que hay debajo de los contenedores. Con ejemplos en Python y en C que se ejecutan y se comprueban, salidas reales de strace y perf, ejercicios y tres proyectos: una shell, un malloc y un sistema de ficheros.",
+  "topic": "cómo funciona un sistema operativo por dentro (Linux: procesos, memoria, concurrencia, ficheros y aislamiento)",
+  "note": "Escrito con Linux 7.3 y glibc 2.44 como referencia, con notas sobre Windows y macOS cuando la diferencia importa. Los ejemplos de Python se han probado con CPython 3.14 y 3.15; los de C se compilan con GCC y Clang. Los ejemplos de C anotan su salida con // =>.",
+  "color": "#6d28d9",
+  "order": 9,
+  "parts": [
+    {"name": "Qué es un sistema operativo", "chapters": [1, 2, 3]},
+    {"name": "Procesos e hilos", "chapters": [4, 5, 6, 7, 8]},
+    {"name": "Memoria", "chapters": [9, 10, 11, 12]},
+    {"name": "Concurrencia", "chapters": [13, 14, 15, 16]},
+    {"name": "Ficheros y E/S", "chapters": [17, 18, 19, 20, 21]},
+    {"name": "Seguridad, aislamiento y diagnóstico", "chapters": [22, 23, 24]}
+  ]
+}
