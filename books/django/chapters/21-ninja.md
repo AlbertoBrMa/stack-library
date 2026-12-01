@@ -231,8 +231,14 @@ clear_url_caches()
 
 r = cliente.get("/api2/libros/99")
 print(r.status_code, r.json(), r.headers["X-Api"])  # => 404 {'detail': 'no existe'} ninja
+# @api.exception_handler también registró el manejador en `api`: para ver qué pasa sin él,
+# una tercera API con las mismas rutas y sin manejador.
+api3 = NinjaAPI(urls_namespace="api3")
+api3.add_router("", api.default_router)
+urlpatterns.append(path("api3/", api3.urls))
+clear_url_caches()
 try:
-    cliente.get("/api/libros/99")
+    cliente.get("/api3/libros/99")
 except Libro.DoesNotExist:
     print("sin manejador: la excepción llega a Django")  # => sin manejador: la excepción llega a Django
 ```

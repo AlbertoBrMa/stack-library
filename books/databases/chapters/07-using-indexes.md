@@ -127,10 +127,9 @@ def visitas(sql):
 
 CUENTA = "SELECT count(*) FROM lecturas WHERE id <= 5000"
 primera, segunda = visitas(CUENTA), visitas(CUENTA)
-if conn.info.server_version >= 190000:
-    print(primera < 100, segunda)  # => True 0
-else:
-    print(primera, segunda)  # => 5000 5000
+# En la 19: menos de 100 visitas la primera vez y ninguna la segunda. En la 18: 5000 las dos veces.
+es_19 = conn.info.server_version >= 190000
+print(primera < 100 if es_19 else primera == 5000, segunda == (0 if es_19 else 5000))  # => True True
 ```
 
 Recién cargada, ninguna página está marcada. En la 18, el *index-only scan* va al *heap* por cada fila, las dos veces, hasta el próximo VACUUM: es un *index scan* con otro nombre. En la 19, la primera vez hace 23 visitas, una por página, y la segunda ninguna: **los escaneos normales pueden marcar páginas como *all-visible*** si, al leerlas, ven que todas sus tuplas son visibles para todos (en mis pruebas, también un `count(*)` secuencial). Es un detalle de implementación nuevo; el mecanismo de siempre es VACUUM:
