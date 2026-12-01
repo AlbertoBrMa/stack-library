@@ -3,7 +3,7 @@
   "subtitle": "De los bits a un programa que se ejecuta: cómo se representan los números y el texto, cómo se construye una CPU con puertas lógicas, el lenguaje máquina, la jerarquía de memoria y la caché, los punteros, la compilación y el enlazado, las llamadas a función y lo que hace rápida una CPU moderna. Con ejemplos en Python y en C que se ejecutan y se comprueban, ejercicios y dos proyectos: una CPU de juguete y un compilador para ella.",
   "topic": "cómo funciona un ordenador por dentro (representación de datos, CPU, memoria y ejecución de programas)",
   "note": "Los ejemplos de Python se han probado con CPython 3.14 y 3.15; los de C se compilan con GCC y Clang en x86-64 (Linux), donde también se ha sacado el ensamblador que se muestra. Los ejemplos de C anotan su salida con // =>.",
-  "color": "#0f766e",
+  "color": "#0369a1",
   "order": 8,
   "parts": [
     {"name": "La información", "chapters": [1, 2, 3, 4, 5]},
