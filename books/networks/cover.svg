@@ -1,0 +1,51 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: un mensaje baja por las capas de tu ordenador (HTTP, TLS, TCP, IP, Ethernet), cruza la red de router en router y sube por las mismas capas en el servidor">
+  <g font-family="ui-monospace, monospace" font-size="15" font-weight="700" text-anchor="middle" fill="var(--ink)">
+    <rect x="30" y="40" width="110" height="38" rx="6" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+    <rect x="30" y="84" width="110" height="38" rx="6" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+    <rect x="30" y="128" width="110" height="38" rx="6" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+    <rect x="30" y="172" width="110" height="38" rx="6" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+    <rect x="30" y="216" width="110" height="38" rx="6" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+    <text x="85" y="64">HTTP</text>
+    <text x="85" y="108">TLS</text>
+    <text x="85" y="152">TCP</text>
+    <text x="85" y="196">IP</text>
+    <text x="85" y="240">Ethernet</text>
+    <rect x="360" y="40" width="110" height="38" rx="6" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+    <rect x="360" y="84" width="110" height="38" rx="6" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+    <rect x="360" y="128" width="110" height="38" rx="6" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+    <rect x="360" y="172" width="110" height="38" rx="6" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+    <rect x="360" y="216" width="110" height="38" rx="6" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+    <text x="415" y="64">HTTP</text>
+    <text x="415" y="108">TLS</text>
+    <text x="415" y="152">TCP</text>
+    <text x="415" y="196">IP</text>
+    <text x="415" y="240">Ethernet</text>
+  </g>
+  <g stroke="var(--yel)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M18 52 V270 Q18 300 48 310 H140"/>
+    <path d="M360 310 H452 Q482 300 482 270 V52"/>
+    <path d="M128 300 L140 310 L128 320"/>
+    <path d="M472 62 L482 50 L492 62"/>
+    <path d="M140 310 H360" stroke-dasharray="2 10"/>
+  </g>
+  <g fill="var(--bg)" stroke="var(--ink)" stroke-width="3">
+    <circle cx="190" cy="310" r="20"/>
+    <circle cx="250" cy="340" r="20"/>
+    <circle cx="310" cy="310" r="20"/>
+  </g>
+  <g stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round">
+    <path d="M180 310 H200 M190 300 V320"/>
+    <path d="M240 340 H260 M250 330 V350"/>
+    <path d="M300 310 H320 M310 300 V320"/>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="15" text-anchor="middle" fill="var(--mute)">
+    <text x="250" y="384">routers</text>
+    <text x="250" y="150">tu ordenador → servidor</text>
+  </g>
+  <g fill="var(--yel)">
+    <rect x="150" y="168" width="200" height="30" rx="4" opacity="0.35"/>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ink)">
+    <text x="250" y="188">[eth|ip|tcp|tls|GET /]</text>
+  </g>
+</svg>

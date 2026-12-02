@@ -9,7 +9,7 @@
           "books": [
             {"book": "computer"},
             {"book": "os"},
-            {"planned": "Redes", "summary": "IP, TCP, DNS y TLS: qué pasa al escribir una URL."},
+            {"book": "networks"},
             {"planned": "Estructuras de datos y algoritmos", "summary": "Complejidad, árboles, grafos, hashing y ordenación."}
           ]
         }

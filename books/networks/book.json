@@ -1,0 +1,15 @@
+{
+  "title": "Redes",
+  "subtitle": "Qué pasa de verdad al escribir una URL, capa a capa: Ethernet y Wi-Fi, IP y el enrutamiento, NAT e IPv6, UDP y TCP con su fiabilidad y su control de congestión, DNS, HTTP, la criptografía de TLS y las redes de Linux en las que se apoyan Docker, los proxies y las CDN. Con ejemplos en Python que se ejecutan y se comprueban, capturas reales de tcpdump, ejercicios y cuatro proyectos: un router, TCP sobre UDP, un resolutor DNS y un navegador mínimo.",
+  "topic": "cómo funcionan las redes por dentro (Ethernet, IP, TCP, UDP, DNS, HTTP y TLS, vistos desde Linux)",
+  "note": "Escrito con Linux 7.3 como referencia y probado en una red doméstica real. Los ejemplos de Python se han probado con CPython 3.14 y 3.15 y solo usan localhost; lo que necesita internet o permisos especiales va con la salida real de la máquina del autor.",
+  "color": "#4d7c0f",
+  "order": 10,
+  "parts": [
+    {"name": "Los cimientos", "chapters": [1, 2, 3, 4]},
+    {"name": "IP: llegar a cualquier máquina", "chapters": [5, 6, 7, 8, 9, 10, 11]},
+    {"name": "Transporte: UDP y TCP", "chapters": [12, 13, 14, 15, 16, 17]},
+    {"name": "Las aplicaciones: DNS, HTTP y TLS", "chapters": [18, 19, 20, 21, 22]},
+    {"name": "Redes en la práctica", "chapters": [23, 24, 25, 26]}
+  ]
+}
