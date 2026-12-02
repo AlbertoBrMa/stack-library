@@ -41,8 +41,8 @@ jobs:
         env:
           LIBRO_PG_DSN: postgresql://postgres:libro@127.0.0.1:55433/libro
       # Los ejemplos de C se compilan y se ejecutan con GCC y con Clang.
-      - run: python tools/check_examples_c.py gcc books/computer/chapters/*.md
-      - run: python tools/check_examples_c.py clang books/computer/chapters/*.md
+      - run: python tools/check_examples_c.py gcc books/computer/chapters/*.md books/os/chapters/*.md
+      - run: python tools/check_examples_c.py clang books/computer/chapters/*.md books/os/chapters/*.md
       - run: npm ci
       # Los ejemplos de JavaScript se ejecutan con el mismo Node que genera la web.
       - run: node tools/check_examples_js.ts node books/javascript/chapters/*.md
