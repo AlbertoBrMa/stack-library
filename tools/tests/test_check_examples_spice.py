@@ -122,6 +122,7 @@ def test_main_checks_every_iteration_of_a_loop(
     assert "MISMATCH bloque 0 valor 1 | esperado: 2 | obtenido: 1" in out
 
 
+@needs_ngspice
 def test_main_reports_aux_files_that_cannot_be_written(
     tmp_path: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
