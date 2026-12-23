@@ -1,0 +1,15 @@
+{
+  "title": "Electrónica analógica",
+  "subtitle": "Del semiconductor por dentro al amplificador que diseñas tú: la unión PN, el transistor bipolar y el MOSFET como amplificadores, el amplificador operacional real con sus límites, la estabilidad, los osciladores, los filtros activos, el ruido y las etapas que llevan la señal de un sensor hasta el ADC. Con prácticas de mesa y una avería en cada una, y cada circuito simulado con modelos que se construyen en el libro.",
+  "topic": "electrónica analógica desde dentro (unión PN, diodos, transistores bipolares y MOSFET como amplificadores, amplificadores operacionales, realimentación y estabilidad, osciladores, filtros activos, ruido y acondicionamiento de sensores), con simulación en ngspice",
+  "note": "Tercer libro de la serie de electrónica: sigue a Circuitos y a Electrónica digital y microcontroladores. Los circuitos se han simulado con ngspice 47 usando modelos propios del libro, ajustados a valores típicos de las hojas de datos; los valores esperados de las prácticas están calculados o simulados, no medidos. Los ejemplos de Python se han probado con CPython 3.14 y 3.15. Nada de este libro usa la red eléctrica de 230 V.",
+  "color": "#c2410c",
+  "order": 13,
+  "parts": [
+    {"name": "Los semiconductores por dentro", "chapters": [1, 2, 3, 4, 5, 6, 7]},
+    {"name": "Amplificar con transistores", "chapters": [8, 9, 10, 11, 12, 13, 14]},
+    {"name": "El amplificador operacional", "chapters": [15, 16, 17, 18, 19, 20, 21]},
+    {"name": "Filtros, ruido y la frontera digital", "chapters": [22, 23, 24, 25]},
+    {"name": "Etapas de sensor", "chapters": [26, 27, 28]}
+  ]
+}

@@ -24,7 +24,7 @@
           "books": [
             {"book": "circuits"},
             {"book": "digital"},
-            {"planned": "Electrónica analógica", "summary": "Diodos, transistores, amplificadores operacionales, filtros activos y etapas de sensor."},
+            {"book": "analog"},
             {"planned": "Electrónica de potencia", "summary": "Reguladores, convertidores conmutados, motores, baterías, disipación y seguridad."},
             {"planned": "Diseño de placas", "summary": "KiCad, hojas de datos, masas, ruido, interferencias, fabricación y soldadura SMD."},
             {"planned": "Señales y control", "summary": "Fourier, Laplace, muestreo, realimentación y PID."},
