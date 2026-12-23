@@ -27,7 +27,8 @@ const processor = unified()
     themes: SHIKI_THEMES,
     defaultColor: false,
     langs: SHIKI_LANGS,
-    langAlias: { py: "python" },
+    // avr es C para el ATmega328P (con su propio comprobador) y arm, C para ARM que no se comprueba.
+    langAlias: { py: "python", avr: "c", arm: "c" },
     fallbackLanguage: "text",
   })
   .use(rehypeSections)

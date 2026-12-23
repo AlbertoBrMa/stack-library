@@ -98,3 +98,13 @@ describe("renderChapter", () => {
     expect(chapter.sections[0]?.slug).toBe("content-2");
   });
 });
+
+describe("renderChapter con otros lenguajes", () => {
+  it("resalta los bloques avr y arm como C", async () => {
+    const block = (lang: string) => renderChapter("c.md", `# T\n\n\`\`\`${lang}\nint main(void) { return 0; }\n\`\`\`\n`);
+    const [avr, arm, c, text] = await Promise.all([block("avr"), block("arm"), block("c"), block("text")]);
+    expect(avr.html).toBe(c.html);
+    expect(arm.html).toBe(c.html);
+    expect(avr.html).not.toBe(text.html);
+  });
+});
