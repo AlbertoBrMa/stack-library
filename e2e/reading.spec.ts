@@ -1,13 +1,15 @@
-import { existsSync, readdirSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { BOOK, CHAPTER, expect, overflowX, test } from "./fixtures";
 
 // Una tarjeta por cada carpeta de books/ con book.json: añadir un libro no rompe el test.
 const PUBLISHED_BOOKS = readdirSync("books").filter((dir) => existsSync(join("books", dir, "book.json"))).length;
+// Una estantería por área de library.json: añadir un área tampoco lo rompe.
+const AREAS = (JSON.parse(readFileSync(join("books", "library.json"), "utf8")) as { areas: unknown[] }).areas.length;
 
 test("la biblioteca agrupa por áreas y series y enlaza al libro", async ({ page, errors }) => {
   await page.goto("/");
-  await expect(page.locator("section.area")).toHaveCount(6);
+  await expect(page.locator("section.area")).toHaveCount(AREAS);
   await expect(page.locator(".book-card")).toHaveCount(PUBLISHED_BOOKS);
   await expect(page.locator(".planned-card").first()).toContainText("Próximamente");
   await expect(page.locator(".book-stats").first()).toBeVisible();
