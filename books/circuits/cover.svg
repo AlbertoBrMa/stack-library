@@ -1,0 +1,36 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: un circuito con una pila, una resistencia, un condensador y un LED encendido, con la corriente recorriéndolo, y debajo una onda senoidal de corriente alterna; un amperímetro en serie mide la corriente">
+  <g fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90 150 V70 H175"/>
+    <path d="M175 70 l10 -16 l20 32 l20 -32 l20 32 l20 -32 l10 16"/>
+    <path d="M275 70 H410 V128"/>
+    <path d="M410 182 V250 H370"/>
+    <path d="M330 250 H90 V176"/>
+    <path d="M300 70 V112 M300 138 V250"/>
+  </g>
+  <g stroke="var(--ink)" stroke-width="5" stroke-linecap="round">
+    <path d="M62 150 H118"/>
+    <path d="M74 172 H106" stroke-width="9"/>
+    <path d="M276 112 H324"/>
+    <path d="M276 138 H324"/>
+    <path d="M330 232 V268"/>
+  </g>
+  <path d="M370 230 L330 250 L370 270 Z" fill="var(--yel)" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke="var(--yel)" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M340 214 L354 196 M348 198 L354 196 L353 202"/>
+    <path d="M358 222 L374 204 M367 206 L374 204 L373 210"/>
+  </g>
+  <circle cx="410" cy="155" r="27" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="4"/>
+  <text x="410" y="163" font-family="ui-monospace, monospace" font-size="22" font-weight="700" text-anchor="middle" fill="var(--blue)">A</text>
+  <g fill="var(--blue)">
+    <path d="M140 62 l14 8 l-14 8 Z"/>
+    <path d="M340 62 l14 8 l-14 8 Z"/>
+    <path d="M200 242 l-14 8 l14 8 Z"/>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="16" fill="var(--mute)" text-anchor="middle">
+    <text x="225" y="40">R</text>
+    <text x="260" y="130">C</text>
+    <text x="44" y="156">+</text>
+  </g>
+  <path d="M40 330 C70 290 100 290 130 330 S190 370 220 330 S280 290 310 330 S370 370 400 330 S430 300 460 330" fill="none" stroke="var(--blue)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M40 330 H460" stroke="var(--mute)" stroke-width="2" stroke-dasharray="6 6"/>
+</svg>

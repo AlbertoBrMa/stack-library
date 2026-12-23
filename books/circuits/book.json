@@ -1,0 +1,15 @@
+{
+  "title": "Circuitos",
+  "subtitle": "De la ley de Ohm a la corriente alterna, con el multímetro en la mano: tensión, corriente y potencia, las leyes de Kirchhoff y el análisis de circuitos, condensadores y bobinas, la alterna, los filtros y la resonancia, y los primeros diodos y transistores. Con las matemáticas justas cuando hacen falta, prácticas de mesa con sus valores esperados y una avería que diagnosticar en cada una, cálculos en Python y simulaciones en ngspice que se comprueban, y siete proyectos: cuatro de mesa y tres simuladores propios.",
+  "topic": "circuitos eléctricos y electrónicos desde cero (continua, análisis de circuitos, condensadores y bobinas, alterna, filtros, diodos y transistores como interruptor)",
+  "note": "Primer libro de la serie de electrónica. Los valores esperados de las prácticas están calculados y simulados (ngspice 47), no medidos: tus medidas se parecerán, con las tolerancias que explica cada práctica. Los ejemplos de Python se han probado con CPython 3.14 y 3.15. Nada de este libro usa la red eléctrica de 230 V: solo pilas o fuentes de baja tensión.",
+  "color": "#a21caf",
+  "order": 11,
+  "parts": [
+    {"name": "Qué es la electricidad", "chapters": [1, 2, 3, 4, 5, 6]},
+    {"name": "Analizar circuitos de continua", "chapters": [7, 8, 9, 10, 11, 12]},
+    {"name": "Condensadores, bobinas y el tiempo", "chapters": [13, 14, 15, 16, 17, 18]},
+    {"name": "Corriente alterna", "chapters": [19, 20, 21, 22, 23, 24]},
+    {"name": "Diodos y transistores", "chapters": [25, 26, 27, 28]}
+  ]
+}

@@ -16,6 +16,24 @@
       ]
     },
     {
+      "id": "electronica",
+      "name": "Electrónica",
+      "description": "Construir, medir y reparar circuitos: de la ley de Ohm a los microcontroladores, la potencia y el diseño de placas.",
+      "series": [
+        {
+          "books": [
+            {"book": "circuits"},
+            {"planned": "Electrónica digital y microcontroladores", "summary": "Lógica, C en un microcontrolador, interrupciones, temporizadores, ADC, I2C, SPI, UART y RTOS."},
+            {"planned": "Electrónica analógica", "summary": "Diodos, transistores, amplificadores operacionales, filtros activos y etapas de sensor."},
+            {"planned": "Electrónica de potencia", "summary": "Reguladores, convertidores conmutados, motores, baterías, disipación y seguridad."},
+            {"planned": "Diseño de placas", "summary": "KiCad, hojas de datos, masas, ruido, interferencias, fabricación y soldadura SMD."},
+            {"planned": "Señales y control", "summary": "Fourier, Laplace, muestreo, realimentación y PID."},
+            {"planned": "Fiabilidad y reparación", "summary": "Diagnóstico de aparatos reales, tolerancias, fallos típicos y normativa."}
+          ]
+        }
+      ]
+    },
+    {
       "id": "lenguajes",
       "name": "Lenguajes y frameworks",
       "description": "Cada lenguaje por dentro y, después, sus frameworks: cómo funcionan, no solo cómo se usan.",
