@@ -45,7 +45,7 @@ jobs:
       - run: python tools/check_examples_c.py clang books/computer/chapters/*.md books/os/chapters/*.md books/digital/chapters/*.md
       # Los circuitos de los libros de electrónica se simulan con ngspice.
       - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ngspice
-      - run: python tools/check_examples_spice.py ngspice books/circuits/chapters/*.md
+      - run: python tools/check_examples_spice.py ngspice books/circuits/chapters/*.md books/digital/chapters/*.md
       - run: npm ci
       # Los ejemplos de JavaScript se ejecutan con el mismo Node que genera la web.
       - run: node tools/check_examples_js.ts node books/javascript/chapters/*.md
