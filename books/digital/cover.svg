@@ -1,0 +1,33 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: una señal de reloj cuadrada entra en una puerta lógica NAND, cuya salida llega a un microcontrolador; el microcontrolador enciende un LED a través de una resistencia">
+  <path d="M70 185 H45 V70 H80 V40 H130 V70 H180 V40 H230 V70 H280 V40 H330 V70 H380 V40 H430 V70 H460" fill="none" stroke="var(--blue)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 235 H70"/>
+    <path d="M70 160 H105 A50 50 0 0 1 105 260 H70 Z"/>
+    <circle cx="164" cy="210" r="8"/>
+    <path d="M172 210 H200"/>
+  </g>
+  <rect x="200" y="140" width="130" height="200" rx="8" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="4"/>
+  <circle cx="265" cy="158" r="7" fill="none" stroke="var(--blue)" stroke-width="3"/>
+  <g stroke="var(--ink)" stroke-width="5" stroke-linecap="round">
+    <path d="M186 180 H200 M186 240 H200 M186 270 H200 M186 300 H200 M186 330 H200"/>
+    <path d="M330 210 H344"/>
+    <path d="M330 180 H344 M330 240 H344 M330 270 H344 M330 300 H344 M330 330 H344"/>
+  </g>
+  <g fill="var(--blue)">
+    <rect x="232" y="200" width="66" height="66" rx="4" opacity="0.35"/>
+    <rect x="248" y="216" width="34" height="34" rx="3"/>
+  </g>
+  <g fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M344 210 H360"/>
+    <path d="M360 210 l6 -12 l12 24 l12 -24 l12 24 l6 -12"/>
+    <path d="M408 210 H420 V240"/>
+    <path d="M420 284 V320"/>
+    <path d="M398 320 H442 M406 332 H434 M414 344 H426"/>
+  </g>
+  <path d="M400 240 H440 L420 280 Z" fill="var(--yel)" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M400 282 H440" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="var(--yel)" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M448 250 L466 238 M460 238 L466 238 L464 244"/>
+    <path d="M450 268 L468 256 M462 256 L468 256 L466 262"/>
+  </g>
+</svg>

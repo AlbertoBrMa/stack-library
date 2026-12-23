@@ -1,0 +1,15 @@
+{
+  "title": "Electrónica digital y microcontroladores",
+  "subtitle": "De la puerta lógica de verdad, con sus tensiones y sus retardos, al microcontrolador programado en C sin capas intermedias: lógica CMOS, biestables y máquinas de estados, el ATmega328P registro a registro, interrupciones, temporizadores y PWM, el ADC, UART, SPI e I2C, la arquitectura del firmware y un RTOS por dentro. Con prácticas de mesa y una avería en cada una, y todo el código comprobado en un simulador del chip.",
+  "topic": "electrónica digital y microcontroladores desde cero (lógica CMOS, circuitos secuenciales, el ATmega328P programado en C con avr-gcc, interrupciones, temporizadores, ADC, UART, SPI, I2C, firmware y RTOS)",
+  "note": "Segundo libro de la serie de electrónica: sigue a Circuitos. El código del ATmega328P se ha compilado con avr-gcc 16 y ejecutado en el simulador simavr; los valores esperados de las prácticas están calculados o simulados, no medidos. Los ejemplos de Python se han probado con CPython 3.14 y 3.15. Nada de este libro usa la red eléctrica de 230 V.",
+  "color": "#0e7490",
+  "order": 12,
+  "parts": [
+    {"name": "La lógica, vista eléctricamente", "chapters": [1, 2, 3, 4, 5, 6, 7, 8]},
+    {"name": "El microcontrolador", "chapters": [9, 10, 11, 12, 13, 14, 15]},
+    {"name": "Lo analógico desde el chip", "chapters": [16, 17, 18]},
+    {"name": "Comunicaciones", "chapters": [19, 20, 21, 22, 23]},
+    {"name": "Firmware de verdad", "chapters": [24, 25, 26, 27, 28]}
+  ]
+}
