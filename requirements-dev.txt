@@ -1,17 +1,22 @@
 ruff>=0.17
 mypy>=2.4
 pre-commit>=4.7
-pydantic>=2.14
 pytest>=9.2
-fastapi[standard]>=0.165
-sqlalchemy>=2.0
+# Versiones con las que se escribieron y comprobaron los libros: una versión nueva puede cambiar
+# salidas anotadas (mensajes, expresiones regulares internas, números de versión).
+pydantic==2.14.4
+pydantic-core==2.50.5
+pydantic-settings==2.16.3
+fastapi[standard]==0.165.0
+starlette==1.10.0
+sqlalchemy==2.1.9
 aiosqlite>=0.21
 pyjwt>=2.10
 pwdlib[argon2]>=0.2
 greenlet>=3.2
-alembic>=1.20
-psycopg[binary,pool]>=3.3
-django>=6.1
-djangorestframework>=3.18
-django-ninja>=1.8
+alembic==1.20.1
+psycopg[binary,pool]==3.3.9
+django==6.1.3
+djangorestframework==3.18.3
+django-ninja==1.8.0
 pytest-django>=4.14
