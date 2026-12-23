@@ -71,7 +71,7 @@ jobs:
     runs-on: ubuntu-latest
     container: archlinux:base
     steps:
-      - run: pacman -Syu --noconfirm --needed avr-gcc avr-libc gcc make git python libelf pkgconf
+      - run: pacman -Syu --noconfirm --needed avr-gcc avr-libc gcc make git python libelf pkgconf which
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Compilar simavr
         run: |
