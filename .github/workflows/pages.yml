@@ -41,8 +41,8 @@ jobs:
         env:
           LIBRO_PG_DSN: postgresql://postgres:libro@127.0.0.1:55433/libro
       # Los ejemplos de C se compilan y se ejecutan con GCC y con Clang.
-      - run: python tools/check_examples_c.py gcc books/computer/chapters/*.md books/os/chapters/*.md
-      - run: python tools/check_examples_c.py clang books/computer/chapters/*.md books/os/chapters/*.md
+      - run: python tools/check_examples_c.py gcc books/computer/chapters/*.md books/os/chapters/*.md books/digital/chapters/*.md
+      - run: python tools/check_examples_c.py clang books/computer/chapters/*.md books/os/chapters/*.md books/digital/chapters/*.md
       # Los circuitos de los libros de electrónica se simulan con ngspice.
       - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ngspice
       - run: python tools/check_examples_spice.py ngspice books/circuits/chapters/*.md
@@ -65,8 +65,23 @@ jobs:
         with:
           path: dist
 
+  # Los ejemplos del ATmega328P se compilan con avr-gcc y se simulan con simavr. Ubuntu trae un
+  # avr-gcc 7, sin C17: se usa Arch Linux, con el mismo avr-gcc que el autor.
+  avr:
+    runs-on: ubuntu-latest
+    container: archlinux:base
+    steps:
+      - run: pacman -Syu --noconfirm --needed avr-gcc avr-libc gcc make git python libelf pkgconf
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Compilar simavr
+        run: |
+          git clone https://github.com/buserror/simavr.git /opt/simavr
+          git -C /opt/simavr checkout 56ceb63de7a9529f24eddd3f5114c6a38fb3a1ae
+          make -C /opt/simavr build-simavr RELEASE=1
+      - run: python tools/check_examples_avr.py /opt/simavr books/digital/chapters/*.md
+
   deploy:
-    needs: build
+    needs: [build, avr]
     runs-on: ubuntu-latest
     permissions:
       pages: write
