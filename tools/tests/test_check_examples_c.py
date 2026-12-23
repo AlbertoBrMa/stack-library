@@ -75,7 +75,7 @@ def test_fails_on_wrong_output_warnings_and_unexpected_exit(
         HELLO.replace("// => 42", "// => 41"),
         "int main(void) { int unused; return 0; }",
         "int main(void) { return 1; }",
-        '// archivo: ../fuera.h\nint x;',
+        "// archivo: ../fuera.h\nint x;",
         "// archivo: suelto.c\nint f(void) { return nada; }",
         "// código-salida: tres\nint main(void) { return 3; }",
         "#include <stdio.h>\nint main(void) { return getchar() == EOF ? 0 : 1; }",
