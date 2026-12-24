@@ -1,41 +1,61 @@
 ---
-// Estantería decorativa de la portada: un lomo por libro publicado, con su color y una altura que
-// crece con el número de páginas.
+// Balda de pared del héroe: los libros publicados, de pie tras un sujetalibros, uno inclinado y los
+// últimos tumbados en una pila (el más largo abajo, como se apilan de verdad).
 import type { Book } from "../lib/books";
 import { bookUrl } from "../lib/paths";
+import { spineGeometry } from "../lib/spines";
+import "../styles/bookcase.css";
+import "../styles/hero-shelf.css";
+import Spine from "./Spine.astro";
 
 interface Props {
   books: Book[];
 }
 
-const MIN_HEIGHT = 62;
-const MAX_HEIGHT = 100;
-const WIDTHS = [34, 30, 38, 32, 36];
+const LYING_BOOKS = 4;
+const MIN_UPRIGHT = 3;
 
 const { books } = Astro.props;
-const maxPages = Math.max(1, ...books.map((book) => book.pages));
-const spines = books.map((book, i) => ({
-  href: bookUrl(book.id),
-  title: book.meta.title,
-  color: book.meta.color,
-  height: Math.round(MIN_HEIGHT + ((MAX_HEIGHT - MIN_HEIGHT) * book.pages) / maxPages),
-  width: WIDTHS[i % WIDTHS.length] ?? WIDTHS[0],
-}));
+const lyingCount = Math.min(LYING_BOOKS, Math.max(0, books.length - MIN_UPRIGHT));
+const standing = books.slice(0, books.length - lyingCount);
+const leaning = standing.length > MIN_UPRIGHT ? standing.at(-1) : undefined;
+const upright = leaning ? standing.slice(0, -1) : standing;
+const lengthOf = (book: Book): number => spineGeometry(book.id, book.pages).heightFactor;
+const lying = books.slice(books.length - lyingCount).sort((a, b) => lengthOf(b) - lengthOf(a));
+const lyingStyle = (book: Book): string => {
+  const geometry = spineGeometry(book.id, book.pages);
+  return `--wn: ${String(geometry.width)}; --hf: ${String(geometry.heightFactor)}`;
+};
 ---
 
 <nav class="hero-shelf" aria-label="Libros publicados">
-  <div class="hero-shelf-row">
+  <div class="hero-row">
+    <span class="bookend hero-bookend" aria-hidden="true"></span>
     {
-      spines.map((spine) => (
-        <a
-          class="spine"
-          href={spine.href}
-          style={`--spine: ${spine.color}; --h: ${String(spine.height)}%; --w: ${String(spine.width)}px`}
-        >
-          <span class="spine-title">{spine.title}</span>
+      upright.map((book) => (
+        <a class="hero-book" href={bookUrl(book.id)}>
+          <Spine book={book} />
         </a>
       ))
     }
+    {
+      leaning && (
+        <a class="hero-book hero-leaning" href={bookUrl(leaning.id)} style={lyingStyle(leaning)}>
+          <Spine book={leaning} />
+        </a>
+      )
+    }
+    {
+      lying.length > 0 && (
+        <span class="hero-stack">
+          {lying.map((book) => (
+            <a class="hero-book hero-lying" href={bookUrl(book.id)} style={lyingStyle(book)}>
+              <Spine book={book} />
+            </a>
+          ))}
+        </span>
+      )
+    }
   </div>
-  <div class="hero-shelf-board" aria-hidden="true"></div>
+  <div class="shelf-board hero-board" aria-hidden="true"></div>
 </nav>

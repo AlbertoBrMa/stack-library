@@ -1,9 +1,12 @@
 ---
+// Libro publicado en la estantería: el lomo es el enlace a la portada del libro y, al pasar el ratón
+// o con el foco, el libro sale de la balda y aparece su ficha (catálogo, progreso y «Continuar»).
 import type { Book } from "../lib/books";
 import { CLASSES } from "../lib/dom-names";
 import { plural } from "../lib/library";
 import { bookUrl } from "../lib/paths";
 import "../styles/book-card.css";
+import Spine from "./Spine.astro";
 
 interface Props {
   book: Book;
@@ -15,6 +18,7 @@ const href = bookUrl(book.id);
 // Por clave de capítulo: [ruta del capítulo, título].
 const chapterTitles = JSON.stringify(Object.fromEntries(book.chapters.map((c) => [c.key, [c.slug, c.title]])));
 const stats = `${plural(book.chapters.length, "capítulo", "capítulos")} · ~${String(book.pages)} págs.`;
+const ids = { title: `lomo-${book.id}`, stats: `lomo-${book.id}-datos`, progress: `lomo-${book.id}-progreso` };
 ---
 
 <article
@@ -25,17 +29,19 @@ const stats = `${plural(book.chapters.length, "capítulo", "capítulos")} · ~${
   data-book-url={href}
   data-total={book.chapters.length}
   data-chapters={chapterTitles}
+  data-progress="none"
 >
-  <div class="book-art" aria-hidden="true">
-    {book.coverSvg ? <Fragment set:html={book.coverSvg} /> : <span class="book-monogram">{book.meta.title.charAt(0)}</span>}
-  </div>
-  <div class="book-body">
-    <p class="book-stats"><span class="book-step">{step}</span>{stats}</p>
-    <h3 class="book-title"><a class="book-link" href={href}>{book.meta.title}</a></h3>
+  <a class="book-link" href={href} aria-labelledby={`${ids.title} ${ids.stats} ${ids.progress}`}>
+    <Spine book={book} step={step} titleId={ids.title} />
+    <span class="spine-ribbon" aria-hidden="true"></span>
+  </a>
+  <div class={CLASSES.bookSheet}>
+    <p class="book-stats"><span class="book-step" aria-hidden="true">{step}</span><span id={ids.stats}>{stats}</span></p>
+    <a class="sheet-title" href={href} tabindex="-1">{book.meta.title}</a>
     <p class="book-subtitle">{book.meta.subtitle}</p>
     <div class="book-progress">
       <span class="progress-track"><span class={CLASSES.progressFill}></span></span>
-      <span class={CLASSES.progressLabel}>Sin empezar</span>
+      <span class={CLASSES.progressLabel} id={ids.progress}>Sin empezar</span>
     </div>
     <a class:list={["btn", CLASSES.continueLink]} href={href} hidden>Continuar</a>
   </div>

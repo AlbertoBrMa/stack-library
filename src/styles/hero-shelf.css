@@ -1,0 +1,131 @@
+/*
+ * Balda de pared del héroe. Todas las medidas escalan con el ancho de su caja (--u sale de unidades
+ * de contenedor), así la fila cabe entera sin recortar los lomos; nunca crece por encima del tamaño
+ * de la estantería de abajo.
+ */
+.hero-shelf {
+  position: relative;
+  container-type: inline-size;
+}
+
+.hero-row {
+  --u: min(1px, 0.155cqi);
+  --book-h: 232;
+  --title-size: 11.5;
+  --wscale: 0.74;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: calc(2 * var(--u));
+  padding: 24px 0 5px;
+}
+
+.hero-book {
+  position: relative;
+  display: block;
+  flex: none;
+  border-radius: 3px;
+  text-decoration: none;
+  transition: transform 0.25s var(--ease);
+}
+
+.hero-book:hover,
+.hero-book:focus-visible {
+  transform: translateY(calc(-10 * var(--u)));
+}
+
+.hero-book:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.hero-bookend {
+  margin: 0 calc(4 * var(--u)) 0 0;
+}
+
+.hero-bookend::after {
+  right: 100%;
+  left: auto;
+}
+
+/* Apoyado en el libro anterior: gira sobre su esquina inferior izquierda. */
+.hero-leaning {
+  margin-left: calc(var(--book-h) * var(--hf) * var(--u) * 0.15);
+  transform-origin: bottom left;
+  rotate: -8deg;
+}
+
+.hero-leaning:hover,
+.hero-leaning:focus-visible {
+  transform: none;
+  rotate: -5deg;
+}
+
+.hero-stack {
+  display: flex;
+  flex: none;
+  flex-direction: column-reverse;
+  align-items: center;
+  margin-left: calc(14 * var(--u));
+}
+
+.hero-lying {
+  --book-h: 196;
+  width: calc(var(--book-h) * var(--hf) * var(--u));
+  height: calc(var(--wn) * var(--wscale) * var(--u));
+}
+
+.hero-lying .spine {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  rotate: 90deg;
+}
+
+.hero-lying:nth-child(2) {
+  margin-left: calc(10 * var(--u));
+}
+
+.hero-lying:nth-child(3) {
+  margin-right: calc(12 * var(--u));
+}
+
+.hero-lying:hover,
+.hero-lying:focus-visible {
+  transform: translateX(calc(8 * var(--u)));
+}
+
+.hero-board {
+  height: 18px;
+  margin: 0;
+  border-radius: 2px;
+  box-shadow:
+    0 2px 3px rgba(0, 0, 0, 0.25),
+    0 18px 22px -10px rgba(40, 20, 5, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-book {
+    transition: none;
+  }
+
+  .hero-book:hover,
+  .hero-book:focus-visible {
+    transform: none;
+  }
+}
+
+@media (max-width: 899px) {
+  .hero-shelf {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 599px) {
+  .hero-shelf {
+    display: none;
+  }
+}

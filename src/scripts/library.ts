@@ -31,6 +31,7 @@ function renderCard({ card, progress }: CardState): void {
   const summary = describeProgress(progress.read.filter((key) => chapters.has(key)).length, Number(card.dataset["total"]) || 0);
   const fill = card.querySelector<HTMLElement>(SELECTORS.progressFill);
   const label = card.querySelector<HTMLElement>(SELECTORS.progressLabel);
+  card.dataset["progress"] = summary.state;
   if (fill) {
     fill.style.width = `${String(summary.percent)}%`;
   }

@@ -1,4 +1,11 @@
 ---
+// Libro previsto: una maqueta forrada de papel kraft que guarda su sitio en la balda. No es un
+// enlace porque el libro aún no existe; su ficha solo se ve al pasar el ratón.
+import { CLASSES } from "../lib/dom-names";
+import { plannedGeometry } from "../lib/spines";
+import "../styles/book-card.css";
+import "../styles/planned.css";
+
 interface Props {
   title: string;
   summary: string;
@@ -6,10 +13,18 @@ interface Props {
 }
 
 const { title, summary, step } = Astro.props;
+const geometry = plannedGeometry(title);
 ---
 
-<article class="planned-card">
-  <p class="book-stats"><span class="book-step">{step}</span>Próximamente</p>
-  <h3 class="book-title">{title}</h3>
-  {summary && <p class="book-subtitle">{summary}</p>}
+<article class={CLASSES.plannedCard} style={`--wn: ${String(geometry.width)}; --hf: ${String(geometry.heightFactor)}`}>
+  <span class="spine spine-planned">
+    <span class="spine-title">{title}</span>
+    <span class="planned-label">Próximamente</span>
+  </span>
+  {summary && <span class="sr-only">{summary}</span>}
+  <div class={CLASSES.bookSheet} aria-hidden="true">
+    <p class="book-stats"><span class="book-step">{step}</span>Próximamente</p>
+    <p class="sheet-title">{title}</p>
+    {summary && <p class="book-subtitle">{summary}</p>}
+  </div>
 </article>

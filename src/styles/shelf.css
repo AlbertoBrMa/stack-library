@@ -2,8 +2,7 @@
   margin: 48px 0 8px;
 }
 
-.area-nav-title,
-.series-name {
+.area-nav-title {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -15,8 +14,7 @@
   text-transform: uppercase;
 }
 
-.area-nav-title::after,
-.series-name::after {
+.area-nav-title::after {
   flex: 1;
   height: 1px;
   background: var(--line);
@@ -67,17 +65,38 @@
   font-size: 0.82rem;
 }
 
-.area {
+/*
+ * Las áreas forman una pared de muebles: cada mueble mide lo que sus libros (el ancho de la cabecera
+ * no cuenta, por contain) y los de una misma fila crecen hasta llenarla, con los muebles alineados
+ * abajo aunque las cabeceras tengan alturas distintas.
+ */
+.library-wall {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 64px 36px;
   padding-top: 72px;
-  scroll-margin-top: 0;
+}
+
+.area {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+  max-width: 100%;
+  scroll-margin-top: 24px;
+}
+
+.area .bookcase {
+  margin-top: auto;
 }
 
 .area-head {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: baseline;
-  gap: 4px 20px;
-  margin-bottom: 28px;
+  gap: 4px 16px;
+  margin-bottom: 24px;
+  contain: inline-size;
   padding-bottom: 18px;
   border-bottom: 1px solid var(--line-strong);
 }
@@ -90,7 +109,7 @@
 .area-head h2 {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(1.7rem, 3.4vw, 2.3rem);
+  font-size: clamp(1.5rem, 2.6vw, 1.9rem);
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.02em;
@@ -108,19 +127,14 @@
   white-space: nowrap;
 }
 
-.series + .series {
-  margin-top: 36px;
-}
-
-.series-books {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
-  gap: 22px;
-}
-
 @media (max-width: 599px) {
-  .area {
+  .library-wall {
+    gap: 56px;
     padding-top: 56px;
+  }
+
+  .area {
+    flex-basis: 100%;
   }
 
   .area-head {
@@ -129,22 +143,6 @@
 
   .area-head .area-count {
     display: none;
-  }
-
-  .series-books {
-    grid-template-columns: none;
-    grid-auto-columns: 74%;
-    grid-auto-flow: column;
-    gap: 14px;
-    margin: 0 -16px;
-    padding: 4px 16px 16px;
-    overflow-x: auto;
-    scroll-padding-inline: 16px;
-    scroll-snap-type: x mandatory;
-  }
-
-  .series-books > * {
-    scroll-snap-align: start;
   }
 }
 

@@ -1,6 +1,9 @@
 ---
+// Un área de la biblioteca es un mueble: cada serie es una balda con sus libros de pie, en orden de
+// lectura, y un sujetalibros al final.
 import { countEntries, plural } from "../lib/library";
 import type { Area } from "../lib/shelves";
+import "../styles/bookcase.css";
 import BookCard from "./BookCard.astro";
 import PlannedCard from "./PlannedCard.astro";
 
@@ -23,20 +26,23 @@ const counts = countEntries(area.series);
     </div>
     <p class="area-count">{plural(counts.books, "libro", "libros")}</p>
   </header>
-  {
-    area.series.map((series) => (
-      <div class="series">
-        {series.name && <p class="series-name">{series.name}</p>}
-        <div class="series-books" role="group" aria-label={series.name || area.name}>
-          {series.entries.map((entry, i) =>
-            entry.kind === "book" ? (
-              <BookCard book={entry.book} step={i + 1} />
-            ) : (
-              <PlannedCard title={entry.title} summary={entry.summary} step={i + 1} />
-            ),
-          )}
+  <div class="bookcase">
+    {
+      area.series.map((series) => (
+        <div class="shelf">
+          <div class="series-books" role="group" aria-label={series.name || area.name}>
+            {series.entries.map((entry, i) =>
+              entry.kind === "book" ? (
+                <BookCard book={entry.book} step={i + 1} />
+              ) : (
+                <PlannedCard title={entry.title} summary={entry.summary} step={i + 1} />
+              ),
+            )}
+            <span class="bookend" aria-hidden="true" />
+          </div>
+          <div class="shelf-board">{series.name && <p class="series-name">{series.name}</p>}</div>
         </div>
-      </div>
-    ))
-  }
+      ))
+    }
+  </div>
 </section>

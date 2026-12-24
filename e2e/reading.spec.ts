@@ -7,14 +7,24 @@ const PUBLISHED_BOOKS = readdirSync("books").filter((dir) => existsSync(join("bo
 // Una estantería por área de library.json: añadir un área tampoco lo rompe.
 const AREAS = (JSON.parse(readFileSync(join("books", "library.json"), "utf8")) as { areas: unknown[] }).areas.length;
 
-test("la biblioteca agrupa por áreas y series y enlaza al libro", async ({ page, errors }) => {
+test("la biblioteca agrupa por áreas y series y enlaza al libro", async ({ page, errors }, info) => {
   await page.goto("/");
   await expect(page.locator("section.area")).toHaveCount(AREAS);
   await expect(page.locator(".book-card")).toHaveCount(PUBLISHED_BOOKS);
   await expect(page.locator(".planned-card").first()).toContainText("Próximamente");
-  await expect(page.locator(".book-stats").first()).toBeVisible();
   const python = page.locator('.book-card[data-book="python"]');
   await expect(python.locator(".book-stats")).toContainText("23 capítulos");
+  await expect(python.getByRole("link", { name: /Python por dentro.*23 capítulos.*Sin empezar/ })).toBeVisible();
+  // La ficha del libro sale al pasar el ratón; en móvil no hay ficha y el lomo abre el libro.
+  if (info.project.name === "desktop") {
+    await python.locator(".book-link").hover();
+    await expect(python.locator(".book-sheet")).toBeVisible();
+    expect(await overflowX(page)).toBe(0);
+  } else {
+    await expect(python.locator(".book-sheet")).toBeHidden();
+    // Si algo es más ancho que la pantalla, el navegador móvil ensancha la ventana de diseño.
+    expect(await page.evaluate(() => window.innerWidth)).toBe(page.viewportSize()?.width);
+  }
   await expect(python.locator(".progress-label")).toHaveText("Sin empezar");
   await expect(python.locator(".book-continue")).toBeHidden();
   await expect(page.locator("#continue-reading")).toBeHidden();
@@ -32,6 +42,7 @@ test("la biblioteca muestra el progreso y Sigue leyendo tras abrir un capítulo"
   const python = page.locator('.book-card[data-book="python"]');
   await expect(python.locator(".progress-label")).toHaveText("Sin empezar");
   await expect(python.locator(".book-continue")).toContainText("Continuar:");
+  await expect(python).toHaveAttribute("data-progress", "none");
   await recent.getByRole("link").click();
   await expect(page).toHaveURL(/cap-06\/$/);
   expect(errors).toEqual([]);
@@ -65,6 +76,11 @@ test("marcar como leído actualiza el contador y Continuar", async ({ page, erro
   await expect(page.locator('.toc-link[data-chapter="2"]')).toHaveClass(/is-read/);
   await page.goto(BOOK);
   await expect(page.locator("#continue-btn")).toHaveText("Continuar: Todo es un objeto");
+  await page.goto("/");
+  const python = page.locator('.book-card[data-book="python"]');
+  await expect(python).toHaveAttribute("data-progress", "started");
+  await expect(python.locator(".spine-ribbon")).toBeVisible();
+  await expect(python.locator(".progress-label")).toHaveText("1 de 23 capítulos leídos");
   expect(errors).toEqual([]);
 });
 

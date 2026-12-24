@@ -1,0 +1,59 @@
+/*
+ * Libro previsto: una maqueta forrada de papel kraft, sin dorados ni sello, con el título escrito a
+ * mano y una etiqueta de «Próximamente». Se ve que guarda el sitio, no que ya exista.
+ */
+/* Doble clase: tiene que ganar al relleno general de .spine. */
+.spine.spine-planned {
+  --kraft: #d6c09a;
+  --kraft-ink: #4a3a22;
+  --title-size: 13.5;
+  padding: calc(14 * var(--u)) 2px calc(110 * var(--u));
+  border-radius: 2px;
+  background:
+    linear-gradient(90deg, rgba(60, 40, 15, 0.28), transparent 12%, transparent 80%, rgba(60, 40, 15, 0.3)),
+    repeating-linear-gradient(97deg, rgba(90, 60, 25, 0.06) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(8deg, rgba(255, 250, 235, 0.1) 0 1px, transparent 1px 5px),
+    var(--kraft);
+  color: var(--kraft-ink);
+  box-shadow:
+    4px 0 6px -3px rgba(0, 0, 0, 0.4),
+    -1px 0 1px rgba(0, 0, 0, 0.25);
+}
+
+@media (prefers-color-scheme: dark) {
+  .spine.spine-planned {
+    --kraft: #5d4c33;
+    --kraft-ink: #e9dcc0;
+  }
+}
+
+.spine-planned .spine-title {
+  font-style: italic;
+  font-weight: 500;
+  text-shadow: none;
+}
+
+.planned-label {
+  position: absolute;
+  bottom: calc(10 * var(--u));
+  left: 50%;
+  padding: calc(6 * var(--u)) 2px;
+  border: 1px dashed color-mix(in srgb, var(--kraft-ink) 55%, transparent);
+  border-radius: 2px;
+  background: color-mix(in srgb, #fffdf7 55%, transparent);
+  font: 700 calc(9 * var(--u)) / 1 var(--font-sans);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transform: translateX(-50%) rotate(180deg);
+  writing-mode: vertical-rl;
+}
+
+@media (prefers-color-scheme: dark) {
+  .planned-label {
+    background: color-mix(in srgb, #000000 18%, transparent);
+  }
+}
+
+.planned-card .book-sheet {
+  border-style: dashed;
+}

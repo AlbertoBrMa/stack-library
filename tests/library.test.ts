@@ -3,17 +3,17 @@ import { countEntries, describeProgress, libraryTotals, pickMostRecent, plural }
 
 describe("describeProgress", () => {
   it("dice «Sin empezar» si no hay nada leído o el libro está vacío", () => {
-    expect(describeProgress(0, 23)).toEqual({ percent: 0, label: "Sin empezar" });
-    expect(describeProgress(3, 0)).toEqual({ percent: 0, label: "Sin empezar" });
+    expect(describeProgress(0, 23)).toEqual({ percent: 0, label: "Sin empezar", state: "none" });
+    expect(describeProgress(3, 0)).toEqual({ percent: 0, label: "Sin empezar", state: "none" });
   });
 
   it("calcula el porcentaje redondeado y el texto intermedio", () => {
-    expect(describeProgress(5, 23)).toEqual({ percent: 22, label: "5 de 23 capítulos leídos" });
+    expect(describeProgress(5, 23)).toEqual({ percent: 22, label: "5 de 23 capítulos leídos", state: "started" });
   });
 
   it("dice «Terminado» al completar y no pasa del total", () => {
-    expect(describeProgress(23, 23)).toEqual({ percent: 100, label: "Terminado" });
-    expect(describeProgress(30, 23)).toEqual({ percent: 100, label: "Terminado" });
+    expect(describeProgress(23, 23)).toEqual({ percent: 100, label: "Terminado", state: "done" });
+    expect(describeProgress(30, 23)).toEqual({ percent: 100, label: "Terminado", state: "done" });
   });
 });
 

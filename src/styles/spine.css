@@ -1,0 +1,185 @@
+/*
+ * Lomo de libro encuadernado. Las medidas van en unidades de diseño multiplicadas por --u, que cada
+ * mueble define (estantería, héroe, móvil): --wn es el grosor, --hf la altura relativa y --book-h la
+ * altura de la balda. El título va sobre --cloth, un tono oscurecido del color del libro (spines.ts
+ * comprueba su contraste con --spine-ink).
+ */
+.spine {
+  --spine-ink: var(--ink-light);
+  --gilt: rgba(226, 192, 110, 0.9);
+  --gilt-soft: rgba(226, 192, 110, 0.55);
+  --tone: var(--cloth);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--wn) * var(--wscale, 1) * var(--u));
+  height: calc(var(--book-h) * var(--hf) * var(--u));
+  padding: calc(28 * var(--u)) 3px calc(48 * var(--u));
+  overflow: hidden;
+  border-radius: 3px 3px 2px 2px / 2px 2px 1px 1px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.45) 0%,
+      rgba(0, 0, 0, 0.12) 5%,
+      rgba(255, 255, 255, 0.16) 13%,
+      rgba(255, 255, 255, 0.05) 25%,
+      transparent 36%,
+      transparent 62%,
+      rgba(0, 0, 0, 0.16) 84%,
+      rgba(0, 0, 0, 0.48) 100%
+    ),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.07), transparent 22%, transparent 75%, rgba(0, 0, 0, 0.14)),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.05) 0 1px, transparent 1px 3px),
+    var(--tone);
+  color: var(--spine-ink);
+  box-shadow:
+    5px 0 7px -3px rgba(0, 0, 0, 0.5),
+    -1px 0 1px rgba(0, 0, 0, 0.35);
+}
+
+@media (prefers-color-scheme: dark) {
+  .spine {
+    --spine-ink: var(--ink-dark);
+    --gilt: rgba(196, 164, 98, 0.75);
+    --gilt-soft: rgba(196, 164, 98, 0.45);
+    --tone: var(--cloth-dark);
+  }
+}
+
+.spine-title {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+  min-height: 0;
+  max-height: 100%;
+  overflow: hidden;
+  font: 600 calc(var(--title-size) * var(--u)) / 1.12 var(--font-serif);
+  letter-spacing: 0.01em;
+  text-align: center;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.45);
+  text-wrap: balance;
+  transform: rotate(180deg);
+  writing-mode: vertical-rl;
+}
+
+/* Cabezadas: el cordoncillo de seda a rayas que asoma arriba y abajo del lomo. */
+.spine-cap {
+  position: absolute;
+  right: 9%;
+  left: 9%;
+  height: 3px;
+  background: repeating-linear-gradient(90deg, #9e2f37 0 2px, #efe2c4 2px 4px);
+  opacity: 0.85;
+}
+
+.spine-cap-top {
+  top: 0;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.4);
+}
+
+.spine-cap-bottom {
+  bottom: 0;
+  box-shadow: 0 -1px 1px rgba(0, 0, 0, 0.4);
+}
+
+.spine-seal {
+  position: absolute;
+  bottom: calc(13 * var(--u));
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: calc(21 * var(--u));
+  height: calc(21 * var(--u));
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #f3dc9a, #c9a24e 58%, #94722d);
+  color: #2e2008;
+  font: 700 calc(11 * var(--u)) / 1 var(--font-mono);
+  box-shadow:
+    inset 0 0 0 1px rgba(60, 40, 10, 0.45),
+    0 1px 1px rgba(0, 0, 0, 0.4);
+  translate: -50% 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .spine-seal {
+    background: radial-gradient(circle at 35% 30%, #d6bd82, #a8874a 58%, #76592a);
+  }
+}
+
+/* Acabados: el pseudo-elemento ::before decora la cabeza del lomo y ::after el pie. */
+.spine::before,
+.spine::after {
+  position: absolute;
+  right: 0;
+  left: 0;
+  content: "";
+}
+
+.spine[data-finish="filetes"]::before,
+.spine[data-finish="filetes"]::after {
+  height: 6px;
+  background: linear-gradient(180deg, var(--gilt) 0 1.5px, transparent 1.5px 4px, var(--gilt-soft) 4px 5px, transparent 5px);
+}
+
+.spine[data-finish="filetes"]::before {
+  top: calc(12 * var(--u));
+}
+
+.spine[data-finish="filetes"]::after {
+  bottom: calc(40 * var(--u));
+  transform: scaleY(-1);
+}
+
+/* Tejuelo: una pieza de piel más oscura con el título, enmarcada por filetes. */
+.spine[data-finish="tejuelo"]::before {
+  top: calc(22 * var(--u));
+  bottom: calc(42 * var(--u));
+  border-block: 2px double var(--gilt);
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 0.12));
+}
+
+.spine[data-finish="tejuelo"]::after {
+  top: calc(10 * var(--u));
+  bottom: calc(36 * var(--u));
+  border-block: 1px solid var(--gilt-soft);
+}
+
+/* Nervios: los cordones del cosido, en relieve bajo la tela. */
+.spine[data-finish="nervios"]::before,
+.spine[data-finish="nervios"]::after {
+  height: 16px;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.4) 0 1px,
+      rgba(255, 255, 255, 0.24) 1px 2px,
+      rgba(255, 255, 255, 0.07) 2px 4px,
+      rgba(0, 0, 0, 0.32) 4px 6px,
+      transparent 6px 10px,
+      rgba(0, 0, 0, 0.4) 10px 11px,
+      rgba(255, 255, 255, 0.24) 11px 12px,
+      rgba(255, 255, 255, 0.07) 12px 14px,
+      rgba(0, 0, 0, 0.32) 14px 16px
+    );
+}
+
+.spine[data-finish="nervios"]::before {
+  top: calc(8 * var(--u));
+}
+
+.spine[data-finish="nervios"]::after {
+  bottom: calc(36 * var(--u));
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

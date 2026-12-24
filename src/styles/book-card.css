@@ -1,91 +1,130 @@
+/* Libro publicado en la balda (lomo, marcapáginas) y su ficha de catálogo. */
 .book-card,
 .planned-card {
   position: relative;
   display: flex;
-  flex-direction: column;
-  min-width: 0;
-  border-radius: var(--radius);
+  flex: none;
+  align-items: flex-end;
 }
 
-.book-card {
-  --spine-soft: color-mix(in srgb, var(--spine) 11%, var(--card));
-  overflow: hidden;
-  border: 1px solid var(--line);
-  background: var(--card);
-  box-shadow: var(--shadow);
-  transition: transform 0.2s var(--ease), box-shadow 0.2s ease;
+.book-card:hover,
+.book-card:focus-within,
+.planned-card:hover {
+  z-index: 6;
 }
 
-@media (prefers-color-scheme: dark) {
-  .book-card {
-    --spine-soft: color-mix(in srgb, var(--spine) 24%, var(--card));
-  }
+.book-link {
+  position: relative;
+  display: block;
+  border-radius: 3px;
+  isolation: isolate;
+  text-decoration: none;
+  transition: transform 0.25s var(--ease), filter 0.25s ease;
 }
 
-.book-card:hover {
-  box-shadow: var(--shadow-lg);
-  transform: translateY(-4px);
+.book-card:hover .book-link,
+.book-link:focus-visible {
+  filter: brightness(1.06);
+  transform: translateY(calc(-14 * var(--u)));
+}
+
+.book-link:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.book-card:hover .spine,
+.book-link:focus-visible .spine {
+  box-shadow:
+    7px 6px 12px -3px rgba(0, 0, 0, 0.55),
+    -2px 0 3px rgba(0, 0, 0, 0.35);
+}
+
+/* Marcapáginas de tela: asoma por arriba si el libro está empezado; dorado si está terminado. */
+.spine-ribbon {
+  position: absolute;
+  z-index: -1;
+  top: calc(-15 * var(--u));
+  left: 62%;
+  display: none;
+  width: calc(7 * var(--u));
+  height: calc(34 * var(--u));
+  background: linear-gradient(90deg, #6f1520, #b3303b 50%, #6f1520);
+  clip-path: polygon(0 0, 50% 18%, 100% 0, 100% 100%, 0 100%);
+}
+
+.book-card[data-progress="started"] .spine-ribbon,
+.book-card[data-progress="done"] .spine-ribbon {
+  display: block;
+}
+
+.book-card[data-progress="done"] .spine-ribbon {
+  top: calc(-22 * var(--u));
+  background: linear-gradient(90deg, #8a6a22, #e0bd62 50%, #8a6a22);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .book-card,
+  .book-link,
   .progress-fill {
     transition: none;
   }
 
-  .book-card:hover {
+  .book-card:hover .book-link,
+  .book-link:focus-visible {
     transform: none;
   }
 }
 
-.book-art {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 5 / 3.4;
-  padding: 14px 18px 10px;
-  border-bottom: 1px solid var(--line);
-  border-top: 4px solid var(--spine);
-  background:
-    radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--card) 55%, transparent), transparent 70%),
-    var(--spine-soft);
-}
-
-.book-art svg {
-  width: 100%;
-  height: 100%;
-}
-
-.book-monogram {
-  color: var(--spine);
-  font: 600 4rem var(--font-serif);
-}
-
-.book-body {
-  display: flex;
-  flex: 1;
+/* La ficha: una tarjeta de catálogo de biblioteca, con pauta y una línea roja bajo el título. */
+.book-sheet {
+  position: absolute;
+  z-index: 10;
+  bottom: calc(30 * var(--u));
+  left: calc(100% + 14px);
+  display: none;
   flex-direction: column;
   gap: 8px;
-  padding: 16px 18px 18px;
-}
-
-.planned-card {
-  align-self: start;
-  gap: 6px;
-  padding: 16px 18px;
-  border: 1px dashed var(--line-strong);
+  width: 18rem;
+  padding: 14px 18px 16px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
   background:
-    repeating-linear-gradient(-45deg, transparent 0 10px, color-mix(in srgb, var(--line) 35%, transparent) 10px 11px);
-  color: var(--mute);
-}
-
-.planned-card .book-title {
+    repeating-linear-gradient(180deg, transparent 0 23px, color-mix(in srgb, var(--blue) 10%, transparent) 23px 24px) 0 52px / 100% calc(100% - 52px) no-repeat,
+    var(--card);
   color: var(--ink);
-  font-size: 1.05rem;
-  opacity: 0.85;
+  box-shadow: var(--shadow-lg);
+  cursor: default;
+  text-align: left;
 }
 
-.planned-card .book-subtitle {
-  font-size: 0.86rem;
+/* Puente invisible para que el ratón pueda ir del lomo a la ficha sin que se cierre. */
+.book-sheet::before {
+  position: absolute;
+  top: 0;
+  right: 100%;
+  bottom: 0;
+  width: 16px;
+  content: "";
+}
+
+.book-card[data-flip] .book-sheet,
+.planned-card[data-flip] .book-sheet {
+  right: calc(100% + 14px);
+  left: auto;
+}
+
+.book-card[data-flip] .book-sheet::before,
+.planned-card[data-flip] .book-sheet::before {
+  right: auto;
+  left: 100%;
+}
+
+@media (hover: hover) and (min-width: 600px) {
+  .book-card:hover .book-sheet,
+  .book-card:focus-within .book-sheet,
+  .planned-card:hover .book-sheet {
+    display: flex;
+  }
 }
 
 .book-stats {
@@ -119,55 +158,34 @@
   color: var(--on-spine);
 }
 
-.book-title {
+.sheet-title {
   margin: 0;
-  font-family: var(--font-serif);
-  font-size: 1.28rem;
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -0.01em;
-}
-
-.book-link {
+  padding-bottom: 6px;
+  border-bottom: 1px solid color-mix(in srgb, #c0392b 55%, transparent);
   color: var(--ink);
+  font: 600 1.2rem/1.2 var(--font-serif);
+  letter-spacing: -0.01em;
   text-decoration: none;
-}
-
-.book-link::after {
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  content: "";
-}
-
-.book-link:focus-visible {
-  outline: none;
-}
-
-.book-card:has(.book-link:focus-visible) {
-  outline: 2px solid var(--blue);
-  outline-offset: 2px;
 }
 
 .book-subtitle {
   display: -webkit-box;
   margin: 0;
   overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
   color: var(--mute);
   font-family: var(--font-serif);
-  font-size: 0.93rem;
-  line-height: 1.5;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
-  line-clamp: 3;
+  font-size: 0.9rem;
+  line-height: 1.6;
 }
 
 .book-progress {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-top: auto;
-  padding-top: 8px;
+  padding-top: 4px;
 }
 
 .progress-track {
@@ -195,8 +213,6 @@
 }
 
 .book-continue {
-  position: relative;
-  z-index: 1;
   display: block;
   max-width: 100%;
   overflow: hidden;

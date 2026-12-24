@@ -1,17 +1,20 @@
+export type ProgressState = "none" | "started" | "done";
+
 export interface ProgressSummary {
   percent: number;
   label: string;
+  state: ProgressState;
 }
 
 export function describeProgress(readCount: number, total: number): ProgressSummary {
   const done = Math.min(Math.max(readCount, 0), total);
   if (total <= 0 || done === 0) {
-    return { percent: 0, label: "Sin empezar" };
+    return { percent: 0, label: "Sin empezar", state: "none" };
   }
   if (done === total) {
-    return { percent: 100, label: "Terminado" };
+    return { percent: 100, label: "Terminado", state: "done" };
   }
-  return { percent: Math.round((done / total) * 100), label: `${String(done)} de ${String(total)} capítulos leídos` };
+  return { percent: Math.round((done / total) * 100), label: `${String(done)} de ${String(total)} capítulos leídos`, state: "started" };
 }
 
 export interface LibraryTotals {
