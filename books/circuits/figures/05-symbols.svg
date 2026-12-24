@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11.8 -38.4 271.54 310.84" width="271.54" height="310.84" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<path d="M 0.0,-0.0 L 30.6,-0 L 30.6,-9 L 66.6,-9 L 66.6,9 L 30.6,9 L 30.6,-0 M 66.6,-0 L 97.2,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,54.0 L 30.6,54 L 33.6,45 L 39.6,63 L 45.6,45 L 51.6,63 L 57.6,45 L 63.6,63 L 66.6,54 L 97.2,54" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 48.6,151.2 L 48.6,122.17 M 48.6,115.42 L 48.6,86.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 62.1,115.43 L 35.1,115.42" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 55.35,122.18 L 41.85,122.17" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,183.6 L 48.6,183.6 L 97.2,183.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 48.6,183.6 L 48.6,194.4 L 48.6,205.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 48.6,219.6 L 48.6,228.6 L 48.6,237.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 48.6,237.6 L 48.6,252 L 39.6,252 L 57.6,252 M 42.3,256.32 L 54.9,256.32 M 46.8,260.64 L 50.4,260.64" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="48.6" y="-26.6" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="48.6" dy="14">R1</tspan></text>
+<text x="133.2" y="-17.6" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="133.2" dy="14">resistencia (IEC)</tspan></text>
+<text x="48.6" y="27.4" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="48.6" dy="14">R1</tspan></text>
+<text x="133.2" y="36.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="133.2" dy="14">la misma, en ANSI</tspan></text>
+<text x="63.0" y="90.6" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="63.0" dy="12">+</tspan></text>
+<text x="126.0" y="101.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="126.0" dy="14">pila: raya larga = +</tspan></text>
+<text x="133.2" y="173.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="133.2" dy="14">unión de cables</tspan></text>
+<text x="133.2" y="227.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="133.2" dy="14">masa (0 V)</tspan></text>
+<circle cx="48.6" cy="183.6" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+</svg>

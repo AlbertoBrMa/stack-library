@@ -14,15 +14,7 @@ Tres palabras para hablar de la forma de un circuito, sin importar qué componen
 
 Este es el circuito que usarás en todo el capítulo: una pila de 9 V, una resistencia R1 en serie y, después, dos resistencias R2 y R3 que se reparten la corriente.
 
-```text
-          R1 330 Ω    2
-  1 ●───[  R1  ]───●────────┬────────┐
-    │              │ I1     │ I2     │ I3
-  + │             (nodo)   [R2]     [R3]
- 9 V═╪═                    470 Ω    680 Ω
-    │                       │        │
-    └───────────────────────┴────────┘ 0 (masa)
-```
+![Esquema del circuito del capítulo: una pila de 9 V con el positivo en el nodo 1; de ahí, R1 de 330 Ω lleva al nodo 2, con la corriente I1 entrando en él. En el nodo 2 el cable se divide en dos ramas que bajan a masa (el nodo 0): una con R2 de 470 Ω, por la que baja I2, y otra con R3 de 680 Ω, por la que baja I3. Las dos ramas se juntan abajo y vuelven al negativo de la pila.](figures/07-kirchhoff-circuit.svg "El circuito del capítulo: R1 en serie y R2 y R3 en paralelo; I1 se reparte en I2 e I3")
 
 Tiene tres nodos (1, 2 y la masa), cuatro ramas (la pila, R1, R2 y R3) y dos mallas independientes: pila–R1–R2 y R2–R3. I1 entra en el nodo 2 y se reparte en I2 e I3.
 

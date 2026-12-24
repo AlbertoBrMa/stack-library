@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-33.81 -43.8 171.91 294.64" width="171.91" height="294.64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polygon points="9,155.7 -0,168.3 -9,155.7 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,-0.0 L 0,-14.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,-14.4 L -6.75,-14.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,-14.4 L 6.75,-14.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,-0.0 L -0,36 L 9,39 L -9,45 L 9,51 L -9,57 L 9,63 L -9,69 L -0,72 L -0,108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,108.0 L -0,155.7 M 9,168.3 L -9,168.3 M -0,168.3 L -0,216" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 13.5,164.7 L 23,170.13" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 27.51 172.71 L 21.57 172.63 L 24.43 167.63 Z" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-linecap:butt;stroke-linejoin:miter;" />
+<path d="M 13.5,156.6 L 23,162.03" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 27.51 164.61 L 21.57 164.53 L 24.43 159.53 Z" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-linecap:butt;stroke-linejoin:miter;" />
+<path d="M 0,216.0 L -0,230.4 L -9,230.4 L 9,230.4 M -6.3,234.72 L 6.3,234.72 M -1.8,239.04 L 1.8,239.04" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="0.0" y="-32.0" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="0.0" dy="14">+9 V</tspan></text>
+<text x="-12.6" y="40.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-12.6" dy="14">R</tspan></text>
+<text x="38.61" y="134.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="38.61" dy="14">LED</tspan><tspan x="38.61" dy="14">(ánodo arriba:</tspan><tspan x="38.61" dy="14">la pata larga)</tspan></text>
+<text x="12.6" y="213.52" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="12.6" dy="14">0 V</tspan></text>
+</svg>

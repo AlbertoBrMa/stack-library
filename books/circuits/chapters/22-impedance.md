@@ -113,13 +113,7 @@ print(round(abs(Z), 1), round(math.degrees(cmath.phase(Z)), 1))  # => 846.7 -32.
 
 El divisor del capítulo 8, Vsal = Vent · Z₂/(Z₁ + Z₂), funciona con impedancias. Con una resistencia arriba y un condensador abajo, el resultado depende de la frecuencia: a frecuencias bajas, el condensador tiene mucha reactancia y se queda casi toda la tensión; a frecuencias altas, casi nada.
 
-```text
-  ent o---[ R1 1k ]---o sal
-                      |
-                    =====  C1 100n
-                      |
-  0   o---------------+
-```
+![Esquema del divisor RC: del terminal ent, R1 de 1 kΩ llega al terminal sal; del mismo nodo, el condensador C1 de 100 nF baja a la línea de abajo, que une el terminal 0.](figures/22-rc-lowpass.svg "El divisor en alterna: R1 de 1 kΩ arriba y C1 de 100 nF abajo")
 
 ```python
 def divisor(z1, z2):
@@ -135,13 +129,7 @@ A 100 Hz el mismo cálculo da 0,998 y a 10 kHz, 0,157. El cociente H = Vsal/Vent
 
 El análisis nodal del capítulo 9 no sabe si sus números son reales o complejos: una ecuación de corrientes por nodo, cada corriente escrita como diferencia de tensiones dividida por una impedancia, y un sistema lineal que resolver. Toma este circuito a 1 kHz:
 
-```text
-  ent o--[ R1 1k ]--o a --[ L1 10m ]--o b
-                    |                 |
-                  ===== C1 100n    [ R2 470 ]
-                    |                 |
-  0   o-------------+-----------------+
-```
+![Esquema: del terminal ent, R1 de 1 kΩ llega al nodo a; de a, la bobina L1 de 10 mH llega al nodo b. Del nodo a baja el condensador C1 de 100 nF a la línea de 0, y del nodo b baja R2 de 470 Ω a la misma línea.](figures/22-ac-nodal.svg "El circuito del análisis nodal en alterna, con los nodos a y b")
 
 Las ecuaciones de Kirchhoff en los nodos `a` y `b` (corrientes que salen, igual a cero), con Vent = 1∠0°:
 

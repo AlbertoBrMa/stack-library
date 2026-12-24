@@ -17,13 +17,7 @@ Frente a eso, el motor de juguete del capítulo 27 pide unos 70 mA girando libre
 
 El **transistor bipolar** (BJT, *bipolar junction transistor*) es un sándwich de tres capas de silicio. El **NPN**, el más usado como interruptor, tiene una capa P muy fina, la **base**, entre dos N, el **colector** y el **emisor**:
 
-```text
-            colector (C)
-                |
-     base (B) --|<     NPN: la flecha del emisor
-                |  \   apunta hacia fuera
-            emisor (E)
-```
+![El símbolo del transistor NPN dentro de un círculo: el colector (C) sale por arriba, la base (B) por la izquierda y el emisor (E) por abajo. La flecha está en el emisor y apunta hacia fuera.](figures/26-npn-symbol.svg "El NPN: colector, base y emisor; la flecha del emisor apunta hacia fuera")
 
 La unión base-emisor es un diodo (capítulo 25): conduce a partir de unos 0,6–0,7 V. Lo interesante es lo que pasa cuando conduce: los electrones que entran por el emisor, en su mayoría, no salen por la base, porque es tan fina que la atraviesan y caen en el campo de la unión base-colector, que los arrastra al colector. Por cada electrón que sale por la base, unos cien o doscientos llegan al colector. Una corriente pequeña de base gobierna una grande de colector:
 
@@ -51,13 +45,7 @@ El método de diseño, para una carga de 150 mA a 5 V gobernada desde un pin de 
 
 Lo comprobamos con un modelo genérico aproximado de NPN de pequeña señal (parámetros razonables, no los del fabricante). `Q1 c b 0 NPNG` es un transistor con colector, base y emisor en ese orden; `Vpin#branch` es la corriente que sale de la fuente (negativa si sale por su borne positivo):
 
-```text
-  +5 V ---[ RL 33 ]---+ c
-                      |
-  pin ---[ RB 270 ]---|< Q1
-  (5 V)          b    |
-  0 V ----------------+ e
-```
+![Esquema: de +5 V baja RL de 33 Ω hasta el colector c del transistor Q1, un NPN; su emisor e va a 0 V. El pin (5 V) llega a la base b a través de RB de 270 Ω.](figures/26-npn-switch.svg "El NPN como interruptor: el pin lo gobierna a través de RB de 270 Ω y la carga RL de 33 Ω va en el colector")
 
 ```spice
 NPN saturado gobernado desde un pin de 5 V
@@ -134,13 +122,7 @@ Saturado, el transistor ni se entera. En activa, 62 °C: quema al tacto, aunque 
 
 El **MOSFET** se gobierna por **tensión**, no por corriente. Su **puerta** está aislada del resto por una capa finísima de óxido: es un pequeño condensador. Con tensión positiva entre puerta y fuente, el campo eléctrico atrae electrones bajo el óxido y forma un **canal** entre **drenador** y **fuente**. Por la puerta no pasa corriente continua: solo la necesaria para cargar su capacidad al conmutar. Un pin de 4 mA basta para mantenerlo encendido.
 
-```text
-            drenador (D)
-                |
-  puerta (G) --||     canal N
-                |
-            fuente (S)
-```
+![El símbolo del MOSFET de canal N: el drenador (D) sale por arriba, la fuente (S) por abajo y la puerta (G) por la izquierda, separada del canal por un hueco (el óxido aislante). La flecha del sustrato apunta hacia el canal.](figures/26-nmos-symbol.svg "El MOSFET de canal N: drenador, puerta y fuente")
 
 Los datos que importan para conmutar:
 
@@ -251,17 +233,7 @@ Vas a encender cinco LED rojos en paralelo (cada uno con su resistencia, como en
 
 Material: pila de 9 V, cinco LED rojos, cinco resistencias de 330 Ω, un 2N2222A (o P2N2222A; mira en su hoja qué pata es cada una, el orden cambia entre fabricantes), resistencias de 820 Ω y 10 kΩ, un pulsador.
 
-```text
-  +9 V --+------------+--[330]--LED--+  (x5 ramas en paralelo)
-         |            |              |
-     pulsador         +--------------+--- c
-         |                               |
-         +--[ RB 820 ]--+-- b ---------|< Q1
-                        |                |
-                    [10k] (base a masa)  |
-                        |                |
-  0 V ------------------+----------------+ e
-```
+![Esquema de la práctica: una pila de 9 V alimenta la línea de +9 V. De ella baja una rama con una resistencia de 330 Ω y un LED hasta el colector c del transistor Q1; un recuadro discontinuo indica que hay cinco ramas iguales en paralelo. También de +9 V baja el pulsador, que llega a la base b a través de RB de 820 Ω. De la base, una resistencia de 10 kΩ baja a masa (base a masa), y el emisor e de Q1 va a 0 V.](figures/26-led-bench.svg "Cinco ramas de 330 Ω y LED gobernadas por un NPN: el pulsador lleva la base a través de RB de 820 Ω")
 
 La resistencia de 10 kΩ entre base y emisor mantiene el transistor cortado con el pulsador suelto (la base no queda «al aire»). Cálculo: cada rama lleva unos (9 − 1,9 − 0,1)/330 ≈ 21 mA, cinco ramas unos 105 mA; con β forzado de 10, I_B ≈ 10 mA y R_B = (9 − 0,85)/0,010 ≈ 815 Ω → 820 Ω. La simulación, con los modelos aproximados de LED rojo (capítulo 25) y de NPN:
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-41.79 -32.1 299.53 282.94" width="299.53" height="282.94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<path d="M 90.0,-0.0 L 45,-0 L 0,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,0 L -0,36 L 9,39 L -9,45 L 9,51 L -9,57 L 9,63 L -9,69 L -0,72 L -0,108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,108 L -0,144 L 9,147 L -9,153 L 9,159 L -9,165 L 9,171 L -9,177 L -0,180 L -0,216" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,216.0 L 45,216 L 90,216" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 90,216.0 L 90,230.4 L 81,230.4 L 99,230.4 M 83.7,234.72 L 96.3,234.72 M 88.2,239.04 L 91.8,239.04" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 90.0,-0.0 L 135,-0 L 180,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 180.0,-0.0 L 180,36 L 189,39 L 171,45 L 189,51 L 171,57 L 189,63 L 171,69 L 180,72 L 180,108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 180,108.0 L 180,144 L 189,147 L 171,153 L 189,159 L 171,165 L 189,171 L 171,177 L 180,180 L 180,216" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 180,216.0 L 135,216 L 90,216" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,108 L 21.6,108 L 43.2,108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 180,108.0 L 158.4,108 L 136.8,108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="-12.6" y="40" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-12.6" dy="14">R1</tspan></text>
+<text x="-12.6" y="148.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-12.6" dy="14">R2</tspan></text>
+<text x="192.6" y="40.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="192.6" dy="14">R3</tspan></text>
+<text x="192.6" y="141.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="192.6" dy="14">R4</tspan><tspan x="192.6" dy="14">(sensor)</tspan></text>
+<text x="86.4" y="115.8" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="86.4" dy="12">salida: V_A − V_B</tspan></text>
+<circle cx="90" cy="-0" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="90.0" y="-20.3" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="90.0" dy="14">V</tspan></text>
+<circle cx="-0" cy="108" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="90" cy="216" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="180" cy="108" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="43.2" cy="108" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="43.2" y="87.7" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="43.2" dy="14">A</tspan></text>
+<circle cx="136.8" cy="108" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="136.8" y="87.7" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="136.8" dy="14">B</tspan></text>
+</svg>

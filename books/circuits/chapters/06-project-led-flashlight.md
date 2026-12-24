@@ -9,14 +9,7 @@ Repasa la ley de Ohm, las series E12 y el código de colores (capítulo 3), la p
 
 ## Qué vas a construir
 
-```text
-            R (a calcular)        LED
-   + ●────[  R  ]────●────►|────●
-     │               A    ánodo  │ cátodo
-  9 V═╪═                          │
-     │                           │
-     └───────────────────────────┘ masa
-```
+![Esquema de la linterna: el positivo de una pila de 9 V va a la resistencia R (a calcular); de ella sale el punto A, que llega al ánodo del LED. El triángulo del LED apunta hacia la derecha, hacia el cátodo, y del cátodo un cable baja y vuelve al negativo de la pila, que es la masa.](figures/06-led-flashlight.svg "La linterna: pila de 9 V, resistencia R y LED, del ánodo al cátodo y de vuelta a masa")
 
 El triángulo del LED apunta en el sentido en que deja pasar la corriente convencional: del **ánodo** (`A`, la pata que va hacia el positivo) al **cátodo**. La resistencia está ahí para fijar la corriente: el LED no la limita por sí mismo, como verás en la avería.
 
@@ -128,11 +121,7 @@ No. La corriente no se mantiene en 10 mA: a medida que la pila se descarga, su t
 
 Quieres más luz y añades un segundo LED. La tentación es ponerlo **en paralelo** con el primero y compartir la resistencia, recalculada para el doble de corriente. Hazlo bien: **cada LED con su propia resistencia**, cada rama entre el raíl `+` y el raíl `-`. Mide la corriente total y la de cada rama.
 
-```text
-   + ●──┬──[680 Ω]──►|──┬── masa
-        │               │
-        └──[680 Ω]──►|──┘
-```
+![Esquema de dos LED en paralelo: desde el terminal + salen dos ramas iguales, cada una con una resistencia de 680 Ω seguida de un LED con el triángulo hacia la derecha; las dos ramas se juntan al otro lado y van a masa.](figures/06-parallel-leds.svg "Dos LED en paralelo, cada uno con su propia resistencia de 680 Ω")
 
 <details class="ej" markdown="1">
 <summary>Pista: ¿por qué no compartir una sola resistencia?</summary>

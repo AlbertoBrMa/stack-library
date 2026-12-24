@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11.8 -37.0 347.6 66.4" width="347.6" height="66.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<path d="M 36 -0 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 45 -0 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 54 -0 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 63 -0 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 252 -0 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 261 -0 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 270 -0 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 279 -0 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 0.0,-0.0 L 36,-0 M 72,-0 L 108,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 216.0,-0.0 L 252,-0 M 288,-0 L 324,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 241.2,-18.0 L 270,-18 L 298.8,-18" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 241.2,-25.2 L 270,-25.2 L 298.8,-25.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="54.0" y="-10.4" dominant-baseline="hanging" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="54.0" dy="14">bobina</tspan></text>
+<text x="270.0" y="-10.4" dominant-baseline="hanging" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="270.0" dy="14">con núcleo</tspan></text>
+</svg>

@@ -62,13 +62,7 @@ El óhmetro mide inyectando una corriente pequeña y fija (capítulo 5), elegida
 
 Monta el NTC arriba y la resistencia fija abajo:
 
-```text
-  +3 V ──┬── NTC ──┬── Vout ──── (+) multímetro
-         │         │
-         │       Rf 10k
-         │         │
-  masa ──┴─────────┴────────── (−) multímetro
-```
+![Esquema del divisor del termistor: una pila de 3 V pone a +3 V un extremo del NTC; el otro extremo del NTC es Vout, que baja a masa por Rf de 10 kΩ. Vout va a la punta (+) del multímetro y la masa a la punta (−).](figures/12-ntc-divider.svg "El NTC arriba y Rf de 10 kΩ abajo: Vout sube con la temperatura")
 
 Así `Vout = Vcc · Rf / (Rf + R_NTC)` **sube** con la temperatura, que es lo intuitivo. ¿Por qué Rf = 10 kΩ? La sensibilidad (cuántos milivoltios cambia Vout por grado) depende de Rf: con Rf muy pequeña, Vout es casi cero y cambia poco; con Rf muy grande, Vout es casi Vcc y también cambia poco. Un barrido con valores normalizados:
 

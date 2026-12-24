@@ -22,20 +22,7 @@ Repasa antes la bobina y su pico (capítulo 15), la resistencia interna de las p
 
 ## El circuito
 
-```text
-  +6 V (pilas) --+-----------+----------+---------+
-                 |           |          |         |
-                 |        motor M     100 nF     D1 (cátodo arriba)
-              470 µF +       |          |         |
-                 |           +----------+---------+--- drenador (D)
-                 |                                     |
-                 |   pulsador                     ||---+ IRLZ44N
-                 +----o  o-----[100 Ω]---+--------||  G
-                                         |        ||---+ fuente (S)
-                                      [100 kΩ]         |
-                                         |             |
-  0 V -----------------------------------+-------------+
-```
+![Esquema: las pilas de 6 V alimentan la línea de +6 V; entre +6 V y 0 V, junto a ellas, el electrolítico de 470 µF con el + arriba. De +6 V bajan, en paralelo, el motor M, el condensador de 100 nF y el diodo D1 con el cátodo arriba, y los tres se juntan abajo en el drenador (D) del MOSFET IRLZ44N, cuya fuente (S) va a 0 V. También de +6 V baja el pulsador, que llega a la puerta (G) a través de una resistencia de 100 Ω; de la puerta, una resistencia de 100 kΩ baja a 0 V.](figures/27-motor-switch.svg "El motor en el lado bajo del IRLZ44N, con el diodo y el condensador en paralelo y el pulsador en la puerta")
 
 El motor está en el **lado bajo** (capítulo 26): el MOSFET lo conecta a masa. Al pulsar, la puerta recibe la tensión de las pilas a través de 100 Ω y el MOSFET conduce; al soltar, la resistencia de 100 kΩ descarga la puerta y lo apaga. El diodo y el condensador de 100 nF van **en paralelo con el motor**, lo más cerca posible de sus terminales; el electrolítico, entre +6 V y masa junto al portapilas.
 

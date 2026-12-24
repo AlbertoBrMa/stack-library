@@ -44,16 +44,7 @@ La suma es otra senoide de 1 kHz (eso no es casualidad: lo justificaremos ensegu
 
 La pista está en el propio capítulo 19: una senoide es lo que se ve cuando algo gira. Piensa en un punto que da vueltas a velocidad constante por una circunferencia de radio A, y míralo de canto, de modo que solo ves su posición horizontal. Esa sombra sube y baja como A · cos(ωt + φ): el **radio** es la amplitud, la **velocidad de giro** es ω y el **ángulo de salida** es la fase φ.
 
-```text
-            eje vertical
-                 |       . punto que gira
-                 |    .   (radio A, ángulo wt + fase)
-                 |  /
-                 | /
-   --------------+---------*----------- eje horizontal
-                 |         ^
-                 |         la sombra: A cos(wt + fase)
-```
+![Diagrama de un punto que gira: unos ejes horizontal y vertical con una circunferencia centrada en el origen. Un radio de longitud A va del origen a un punto de la circunferencia, el punto que gira, formando con el eje horizontal el ángulo ωt + φ. Desde el punto baja una línea discontinua vertical hasta el eje horizontal, donde está su sombra: la posición horizontal del punto, A · cos(ωt + φ).](figures/21-rotating-point.svg "La senoide como sombra de un punto que gira: radio A, ángulo ωt + φ")
 
 Ahora el truco: dos senoides de la **misma frecuencia** son dos puntos que giran juntos, a la misma velocidad, con un ángulo fijo entre ellos. Si sumas sus posiciones como flechas (vectores: primero un desplazamiento, luego el otro), la flecha suma también gira a la misma velocidad, con un radio y un ángulo fijos. Y su sombra es la suma de las sombras, porque proyectar sobre el eje horizontal es una operación lineal. Por eso la suma del ejemplo es otra senoide de 1 kHz: es la sombra de la flecha suma.
 

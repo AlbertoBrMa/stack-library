@@ -16,14 +16,7 @@ Las dos son **aproximaciones de ingeniería** que valen mientras la carga no pid
 
 Una pila produce su tensión con una reacción química, y las cargas tienen que atravesar el electrolito y los electrodos para salir. Ese camino se opone a la corriente: es la **resistencia interna** `r`. El modelo de la pila es una fuente ideal `E` (la **fuerza electromotriz**, lo que mide el multímetro en vacío) en serie con `r`:
 
-```text
-        r
-  +---/\/\/\---+------ (+) borne
-  |            |
- (E)        carga R      V = E · R / (R + r)
-  |            |
-  +------------+------ (−) borne
-```
+![Esquema del modelo de una pila: dentro de un recuadro discontinuo, la pila, hay una fuente ideal E y, en serie con su positivo, la resistencia interna r. Fuera del recuadro quedan los bornes (+) y (−), y entre ellos una carga R. Al lado, la fórmula de la tensión en los bornes: V = E · R / (R + r).](figures/10-battery-model.svg "Una pila real: fuente ideal E con su resistencia interna r, y una carga R en los bornes")
 
 Sin carga no pasa corriente, `r` no tiene caída y el voltímetro lee `E` (su entrada de unos 10 MΩ apenas pide corriente). Con una carga `R`, la corriente `I = E/(R + r)` produce una caída `I·r` dentro de la pila, y en los bornes queda `V = E − I·r`. Cuanto más corriente pides, menos tensión ves.
 
@@ -124,13 +117,7 @@ Hay tres formas de obtener los dos números:
 
 Aplicado al divisor del capítulo 8 (9 V, 10 kΩ arriba y 4,7 kΩ abajo), visto desde el punto medio y masa:
 
-```text
-  9 V ─┬─ 10k ─┬── salida          ┌── Rth 3,197k ──┬── salida
-       │       │                   │                │
-       │     4,7k        ==>     (Vth 2,878 V)      │
-       │       │                   │                │
-  masa ┴───────┴── masa            └────────────────┴── masa
-```
+![Dos esquemas, uno al lado del otro, con una flecha del primero al segundo. A la izquierda, el divisor: una pila de 9 V, una resistencia de 10 kΩ arriba hasta la salida y otra de 4,7 kΩ de la salida a masa. A la derecha, su equivalente de Thévenin: una fuente Vth de 2,878 V en serie con Rth de 3,197 kΩ hasta la salida, y la masa abajo.](figures/10-thevenin-divider.svg "El divisor de 10 kΩ y 4,7 kΩ y su equivalente de Thévenin visto desde la salida")
 
 - `Vth`: en vacío es un divisor, `9·4,7/14,7 = 2,878 V`.
 - `Rth`: con la pila cortocircuitada, las dos resistencias quedan en paralelo entre la salida y masa: `10·4,7/14,7 = 3,197 kΩ`.

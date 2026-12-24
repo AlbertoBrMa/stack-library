@@ -64,14 +64,7 @@ Salen los 0,1 V del capítulo 13 y el área del triángulo. Derivar e integrar s
 
 Ahora el circuito: una fuente V que se conecta en t = 0 a una resistencia R en serie con un condensador C descargado.
 
-```text
-          R
-   +---/\/\/\---+---- v (tensión del condensador)
-   |            |
-  (V)          === C
-   |            |
-   +------------+---- 0
-```
+![Esquema del circuito RC: una fuente V, con su positivo unido por la resistencia R al extremo de arriba del condensador C; el otro extremo de C vuelve al negativo de la fuente. Del extremo de arriba de C sale el terminal v (la tensión del condensador) y del de abajo el terminal 0.](figures/14-rc-circuit.svg "El circuito RC: la fuente V carga el condensador C a través de R")
 
 La ley de las tensiones de Kirchhoff (capítulo 7) dice que la tensión de la fuente se reparte entre la resistencia y el condensador: V = R·i + v. Y la corriente de la resistencia es la del condensador, i = C·dv/dt. Sustituyendo:
 
@@ -183,19 +176,7 @@ Tras unos 5τ, la salida se queda en 2,5 V, la media, con unos 125 mV de rizado.
 
 **Antirrebote.** Un pulsador real no cierra limpiamente: sus contactos metálicos chocan y **rebotan** durante un tiempo, abriendo y cerrando varias veces. Jack Ganssle, en su conocida *A Guide to Debouncing*, probó una colección de interruptores y obtuvo un rebote medio de unos 1,6 ms, con algunos que pasaban de 6 ms. Un microcontrolador que lee el pin millones de veces por segundo ve cada rebote como una pulsación distinta. La solución hardware más sencilla es un RC: el pulsador descarga el condensador a través de una resistencia pequeña (rápido) y la resistencia de *pull-up* lo recarga despacio (lento). Durante un rebote de 50 µs, con τ = 10 ms, la tensión apenas sube.
 
-```text
-   5 V
-    |
-   [R1 10k]
-    |
-    +-------- salida (al microcontrolador)
-    |       |
-  [R2 100] === C1 1 uF
-    |       |
-  pulsador  |
-    |       |
-   0 V ----+
-```
+![Esquema del antirrebote: de 5 V baja R1 de 10 kΩ hasta el nodo de salida, que va al microcontrolador. Del nodo de salida bajan a 0 V dos ramas: una con R2 de 100 Ω y el pulsador en serie, y otra con el condensador C1 de 1 µF.](figures/14-debounce.svg "Antirrebote RC: R1 de 10 kΩ carga C1 de 1 µF y el pulsador lo descarga a través de R2 de 100 Ω")
 
 La simulación modela un pulsador que se cierra en t = 1 ms, rebota dos veces (se abre 50 µs a los 1,5 ms y a los 1,8 ms) y se suelta a los 30 ms. El elemento `S1` es un interruptor que gobierna la tensión `ctl` (fuente `PWL`, que da tensiones por tramos: pares de tiempo y valor):
 
@@ -236,13 +217,7 @@ Vas a cargar un condensador lento y seguir la curva con el multímetro y un cron
 
 Material: pila de 9 V, resistencia de **100 kΩ** (±5 % o mejor), electrolítico de **100 µF** y al menos **16 V**, un cable para cortocircuitar el condensador y el multímetro en tensión continua. τ = 100 kΩ · 100 µF = 10 s.
 
-```text
-  +9 V ---[100k]---+---+------ multímetro (V)
-                   |   |
-                 + === |  (cable para descargar)
-            100 uF |   |
-   0 V ------------+---+------ multímetro (COM)
-```
+![Esquema de la práctica: una pila de 9 V carga, a través de una resistencia de 100 kΩ, un electrolítico de 100 µF con el + arriba, que vuelve a 0 V. En paralelo con el condensador, un cable discontinuo, el que se pone para descargarlo, y los terminales del multímetro: V en el lado de arriba y COM en 0 V.](figures/14-bench-rc.svg "La práctica: 9 V, 100 kΩ y 100 µF, con el multímetro y el cable de descarga en paralelo con el condensador")
 
 1. Monta el circuito sin la pila, con el multímetro conectado al condensador.
 2. Descarga el condensador uniendo sus patas con el cable un par de segundos (la corriente la limita la resistencia interna del condensador; con 100 µF a pocos voltios no pasa nada) y quita el cable.

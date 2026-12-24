@@ -41,15 +41,7 @@ Dos casos que conviene reconocer a ojo: dos resistencias **iguales** en paralelo
 
 Con serie y paralelo se puede simplificar un circuito por pasos, sustituyendo cada grupo por su equivalente hasta quedarte con una sola resistencia, y luego deshacer el camino para hallar tensiones y corrientes. Este, por ejemplo:
 
-```text
-        R1 1 kΩ      2
-  1 ●───[ R1 ]───●──────┬─────────┐
-    │                   │         │
-  + │                  [R2]      [R3] 1 kΩ
- 9 V═╪═                2,2 kΩ     │ 3
-    │                   │        [R4] 3,3 kΩ
-    └───────────────────┴─────────┘ 0
-```
+![Esquema: una pila de 9 V con el positivo en el nodo 1; R1 de 1 kΩ va del nodo 1 al nodo 2. Del nodo 2 bajan a masa (el nodo 0) dos ramas: una con R2 de 2,2 kΩ y otra con R3 de 1 kΩ y R4 de 3,3 kΩ en serie, con el nodo 3 entre ellas. Las dos ramas se juntan abajo y vuelven al negativo de la pila.](figures/08-reduction.svg "R3 y R4 en serie, en paralelo con R2, y todo en serie con R1")
 
 1. R3 y R4 están en serie (por las dos pasa la misma corriente): 4,3 kΩ.
 2. Esos 4,3 kΩ están en paralelo con R2 (los dos van del nodo 2 a masa).
@@ -154,12 +146,7 @@ Un **potenciómetro** es una resistencia con un tercer terminal, el **cursor**, 
 - **Como divisor** (los tres terminales): extremos a V y a masa, salida en el cursor. Es un divisor de tensión ajustable de 0 a V: el mando de volumen clásico, o el ajuste de contraste de una pantalla LCD de caracteres. Con el cursor al 30 % del recorrido en 9 V, 2,7 V sin carga.
 - **Como resistencia variable** o reóstato (un extremo y el cursor): una resistencia de 0 a 10 kΩ.
 
-```text
-  como divisor:              como resistencia variable:
-  V ●──[████▲████]── 0        ●──[████▲████]
-            │                         │
-          Vout                        ●
-```
+![Dos usos del potenciómetro. Como divisor: un extremo va a V, el otro a 0 y el cursor, una flecha que toca la resistencia por debajo, sale hacia la salida Vout. Como resistencia variable: se usan un extremo y el cursor, que salen cada uno a un terminal; el otro extremo queda libre.](figures/08-potentiometer.svg "El potenciómetro como divisor (tres terminales) y como resistencia variable (un extremo y el cursor)")
 
 Peligro del segundo uso: en un extremo del recorrido la resistencia es **cero**. Si usas un potenciómetro para regular la corriente de un LED, al girarlo del todo el LED queda sin resistencia (capítulo 6). Pon siempre una resistencia fija en serie que proteja en el peor caso: 680 Ω fijos y 10 kΩ variables dan un LED que va de unos 0,7 mA a 10 mA.
 
@@ -199,15 +186,7 @@ print(round(paralelo(2.2e3, 3.3e3)), round(5 / (2.2e3 + 3.3e3) * 1000, 2))  # =>
 
 Muchos sensores son resistencias que cambian **muy poco** (una galga de una báscula, un termistor). En un divisor, el cambio es una variación pequeña sobre una tensión grande (de 4,5 a 4,52 V), difícil de ver. El **puente de Wheatstone** pone **dos divisores** en paralelo y mide la **diferencia** entre sus salidas:
 
-```text
-          V
-     ┌────●────┐
-   [R1]      [R3]
-     │A        │B      salida: V_A − V_B
-   [R2]      [R4] (sensor)
-     └────●────┘
-          0
-```
+![Esquema del puente de Wheatstone: del nodo V de arriba bajan dos ramas a masa. La de la izquierda tiene R1 arriba y R2 abajo, con el punto A entre ellas; la de la derecha, R3 arriba y R4 (el sensor) abajo, con el punto B entre ellas. De A y de B salen dos terminales enfrentados; la salida es la diferencia V_A − V_B.](figures/08-wheatstone.svg "El puente de Wheatstone: dos divisores en paralelo y la salida entre sus puntos medios")
 
 Si R1/R2 = R3/R4, las dos salidas son iguales y la diferencia es **cero**: el puente está **equilibrado**. Si el sensor R4 cambia un poco, aparece una tensión pequeña **sobre cero**, que se puede medir en una escala sensible o amplificar (libro previsto *Electrónica analógica*). Con cuatro resistencias de 10 kΩ y el sensor un 1 % por encima:
 

@@ -15,11 +15,7 @@ Lo interesante pasa al **juntarlos**: los electrones libres del lado N se difund
 
 Eso es el **diodo**: una unión PN con dos terminales, el **ánodo** (P) y el **cátodo** (N, marcado con una banda en la cápsula).
 
-```text
-   ánodo         cátodo
-     o----|>|----o          la flecha apunta en el sentido
-        P    N  banda       en que conduce la corriente
-```
+![El símbolo del diodo entre dos terminales: a la izquierda el ánodo, la zona P, que es el triángulo; a la derecha el cátodo, la zona N, que es la raya, como la banda de la cápsula. Encima, una flecha hacia la derecha indica que el triángulo apunta en el sentido en que conduce la corriente.](figures/25-diode-symbol.svg "El diodo: del ánodo (P) al cátodo (N, la banda), en el sentido en que conduce")
 
 En **polarización directa** (ánodo más positivo) la tensión externa estrecha la barrera y los portadores cruzan; en **inversa**, la barrera se ensancha y solo pasa una fuga minúscula.
 
@@ -180,14 +176,7 @@ Un adaptador de pared de alterna (los antiguos de 9 V AC, cerrados y aislados de
 
 Con **un diodo** (media onda) pasan solo los semiciclos positivos. Con **cuatro diodos en puente** (onda completa), los dos semiciclos salen con el mismo signo, a costa de dos caídas de diodo en serie. Después, un **condensador de filtrado** se carga hasta el pico y alimenta la carga entre picos; lo que baja entretanto es el **rizado**. Con lo que sabes del capítulo 14: si la carga se lleva una corriente I durante un tiempo t, el condensador pierde ΔV = I·t/C, con t ≈ 1/(2f) = 10 ms en onda completa a 50 Hz (el doble en media onda).
 
-```text
-  borne a --+--|>|D1--> sal        sal ---+-------+
-            +--|<|D3--- 0 V               |       |
-                                         C1      RL
-  borne b --+--|>|D2--> sal            1000u     100
-            +--|<|D4--- 0 V               |       |
-                                  0 V ----+-------+
-```
+![Esquema del rectificador en puente: el adaptador, una fuente senoidal de 9 V eficaces, está entre el borne a y el borne b. Del borne a, D1 sube a la línea de salida sal y D3 baja a la línea de 0 V, con el cátodo hacia a; del borne b, D2 sube a sal y D4 viene de 0 V. Todos los diodos apuntan hacia arriba, de 0 V hacia sal. Entre sal y 0 V, a la derecha, el condensador C1 de 1000 µF (con el + arriba) y la carga RL de 100 Ω.](figures/25-bridge-rectifier.svg "Puente de cuatro diodos, condensador de filtrado de 1000 µF y carga de 100 Ω")
 
 Cada borne del adaptador va a la salida por un diodo (D1, D2) y a masa por otro (D3, D4): en cada semiciclo conduce un diodo de arriba y uno de abajo.
 
@@ -225,18 +214,7 @@ El diodo **Schottky** une un metal con silicio N, y cae menos: la serie 1N5817-1
 
 En el capítulo 15 viste el problema: al cortar la corriente de una bobina, v = L·di/dt intenta mantenerla y la tensión se dispara. Simulemos una bobina de relé de 5 V con valores representativos (70 Ω y 20 mH; mide los de tu relé), un interruptor que se abre a los 10 ms y la capacidad parásita del montaje (100 pF), lo único que limita el pico. `S1` es un interruptor controlado por la tensión de `ctl`:
 
-```text
-  +5 V ---+-----------+
-          |           |
-       bobina        D1 (segunda simulación,
-       70 Ω, 20 mH    cátodo a +5 V)
-          |           |
-          +-----------+---- nodo sw
-          |
-     interruptor S1 (se abre a los 10 ms)
-          |
-  0 V ----+
-```
+![Esquema: de +5 V baja la bobina del relé, dibujada dentro de un recuadro discontinuo como L1 de 20 mH en serie con RL de 70 Ω, hasta el nodo sw. Del nodo sw bajan a 0 V el interruptor S1, que se abre a los 10 ms, y en paralelo la capacidad parásita Cp de 100 pF. En discontinuo y en azul, solo en la segunda simulación, el diodo D1 va de sw a +5 V con el cátodo a +5 V, en paralelo con la bobina.](figures/25-flyback-diode.svg "La bobina del relé, el interruptor S1 y, en la segunda simulación, el diodo D1 de libre circulación")
 
 ```spice
 Bobina de rele sin diodo de libre circulacion
@@ -284,13 +262,7 @@ De 1000 V a 5,8 V: la alimentación más una caída de diodo. El precio es que l
 
 Vas a medir la curva I–V de un LED rojo con una pila de 9 V, tres resistencias (10 kΩ, 2,2 kΩ y 470 Ω) y el multímetro.
 
-```text
-  +9 V ---[ R ]---+
-                  |
-                 LED   (ánodo arriba: la pata larga)
-                  |
-  0 V ------------+
-```
+![Esquema: de +9 V baja una resistencia R y después un LED con el ánodo arriba (la pata larga) y el cátodo a 0 V.](figures/25-led-curve-bench.svg "La práctica: una resistencia R y el LED entre +9 V y 0 V")
 
 Para cada resistencia, mide la tensión en el LED y en la resistencia, y calcula la corriente como V_R/R con el valor **medido** de R (más preciso que intercalar el amperímetro, que añade su propia caída: capítulo 7). Con 470 Ω la corriente ronda los 15 mA, por debajo de los 30 mA máximos. Esto da la simulación con el modelo aproximado y 9,0 V:
 

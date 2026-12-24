@@ -100,17 +100,7 @@ No hace falta un laboratorio. Esto es lo que vas a usar en el libro, por orden d
 
 El circuito más sencillo posible es una pila de 9 V conectada a una resistencia de 1 kΩ:
 
-```text
-   nodo 1
-     +--------+
-     |        |
-    (+)       |
-    9 V      [ ] R1
-    (-)      [ ] 1 kΩ
-     |        |
-     +--------+
-   nodo 0 (masa)
-```
+![Esquema del primer circuito: una pila de 9 V, con su borne positivo (la raya larga, marcada con +) arriba, unida por un cable al extremo superior de la resistencia R1 de 1 kΩ; ese cable es el nodo 1. El extremo inferior de R1 vuelve al borne negativo de la pila por el cable de abajo, el nodo 0, que está conectado a masa.](figures/01-first-circuit.svg "Una pila de 9 V y una resistencia de 1 kΩ entre el nodo 1 y la masa (nodo 0)")
 
 Su netlist:
 

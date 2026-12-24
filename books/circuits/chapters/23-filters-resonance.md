@@ -39,13 +39,7 @@ El divisor del capítulo 22, una resistencia R en serie y un condensador C a mas
 
 H(f) = Z_C/(R + Z_C) = 1/(1 + jωRC)
 
-```text
-  ent o---[ R 1k ]---o sal
-                     |
-                   ===== C 100n
-                     |
-  0   o--------------+
-```
+![Esquema del filtro paso bajo RC: del terminal ent, la resistencia R de 1 kΩ llega al terminal sal; del mismo nodo, el condensador C de 100 nF baja a la línea de 0.](figures/23-rc-lowpass-filter.svg "El filtro paso bajo RC: R de 1 kΩ en serie y C de 100 nF a masa")
 
 A frecuencias bajas, ωRC ≪ 1 y H ≈ 1: la salida copia la entrada (0 dB). A frecuencias altas, H ≈ 1/(jωRC): la ganancia cae como 1/f, **−20 dB por década** (unos −6 dB por octava), y la fase tiende a −90°. La frontera está en ωRC = 1, la **frecuencia de corte**:
 
@@ -111,13 +105,7 @@ Para quedarte con una banda (por ejemplo, la voz, de unos cientos de hercios a u
 
 Mira dos versiones con las mismas frecuencias de corte (15,9 kHz el paso bajo y 159 Hz el paso alto). En la primera, las dos etapas tienen impedancias parecidas: paso bajo de 1 kΩ y 10 nF, paso alto de 1 µF y 1 kΩ. En la segunda, el paso alto tiene diez veces más impedancia (100 nF y 10 kΩ):
 
-```text
-  ent o--[ R1 1k ]--o a --| |-- C2 --o sal
-                    |                |
-                  ===== C1 10n    [ R2 ]
-                    |                |
-  0   o-------------+----------------+
-```
+![Esquema del paso banda de dos etapas: del terminal ent, R1 de 1 kΩ llega al nodo a, del que baja C1 de 10 nF a la línea de 0 (el paso bajo). De a, el condensador C2 en serie llega a la salida sal, de la que baja R2 a la línea de 0 (el paso alto).](figures/23-bandpass.svg "Paso bajo (R1 y C1) seguido de paso alto (C2 y R2)")
 
 ```spice
 Paso banda: efecto de carga
@@ -191,13 +179,7 @@ BW = f₀/Q
 
 Con R = 10 Ω, Q ≈ 31,6 y BW ≈ 159 Hz. La simulación mide la resonancia (donde la fase de la corriente cruza el cero), los puntos de −3 dB y la tensión del condensador; como `meas` no trabaja con diferencias de tensión, la netlist lleva dos copias del circuito, una con la resistencia abajo (su tensión es proporcional a la corriente) y otra con el condensador abajo. Con R = 100 Ω, Q baja a 3,16 y el ancho de banda sube a 1.592 Hz.
 
-```text
-  ent o--[ L1 10m ]--o a --| |-- C1 100n --o b
-                                           |
-                                        [ R1 10 ]
-                                           |
-  0   o------------------------------------+
-```
+![Esquema del RLC serie: del terminal ent, la bobina L1 de 10 mH llega al nodo a; de a, el condensador C1 de 100 nF llega al nodo b; de b, R1 de 10 Ω baja a la línea de 0.](figures/23-series-rlc.svg "El RLC serie de la resonancia: L1 de 10 mH, C1 de 100 nF y R1 de 10 Ω")
 
 ```spice
 Resonancia RLC serie

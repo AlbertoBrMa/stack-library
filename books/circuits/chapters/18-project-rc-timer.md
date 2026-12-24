@@ -39,16 +39,7 @@ Ojo a la última fila de la etapa 2: la tensión final **no es 9 V** sino 8,91 V
 
 ## Etapa 1: el montaje y la puesta a cero
 
-```text
- +9 V o---[ R1 100k ]---+------------+------o (V) multímetro
-                        |            |
-                        |           [ ] R3 1k
-                     + ===  C1       |
-                       |   100u      o  /  pulsador S1
-                        |            o /
-                        |            |
- GND  o-----------------+------------+------o (COM)
-```
+![Esquema del temporizador: una pila de 9 V pone a +9 V un extremo de R1 de 100 kΩ, cuyo otro extremo es el nodo de arriba del condensador C1 de 100 µF (electrolítico, con el + arriba), que baja a GND. En paralelo con C1, una rama con R3 de 1 kΩ y el pulsador S1 en serie, también hasta GND. El nodo de arriba va al terminal (V) del multímetro y GND al (COM).](figures/18-timer-circuit.svg "El temporizador: R1 carga C1 y el pulsador S1, con R3, lo descarga")
 
 ```spice
 * archivo: timer.cir
@@ -105,14 +96,7 @@ En la descarga, `V(t) = V₀·e^(-t/τ)`. Para que `V = V₀/2` hace falta `e^(-
 
 Un pulsador no cierra limpio. Sus contactos metálicos chocan y rebotan, y durante unos milisegundos el circuito se abre y se cierra varias veces. Jack Ganssle midió el rebote de casi veinte interruptores y pulsadores distintos (*A Guide to Debouncing*): de media duraba 1,6 ms, y el peor, 6,2 ms. Tú no lo notas, pero un microcontrolador, que lee un pin millones de veces por segundo, ve cinco pulsaciones donde tú hiciste una: el contador de tu proyecto salta de 1 a 6. El libro previsto *Electrónica digital y microcontroladores* lo resolverá también por software; aquí lo resuelves con un RC.
 
-```text
- +4,5 V o---[ R4 10k ]---+---[ R2 ]---+------o salida (V) multímetro
-                         a            |
-                         o  /  S1    === C
-                         o /          |
-                         |            |
- GND    o----------------+------------+------o (COM)
-```
+![Esquema del antirrebote de la mesa: una pila de 4,5 V pone a +4,5 V un extremo de R4 de 10 kΩ, cuyo otro extremo es el nodo a. Del nodo a, el pulsador S1 baja a GND, y R2 lleva a la salida. De la salida, el condensador C baja a GND. La salida va al terminal (V) del multímetro y GND al (COM).](figures/18-debounce-bench.svg "El antirrebote: al apretar S1, el nodo a va a masa y C se descarga a través de R2")
 
 Con el pulsador suelto, C se carga a través de R4 y R2 hasta casi 4,5 V: la salida es un «1». Al apretar, el nodo `a` va a masa y C se descarga a través de R2. Un rebote abre el contacto unas décimas de milisegundo: C apenas se recarga en ese tiempo, y la salida sigue bajando de forma suave. El RC convierte una ráfaga de flancos en **una sola** rampa.
 

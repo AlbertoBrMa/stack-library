@@ -124,19 +124,7 @@ Marca 4,29 V, un 5 % menos, no por su precisión sino porque **ha cambiado el ci
 
 La **placa de prototipos** (*protoboard*) permite montar sin soldar: por dentro, láminas metálicas con muelle unen grupos de agujeros. Lo que necesitas saber es **cuáles**:
 
-```text
-  + ━━━━━━━━━━━━━━━━━━━━━━━━  raíl: toda la fila unida
-  - ━━━━━━━━━━━━━━━━━━━━━━━━
-       10  11  12  13  14
-   a   o   o   o   o   o
-   b   o   o   o   o   o     cada columna a-e:
-   c   o   o   o   o   o     una tira de 5 agujeros
-   d   o   o   o   o   o     unidos (un nodo)
-   e   o   o   o   o   o
-      ~~~~ canal central ~~~~
-   f   o   o   o   o   o     f-j: otra tira, separada
-   ...
-```
+![Esquema de una placa de prototipos vista desde arriba. Arriba, dos raíles horizontales, + y −, cada uno con una fila de agujeros unidos a lo largo: raíl, toda la fila unida. Debajo, las columnas numeradas 10 a 14 y las filas a, b, c, d y e: cada columna de cinco agujeros, de la a a la e, es una tira unida, un nodo (la columna 12 está resaltada en azul). Después, el canal central, y debajo las filas f, g, h, i y j, con otras tiras de cinco agujeros por columna, separadas de las de arriba (la columna 12 de abajo está resaltada en amarillo, distinta de la azul).](figures/05-breadboard.svg "Qué une la placa por dentro: los raíles a lo largo y cada columna de cinco agujeros, a un lado u otro del canal central")
 
 - Cada **tira de cinco agujeros** es un **nodo**. Las f–j están separadas de las a–e por el **canal central**, donde un circuito integrado queda a caballo con una fila de patas a cada lado.
 - Los **raíles** llevan la alimentación (`+`) y la masa (`-`) a lo largo. Trampa: en muchas placas largas **están cortados por la mitad**, y la mitad derecha se queda sin alimentación. Compruébalo con la continuidad.
@@ -146,14 +134,9 @@ Sus contactos aguantan poca corriente (mira la hoja de la tuya), pero para este 
 
 ## Esquemas: símbolos, nodos y masa
 
-Un **esquema** dice qué está conectado con qué, no dónde está cada pieza. Conviven dos convenios: el **IEC** (IEC 60617, habitual en Europa) dibuja la resistencia como un rectángulo y el **ANSI/IEEE** (IEEE 315, habitual en documentación estadounidense) como un zigzag. Con texto, este libro usa:
+Un **esquema** dice qué está conectado con qué, no dónde está cada pieza. Conviven dos convenios: el **IEC** (IEC 60617, habitual en Europa) dibuja la resistencia como un rectángulo y el **ANSI/IEEE** (IEEE 315, habitual en documentación estadounidense) como un zigzag. Las figuras de este libro usan el zigzag; estos son los símbolos básicos:
 
-```text
-  ─[R1]─    resistencia          + │
-  ─/\/\─    la misma, en ANSI   ═══╪═══  pila: raya larga = +
-    ●       unión de cables        │
-   ─┴─      masa (0 V)
-```
+![Los símbolos de los esquemas: la resistencia R1 dibujada como un rectángulo (convenio IEC); la misma como un zigzag (convenio ANSI); la pila, dos rayas paralelas, la larga es el positivo, marcada con +; la unión de cables, un punto donde se tocan dos cables que se cruzan en T; y la masa (0 V), tres rayas horizontales cada vez más cortas al final de un cable.](figures/05-symbols.svg "Resistencia (IEC y ANSI), pila, unión de cables y masa")
 
 - Un **nodo** es el conjunto de cables unidos entre sí: todos sus puntos están a la misma tensión (con cables ideales; el capítulo 7 dice cuándo no lo son).
 - La **masa** es el nodo de referencia (capítulo 2). «El punto A está a 3 V» quiere decir respecto a masa: punta negra en masa, roja en A. Se dibujan varias masas sueltas, pero son el mismo nodo.
@@ -162,12 +145,7 @@ Un **esquema** dice qué está conectado con qué, no dónde está cada pieza. C
 
 SPICE (capítulo 1) no entiende dibujos: entiende una **netlist**, una lista de componentes que dicen entre qué nodos están. Una pila de 9 V con una resistencia de 1 kΩ:
 
-```text
-   mas ●──────┐
-     + │     [R1] 1 kΩ
-  9 V ═╪═     │
-       └──────┘ masa (0)
-```
+![Esquema de una pila de 9 V, con el positivo (la raya larga, marcada con +) arriba, en el nodo mas, unido por un cable al extremo superior de R1, de 1 kΩ. El extremo inferior de R1 vuelve por el cable de abajo al negativo de la pila, que es la masa, el nodo 0.](figures/05-first-netlist.svg "Una pila de 9 V y R1 de 1 kΩ entre el nodo mas y la masa (0)")
 
 ```spice
 Primer circuito: una pila y una resistencia

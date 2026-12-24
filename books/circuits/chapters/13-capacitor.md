@@ -31,14 +31,7 @@ Una pila de 9 V queda 333 veces por debajo de la chispa. Por eso con pilas solo 
 
 Un condensador son **dos conductores separados por un aislante**, que aquí se llama **dieléctrico**. El caso de libro son dos placas paralelas:
 
-```text
-        placa A  +  +  +  +  +  +  +
-                 |  |  |  |  |  |  |     <- líneas de campo
-                 v  v  v  v  v  v  v
-        placa B  -  -  -  -  -  -  -
-
-  símbolo:   ---| |---       (electrolítico:  ---|+ |---  )
-```
+![Arriba, un condensador de placas paralelas: la placa A, cargada con signos +, y debajo la placa B, cargada con signos −; entre ellas, líneas de campo en forma de flechas verticales que van de la placa A a la B. Abajo, los símbolos: el condensador, dos rayas paralelas cortas entre dos cables; y el electrolítico, una raya recta marcada con + y otra curva.](figures/13-parallel-plates.svg "Las placas cargadas, el campo entre ellas y los símbolos del condensador y del electrolítico")
 
 Conecta una pila: empuja electrones fuera de la placa A y los mete en la B, que quedan con +q y −q, **la misma cantidad**. Ningún electrón cruza el dieléctrico, pero mientras dura el movimiento circula corriente por los cables, y desde fuera parece que «pasa» por el condensador. Cuando su tensión iguala a la de la pila, la corriente se para.
 

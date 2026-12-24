@@ -158,14 +158,7 @@ Si la ganancia menos el nivel cambia de signo entre f_a y f_b, hay un cruce dent
 
 El filtro de mesa más interesante es un **paso banda** de dos etapas: un paso alto (1 µF y 1 kΩ, corte en unos 159 Hz) seguido de un paso bajo (10 kΩ y 1 nF, corte en unos 15,9 kHz). La segunda etapa carga a la primera (capítulo 23), así que los cortes reales no son exactamente los de cada etapa por separado. Esto es lo que da ngspice, que tu simulador debe reproducir:
 
-```text
-        C1 1u        R2 10k
-  ent ---||----+----[    ]----+---- sal
-               |              |
-             R1 1k          C2 1n
-               |              |
-  0 V ---------+--------------+
-```
+![Esquema del paso banda de mesa: del terminal ent, el condensador C1 de 1 µF llega al nodo a, del que baja R1 de 1 kΩ a la línea de 0 V (el paso alto). De a, R2 de 10 kΩ llega a la salida sal, de la que baja C2 de 1 nF a la línea de 0 V (el paso bajo).](figures/28-bandpass-bench.svg "Paso alto (C1 de 1 µF y R1 de 1 kΩ) seguido de paso bajo (R2 de 10 kΩ y C2 de 1 nF)")
 
 ```spice
 Paso banda RC de dos etapas

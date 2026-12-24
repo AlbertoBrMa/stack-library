@@ -99,15 +99,7 @@ No confundas masa con **toma de tierra**: esta es una conexión física con el t
 
 Elegir otra referencia no cambia el circuito, solo los números con los que lo describes. Tres pilas de 1,5 V en serie:
 
-```text
-       nodo 3 ── +
-                 | pila C, 1,5 V
-       nodo 2 ── +
-                 | pila B, 1,5 V
-       nodo 1 ── +
-                 | pila A, 1,5 V
-       nodo 0 ── (masa)
-```
+![Esquema de tres pilas de 1,5 V en serie, apiladas con el positivo arriba: la pila A va del nodo 0 (masa, abajo) al nodo 1, la pila B del nodo 1 al nodo 2 y la pila C del nodo 2 al nodo 3. Una resistencia R1 de 10 kΩ une el nodo 3 con la masa, como en la netlist.](figures/02-three-cells.svg "Tres pilas de 1,5 V en serie: cada nodo está 1,5 V por encima del anterior")
 
 ```spice
 Tres pilas en serie, con masa abajo

@@ -148,15 +148,7 @@ Un cable no es un conductor ideal: tiene resistencia (capítulo 3) y, por la ley
 
 Un cable USB de 1 m. La especificación USB 2.0 permite conductores de alimentación desde 28 AWG (finos y baratos) hasta 20 AWG (gruesos). El móvil pide 2 A:
 
-```text
-  cargador           cable (ida)          móvil
-   +5 V  o----[ 0,213 Ω ]----o----+
-                                  |
-                                (2 A)
-                                  |
-   masa  o----[ 0,213 Ω ]----o----+
-                cable (vuelta)
-```
+![Esquema del cable USB: el cargador, una fuente de 5 V con el negativo a masa, alimenta al móvil por el conductor de ida, una resistencia de 0,213 Ω que llega al nodo 2. El móvil es una fuente de corriente de 2 A que va del nodo 2 al nodo 3, con la flecha hacia abajo. Del nodo 3, el conductor de vuelta, otra resistencia de 0,213 Ω, regresa a la masa del cargador.](figures/04-usb-cable.svg "Un cable USB de 1 m en 28 AWG: dos resistencias de 0,213 Ω, una en la ida y otra en la vuelta")
 
 ```spice
 Cable USB de 1 m en 28 AWG con 2 A

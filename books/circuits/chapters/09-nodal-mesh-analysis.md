@@ -8,18 +8,7 @@ Este capítulo te da un **método sistemático** que produce exactamente tantas 
 
 Mira este circuito, un **puente**: una pila de 9 V con una resistencia pequeña en serie (100 Ω) alimenta dos ramas, y entre los puntos medios de las ramas hay otra resistencia, R5.
 
-```text
-             Rs 100        t
-   +9 V ---/\/\/\---------+----------+
-                          |          |
-                       R1 1k      R3 2,2k
-                          |    R5    |
-                        a +--/\/\/\--+ b
-                          |   4,7k   |
-                       R2 2,2k     R4 1k
-                          |          |
-   masa ------------------+----------+
-```
+![Esquema del puente: una pila de 9 V pone a +9 V el nodo de arriba a la izquierda; de él, Rs de 100 Ω lleva al nodo t. Del nodo t bajan dos ramas a masa: a la izquierda, R1 de 1 kΩ hasta el nodo a y R2 de 2,2 kΩ hasta masa; a la derecha, R3 de 2,2 kΩ hasta el nodo b y R4 de 1 kΩ hasta masa. Entre a y b, en horizontal, está R5 de 4,7 kΩ. La masa vuelve al negativo de la pila.](figures/09-bridge.svg "Un puente que no se reduce con serie y paralelo: los nodos t, a y b, y R5 entre las dos ramas")
 
 ¿R1 está en serie con R2? No: en el punto `a` la corriente puede irse por R2 o cruzar por R5. ¿R1 está en paralelo con R3? Tampoco: sus extremos de abajo están en nodos distintos. Ninguna reducción del capítulo 8 sirve. Sin método, es fácil escribir una ecuación que no aporta nada o dejarte una.
 
@@ -137,15 +126,7 @@ Una **malla** es un lazo del circuito que no encierra a ningún otro (los «huec
 
 Lo usaremos con el circuito de la mesa: una pila de 9 V, dos AA en serie (3 V) y cinco resistencias.
 
-```text
-          R1 1k     A     R3 2,2k     B      R4 1k
-   +----/\/\/\-----+----/\/\/\------+-----/\/\/\----+
-   |               |                |               |
-  (+) 9 V        R2 1k            R5 1k            (+) 3 V
-   |               |                |               |
-   +---------------+----------------+---------------+  masa
-       malla 1          malla 2          malla 3
-```
+![Esquema del circuito de la mesa: a la izquierda, una pila de 9 V con el positivo arriba; a la derecha, una pila de 3 V también con el positivo arriba. Por arriba, de izquierda a derecha: R1 de 1 kΩ hasta el nodo A, R3 de 2,2 kΩ hasta el nodo B y R4 de 1 kΩ hasta el positivo de la pila de 3 V. Del nodo A baja R2 de 1 kΩ a masa, y del nodo B baja R5 de 1 kΩ a masa; la línea de masa une los negativos de las dos pilas. Quedan tres mallas, de izquierda a derecha (malla 1, malla 2 y malla 3), cada una con su corriente de malla I1, I2 e I3 girando en el sentido de las agujas del reloj.](figures/09-mesh.svg "El circuito de la mesa y sus tres mallas, con las corrientes de malla en sentido horario")
 
 Recorriendo cada malla en sentido horario, las caídas en las resistencias igualan a las subidas de las pilas:
 

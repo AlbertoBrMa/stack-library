@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-90.52 -254.4 414.54 292.8" width="414.54" height="292.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="0" cy="-108" r="18" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<circle cx="259.2" cy="-108" r="18" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 0.0,-0.0 L 0,-90 L 0,-90 M 0,-126 L 0,-126 L 0,-216" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 3.6,-99.0 L -3.6,-99" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-113.4 L 0,-120.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 3.6,-117.0 L -3.6,-117" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-216.0 L 68.4,-216 L 71.4,-225 L 77.4,-207 L 83.4,-225 L 89.4,-207 L 95.4,-225 L 101.4,-207 L 104.4,-216 L 172.8,-216" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 172.8,-216.0 L 216,-216 L 259.2,-216" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 259.2,-216.0 L 259.2,-126 L 259.2,-126 M 259.2,-90 L 259.2,-90 L 259.2,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 259.2,-117.0 L 259.2,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 259.2 -101 L 256.5 -108 L 261.9 -108 Z" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-linecap:butt;stroke-linejoin:miter;" />
+<path d="M 259.2,-0.0 L 216,-0 L 172.8,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 172.8,0 L 104.4,-0 L 101.4,9 L 95.4,-9 L 89.4,9 L 83.4,-9 L 77.4,9 L 71.4,-9 L 68.4,-0 L 0,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,0 L 0,14.4 L -9,14.4 L 9,14.4 M -6.3,18.72 L 6.3,18.72 M -1.8,23.04 L 1.8,23.04" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="-21.6" y="-129.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-21.6" dy="14">cargador</tspan><tspan x="-21.6" dy="14">5 V</tspan></text>
+<text x="86.4" y="-242.6" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="86.4" dy="14">0,213 Ω</tspan></text>
+<text x="86.4" y="-215.4" dominant-baseline="hanging" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="86.4" dy="12">cable (ida)</tspan></text>
+<text x="280.8" y="-129.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="280.8" dy="14">móvil</tspan><tspan x="280.8" dy="14">2 A</tspan></text>
+<text x="86.4" y="-1.4" dominant-baseline="hanging" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="86.4" dy="14">0,213 Ω</tspan></text>
+<text x="86.4" y="-24.6" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="86.4" dy="12">cable (vuelta)</tspan></text>
+<circle cx="172.8" cy="-216" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="172.8" y="-234.3" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="172.8" dy="12">2</tspan></text>
+<circle cx="172.8" cy="-0" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="172.8" y="-5.7" dominant-baseline="hanging" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="172.8" dy="12">3</tspan></text>
+</svg>

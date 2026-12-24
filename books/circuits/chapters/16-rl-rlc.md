@@ -52,14 +52,7 @@ Todo lo del RC vale aquí: el 63 % en un τ, 5τ para terminar, la descarga expo
 
 Ahora las tres piezas en serie: fuente, resistencia, bobina y condensador. La salida es la tensión del condensador.
 
-```text
-          R          L
-   +---/\/\/\---UUUUUU---+---- v (condensador)
-   |                     |
-  (V)                   === C
-   |                     |
-   +---------------------+---- 0
-```
+![Esquema del RLC serie: una fuente V con su positivo unido a la resistencia R, después a la bobina L y después al extremo de arriba del condensador C; el otro extremo de C vuelve al negativo de la fuente. Del extremo de arriba de C sale el terminal v (condensador) y del de abajo el terminal 0.](figures/16-rlc-circuit.svg "El RLC serie: fuente V, R, L y C, con la salida en el condensador")
 
 Kirchhoff: V = R·i + L·di/dt + v. La corriente es la misma en las tres piezas y vale i = C·dv/dt. Sustituye, y aparece algo nuevo, la derivada de una derivada:
 

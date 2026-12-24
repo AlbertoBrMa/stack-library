@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 246" width="480" height="246" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="100,40 340,40" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88" y="40" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">placa A</text>
+<text x="110" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">+</text>
+<text x="146.67" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">+</text>
+<text x="183.33" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">+</text>
+<text x="220" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">+</text>
+<text x="256.67" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">+</text>
+<text x="293.33" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">+</text>
+<text x="330" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">+</text>
+<polyline points="100,130 340,130" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88" y="130" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">placa B</text>
+<text x="110" y="143" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">−</text>
+<text x="146.67" y="143" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">−</text>
+<text x="183.33" y="143" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">−</text>
+<text x="220" y="143" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">−</text>
+<text x="256.67" y="143" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">−</text>
+<text x="293.33" y="143" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">−</text>
+<text x="330" y="143" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">−</text>
+<polyline points="110,46 110,116" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="110,124 105.5,115 114.5,115" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="146.67,46 146.67,116" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="146.67,124 142.17,115 151.17,115" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="183.33,46 183.33,116" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="183.33,124 178.83,115 187.83,115" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="220,46 220,116" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,124 215.5,115 224.5,115" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="256.67,46 256.67,116" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="256.67,124 252.17,115 261.17,115" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="293.33,46 293.33,116" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="293.33,124 288.83,115 297.83,115" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="330,46 330,116" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="330,124 325.5,115 334.5,115" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="356" y="85" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">líneas de campo</text>
+<text x="20" y="210" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">símbolo:</text>
+<polyline points="90,210 130,210" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,196 130,224" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="140,196 140,224" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="140,210 180,210" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="222" y="210" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">electrolítico:</text>
+<polyline points="330,210 370,210" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370,196 370,224" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 386 196 Q 378 210 386 224" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.25" stroke-linejoin="round"/>
+<polyline points="381,210 422,210" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+</svg>

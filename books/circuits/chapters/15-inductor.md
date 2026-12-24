@@ -10,10 +10,7 @@ En 1820, Hans Christian Ørsted vio que una brújula se movía al pasar corrient
 
 Si enrollas el cable en espiral, los campos de cada vuelta se suman en el interior y forman un campo casi uniforme a lo largo del eje, como el de un imán de barra con su polo norte y su polo sur. Eso es una **bobina** o **solenoide**. Y si dentro pones un núcleo de hierro o de ferrita, el material se magnetiza y multiplica el campo cientos o miles de veces: tienes un **electroimán**, que atrae hierro mientras pasa corriente y lo suelta cuando se corta. En eso se basan el relé, el solenoide de una cerradura eléctrica, el altavoz y el motor.
 
-```text
-   símbolos:   ---UUUU---        (bobina con núcleo:  ---UUUU--- con
-                                   dos rayas encima)
-```
+![Los dos símbolos de la bobina: un cable con cuatro arcos seguidos (bobina) y el mismo símbolo con dos rayas paralelas encima (bobina con núcleo).](figures/15-inductor-symbols.svg "Símbolos de la bobina, sin núcleo y con núcleo")
 
 El campo depende de **corriente × vueltas**: 100 vueltas con 0,1 A equivalen a 10 con 1 A. Por eso un relé pequeño lleva miles de vueltas de hilo finísimo.
 
@@ -129,17 +126,7 @@ print(round(math.sqrt(2 * w / C_PAR)), "V")  # => 2259 V
 
 La simulación lo confirma. El interruptor `S1` del capítulo 14 se abre en t = 1 ms, con la bobina del relé (100 mH y 63 Ω) alimentada a 4,5 V y 100 pF de capacidad parásita en el interruptor:
 
-```text
-   +4,5 V ---+
-             |
-          bobina 100 mH + 63 ohm
-             |
-             d ------+
-             |       |
-        interruptor  = 100 pF
-             |       |
-   0 V ------+-------+
-```
+![Esquema: de +4,5 V baja la bobina del relé, dibujada dentro de un recuadro discontinuo como una inductancia Lb de 100 mH en serie con su resistencia Rb de 63 Ω, hasta el nodo d. Del nodo d bajan a 0 V el interruptor (abierto) y, en paralelo con él, la capacidad parásita de 100 pF.](figures/15-relay-spike.svg "La bobina del relé (100 mH y 63 Ω), el interruptor que se abre y la capacidad parásita de 100 pF")
 
 ```spice
 Pico al abrir el circuito de una bobina de rele
