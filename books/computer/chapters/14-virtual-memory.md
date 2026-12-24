@@ -20,13 +20,7 @@ Traducir byte a byte exigiría una tabla tan grande como la memoria. Por eso se 
 
 Una dirección virtual se parte entonces en dos:
 
-```text
-  dirección virtual:  |   número de página virtual   | desplazamiento |
-                                                         12 bits (4 KiB)
-                                  │ traducción              │ se copia tal cual
-                                  ▼                         ▼
-  dirección física:   |   número de marco físico     | desplazamiento |
-```
+![Diagrama de la traducción de direcciones. La dirección virtual se divide en el número de página virtual y el desplazamiento, de 12 bits (4 KiB). El número de página virtual pasa por la traducción (la tabla de páginas) y se convierte en el número de marco físico; el desplazamiento se copia tal cual. La dirección física es el número de marco físico seguido del mismo desplazamiento.](figures/14-page-translation.svg "Solo se traduce el número de página; el desplazamiento se copia")
 
 El desplazamiento dentro de la página no cambia; solo se traduce el número de página. Es la misma idea que el tag y el desplazamiento de la caché (capítulo 12), y por eso las L1 se diseñan para indexarse con esos 12 bits que no cambian.
 
@@ -46,13 +40,7 @@ print(2**36 * 8 // 2**30, "GiB")  # => 512 GiB
 
 512 GiB por proceso, cuando un proceso típico usa unos pocos cientos de MiB. La solución es una tabla **multinivel**, un árbol de cuatro niveles donde solo existen las ramas que se usan. Los 36 bits del número de página se reparten en cuatro índices de 9 bits; cada tabla del árbol tiene 2⁹ = 512 entradas de 8 bytes, justo una página de 4 KiB:
 
-```text
- 47        39 38        30 29        21 20        12 11          0
-|  PML4 (9)  |  PDPT (9)  |   PD (9)   |   PT (9)   | despl. (12) |
-
-  CR3 ──► tabla PML4 ──► tabla PDPT ──► tabla PD ──► tabla PT ──► marco
-          [índice 1]     [índice 2]     [índice 3]   [índice 4]   + despl.
-```
+![Arriba, los 48 bits de una dirección virtual de x86-64 divididos en cinco campos: PML4 (bits 47 a 39, 9 bits), PDPT (bits 38 a 30, 9 bits), PD (bits 29 a 21, 9 bits), PT (bits 20 a 12, 9 bits) y desplazamiento (bits 11 a 0, 12 bits). Debajo, la cadena de la traducción: el registro CR3 apunta a la tabla PML4 (nivel 1), que apunta a la PDPT (nivel 2), a la PD (nivel 3) y a la PT (nivel 4), que da el marco; al marco se le suma el desplazamiento. Cada campo de 9 bits baja hasta su tabla, porque es el índice que elige una entrada en ella, y el desplazamiento baja hasta el marco.](figures/14-page-walk.svg "Los cuatro niveles de la tabla de páginas de x86-64")
 
 El registro **CR3** guarda la dirección física de la tabla raíz del proceso actual (cambiar de proceso es, en buena parte, cambiar CR3). Cada nivel elige una entrada con su índice, y esa entrada contiene la dirección física de la tabla siguiente; la última da el marco. Los nombres (PML4, PDPT, PD, PT) son los del manual de Intel; Linux los llama PGD, PUD, PMD y PTE.
 

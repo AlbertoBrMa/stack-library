@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 206" width="580" height="206" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="210" height="186" rx="10" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="22" y="29" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">CPU</text>
+<rect x="20" y="50" width="150" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="95" y="64" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">instrucción</text>
+<text x="95" y="81" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">LOAD R2, [20]: inm = 20</text>
+<rect x="20" y="130" width="150" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="95" y="144" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R2</text>
+<text x="95" y="161" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">registro de destino</text>
+<rect x="400" y="50" width="160" height="124" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="480" y="104" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">memoria</text>
+<text x="480" y="121" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">mem[20]</text>
+<polyline points="170,72 392,72" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="400,72 391,76.5 391,67.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="305" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">bus de direcciones: 20</text>
+<polyline points="400,152 178,152" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="170,152 179,147.5 179,156.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="305" y="140" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">bus de datos: mem[20]</text>
+</svg>

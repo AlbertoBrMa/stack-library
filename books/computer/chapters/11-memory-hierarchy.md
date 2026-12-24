@@ -16,22 +16,7 @@ Hay razones físicas: un bit de DRAM es un condensador diminuto (capítulo 7) y 
 
 Cada nivel guarda una parte de lo que guarda el de abajo:
 
-```text
-            registros         cientos de bytes
-           ┌─────────┐
-           │   L1    │        32 KiB por núcleo (datos)
-          ┌┴─────────┴┐
-          │    L2     │       1 MiB por núcleo
-        ┌─┴───────────┴─┐
-        │      L3       │     96 MiB compartida
-      ┌─┴───────────────┴─┐
-      │   RAM (DRAM)      │   30 GiB
-    ┌─┴───────────────────┴─┐
-    │  SSD / disco duro     │ terabytes
-  ┌─┴───────────────────────┴─┐
-  │  red (otra máquina)       │ sin límite práctico
-  └───────────────────────────┘
-```
+![Pirámide de la jerarquía de memoria, de arriba (más rápida) abajo (más grande), con los tamaños de la máquina del autor: registros, cientos de bytes; L1, 32 KiB por núcleo (datos); L2, 1 MiB por núcleo; L3, 96 MiB compartida; RAM (DRAM), 30 GiB; SSD o disco duro, terabytes; red (otra máquina), sin límite práctico.](figures/11-memory-pyramid.svg "La jerarquía de memoria, de los registros a la red")
 
 Los tamaños son los de mi máquina, un AMD Ryzen 7 7800X3D (Zen 4); los tuyos salen con `lscpu --caches`. Algunos detalles:
 

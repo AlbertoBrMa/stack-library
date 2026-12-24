@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" width="640" height="190" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="120" y="50" width="72" height="52" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="156" y="76" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SC</text>
+<polyline points="140,22 140,42" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,50 135.5,41 144.5,41" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="140" y="12" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">a15</text>
+<polyline points="172,22 172,42" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="172,50 167.5,41 176.5,41" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="172" y="12" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">b15</text>
+<polyline points="156,102 156,130" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="156,138 151.5,129 160.5,129" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="156" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">s15</text>
+<rect x="300" y="50" width="72" height="52" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="336" y="76" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SC</text>
+<polyline points="320,22 320,42" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="320,50 315.5,41 324.5,41" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="12" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">a1</text>
+<polyline points="352,22 352,42" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="352,50 347.5,41 356.5,41" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="352" y="12" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">b1</text>
+<polyline points="336,102 336,130" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="336,138 331.5,129 340.5,129" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="336" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">s1</text>
+<rect x="430" y="50" width="72" height="52" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="466" y="76" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SC</text>
+<polyline points="450,22 450,42" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450,50 445.5,41 454.5,41" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="450" y="12" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">a0</text>
+<polyline points="482,22 482,42" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="482,50 477.5,41 486.5,41" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="482" y="12" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">b0</text>
+<polyline points="466,102 466,130" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="466,138 461.5,129 470.5,129" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="466" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">s0</text>
+<polyline points="630,76 510,76" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="502,76 511,71.5 511,80.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="630" y="94" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">acarreo de entrada</text>
+<polyline points="430,76 380,76" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="372,76 381,71.5 381,80.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,76 200,76" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="192,76 201,71.5 201,80.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="246" y="62" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">SC2 … SC14</text>
+<polyline points="120,76 18,76" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="10,76 19,71.5 19,80.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="10" y="94" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">acarreo de salida</text>
+<text x="320" y="176" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">el acarreo avanza de derecha a izquierda</text>
+</svg>

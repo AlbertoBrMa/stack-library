@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 352" width="480" height="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="10" width="92" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="66" y="28" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">hola.c</text>
+<text x="134" y="28" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">tu código fuente</text>
+<text x="464" y="28" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">para ahí con</text>
+<polyline points="66,46 66,76" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="66,84 61.5,75 70.5,75" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="78" y="65" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">preprocesador</text>
+<rect x="20" y="84" width="92" height="36" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="66" y="102" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">hola.i</text>
+<text x="134" y="102" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C sin #include ni macros</text>
+<text x="464" y="102" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">gcc -E</text>
+<polyline points="66,120 66,150" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="66,158 61.5,149 70.5,149" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="78" y="139" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">compilador cc1</text>
+<rect x="20" y="158" width="92" height="36" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="66" y="176" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">hola.s</text>
+<text x="134" y="176" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ensamblador x86-64</text>
+<text x="464" y="176" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">gcc -S</text>
+<polyline points="66,194 66,224" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="66,232 61.5,223 70.5,223" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="78" y="213" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">ensamblador as</text>
+<rect x="20" y="232" width="92" height="36" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="66" y="250" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">hola.o</text>
+<text x="134" y="250" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">código máquina con huecos</text>
+<text x="464" y="250" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">gcc -c</text>
+<polyline points="66,268 66,298" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="66,306 61.5,297 70.5,297" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="78" y="287" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">enlazador ld</text>
+<rect x="20" y="306" width="92" height="36" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="66" y="324" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">hola</text>
+<text x="134" y="324" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ejecutable ELF</text>
+<text x="464" y="324" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">gcc</text>
+</svg>

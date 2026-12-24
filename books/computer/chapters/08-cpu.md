@@ -14,23 +14,7 @@ Una CPU sencilla tiene cinco partes:
 - **Unidad de control**: la parte que lee cada instrucción y genera las señales que dicen a las demás qué hacer: qué registro se lee, qué operación hace la ALU, si se escribe en memoria.
 - **Bus a memoria**: los cables por los que la CPU envía una dirección y recibe o envía un dato.
 
-```text
-          +--------------------- CPU ----------------------+
-          |                                                |
-          |   +----+   +---------+      +---------------+  |
-          |   | PC |   | R0..R3  |----->|      ALU      |  |
-          |   +----+   +---------+<-----|  (+ flags Z,N)|  |
-          |     |          ^  |         +---------------+  |
-          |     |          |  |                            |
-          |   +----------------------+                     |
-          |   |  unidad de control   |                     |
-          |   +----------------------+                     |
-          +-------|-----------------|----------------------+
-                  | direcciones     | datos
-          +-------v-----------------v----------------------+
-          |                  memoria                       |
-          +------------------------------------------------+
-```
+![Diagrama de bloques de la CPU T16 y su memoria. Dentro de la CPU están el PC (contador de programa), los registros R0 a R3, la ALU (suma, resta, compara y actualiza los flags Z y N) y la unidad de control, que decodifica y genera las señales. Los registros envían los operandos a la ALU y la ALU devuelve el resultado a los registros. El PC da a la unidad de control la dirección de la instrucción, la unidad de control y los registros se comunican en los dos sentidos, y los flags de la ALU llegan a la unidad de control. Debajo, fuera de la CPU, la memoria de 256 palabras guarda programa y datos; la CPU le envía direcciones y los datos van en los dos sentidos.](figures/08-cpu-parts.svg "Las piezas de la CPU T16 y su conexión con la memoria")
 
 Es el modelo de **von Neumann** del capítulo 1: una CPU y una única memoria que guarda **a la vez** el programa y los datos, conectadas por un bus.
 
@@ -127,21 +111,13 @@ Nadie le dice a la CPU dónde acaba el programa: solo sigue el `PC`. Sin el `HAL
 
 La **ruta de datos** (*datapath*) es el camino que siguen los bits durante la ejecución, y la unidad de control lo configura activando multiplexores y señales de escritura. Para `ADD R0, R1`:
 
-```text
- registros --(R0)--> ALU entrada A
- registros --(R1)--> ALU entrada B        operación ALU = suma
- ALU resultado ----> registros (escribir en R0, en el flanco)
- ALU flags --------> Z, N
-```
+![Ruta de datos de ADD R0, R1. De los cuatro registros, R0 y R1 están resaltados: R0 va a la entrada A de la ALU y R1 a la entrada B. La ALU hace la operación suma. Su resultado vuelve a los registros y se escribe en R0 en el flanco de reloj, y la ALU actualiza también los flags Z y N.](figures/08-add-datapath.svg "La ruta de datos de ADD R0, R1")
 
 Todo ocurre dentro de la CPU, en un ciclo: se leen los dos registros a la vez, la ALU suma y, en el flanco de reloj, se guardan el resultado y los *flags* (el diseño síncrono del capítulo 7).
 
 Para `LOAD R2, [20]` el camino es otro:
 
-```text
- instrucción (inm = 20) --> bus de direcciones --> memoria
- memoria (mem[20]) -------> bus de datos ------> registros (R2)
-```
+![Ruta de datos de LOAD R2, [20]. Dentro de la CPU, la instrucción aporta su campo inm = 20, que sale por el bus de direcciones hacia la memoria. La memoria devuelve mem[20] por el bus de datos, y el dato se guarda en el registro R2.](figures/08-load-datapath.svg "La ruta de datos de LOAD R2, [20]: la CPU sale a la memoria")
 
 Aquí la CPU sale a la memoria y espera. En la T16 la memoria responde en un ciclo, pero en una máquina real, si el dato no está en la caché, la espera puede ser de **cientos de ciclos**. Por eso existen los registros y las cachés (capítulos 11 y 12), y por eso la localidad de los datos importa tanto.
 

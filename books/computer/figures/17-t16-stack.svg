@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 270" width="432" height="270" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="118" y="20" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">dirección</text>
+<text x="158" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">valor</text>
+<text x="202" y="20" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">qué es</text>
+<rect x="128" y="34" width="60" height="32" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="158" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<text x="118" y="50" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">255</text>
+<text x="202" y="50" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">vuelta a main (tras CALL en 1)</text>
+<rect x="128" y="66" width="60" height="32" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="158" y="82" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">4</text>
+<text x="118" y="82" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">254</text>
+<text x="202" y="82" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">n del primer nivel</text>
+<rect x="128" y="98" width="60" height="32" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="158" y="114" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">13</text>
+<text x="118" y="114" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">253</text>
+<text x="202" y="114" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">vuelta a fact (tras CALL en 12)</text>
+<rect x="128" y="130" width="60" height="32" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="158" y="146" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">3</text>
+<text x="118" y="146" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">252</text>
+<text x="202" y="146" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">n del segundo nivel</text>
+<rect x="128" y="162" width="60" height="32" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="158" y="178" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">13</text>
+<text x="118" y="178" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">251</text>
+<text x="202" y="178" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">vuelta a fact</text>
+<rect x="128" y="194" width="60" height="32" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="158" y="210" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<text x="118" y="210" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">250</text>
+<text x="202" y="210" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">n del tercer nivel</text>
+<rect x="128" y="226" width="60" height="32" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="158" y="242" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">13</text>
+<text x="118" y="242" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">249</text>
+<text x="202" y="242" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">vuelta a fact</text>
+<polyline points="40,242 76,242" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="84,242 75,246.5 75,237.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="12" y="242" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SP</text>
+</svg>

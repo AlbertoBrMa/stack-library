@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 654 292" width="654" height="292" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polygon points="224,16 316,16 338,52 202,52" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<text x="270" y="34" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">registros</text>
+<polyline points="333,34 478,34" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="484" y="34" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cientos de bytes</text>
+<polygon points="202,52 338,52 360,88 180,88" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<text x="270" y="70" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">L1</text>
+<polyline points="355,70 478,70" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="484" y="70" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">32 KiB por núcleo (datos)</text>
+<polygon points="180,88 360,88 382,124 158,124" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<text x="270" y="106" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">L2</text>
+<polyline points="377,106 478,106" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="484" y="106" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">1 MiB por núcleo</text>
+<polygon points="158,124 382,124 404,160 136,160" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<text x="270" y="142" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">L3</text>
+<polyline points="399,142 478,142" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="484" y="142" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">96 MiB compartida</text>
+<polygon points="136,160 404,160 426,196 114,196" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<text x="270" y="178" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">RAM (DRAM)</text>
+<polyline points="421,178 478,178" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="484" y="178" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">30 GiB</text>
+<polygon points="114,196 426,196 448,232 92,232" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<text x="270" y="214" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">SSD / disco duro</text>
+<polyline points="443,214 478,214" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="484" y="214" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">terabytes</text>
+<polygon points="92,232 448,232 470,268 70,268" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-linejoin="round"/>
+<text x="270" y="250" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">red (otra máquina)</text>
+<polyline points="465,250 478,250" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="484" y="250" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">sin límite práctico</text>
+<polyline points="44,264 44,38" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="44,30 48.5,39 39.5,39" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="44" y="16" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">más rápida</text>
+<text x="44" y="278" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">más grande</text>
+</svg>

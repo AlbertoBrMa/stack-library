@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 578 326" width="578" height="326" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="60" width="104" height="194" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="72" y="149" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">decodificador</text>
+<text x="72" y="166" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2 bits → 4 filas</text>
+<polyline points="72,18 72,52" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="72,60 67.5,51 76.5,51" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="80" y="14" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">dirección</text>
+<text x="242" y="46" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">columna 0</text>
+<polyline points="242,70 242,266" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="242,274 237.5,265 246.5,265" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="242" y="286" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">bit 0</text>
+<text x="338" y="46" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">columna 1</text>
+<polyline points="338,70 338,266" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="338,274 333.5,265 342.5,265" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="338" y="286" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">bit 1</text>
+<text x="434" y="46" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">columna 2</text>
+<polyline points="434,70 434,266" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="434,274 429.5,265 438.5,265" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="434" y="286" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">bit 2</text>
+<text x="530" y="46" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">columna 3</text>
+<polyline points="530,70 530,266" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="530,274 525.5,265 534.5,265" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="530" y="286" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">bit 3</text>
+<polyline points="124,85 562,85" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="132" y="75" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">fila 0</text>
+<rect x="210" y="70" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="242" y="85" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="306" y="70" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="338" y="85" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="402" y="70" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="434" y="85" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="498" y="70" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="530" y="85" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<polyline points="124,133 562,133" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="132" y="123" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">fila 1</text>
+<rect x="210" y="118" width="64" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="242" y="133" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="306" y="118" width="64" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="338" y="133" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="402" y="118" width="64" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="434" y="133" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="498" y="118" width="64" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="530" y="133" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<polyline points="124,181 562,181" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="132" y="171" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">fila 2</text>
+<rect x="210" y="166" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="242" y="181" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="306" y="166" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="338" y="181" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="402" y="166" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="434" y="181" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="498" y="166" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="530" y="181" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<polyline points="124,229 562,229" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="132" y="219" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">fila 3</text>
+<rect x="210" y="214" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="242" y="229" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="306" y="214" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="338" y="229" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="402" y="214" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="434" y="229" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<rect x="498" y="214" width="64" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="530" y="229" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">celda</text>
+<text x="289" y="312" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la dirección 1 activa la fila 1 (resaltada); filas: word lines; columnas: bit lines</text>
+</svg>

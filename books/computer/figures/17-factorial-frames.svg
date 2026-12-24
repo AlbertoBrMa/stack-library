@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 606 344" width="606" height="344" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="231" y="16" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">direcciones altas</text>
+<text x="231" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">direcciones bajas</text>
+<rect x="96" y="30" width="270" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="231" y="44" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">marco de main</text>
+<rect x="96" y="58" width="270" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="231" y="72" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">dirección de vuelta a main</text>
+<rect x="96" y="86" width="270" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="231" y="100" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">rbp de main</text>
+<rect x="96" y="114" width="270" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="231" y="128" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">n = 5   [rbp-8]</text>
+<rect x="96" y="142" width="270" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="231" y="156" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">(relleno)</text>
+<rect x="96" y="170" width="270" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="231" y="184" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">… factorial(4), (3), (2)</text>
+<rect x="96" y="198" width="270" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="231" y="212" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">vuelta a factorial(2), al imul</text>
+<rect x="96" y="226" width="270" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="231" y="240" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">rbp de factorial(2)</text>
+<rect x="96" y="254" width="270" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="231" y="268" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">n = 1   [rbp-8]</text>
+<rect x="96" y="282" width="270" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="231" y="296" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">(relleno)</text>
+<polyline points="416,58 378,58" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,58 379,53.5 379,62.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="424" y="58" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">marco de factorial(5)</text>
+<polyline points="416,198 378,198" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,198 379,193.5 379,202.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="424" y="198" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">marco de factorial(1)</text>
+<polyline points="416,310 378,310" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,310 379,305.5 379,314.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="424" y="310" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">rsp</text>
+<polyline points="88,60 82,60 82,168 88,168" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="76" y="114" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">32 bytes</text>
+<polyline points="88,200 82,200 82,308 88,308" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="76" y="254" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">32 bytes</text>
+</svg>

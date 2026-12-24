@@ -10,11 +10,7 @@ El problema de partida es físico: necesitamos algo que represente un 0 o un 1 y
 
 Eso es un **transistor**. El de los chips actuales es el **MOSFET**, y para este libro basta con verlo como un interruptor con tres patas:
 
-```text
-          puerta (control)
-              |
-  fuente ---[   ]--- drenador
-```
+![Símbolo de un transistor nMOS con sus tres patas: el drenador arriba, la fuente abajo y la puerta (control) a un lado. La puerta decide si la corriente puede pasar entre fuente y drenador.](figures/06-mosfet-switch.svg "El MOSFET, un interruptor de tres patas")
 
 Con tensión alta en la **puerta** (*gate*), conduce: el interruptor está cerrado; con tensión baja, no. Hay dos sabores complementarios: el **nMOS** conduce con la puerta alta y el **pMOS** con la puerta baja. Los chips combinan los dos (tecnología **CMOS**) de forma que, en reposo, casi no pasa corriente: el procesador gasta energía sobre todo **al conmutar**, y por eso consume más cuanto más rápido va (capítulo 20).
 
@@ -175,20 +171,13 @@ print(all(sumador_completo(a, b, c) == ((a + b + c) % 2, (a + b + c) // 2) for a
 
 Los dos acarreos intermedios nunca valen 1 a la vez (si `a` y `b` son 1, `s1` es 0 y el segundo semisumador no se lleva nada), así que una OR basta para combinarlos.
 
+![Esquema del sumador completo con puertas. Las entradas a y b van a una XOR, cuya salida es s1, y a una AND, cuya salida es c1. s1 y el acarreo_entrada van a una segunda XOR, cuya salida es la suma, y a una segunda AND, cuya salida es c2. Una OR combina c1 y c2 y da el acarreo de salida. Cada pareja XOR y AND es un semisumador.](figures/06-full-adder.svg "El sumador completo: dos semisumadores y una OR")
+
 ## Un sumador de 16 bits en cascada
 
 Para sumar dos números de 16 bits, pon 16 sumadores completos en fila y conecta el acarreo de salida de cada uno al de entrada del siguiente. El acarreo avanza como una ola de derecha a izquierda; de ahí su nombre, ***ripple carry adder***:
 
-```text
-  a15 b15        a1 b1       a0 b0
-   |  |           |  |        |  |
- +------+      +------+    +------+
- |  SC  |<-..<-|  SC  |<---|  SC  |<-- acarreo de entrada
- +------+      +------+    +------+
-  |    |          |           |
-acarreo s15       s1          s0
-de salida
-```
+![Diagrama de bloques del sumador en cascada: tres sumadores completos (SC) en fila, el del bit 15 a la izquierda, el del bit 1 en el centro y el del bit 0 a la derecha; entre el del bit 1 y el del 15 hay una flecha discontinua que representa los sumadores 2 a 14. Cada SC recibe desde arriba sus dos bits (a15 y b15, a1 y b1, a0 y b0) y saca por abajo su bit de suma (s15, s1, s0). El acarreo de entrada entra por la derecha en el SC del bit 0, el acarreo de salida de cada SC va al de su izquierda, y el del SC del bit 15 sale por la izquierda como acarreo de salida: el acarreo avanza de derecha a izquierda.](figures/06-ripple-adder.svg "El sumador de 16 bits en cascada: el acarreo pasa de un sumador al siguiente")
 
 Para pasar de un entero a su lista de bits y al revés usamos operadores de Python: eso **no es parte del circuito**, es el cableado. El bit 0 va en la posición 0:
 

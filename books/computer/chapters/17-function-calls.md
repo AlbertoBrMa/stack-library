@@ -166,25 +166,7 @@ Con GCC 16 y `-O0`, la versión más literal:
 
 Las tres primeras líneas son el **prólogo**: guardar el `rbp` del llamador, apuntar `rbp` a la base del marco y reservar 16 bytes de locales. `n` se guarda en `[rbp-8]`, porque `rdi` se reutiliza para pasar `n - 1`. `leave` deshace el prólogo. En el momento de máxima profundidad:
 
-```text
- direcciones altas
- ┌──────────────────────────────┐
- │ marco de main                │
- ├──────────────────────────────┤ ◀─ marco de factorial(5)
- │ dirección de vuelta a main   │
- │ rbp de main                  │
- │ n = 5           [rbp-8]      │
- │ (relleno)                    │
- ├──────────────────────────────┤
- │  ... factorial(4), (3), (2)  │
- ├──────────────────────────────┤ ◀─ factorial(1)
- │ vuelta a factorial (imul)    │
- │ rbp de factorial(2)          │
- │ n = 1                        │
- │ (relleno)                    │ ◀─ rsp
- └──────────────────────────────┘
- direcciones bajas
-```
+![La pila de x86-64 en el momento de máxima profundidad de factorial(5), con las direcciones altas arriba y las bajas abajo. Arriba, el marco de main. Debajo empieza el marco de factorial(5), de 32 bytes: dirección de vuelta a main, rbp de main, n = 5 en [rbp-8] y relleno. Después, los marcos de factorial(4), (3) y (2), resumidos. Abajo, el marco de factorial(1), también de 32 bytes: vuelta a factorial(2) (al imul), rbp de factorial(2), n = 1 en [rbp-8] y relleno; rsp apunta al final de ese relleno, la dirección más baja en uso.](figures/17-factorial-frames.svg "Los marcos de factorial en la pila, de main a factorial(1)")
 
 Cada marco ocupa 32 bytes. `factorial(1)` devuelve 1 en `rax`, `ret` vuelve al `imul` de `factorial(2)`, que multiplica por su `n` (que sigue en su marco), y así hasta `main`. Con `-O1`, GCC se ahorra `rbp` y conserva `n` en `rbx` a través de la llamada recursiva (guardándolo antes con `push rbx`, porque es *callee-saved*).
 
@@ -360,16 +342,7 @@ recursivo:
 
 Cada nivel deja dos palabras: la vuelta (que mete `CALL`) y su `n` (que mete `PUSH R0`, porque `R0` se reutiliza para pasar `n - 1`), igual que `factorial` guardaba `n` en `[rbp-8]`. En el momento más profundo, recién entrado en `fact` con `n = 1`, `SP` vale 249 y la pila es esta:
 
-```text
- dirección  valor   qué es
-   255        2     vuelta a main (tras CALL en 1)
-   254        4     n del primer nivel
-   253       13     vuelta a fact (tras CALL en 12)
-   252        3     n del segundo nivel
-   251       13     vuelta a fact
-   250        2     n del tercer nivel
-   249       13     vuelta a fact          ◀─ SP
-```
+![La pila de la T16 en el momento más profundo, de la dirección 255 (arriba) a la 249 (abajo). 255: valor 2, vuelta a main (tras CALL en 1). 254: valor 4, n del primer nivel. 253: valor 13, vuelta a fact (tras CALL en 12). 252: valor 3, n del segundo nivel. 251: valor 13, vuelta a fact. 250: valor 2, n del tercer nivel. 249: valor 13, vuelta a fact; SP apunta a esta dirección.](figures/17-t16-stack.svg "La pila de la T16 con SP en 249")
 
 Al volver, cada `POP R1` recupera su `n` y `MUL` multiplica: 1, 2, 6 y 24. El programa termina con `SP` otra vez en 256 y la salida `[24]`, tras 38 instrucciones más el `HALT` (lo comprobé con el emulador del capítulo 10, en la versión compacta del capítulo 18). Con 256 palabras de memoria, una recursión de un centenar de niveles pisaría el propio programa, y nada lo detectaría: una máquina real necesita la MMU para convertir ese error en un fallo limpio.
 

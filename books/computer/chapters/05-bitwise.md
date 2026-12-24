@@ -216,13 +216,7 @@ print(ipaddress.IPv4Address(ip & mascara))  # => 192.168.1.0
 
 Un **color RGB** (`#FF8800`) son tres bytes: `(color >> 16) & 0xFF` es el rojo. Y una **instrucción de la T16**, la CPU de juguete de los capítulos 8 y 10, es una palabra de 16 bits con cuatro campos:
 
-```text
- 15    12 11 10  9  8  7             0
-+--------+-----+-----+----------------+
-| opcode | ra  | rb  |      inm       |
-+--------+-----+-----+----------------+
-  4 bits  2 b.  2 b.      8 bits
-```
+![Formato de una instrucción de 16 bits de la T16, del bit 15 (izquierda) al 0 (derecha): opcode en los bits 15 a 12 (4 bits), ra en los bits 11 y 10 (2 bits), rb en los bits 9 y 8 (2 bits) e inm (o dir) en los bits 7 a 0 (8 bits).](figures/08-t16-format.svg "Los cuatro campos de una instrucción de la T16")
 
 ```python
 def codifica(opcode, ra=0, rb=0, inm=0):

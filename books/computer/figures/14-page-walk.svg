@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 622 212" width="622" height="212" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="84" y="30" width="99" height="40" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="133.5" y="42" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PML4</text>
+<text x="133.5" y="59" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">9 bits</text>
+<text x="94" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">47</text>
+<text x="173" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">39</text>
+<rect x="183" y="30" width="99" height="40" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="232.5" y="42" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PDPT</text>
+<text x="232.5" y="59" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">9 bits</text>
+<text x="193" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">38</text>
+<text x="272" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">30</text>
+<rect x="282" y="30" width="99" height="40" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="331.5" y="42" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PD</text>
+<text x="331.5" y="59" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">9 bits</text>
+<text x="292" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">29</text>
+<text x="371" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">21</text>
+<rect x="381" y="30" width="99" height="40" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="430.5" y="42" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PT</text>
+<text x="430.5" y="59" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">9 bits</text>
+<text x="391" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">20</text>
+<text x="470" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">12</text>
+<rect x="480" y="30" width="132" height="40" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="546" y="42" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">despl.</text>
+<text x="546" y="59" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">12 bits</text>
+<text x="490" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">11</text>
+<text x="602" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0</text>
+<rect x="6" y="128" width="56" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="34" y="145" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">CR3</text>
+<text x="34" y="162" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">registro</text>
+<rect x="98.5" y="128" width="70" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="133.5" y="145" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PML4</text>
+<text x="133.5" y="162" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 1</text>
+<polyline points="133.5,70 133.5,120" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="133.5,128 129,119 138,119" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="62,153 90.5,153" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="98.5,153 89.5,157.5 89.5,148.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="197.5" y="128" width="70" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="232.5" y="145" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PDPT</text>
+<text x="232.5" y="162" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 2</text>
+<polyline points="232.5,70 232.5,120" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="232.5,128 228,119 237,119" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="168.5,153 189.5,153" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="197.5,153 188.5,157.5 188.5,148.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="296.5" y="128" width="70" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="331.5" y="145" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PD</text>
+<text x="331.5" y="162" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 3</text>
+<polyline points="331.5,70 331.5,120" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="331.5,128 327,119 336,119" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="267.5,153 288.5,153" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="296.5,153 287.5,157.5 287.5,148.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="395.5" y="128" width="70" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="430.5" y="145" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PT</text>
+<text x="430.5" y="162" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 4</text>
+<polyline points="430.5,70 430.5,120" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="430.5,128 426,119 435,119" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="366.5,153 387.5,153" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="395.5,153 386.5,157.5 386.5,148.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="496" y="128" width="100" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="546" y="145" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">marco</text>
+<text x="546" y="162" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">+ despl.</text>
+<polyline points="546,70 546,120" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="546,128 541.5,119 550.5,119" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="465.5,153 488,153" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="496,153 487,157.5 487,148.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="311" y="198" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cada índice elige una entrada de su tabla, que apunta a la tabla siguiente</text>
+</svg>

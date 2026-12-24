@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 290" width="580" height="290" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="180" y="30" width="220" height="70" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="290" y="49" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">lógica combinacional</text>
+<text x="290" y="66" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">calcula el estado siguiente</text>
+<text x="290" y="82" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y la salida</text>
+<rect x="180" y="170" width="220" height="54" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="290" y="189" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">registro de estado</text>
+<text x="290" y="206" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">flip-flops</text>
+<polyline points="14,50 172,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,50 171,54.5 171,45.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="14" y="38" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">entrada</text>
+<polyline points="400,50 558,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="566,50 557,54.5 557,45.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="566" y="38" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">salida</text>
+<polyline points="400,82 460,82 460,197 408,197" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="400,197 409,192.5 409,201.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="468" y="139.5" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">estado siguiente</text>
+<polyline points="180,197 120,197 120,82 172,82" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,82 171,86.5 171,77.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="112" y="139.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">estado actual</text>
+<polyline points="290,262 290,232" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="290,224 294.5,233 285.5,233" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="298" y="256" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">reloj (captura en cada flanco de subida)</text>
+</svg>

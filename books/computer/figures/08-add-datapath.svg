@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="104" y="26" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">registros</text>
+<rect x="44" y="44" width="120" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="104" y="59" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R0</text>
+<rect x="44" y="74" width="120" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="104" y="89" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R1</text>
+<rect x="44" y="104" width="120" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="104" y="119" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R2</text>
+<rect x="44" y="134" width="120" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="104" y="149" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R3</text>
+<rect x="320" y="34" width="120" height="140" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="380" y="88" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ALU</text>
+<text x="380" y="105" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">operación:</text>
+<text x="380" y="121" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">suma</text>
+<polyline points="164,59 312,59" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="320,59 311,63.5 311,54.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="242" y="49" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">R0 → entrada A</text>
+<polyline points="164,89 312,89" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="320,89 311,93.5 311,84.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="242" y="79" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">R1 → entrada B</text>
+<polyline points="380,174 380,222 14,222 14,59 36,59" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="44,59 35,63.5 35,54.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="197" y="210" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">resultado: se escribe en R0 en el flanco</text>
+<rect x="486" y="78" width="80" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="526" y="96" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Z, N</text>
+<text x="526" y="113" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">flags</text>
+<polyline points="440,104 478,104" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="486,104 477,108.5 477,99.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+</svg>

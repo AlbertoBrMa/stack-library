@@ -22,12 +22,7 @@ int main(void) {
 
 `gcc hola.c -o hola` hace cuatro cosas en orden, y cada opción te deja parar en una:
 
-```text
- hola.c ──[preprocesador]──▶ hola.i  C sin #include ni macros  gcc -E
- hola.i ──[compilador cc1]─▶ hola.s  ensamblador x86-64        gcc -S
- hola.s ──[ensamblador as]─▶ hola.o  código máquina con huecos gcc -c
- hola.o ──[enlazador ld]───▶ hola    ejecutable ELF            gcc
-```
+![Diagrama de las cuatro fases de gcc, de arriba abajo. hola.c, tu código fuente, pasa por el preprocesador y da hola.i (C sin #include ni macros; gcc -E para ahí). hola.i pasa por el compilador cc1 y da hola.s (ensamblador x86-64; gcc -S). hola.s pasa por el ensamblador as y da hola.o (código máquina con huecos; gcc -c). hola.o pasa por el enlazador ld y da hola (ejecutable ELF; gcc sin opciones).](figures/15-compile-stages.svg "De hola.c al ejecutable en cuatro fases")
 
 Con `gcc -v` ves los programas que llama: `cc1` (el compilador propiamente dicho), `as` (el ensamblador de GNU) y `collect2`, que acaba llamando a `ld`, el enlazador. En esa última orden aparecen, además de tu `hola.o`, ficheros como `Scrt1.o`, `crti.o` o `crtbeginS.o` (el código de arranque, que verás más adelante) y `-lc`, la biblioteca de C. Un programa en C nunca es solo lo que tú escribiste.
 

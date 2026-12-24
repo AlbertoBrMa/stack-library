@@ -39,19 +39,7 @@ def xor(a, b):
 
 Conecta dos puertas NOR de forma que la salida de cada una sea una de las entradas de la otra:
 
-```text
-   R ----+------+
-         | NOR  |----+---- Q
-     +---+------+    |
-     |               |
-     +------- \ /----+
-               X
-     +------- / \----+
-     |               |
-     +---+------+    |
-         | NOR  |----+---- Q'
-   S ----+------+
-```
+![Esquema del biestable SR con dos puertas NOR. La NOR de arriba recibe R y la salida Q' de la de abajo, y su salida es Q. La NOR de abajo recibe Q y S, y su salida es Q'. Los dos cables de realimentación se cruzan: Q vuelve a la entrada de la NOR de abajo y Q' a la de la NOR de arriba.](figures/07-sr-latch.svg "El biestable SR: cada NOR recibe la salida de la otra")
 
 Con `S = 0` y `R = 0`, cada NOR se comporta como un NOT de la otra salida (`NOR(0, x) = NOT x`). Dos inversores en círculo tienen dos situaciones estables: `Q = 1, Q' = 0` o `Q = 0, Q' = 1`. El circuito se queda en la que esté, indefinidamente: **guarda un bit**. Es el **biestable SR** (*SR latch*):
 
@@ -103,6 +91,8 @@ El biestable SR es incómodo: dos señales de control y una combinación prohibi
 
 Se consigue con dos AND delante del SR: `S = D AND E` y `R = (NOT D) AND E`. Si `E = 0`, las dos son 0 y el biestable recuerda. Si `E = 1`, `S` y `R` son siempre contrarias: la combinación prohibida ya no puede darse.
 
+![Esquema del latch D. La entrada D va a una AND junto con E; su salida es S = D AND E. D pasa también por un NOT, y NOT D va a otra AND junto con E; su salida es R = NOT D AND E. S y R entran en las entradas S y R de un biestable SR, que da las salidas Q y Q'.](figures/07-d-latch.svg "El latch D: dos AND y un NOT delante del biestable SR")
+
 ```python
 class LatchD:
     def __init__(self):
@@ -126,12 +116,7 @@ Esa transparencia es un problema cuando la salida vuelve a la entrada a través 
 
 La solución es el **reloj**: una señal que oscila entre 0 y 1 a una frecuencia fija, y que llega a todos los elementos de memoria del procesador. Cada paso de 0 a 1 es un **flanco de subida**, y todo el estado del circuito se actualiza **solo en ese instante**:
 
-```text
-reloj    __|‾‾|__|‾‾|__|‾‾|__|‾‾|__
-           ^     ^     ^     ^        flancos de subida
-           <----->
-           un ciclo (periodo = 1 / frecuencia)
-```
+![Cronograma de la señal de reloj: una onda cuadrada que alterna entre 0 y 1 durante cuatro ciclos. Unas flechas marcan los flancos de subida, cada paso de 0 a 1. Una cota entre dos flancos de subida consecutivos indica un ciclo, cuyo periodo es 1 / frecuencia.](figures/07-clock-edges.svg "El reloj: el estado se actualiza en cada flanco de subida")
 
 El elemento que captura en el flanco es el ***flip-flop* D**. Una forma clásica de construirlo es con **dos *latches* D en cadena**, el maestro y el esclavo, activados en fases contrarias del reloj:
 
@@ -238,15 +223,7 @@ Aunque la salida vuelve a la entrada a través del sumador, el contador avanza *
 
 Un *flip-flop* por bit no escala a miles de millones de bits. La RAM se organiza así:
 
-```text
-                 columna 0  columna 1  columna 2  columna 3
-dirección   +-->  fila 0: [celda]    [celda]    [celda]    [celda]
-  (bits) -->| --> fila 1: [celda]    [celda]    [celda]    [celda]
- decodi-    | --> fila 2: [celda]    [celda]    [celda]    [celda]
- ficador    +-->  fila 3: [celda]    [celda]    [celda]    [celda]
-                             |          |          |          |
-                          bit 0      bit 1      bit 2      bit 3
-```
+![Diagrama de una RAM de 4 por 4 celdas. A la izquierda, el decodificador recibe la dirección (2 bits) y saca cuatro líneas horizontales, una por fila (fila 0 a fila 3, las word lines), que recorren las cuatro celdas de su fila. Las celdas forman columnas 0 a 3; por cada columna baja una línea vertical (bit line) que termina en bit 0, bit 1, bit 2 y bit 3. En el ejemplo, la dirección 1 activa la fila 1, que sale resaltada.](figures/07-ram-matrix.svg "La RAM: el decodificador activa una fila y cada columna lleva un bit")
 
 Las celdas forman una **matriz**. El **decodificador** del capítulo 6 recibe la dirección y activa **una fila** (la *word line*); las celdas de esa fila se conectan a las líneas verticales (*bit lines*), por las que se leen o escriben. Así se pasa de un número a un sitio físico.
 
@@ -304,17 +281,7 @@ Por eso tu ordenador tiene las dos. En mi máquina, la caché más grande, la L3
 
 Con registros y lógica combinacional se puede construir algo más general que un contador: una **máquina de estados finitos** (FSM, *finite state machine*). Tiene un número finito de **estados**, guardados en un registro, y una **función de transición** combinacional que, en cada ciclo, calcula el estado siguiente a partir del actual y de la entrada:
 
-```text
-               +----------------------+
- entrada ----->|  lógica combinacional|----> salida
-          +--->| (estado siguiente)   |---+
-          |    +----------------------+   |
-          |                               |
-          |    +----------------------+   |
-          +----|  registro de estado  |<--+
-               +----------------------+
-                         ^ reloj
-```
+![Diagrama de bloques de una máquina de estados finitos. Arriba, la lógica combinacional recibe la entrada desde la izquierda y saca la salida por la derecha; calcula el estado siguiente y la salida. Una flecha lleva el estado siguiente hasta el registro de estado, abajo, hecho de flip-flops, y otra flecha devuelve el estado actual del registro a la lógica combinacional. El reloj entra en el registro, que captura el estado siguiente en cada flanco de subida.](figures/07-fsm.svg "Una máquina de estados: lógica combinacional y un registro que guarda el estado")
 
 Un ejemplo: un detector que recibe un bit por ciclo y avisa cada vez que los tres últimos han sido `1, 0, 1`. Le bastan cuatro estados, según cuánto del patrón lleva visto:
 

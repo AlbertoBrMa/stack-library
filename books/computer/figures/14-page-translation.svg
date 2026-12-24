@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 264" width="560" height="264" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="20" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">dirección virtual</text>
+<rect x="20" y="34" width="340" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="190" y="59" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">número de página virtual</text>
+<rect x="360" y="34" width="180" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="450" y="51" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">desplazamiento</text>
+<text x="450" y="68" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">12 bits (4 KiB)</text>
+<text x="20" y="186" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">dirección física</text>
+<rect x="20" y="200" width="340" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="190" y="225" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">número de marco físico</text>
+<rect x="360" y="200" width="180" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="450" y="217" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">desplazamiento</text>
+<text x="450" y="234" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">12 bits (4 KiB)</text>
+<rect x="100" y="112" width="180" height="46" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="190" y="127" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">traducción</text>
+<text x="190" y="144" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tabla de páginas</text>
+<polyline points="190,84 190,104" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190,112 185.5,103 194.5,103" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="190,158 190,192" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190,200 185.5,191 194.5,191" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="450,84 450,192" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450,200 445.5,191 454.5,191" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="458" y="133" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">se copia</text>
+<text x="458" y="151" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tal cual</text>
+</svg>
