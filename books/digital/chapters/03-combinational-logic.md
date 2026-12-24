@@ -34,19 +34,7 @@ Correcta, pero son tres o cuatro chips. Simplificar ahorra chips, cables y retar
 
 Un **mapa de Karnaugh** es la tabla dibujada para que dos casillas vecinas difieran en un solo bit: filas y columnas en **código Gray** (00, 01, 11, 10), con el mapa enrollado (la primera columna es vecina de la última). Dos unos vecinos se agrupan porque el bit que cambia no importa (X·Y + X·Y' = X); los grupos son rectángulos de 1, 2, 4 u 8 casillas, y cuanto más grandes, menos variables quedan.
 
-```text
-                 CD
-            00   01   11   10
-         +----+----+----+----+
-   AB 00 |  0 |  0 |  1 |  1 |     filas 0-3
-         +----+----+----+----+
-      01 |  0 |  1 |  1 |  0 |     filas 4-7
-         +----+----+----+----+
-      11 |  X |  X |  X |  X |     12-15: no importan
-         +----+----+----+----+
-      10 |  0 |  0 |  X |  X |     8, 9, 11, 10
-         +----+----+----+----+
-```
+![Mapa de Karnaugh de 4 por 4 con las filas AB y las columnas CD en código Gray (00, 01, 11, 10). Cada casilla lleva su número de fila de la tabla: fila AB = 00, casillas 0, 1, 3 y 2 con valores 0, 0, 1, 1; fila 01, casillas 4, 5, 7 y 6 con 0, 1, 1, 0; fila 11, casillas 12, 13, 15 y 14, todas X (no importan); fila 10, casillas 8, 9, 11 y 10 con 0, 0, X, X. Un recuadro azul agrupa las casillas 5, 7, 13 y 15 (B = 1 y D = 1): término BD. Un grupo amarillo, partido en dos trozos abiertos hacia el borde porque el mapa se enrolla, agrupa las casillas 2 y 3 de la fila de arriba con las 11 y 10 de la de abajo (B = 0 y C = 1): término B'C. Resultado: F = B'C + BD.](figures/03-karnaugh-primes.svg "El mapa de «dígito primo» con sus dos grupos")
 
 Usando las X como unos donde convenga:
 
@@ -91,17 +79,7 @@ Cuatro NAND, un 74HC00, y la misma función en las 16 combinaciones.
 
 Los 74HC de cuatro puertas de dos entradas comparten patillaje en DIP de 14 (hojas de TI del 74HC00, 08, 32 y 86):
 
-```text
-            +----U----+
-       1A  1|         |14  VCC        74HC00: NAND
-       1B  2|         |13  4B         74HC08: AND
-       1Y  3|         |12  4A         74HC32: OR
-       2A  4|         |11  4Y         74HC86: XOR
-       2B  5|         |10  3B
-       2Y  6|         | 9  3A
-      GND  7|         | 8  3Y
-            +---------+
-```
+![Patillaje de un chip DIP-14 visto desde arriba, con la muesca arriba. Lado izquierdo, de la patilla 1 a la 7: 1A, 1B, 1Y, 2A, 2B, 2Y y GND. Lado derecho, de la 14 arriba a la 8 abajo: VCC, 4B, 4A, 4Y, 3B, 3A y 3Y. A la derecha, los chips que lo comparten: 74HC00 (NAND), 74HC08 (AND), 74HC32 (OR) y 74HC86 (XOR).](figures/03-quad-gate-dip14.svg "Patillaje común de los 74HC00, 08, 32 y 86")
 
 El 74HC02 (NOR) es la excepción, con salidas y entradas en otro orden, y el 74HC04 tiene seis inversores: mira siempre la hoja del chip concreto.
 
@@ -220,18 +198,7 @@ Ni un cambio (el OR de tres entradas son dos OR en cadena). El inconveniente: ha
 
 Vas a montar un **semisumador**: S = A ⊕ B con un 74HC86 y C = A·B con un 74HC08, con dos interruptores de entrada y dos LED. Alimentación: 5 V de la placa Arduino. Material: los dos chips, dos interruptores (o pulsadores), dos resistencias de 10 kΩ, dos de 1 kΩ, dos LED y dos condensadores de 100 nF.
 
-```text
-  5V ──o/ o──+── A          5V ──o/ o──+── B
-             |                         |
-           10 kΩ                     10 kΩ      (pull-down: sin
-             |                         |         pulsar, la entrada
-            GND                       GND        lee 0, nunca al aire)
-
-  74HC86: A → pin 1, B → pin 2;  pin 3 (1Y) ──[1 kΩ]──|>|── GND   S
-  74HC08: A → pin 1, B → pin 2;  pin 3 (1Y) ──[1 kΩ]──|>|── GND   C
-  Ambos: pin 14 a 5V, pin 7 a GND, 100 nF entre 14 y 7.
-  Entradas sin usar (pines 4, 5, 9, 10, 12, 13) a GND.
-```
+![Esquema eléctrico del semisumador. Dos entradas iguales, A y B: +5 V, un interruptor y el nodo de la entrada, con una resistencia de pull-down de 10 kΩ a masa (sin pulsar, la entrada lee 0). A va a la patilla 1 (1A) y B a la 2 (1B) de un 74HC86 y también de un 74HC08. En cada chip, la patilla 3 (1Y) va a una resistencia de 1 kΩ y a un LED con el cátodo a masa: el del 74HC86 es S y el del 74HC08 es C. Los dos chips tienen la patilla 14 (VCC) a +5 V con un condensador de 100 nF a masa, la 7 (GND) a masa y las entradas sin usar, patillas 4, 5, 9, 10, 12 y 13, a masa.](figures/03-half-adder-bench.svg "Semisumador: S con un 74HC86 y C con un 74HC08")
 
 Recorre las cuatro combinaciones: S luce con una sola entrada a 1, C con las dos. Con la V_OH del 74HC86 a 4,5 V (de 3,98 V con 4 mA a 4,4 V con 20 µA, SCLS100F) y un LED rojo de unos 2 V, cada LED encendido lleva entre 2 y 2,4 mA (como en el capítulo 2), lejos de los ±25 mA por salida; la salida baja queda por debajo de 0,26 V.
 

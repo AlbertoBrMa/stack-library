@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-67.02 -43.8 510.74 215.44" width="510.74" height="215.44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="-0" cy="90.72" r="4.32" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<circle cx="-0" cy="118.08" r="4.32" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<circle cx="224.1" cy="72" r="4.32" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 0.0,-0.0 L 0,-14.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,-14.4 L -6.75,-14.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,-14.4 L 6.75,-14.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,-0.0 L -0,18 L 9,21 L -9,27 L 9,33 L -9,39 L 9,45 L -9,51 L -0,54 L -0,72" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,72.0 L -0,86.4 M 10.8,90.72 L 10.8,118.08 M 10.8,104.4 L 18,104.4 M -0,122.4 L -0,136.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,136.8 L -0,151.2 L -9,151.2 L 9,151.2 M -6.3,155.52 L 6.3,155.52 M -1.8,159.84 L 1.8,159.84" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,72.0 L 36,72 L 72,72" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 72,72.0 L 72,101.16 M 81,101.16 L 63,101.16 M 81,107.64 L 63,107.64 M 72,107.64 L 72,136.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 72,136.8 L 72,151.2 L 63,151.2 L 81,151.2 M 65.7,155.52 L 78.3,155.52 M 70.2,159.84 L 73.8,159.84" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 72,72.0 L 115.2,72 L 158.4,72" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 158.4,72.0 L 196.38,72 M 228.42,72 L 266.4,72" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 196.38,54.0 L 219.78,72 L 196.38,90 L 196.38,54" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 198.9,77.4 L 205.38,77.4 L 205.38,66.6 M 208.26,66.6 L 201.78,66.6 L 201.78,77.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 228.42,72.0 L 271.62,72 L 314.82,72" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="0.0" y="-32.0" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="0.0" dy="14">+5 V</tspan></text>
+<text x="12.6" y="24.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="start"><tspan x="12.6" dy="12">10 kΩ</tspan></text>
+<text x="-7.92" y="92.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="end"><tspan x="-7.92" dy="12">pulsador</tspan></text>
+<text x="84.6" y="92.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="start"><tspan x="84.6" dy="12">1 µF</tspan></text>
+<text x="115.2" y="56.4" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="115.2" dy="12">pin 1 (1A)</tspan></text>
+<text x="212.4" y="81.6" dominant-baseline="hanging" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="212.4" dy="12">74HC14</tspan></text>
+<text x="271.62" y="56.4" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="271.62" dy="12">pin 2 (1Y)</tspan></text>
+<circle cx="-0" cy="72" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="72" cy="72" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="314.82" cy="72" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="321.12" y="58.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="321.12" dy="14">CLK del 74HC161</tspan></text>
+</svg>

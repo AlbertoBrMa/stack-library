@@ -8,18 +8,7 @@ Este capítulo abre un pin del ATmega328P (GPIO: *General Purpose Input/Output*)
 
 La figura 14-2 de la hoja de datos (sección 14.2, «Ports as General Digital I/O») dibuja la lógica de un pin genérico Pxn (x es el puerto, B, C o D; n, el bit). Simplificada:
 
-```text
-                 VCC
-                  |
-             PUD  R_pu 20-50 k (si DDxn=0, PORTxn=1 y PUD=0)
-                  |
-  DDxn  ---------[excitador]---+---------------- patilla Pxn
-  PORTxn ------->[ triestado]  |       |
-                               |    diodos a VCC
-                               |    y a masa
-  PINxn <--[biestable]<--[cerrojo]<--[Schmitt]<--+
-               sincronizador          (SLEEP)
-```
+![Diagrama simplificado de la lógica de un pin Pxn. El biestable PORTxn entra en un excitador triestado cuya salida va a la patilla Pxn; el biestable DDxn habilita ese excitador (1 = salida, 0 = alta impedancia). Del cable de la patilla sale hacia VCC la resistencia de pull-up R_pu, de 20 a 50 kΩ, conectada solo si DDxn = 0, PORTxn = 1 y PUD = 0; también cuelgan de él los diodos de protección a VCC y a masa. Por el camino de entrada, la patilla pasa por un disparador Schmitt, que la señal SLEEP puede desconectar, y luego por el sincronizador, formado por un cerrojo y un biestable, hasta PINxn.](figures/12-gpio-pin-inside.svg "Un pin por dentro: tres biestables, un excitador, un pull-up y un sincronizador")
 
 Hay tres biestables por pin, uno en cada registro:
 
@@ -275,10 +264,7 @@ De 1,33 a 2,67 MHz, con la CPU dedicada solo a eso; los temporizadores (capítul
 
 Monta un LED rojo con 330 Ω de PB1 (D9) a masa y un pulsador de PD2 (D2) a masa, sin resistencia: usarás el *pull-up* interno.
 
-```text
-  PB1 (D9) ---[ 330 ]---|>|--- GND        PD2 (D2) ---o  o--- GND
-                         LED                       pulsador
-```
+![Esquema de la práctica. La patilla PB1 (D9) del ATmega328P va por una resistencia de 330 Ω y un LED rojo a masa. La patilla PD2 (D2) va por un pulsador a masa, sin resistencia: la sube el pull-up interno.](figures/12-gpio-led-button.svg "Un LED con su resistencia y un pulsador a masa")
 
 El firmware conmuta el LED en cada pulsación, con el antirrebote de 5 ms. La simulación aprieta el pulsador a los 20 ms (con un rebote) y a los 120 ms, y mete a los 170 ms un pulso espurio de 0,6 ms que el filtro debe ignorar:
 

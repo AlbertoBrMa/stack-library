@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 350" width="620" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="600" height="290" rx="10" fill="var(--bg, #faf8f4)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="22" y="29" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">ATmega328P</text>
+<rect x="30" y="62" width="120" height="64" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="90" y="86" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Flash 32 KB</text>
+<text x="90" y="103" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">programa</text>
+<rect x="190" y="62" width="170" height="64" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="275" y="86" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">CPU AVR</text>
+<text x="275" y="103" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">32 registros, ALU</text>
+<polyline points="150,94 182,94" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190,94 181,98.5 181,89.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="30" y="164" width="560" height="12" rx="3" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="354" y="152" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">bus de datos de 8 bits</text>
+<polygon points="275,126 279.5,135 270.5,135" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="275,134 275,155" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="275,163 270.5,154 279.5,154" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="390" y="62" width="84" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="432" y="86" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SRAM</text>
+<text x="432" y="103" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2 KB</text>
+<polygon points="432,126 436.5,135 427.5,135" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="432,134 432,155" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="432,163 427.5,154 436.5,154" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="490" y="62" width="100" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="540" y="86" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">EEPROM</text>
+<text x="540" y="103" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 KB</text>
+<polygon points="540,126 544.5,135 535.5,135" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="540,134 540,155" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="540,163 535.5,154 544.5,154" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="30" y="214" width="96" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="78" y="236" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Puertos</text>
+<text x="78" y="253" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">B, C, D</text>
+<polygon points="78,214 73.5,205 82.5,205" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="78,206 78,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="78,177 82.5,186 73.5,186" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polygon points="78,274 82.5,283 73.5,283" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="78,282 78,314" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="78,322 73.5,313 82.5,313" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="138" y="214" width="132" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="204" y="236" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Temporizadores</text>
+<text x="204" y="253" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0, 1 y 2</text>
+<polygon points="204,214 199.5,205 208.5,205" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="204,206 204,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="204,177 208.5,186 199.5,186" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polygon points="204,274 208.5,283 199.5,283" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="204,282 204,314" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="204,322 199.5,313 208.5,313" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="282" y="214" width="128" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="346" y="236" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Serie</text>
+<text x="346" y="253" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">UART, SPI, TWI</text>
+<polygon points="346,214 341.5,205 350.5,205" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="346,206 346,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="346,177 350.5,186 341.5,186" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polygon points="346,274 350.5,283 341.5,283" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="346,282 346,314" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="346,322 341.5,313 350.5,313" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="422" y="214" width="84" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="464" y="236" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ADC</text>
+<text x="464" y="253" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10 bits</text>
+<polygon points="464,214 459.5,205 468.5,205" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="464,206 464,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="464,177 468.5,186 459.5,186" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="464,322 464,282" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="464,274 468.5,283 459.5,283" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="518" y="214" width="72" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="554" y="236" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">…</text>
+<text x="554" y="253" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y más</text>
+<polygon points="554,214 549.5,205 558.5,205" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="554,206 554,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="554,177 558.5,186 549.5,186" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="336" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">patillas</text>
+</svg>

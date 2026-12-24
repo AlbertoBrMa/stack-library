@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 624 340" width="624" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="42" width="96" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="68" y="60" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">DDxn</text>
+<rect x="20" y="122" width="96" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="68" y="140" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PORTxn</text>
+<polyline points="116,140 188,140" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="196,140 187,144.5 187,135.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polygon points="196,120 250,140 196,160" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polyline points="116,60 223,60 223,121" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="223,129 218.5,120 227.5,120" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="124" y="46" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">1 = salida, 0 = alta impedancia</text>
+<text x="223" y="174" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">excitador</text>
+<text x="223" y="190" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">triestado</text>
+<polyline points="250,140 590,140" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="590" y="132" width="16" height="16" rx="2" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="598" y="118" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">patilla Pxn</text>
+<circle cx="400" cy="140" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="400,140 400,112" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="400,112 406,105.33 394,98.67 406,92 394,85.33 406,78.67 400,72" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="400,72 400,40" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="388,40 412,40" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="28" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">VCC</text>
+<text x="414" y="84" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">R_pu de 20 a 50 kΩ</text>
+<text x="414" y="100" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">si DDxn = 0, PORTxn = 1</text>
+<text x="414" y="115" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">y PUD = 0</text>
+<circle cx="470" cy="140" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="470,140 470,270 432,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="432,250 384,270 432,290" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polyline points="408,276 419,276 419,264 424,264" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="424,264 413,264 413,276 408,276" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="408" y="238" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Schmitt</text>
+<polyline points="408,314 408,289" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="408,281 412.5,290 403.5,290" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="408" y="324" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">SLEEP</text>
+<rect x="262" y="252" width="92" height="36" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="308" y="270" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">cerrojo</text>
+<rect x="150" y="252" width="92" height="36" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="196" y="270" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">biestable</text>
+<rect x="140" y="240" width="224" height="60" rx="6" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="252" y="314" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sincronizador</text>
+<rect x="20" y="252" width="96" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="68" y="270" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PINxn</text>
+<polyline points="384,270 362,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="354,270 363,265.5 363,274.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="262,270 250,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="242,270 251,265.5 251,274.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="150,270 124,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="116,270 125,265.5 125,274.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<circle cx="540" cy="140" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="540,140 540,176" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="492" y="176" width="116" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="550" y="193" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Diodos</text>
+<text x="550" y="210" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">a VCC y a masa</text>
+</svg>

@@ -44,16 +44,7 @@ Una salida cargada no da 5 V, sino 4,3; una pista pierde algo y el ruido suma y 
 
 Entre V_IL y V_IH queda una **zona prohibida**: la entrada puede leer cualquier cosa, o quedarse a medias y consumir corriente (capítulo 2). Estos son los números del 74HC04 de Texas Instruments (hoja de datos SCLS078H, tablas 6.3 y 6.5) a 4,5 V, con 4 mA de carga en la salida:
 
-```text
-  tensión          salida garantiza        entrada lee
-  4,5 V  ─┬─
-          │  V_OH = 3,98 V ── "1" ───┐      ┌── "1" seguro
-  3,15 V ─┼──────────────────────────┼──────┴─ V_IH
-          │                          │       zona prohibida
-  1,35 V ─┼──────────────────────────┼──────┬─ V_IL
-          │  V_OL = 0,26 V ── "0" ───┘      └── "0" seguro
-  0 V    ─┴─
-```
+![Diagrama de niveles de tensión del 74HC04 a 4,5 V, con un eje vertical de 0 a 4,5 V y dos columnas. La columna «la salida garantiza» tiene una banda "1" entre V_OH = 3,98 V y 4,5 V y una banda "0" entre 0 V y V_OL = 0,26 V. La columna «la entrada lee» tiene "1" seguro entre V_IH = 3,15 V y 4,5 V, una zona prohibida entre V_IL = 1,35 V y 3,15 V, y "0" seguro entre 0 y 1,35 V. Entre las columnas, dos flechas marcan los márgenes de ruido: 0,83 V entre 3,98 y 3,15 V, y 1,09 V entre 0,26 y 1,35 V.](figures/01-hc04-logic-levels.svg "Lo que garantiza una salida y lo que exige una entrada del 74HC04 a 4,5 V")
 
 La distancia entre lo que la salida garantiza y lo que la entrada exige es el **margen de ruido**: 3,98 − 3,15 = 0,83 V en el nivel alto y 1,35 − 0,26 = 1,09 V en el bajo. Es lo que una conexión puede gastar en ruido sin equivocarse. El capítulo 2 saca estos números de dentro del transistor y explica por qué mezclar chips de 3,3 V y de 5 V da problemas: sus rangos no encajan.
 
@@ -105,11 +96,7 @@ Las placas Uno y Nano llevan un LED en el pin **PB5** del chip, que en la serigr
 - **DDRB** (*data direction register*): un 1 en el bit 5 hace de PB5 una **salida**.
 - **PORTB**: con el pin como salida, un 1 en el bit 5 lo pone a 5 V.
 
-```text
-   ATmega328P
-   PB5 (D13) ──[ R ]──|>|── 0 V      el LED de la placa, con su
-                      LED            resistencia (según el modelo)
-```
+![Esquema eléctrico: la patilla PB5 (D13) del ATmega328P va a una resistencia R, cuyo valor depende del modelo de placa, y de ella al ánodo del LED de la placa, con el cátodo a 0 V (masa).](figures/01-pb5-led.svg "El LED de la placa, en PB5 (D13), con su resistencia")
 
 ```avr
 // simular: 1 ms

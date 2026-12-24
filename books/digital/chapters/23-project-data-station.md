@@ -22,25 +22,9 @@ Repasa el ADC (capítulo 16), la UART y su búfer circular (capítulo 20), SPI y
 
 ## El circuito
 
-```text
- +5 V --NTC--+-- PC0 (A0)          +5 V --LDR--+-- PC1 (A1)
-             |                                  |
-           [10k]                             [2,2k]
-             |                                  |
- masa -------+                     masa --------+
+![Esquema eléctrico de los sensores y la EEPROM. El NTC de 10 kΩ va de +5 V al nudo de PC0 (A0), y de ese nudo sale a masa una resistencia de 10 kΩ al 1 %. La LDR va de +5 V al nudo de PC1 (A1), y de ese nudo sale a masa una resistencia de 2,2 kΩ. PC4 SDA (A4) va a la patilla SDA (5) de la EEPROM 24C02 y PC5 SCL (A5) a su patilla SCL (6); cada una de las dos líneas tiene su pull-up de 4,7 kΩ a +5 V. En la 24C02, A0 (patilla 1), A1 (2), A2 (3), WP (7) y GND (4) van a masa, y VCC (8) a +5 V, con un condensador de 100 nF a masa junto al chip.](figures/23-station-sensors-eeprom.svg "Los sensores en divisores y la EEPROM en el bus I2C")
 
- PB3 MOSI (D11) --> SER (14)   74HC595   QA..QG, QH --[470]x8--> segmentos a..g, dp
- PB5 SCK  (D13) --> SRCLK (11)           SRCLR (10) a +5 V, OE (13) a masa
- PB2      (D10) --> RCLK (12)
-
- PB0 (D8) --[820]--> base NPN 1 ; colector al cátodo de las decenas; emisor a masa
- PB1 (D9) --[820]--> base NPN 2 ; colector al cátodo de las unidades
-
- PC4 SDA (A4) ----+---- SDA (5)  24C02   A0, A1, A2, WP y GND a masa; VCC a +5 V
- PC5 SCL (A5) --+-|---- SCL (6)
-                | |
-           [4,7k][4,7k] a +5 V
-```
+![Esquema eléctrico del display. PB3 MOSI (D11) va a SER (patilla 14) del 74HC595, PB5 SCK (D13) a SRCLK (11) y PB2 (D10) a RCLK (12); SRCLR (10, activa a nivel bajo) va a +5 V y OE (13, activa a nivel bajo) a masa. Las ocho salidas QA a QH (patillas 15 y 1 a 7) van, cada una por su resistencia de 470 Ω, a los segmentos a a g y al punto dp del display de dos dígitos de cátodo común. PB0 (D8) llega por una resistencia de 820 Ω a la base del primer NPN, cuyo colector va al cátodo común de las decenas y su emisor a masa; PB1 (D9), igual, por 820 Ω a la base del segundo NPN, con el colector en el cátodo de las unidades y el emisor a masa.](figures/23-station-display.svg "El display multiplexado: el 595 da los segmentos y cada NPN enciende un dígito")
 
 Con el NTC arriba, la tensión **sube** con la temperatura. Los dos dígitos comparten los segmentos: el display está **multiplexado**. Cada milisegundo se enciende uno con sus segmentos; a 500 refrescos por segundo y dígito, el ojo ve los dos a la vez.
 

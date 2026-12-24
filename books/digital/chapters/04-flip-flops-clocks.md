@@ -16,15 +16,7 @@ Tres tiempos definen un biestable real (74HC74 a 4,5 V, 25 °C, tablas 6.7 y 6.9
 - **Tiempo de *hold*** (t_h): D tiene que seguir estable al menos **0 ns** después del flanco. Cero significa que puede cambiar justo en el flanco; en otros chips es positivo.
 - **Retardo reloj–salida** (t_pd de CLK a Q, a veces t_CQ): Q tiene el valor nuevo como mucho **35 ns** después del flanco (20 ns típicos; 44 ns como máximo hasta 85 °C).
 
-```text
-           t_su   t_h
-         |<---->|<>|
-  D   ===X======|==X=======     D quieta en esa ventana
-               _|______
-  CLK  _______| |              flanco de subida
-                |<--->|
-  Q    =========|=====X=====    Q nuevo tras t_CQ
-```
+![Cronograma de un biestable D con tres señales: D, CLK y Q. Una línea discontinua vertical marca el flanco de subida de CLK. D puede cambiar (zona rayada) hasta un tiempo t_su antes del flanco, se queda quieta durante la ventana de setup y hold, sombreada, que va de t_su antes del flanco a t_h después, y luego puede volver a cambiar. Q mantiene el valor anterior hasta un tiempo t_CQ después del flanco, cuando pasa al valor nuevo.](figures/04-setup-hold-timing.svg "Setup, hold y retardo reloj-salida")
 
 Si D cambia dentro de la ventana de *setup* y *hold*, el fabricante no garantiza nada: Q puede tomar el valor viejo, el nuevo o, peor, quedarse un tiempo en medio. Es la **metaestabilidad**, y tiene sección propia.
 
@@ -77,14 +69,7 @@ Un fallo cada dos minutos frente a uno cada 6·10²¹ años. Los números depend
 
 De ahí el **sincronizador**: dos biestables en cadena con el mismo reloj. El primero puede quedar metaestable; el segundo lo mira un ciclo después, cuando casi seguro ya se ha resuelto, y la lógica solo usa el segundo.
 
-```text
-  señal         +------+  q1   +------+  q2
-  externa  ---->| D  Q |------>| D  Q |------> a la lógica
-                |  FF1 |       |  FF2 |        (síncrona)
-           +--->|>     |   +-->|>     |
-           |    +------+   |   +------+
-  reloj  --+---------------+
-```
+![Esquema lógico del sincronizador: la señal externa entra por D del biestable FF1; su salida Q, q1, va a la entrada D de FF2, y la salida Q de FF2, q2, va a la lógica síncrona. Una misma línea de reloj llega a las entradas de reloj de los dos biestables.](figures/04-two-flop-synchronizer.svg "Sincronizador de dos biestables con el mismo reloj")
 
 Cuesta dos ciclos de retardo. La regla: **toda señal que no nace del mismo reloj se sincroniza antes de usarla** (un pulsador, un sensor, otro chip con su oscilador). El ATmega328P lo hace por ti en cada pin: según su hoja de datos (DS40002061B, sección 14.2.4), un *latch* y el propio bit de PINx forman un sincronizador «para evitar la metaestabilidad», y por eso un cambio en el pin aparece en PINx con un retardo de entre medio y un ciclo y medio de reloj (capítulo 12). Una señal de varios bits no se sincroniza bit a bit (ejercicio 3).
 
@@ -245,15 +230,7 @@ Una pulsación, cuatro flancos de subida: un 74HC161 avanzaría cuatro. El bucle
 
 Un **contador de 4 bits** con un 74HC161 y cuatro LED, con dos relojes: un 555 a 1 Hz y un pulsador con antirrebote RC + 74HC14. Alimentación, 5 V de la placa; 100 nF junto a cada chip.
 
-```text
-  74HC161 (DIP-16)                       LED (1 kΩ a GND cada uno)
-  pin 1  CLR'  ── 5V                     pin 14 QA  ── LED bit 0
-  pin 2  CLK   ── reloj (555 o 74HC14)   pin 13 QB  ── LED bit 1
-  pin 3-6 A-D  ── GND                    pin 12 QC  ── LED bit 2
-  pin 7  ENP   ── 5V                     pin 11 QD  ── LED bit 3
-  pin 9  LOAD' ── 5V                     pin 15 RCO ── (sin usar)
-  pin 10 ENT   ── 5V                     pin 16 VCC, pin 8 GND
-```
+![Esquema eléctrico del contador con un 74HC161 (DIP-16). Las patillas 1 (CLR', activa baja), 9 (LOAD', activa baja), 7 (ENP) y 10 (ENT) van unidas a +5 V. La patilla 2 (CLK) recibe el reloj, de un 555 o de un 74HC14. Las entradas de carga A a D, patillas 3 a 6, van a masa. Las salidas QA (patilla 14), QB (13), QC (12) y QD (11) van cada una a una resistencia de 1 kΩ y a un LED con el cátodo a masa: bit 0, bit 1, bit 2 y bit 3. La patilla 15 (RCO) queda sin usar. La 16 (VCC) va a +5 V con un condensador de 100 nF a masa, y la 8 (GND), a masa.](figures/04-hc161-counter.svg "Contador de 4 bits con un 74HC161")
 
 Las entradas A–D, a masa aunque no se usen (capítulo 2). Cada LED con 1 kΩ lleva unos 2–2,4 mA, dentro de los ±4 mA con que TI caracteriza las salidas.
 
@@ -261,13 +238,7 @@ Las entradas A–D, a masa aunque no se usen (capítulo 2). Cada LED con 1 kΩ l
 
 **Con pulsador y antirrebote**, el del capítulo 14 de *Circuitos* con un Schmitt detrás:
 
-```text
-  5V ──[10 kΩ]──+──────────+──► 74HC14 pin 1 (1A)
-                |          |     pin 2 (1Y) ──► CLK del 161
-              pulsador   1 µF
-                |          |
-               GND        GND
-```
+![Esquema eléctrico del antirrebote: +5 V pasa por una resistencia de 10 kΩ hasta un nodo; del nodo a masa hay un pulsador y, en paralelo, un condensador de 1 µF. El nodo va a la patilla 1 (1A) de un inversor Schmitt del 74HC14, y su salida, la patilla 2 (1Y), va al CLK del 74HC161.](figures/04-rc-debounce-hc14.svg "Antirrebote RC con un Schmitt detrás")
 
 Al pulsar, el condensador se descarga casi al instante y el 74HC14, que invierte, da un flanco de subida: un avance. Un rebote de medio milisegundo apenas lo recarga, y al soltar tarda unos milisegundos en cruzar V_T+ (umbrales a 4,5 V):
 

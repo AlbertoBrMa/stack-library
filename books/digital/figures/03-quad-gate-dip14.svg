@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-37.0 -290.2 324.48 302" width="324.48" height="302" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polygon points="0,-0 115.2,-0 115.2,-262.8 0,-262.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="0,-10.8 0,-36 -25.2,-36 -25.2,-10.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="115.2,-10.8 115.2,-36 140.4,-36 140.4,-10.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="0,-46.8 0,-72 -25.2,-72 -25.2,-46.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="115.2,-46.8 115.2,-72 140.4,-72 140.4,-46.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="0,-82.8 0,-108 -25.2,-108 -25.2,-82.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="115.2,-82.8 115.2,-108 140.4,-108 140.4,-82.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="0,-118.8 0,-144 -25.2,-144 -25.2,-118.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="115.2,-118.8 115.2,-144 140.4,-144 140.4,-118.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="0,-154.8 0,-180 -25.2,-180 -25.2,-154.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="115.2,-154.8 115.2,-180 140.4,-180 140.4,-154.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="0,-190.8 0,-216 -25.2,-216 -25.2,-190.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="115.2,-190.8 115.2,-216 140.4,-216 140.4,-190.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="0,-226.8 0,-252 -25.2,-252 -25.2,-226.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<polygon points="115.2,-226.8 115.2,-252 140.4,-252 140.4,-226.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 45.0,-262.8 L 45.03,-261.99 L 45.1,-261.19 L 45.23,-260.39 L 45.41,-259.6 L 45.64,-258.83 L 45.92,-258.07 L 46.25,-257.33 L 46.62,-256.62 L 47.04,-255.93 L 47.5,-255.26 L 48.01,-254.63 L 48.55,-254.03 L 49.13,-253.47 L 49.74,-252.95 L 50.39,-252.47 L 51.07,-252.03 L 51.77,-251.63 L 52.5,-251.28 L 53.25,-250.97 L 54.02,-250.72 L 54.8,-250.52 L 55.59,-250.36 L 56.39,-250.26 L 57.2,-250.21 L 58,-250.21 L 58.81,-250.26 L 59.61,-250.36 L 60.4,-250.52 L 61.19,-250.72 L 61.95,-250.97 L 62.7,-251.28 L 63.43,-251.63 L 64.13,-252.03 L 64.81,-252.47 L 65.46,-252.95 L 66.07,-253.47 L 66.65,-254.03 L 67.19,-254.63 L 67.7,-255.26 L 68.16,-255.93 L 68.58,-256.62 L 68.95,-257.33 L 69.28,-258.07 L 69.56,-258.83 L 69.79,-259.6 L 69.97,-260.39 L 70.1,-261.19 L 70.17,-261.99 L 70.2,-262.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="-12.6" y="-35.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="-12.6" dy="12">7</tspan></text>
+<text x="3.6" y="-37.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="3.6" dy="14">GND</tspan></text>
+<text x="127.8" y="-35.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="127.8" dy="12">8</tspan></text>
+<text x="111.6" y="-37.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="111.6" dy="14">3Y</tspan></text>
+<text x="-12.6" y="-71.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="-12.6" dy="12">6</tspan></text>
+<text x="3.6" y="-73.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="3.6" dy="14">2Y</tspan></text>
+<text x="127.8" y="-71.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="127.8" dy="12">9</tspan></text>
+<text x="111.6" y="-73.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="111.6" dy="14">3A</tspan></text>
+<text x="-12.6" y="-107.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="-12.6" dy="12">5</tspan></text>
+<text x="3.6" y="-109.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="3.6" dy="14">2B</tspan></text>
+<text x="127.8" y="-107.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="127.8" dy="12">10</tspan></text>
+<text x="111.6" y="-109.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="111.6" dy="14">3B</tspan></text>
+<text x="-12.6" y="-143.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="-12.6" dy="12">4</tspan></text>
+<text x="3.6" y="-145.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="3.6" dy="14">2A</tspan></text>
+<text x="127.8" y="-143.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="127.8" dy="12">11</tspan></text>
+<text x="111.6" y="-145.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="111.6" dy="14">4Y</tspan></text>
+<text x="-12.6" y="-179.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="-12.6" dy="12">3</tspan></text>
+<text x="3.6" y="-181.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="3.6" dy="14">1Y</tspan></text>
+<text x="127.8" y="-179.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="127.8" dy="12">12</tspan></text>
+<text x="111.6" y="-181.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="111.6" dy="14">4A</tspan></text>
+<text x="-12.6" y="-215.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="-12.6" dy="12">2</tspan></text>
+<text x="3.6" y="-217.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="3.6" dy="14">1B</tspan></text>
+<text x="127.8" y="-215.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="127.8" dy="12">13</tspan></text>
+<text x="111.6" y="-217.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="111.6" dy="14">4B</tspan></text>
+<text x="-12.6" y="-251.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="-12.6" dy="12">1</tspan></text>
+<text x="3.6" y="-253.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="3.6" dy="14">1A</tspan></text>
+<text x="127.8" y="-251.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="127.8" dy="12">14</tspan></text>
+<text x="111.6" y="-253.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="111.6" dy="14">VCC</tspan></text>
+<text x="57.6" y="-278.4" dominant-baseline="ideographic" fill="var(--mute, #5b626c)" font-size="12" text-anchor="middle"><tspan x="57.6" dy="12">vista desde arriba</tspan></text>
+<text x="180.0" y="-283.8" dominant-baseline="central" fill="var(--mute, #5b626c)" font-size="12" text-anchor="start"><tspan x="180.0" dy="12">mismo patillaje:</tspan></text>
+<text x="180.0" y="-257" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="180.0" dy="14">74HC00: NAND</tspan></text>
+<text x="180.0" y="-230" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="180.0" dy="14">74HC08: AND</tspan></text>
+<text x="180.0" y="-203" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="180.0" dy="14">74HC32: OR</tspan></text>
+<text x="180.0" y="-176" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="180.0" dy="14">74HC86: XOR</tspan></text>
+</svg>

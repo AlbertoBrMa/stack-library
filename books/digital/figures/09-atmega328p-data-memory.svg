@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="110" y="12" width="220" height="44" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="220" y="26" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Registros de la CPU</text>
+<text x="220" y="43" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">32: R0..R31</text>
+<text x="100" y="12" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0x0000</text>
+<rect x="110" y="56" width="220" height="44" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="220" y="70" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">E/S</text>
+<text x="220" y="87" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">64 registros</text>
+<text x="342" y="78" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">PORTB, SREG, SPL…</text>
+<text x="100" y="56" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0x0020</text>
+<rect x="110" y="100" width="220" height="44" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="220" y="114" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">E/S extendida</text>
+<text x="220" y="131" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">160 registros</text>
+<text x="342" y="122" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">UDR0, TCCR1B…</text>
+<text x="100" y="100" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0x0060</text>
+<rect x="110" y="144" width="220" height="72" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="220" y="172" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">SRAM</text>
+<text x="220" y="189" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2048 bytes</text>
+<text x="342" y="180" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">variables y pila</text>
+<text x="100" y="144" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0x0100</text>
+<text x="100" y="216" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0x08FF</text>
+</svg>

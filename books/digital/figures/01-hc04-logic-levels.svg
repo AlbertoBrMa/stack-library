@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 424" width="612" height="424" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="192" y="20" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">la salida garantiza</text>
+<text x="421" y="20" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">la entrada lee</text>
+<polyline points="112,101.52 500,101.52" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="112,384.24 500,384.24" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="112,164.6 500,164.6" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="112,301.4 500,301.4" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="126" y="62" width="132" height="39.52" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="192" y="81.76" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">"1"</text>
+<rect x="126" y="384.24" width="132" height="19.76" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="192" y="394.12" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">"0"</text>
+<rect x="346" y="62" width="150" height="102.6" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="421" y="113.3" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">"1" seguro</text>
+<rect x="346" y="164.6" width="150" height="136.8" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="421" y="233" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">zona prohibida</text>
+<rect x="346" y="301.4" width="150" height="102.6" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="421" y="352.7" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">"0" seguro</text>
+<polygon points="274,163.6 269.5,154.6 278.5,154.6" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="274,155.6 274,110.52" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="274,102.52 278.5,111.52 269.5,111.52" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="282" y="125.06" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">margen</text>
+<text x="282" y="141.06" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">0,83 V</text>
+<polygon points="274,383.24 269.5,374.24 278.5,374.24" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="274,375.24 274,310.4" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="274,302.4 278.5,311.4 269.5,311.4" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="282" y="334.82" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">margen</text>
+<text x="282" y="350.82" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">1,09 V</text>
+<polyline points="112,52 112,404" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="107,62 112,62" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="103" y="62" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">4,5 V</text>
+<polyline points="107,101.52 112,101.52" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="103" y="101.52" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">V_OH = 3,98 V</text>
+<polyline points="107,384.24 112,384.24" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="103" y="384.24" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">V_OL = 0,26 V</text>
+<polyline points="107,404 112,404" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="103" y="410" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">0 V</text>
+<text x="103" y="40" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">tensión</text>
+<text x="506" y="164.6" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">V_IH = 3,15 V</text>
+<text x="506" y="301.4" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">V_IL = 1,35 V</text>
+</svg>

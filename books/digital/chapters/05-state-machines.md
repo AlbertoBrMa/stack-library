@@ -69,14 +69,7 @@ El método funciona igual para un circuito y para un programa:
 
 Un paso de peatones con pulsador: los coches tienen verde mientras nadie pulse; si alguien pulsa, el verde dura al menos 3 s desde que empezó, luego 1 s de ámbar y 2 s de verde para los peatones (cortos para que la simulación sea rápida).
 
-```text
-              pulsado y t >= 3 s           t >= 1 s
-   +-------+ ------------------> +-------+ ----------> +----------+
-   | VERDE |                     | AMBAR |             | PEATONES |
-   +-------+ <-------------------+-------+------------ +----------+
-       ^                 t >= 2 s (y se borra la petición)   |
-       +-----------------------------------------------------+
-```
+![Diagrama de estados del paso de peatones. Tres estados, cada uno con sus luces de coches y de peatones: VERDE (verde / rojo), que es el estado inicial; AMBAR (ámbar / rojo) y PEATONES (rojo / verde). Una flecha va de VERDE a AMBAR con la condición «petición y t ≥ 3 s»; otra de AMBAR a PEATONES con «t ≥ 1 s»; y una flecha curva vuelve de PEATONES a VERDE con «t ≥ 2 s (y se borra la petición)».](figures/05-traffic-light-fsm.svg "El paso de peatones: tres estados y una transición de salida en cada uno")
 
 | Estado | Luces (coches / peatones) | Condición | Siguiente |
 |---|---|---|---|
@@ -149,6 +142,8 @@ En C, una máquina de estados es un `enum`, una variable con el estado actual y 
 - **SUELTO**: si lee «pulsado», pasa a QUIZA_PULSADO y empieza a contar.
 - **QUIZA_PULSADO**: si vuelve a leer «suelto», era un rebote: vuelve a SUELTO. Si lleva cinco lecturas «pulsado», pasa a PULSADO y **avisa** (es la pulsación).
 - **PULSADO** y **QUIZA_SUELTO**: lo mismo al revés, sin avisar.
+
+![Diagrama de estados del antirrebote por software. Cuatro estados en cuadro: SUELTO (el inicial) arriba a la izquierda, QUIZA_PULSADO arriba a la derecha, PULSADO abajo a la derecha y QUIZA_SUELTO abajo a la izquierda. De SUELTO a QUIZA_PULSADO: «lee pulsado: cuenta = 1»; de vuelta, de QUIZA_PULSADO a SUELTO: «lee suelto: era un rebote». De QUIZA_PULSADO a PULSADO: «5 lecturas pulsado: avisa (pulsación)». De PULSADO a QUIZA_SUELTO: «lee suelto: cuenta = 1»; de QUIZA_SUELTO a PULSADO: «lee pulsado: era un rebote». De QUIZA_SUELTO a SUELTO: «5 lecturas suelto». En los demás casos, la máquina se queda en su estado.](figures/05-debounce-fsm.svg "El antirrebote: dos estados firmes y dos de duda")
 
 El aviso ocurre en una transición: es una salida de tipo Mealy. Y la lógica se puede probar en el PC, con lecturas inventadas, antes de tocar el chip:
 
@@ -324,14 +319,7 @@ Y un estado legal del que no se sale nunca es igual de malo: cada condición de 
 
 Monta el semáforo en tu placa con ATmega328P: cinco LED con su resistencia de 330 Ω en serie hacia masa, y un pulsador entre PD2 y masa (el *pull-up* interno se encarga del resto). Un LED rojo cae unos 2 V y se lleva unos (5 − 2)/330 ≈ 9 mA; uno verde de InGaN cae más de 3 V y se lleva menos de la mitad (si brilla poco, baja su resistencia). Todo muy por debajo de lo que admite un pin; lo calcularás bien en el capítulo 6.
 
-```text
-  PB0 (D8)  ---[330]--->|--- GND    verde coches
-  PB1 (D9)  ---[330]--->|--- GND    ámbar coches
-  PB2 (D10) ---[330]--->|--- GND    rojo coches
-  PB3 (D11) ---[330]--->|--- GND    verde peatones
-  PB4 (D12) ---[330]--->|--- GND    rojo peatones
-  PD2 (D2)  ---o  o--- GND          pulsador (pull-up interno)
-```
+![Esquema del semáforo en la placa. Cinco patillas del ATmega328P van cada una por una resistencia de 330 Ω y un LED a masa: PB0 (D8) al verde de coches, PB1 (D9) al ámbar de coches, PB2 (D10) al rojo de coches, PB3 (D11) al verde de peatones y PB4 (D12) al rojo de peatones. PD2 (D2) va por un pulsador a masa, con el pull-up interno de PD2 activado.](figures/05-traffic-light-wiring.svg "Cinco LED con su resistencia y un pulsador a masa")
 
 Graba el firmware de la sección anterior (capítulo 10). Lo que esperas ver: verde de coches y rojo de peatones al arrancar; tras pulsar, el ámbar a los 3 s del arranque, 1 s de ámbar, 2 s de verde de peatones y vuelta al verde. Cada impresión alarga unos milisegundos lo que tarda la fase siguiente; sin ellas, los tiempos serían los nominales con la tolerancia del resonador o el cristal de tu placa (capítulo 4). En el monitor serie (capítulo 10) verás las mismas líneas que en la simulación.
 

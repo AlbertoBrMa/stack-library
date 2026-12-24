@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-150.39 -72.6 294.2 280.24" width="294.2" height="280.24" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="-34.2" cy="27" r="4.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 0.0,54.0 L 0,39 L -24,39 L -24,15 L 0,15 L 0,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M -30,39.0 L -30,15" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M -49.2,27.0 L -38.4,27" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,-0.0 L 0,-14.4 L 0,-28.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-28.8 L 0,-43.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-43.2 L -6.75,-43.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-43.2 L 6.75,-43.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,54.0 L -0,72 L -0,90" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,144.0 L -0,129 L -24,129 L -24,105 L -0,105 L -0,90" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M -30,129.0 L -30,105" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M -49.2,117.0 L -30,117" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,144.0 L -0,158.4 L -0,172.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,172.8 L -0,187.2 L -9,187.2 L 9,187.2 M -6.3,191.52 L 6.3,191.52 M -1.8,195.84 L 1.8,195.84" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,72.0 L 39.6,72 L 79.2,72" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M -49.2,27.0 L -63.6,27 L -78,27" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M -78,27 L -78,72 L -78,117" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M -78,117.0 L -63.6,117 L -49.2,117" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M -78,72.0 L -99.6,72 L -121.2,72" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="0" y="-60.8" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="0" dy="14">VCC</tspan></text>
+<text x="12.6" y="170.32" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="12.6" dy="14">0 V</tspan></text>
+<text x="3.6" y="-3.0" dominant-baseline="central" fill="var(--mute, #5b626c)" font-size="12" text-anchor="start"><tspan x="3.6" dy="12">fuente</tspan></text>
+<text x="3.6" y="40.2" dominant-baseline="central" fill="var(--mute, #5b626c)" font-size="12" text-anchor="start"><tspan x="3.6" dy="12">drenador</tspan></text>
+<text x="61.2" y="16.6" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="61.2" dy="14">MOSFET P</tspan></text>
+<text x="3.6" y="130.2" dominant-baseline="central" fill="var(--mute, #5b626c)" font-size="12" text-anchor="start"><tspan x="3.6" dy="12">fuente</tspan></text>
+<text x="3.6" y="87.0" dominant-baseline="central" fill="var(--mute, #5b626c)" font-size="12" text-anchor="start"><tspan x="3.6" dy="12">drenador</tspan></text>
+<text x="61.2" y="106.6" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="61.2" dy="14">MOSFET N</tspan></text>
+<circle cx="-0" cy="72" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="79.2" cy="72" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="85.5" y="58.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="85.5" dy="14">out</tspan></text>
+<circle cx="-78" cy="72" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="-121.2" cy="72" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="-127.5" y="58" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-127.5" dy="14">in</tspan></text>
+</svg>

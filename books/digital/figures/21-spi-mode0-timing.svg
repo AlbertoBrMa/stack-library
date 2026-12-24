@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-56.13 -37.0 546.73 179" width="546.73" height="179" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14"><defs><defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4">
+<path d="M-1,1 l2,-2 M0,4 l4,-4 M3,5 l2,-2" style="stroke:var(--ink, #1c1f24); stroke-width:.5" /></pattern></defs><defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4">
+<path d="M-1,1 l2,-2 M0,4 l4,-4 M3,5 l2,-2" style="stroke:var(--ink, #1c1f24); stroke-width:.5" /></pattern></defs></defs><defs><clipPath id="clip0">
+<rect x="-1.0" y="-20.8" width="480.8" height="140.6" /></clipPath></defs>
+<polyline points="0,79.2 25.2,79.2 27,70.2 25.2,61.2 0,61.2 " style="stroke:var(--ink, #1c1f24);fill:url(#hatch);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<polygon points="28.8,61.2 27,70.2 28.8,79.2 75.6,79.2 77.4,70.2 75.6,61.2 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<polygon points="79.2,61.2 77.4,70.2 79.2,79.2 126,79.2 127.8,70.2 126,61.2 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<polygon points="129.6,61.2 127.8,70.2 129.6,79.2 176.4,79.2 178.2,70.2 176.4,61.2 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<polygon points="180,61.2 178.2,70.2 180,79.2 226.8,79.2 228.6,70.2 226.8,61.2 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<polygon points="230.4,61.2 228.6,70.2 230.4,79.2 277.2,79.2 279,70.2 277.2,61.2 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<polygon points="280.8,61.2 279,70.2 280.8,79.2 327.6,79.2 329.4,70.2 327.6,61.2 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<polygon points="331.2,61.2 329.4,70.2 331.2,79.2 378,79.2 379.8,70.2 378,61.2 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<polygon points="381.6,61.2 379.8,70.2 381.6,79.2 428.4,79.2 430.2,70.2 428.4,61.2 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<polyline points="478.8,61.2 432,61.2 430.2,70.2 432,79.2 478.8,79.2 " style="stroke:var(--ink, #1c1f24);fill:url(#hatch);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 0.0,-18.0 L 25.2,-18" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 25.2,-18.0 L 28.8,-0 L 453.6,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 453.6,-0.0 L 457.2,-18 L 478.8,-18" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 0.0,39.6 L 50.4,39.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 50.4,39.6 L 54,21.6 L 75.6,21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 75.6,21.6 L 79.2,39.6 L 100.8,39.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 100.8,39.6 L 104.4,21.6 L 126,21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 126.0,21.6 L 129.6,39.6 L 151.2,39.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 151.2,39.6 L 154.8,21.6 L 176.4,21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 176.4,21.6 L 180,39.6 L 201.6,39.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 201.6,39.6 L 205.2,21.6 L 226.8,21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 226.8,21.6 L 230.4,39.6 L 252,39.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 252,39.6 L 255.6,21.6 L 277.2,21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 277.2,21.6 L 280.8,39.6 L 302.4,39.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 302.4,39.6 L 306,21.6 L 327.6,21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 327.6,21.6 L 331.2,39.6 L 352.8,39.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 352.8,39.6 L 356.4,21.6 L 378,21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 378,21.6 L 381.6,39.6 L 403.2,39.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 403.2,39.6 L 406.8,21.6 L 428.4,21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 428.4,21.6 L 432,39.6 L 478.8,39.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;" clip-path="url(#clip0)" />
+<path d="M 50.4,-25.2 L 50.4,18 L 50.4,61.2" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-dasharray:2,3.3;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 100.8,-25.2 L 100.8,18 L 100.8,61.2" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-dasharray:2,3.3;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 151.2,-25.2 L 151.2,18 L 151.2,61.2" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-dasharray:2,3.3;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 201.6,-25.2 L 201.6,18 L 201.6,61.2" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-dasharray:2,3.3;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 252.0,-25.2 L 252,18 L 252,61.2" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-dasharray:2,3.3;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 302.4,-25.2 L 302.4,18 L 302.4,61.2" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-dasharray:2,3.3;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 352.8,-25.2 L 352.8,18 L 352.8,61.2" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-dasharray:2,3.3;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 403.2,-25.2 L 403.2,18 L 403.2,61.2" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-dasharray:2,3.3;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="-7.2" y="-14.0" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-7.2" dy="14">SS</tspan></text>
+<text x="-7.2" y="25.6" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-7.2" dy="14">SCK</tspan></text>
+<text x="-7.2" y="65.2" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-7.2" dy="14">MOSI</tspan></text>
+<text x="52.2" y="56.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="52.2" dy="14">1</tspan></text>
+<text x="102.6" y="56.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="102.6" dy="14">0</tspan></text>
+<text x="153" y="56.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="153" dy="14">1</tspan></text>
+<text x="203.4" y="56.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="203.4" dy="14">0</tspan></text>
+<text x="253.8" y="56.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="253.8" dy="14">0</tspan></text>
+<text x="304.2" y="56.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="304.2" dy="14">1</tspan></text>
+<text x="354.6" y="56.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="354.6" dy="14">0</tspan></text>
+<text x="405.0" y="56.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="405.0" dy="14">1</tspan></text>
+<text x="230.4" y="94.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="230.4" dy="12">el esclavo lee en cada flanco de subida (líneas de puntos);</tspan></text>
+<text x="230.4" y="112.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="230.4" dy="12">el dato cambia en el de bajada</tspan></text>
+</svg>

@@ -19,18 +19,7 @@ Repasa los temporizadores, el PWM y la captura de entrada (capítulo 14), las in
 
 Antes de conectar, suma corrientes: el puerto USB 2.0 da hasta 500 mA por norma, y la placa también consume de ahí. Si el ventilador pide más de unos 200–300 mA, aliméntalo con una fuente de 5 V aparte, con su masa unida a la de la placa.
 
-```text
-          +5 V ----+-----------------+------------+
-                   |                 |            |
-                [10 k]          ventilador        |
-                   |            +5 V (rojo)       |
-  PB0 (D8) <-------+----------- tacómetro         |
-  PD3 (D3) -------------------> PWM               |
-  masa ------------------------ masa (negro)      |
-                                                  |
-  PD4 (D4) ---- pulsador + ---- masa   (pull-ups internos)
-  PD7 (D7) ---- pulsador - ---- masa
-```
+![Esquema eléctrico. Del ATmega328P salen cuatro patillas. PB0 (D8) recibe los pulsos del hilo del tacómetro del ventilador; ese hilo tiene una resistencia de pull-up de 10 kΩ a +5 V. PD3 (D3) lleva el PWM de 25 kHz a la entrada PWM del ventilador. El ventilador de 5 V tiene su hilo +5 V (rojo) unido a +5 V y su hilo de masa (negro) a masa. PD4 (D4) va a masa a través del pulsador de subir y PD7 (D7) a través del de bajar, los dos con los pull-ups internos del chip.](figures/15-fan-wiring.svg "El ventilador de cuatro hilos y los pulsadores de la consigna")
 
 ## Las medidas esperadas
 

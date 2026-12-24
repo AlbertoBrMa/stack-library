@@ -8,13 +8,7 @@ Al terminar sabrás cómo es una trama, por qué funciona sin reloj y cuánto er
 
 En reposo, la línea está **en alto**. Para enviar un byte, el transmisor la baja durante un bit (el **bit de inicio**), envía los 8 bits de datos empezando por el **menos significativo** y vuelve a subirla al menos un bit (el **bit de parada**). Opcionalmente, antes de la parada va un **bit de paridad**. La configuración más común, 8 datos, sin paridad y un bit de parada, se escribe **8N1**. La `O` (0x4F) del capítulo 19:
 
-```text
- reposo  inicio  b0  b1  b2  b3  b4  b5  b6  b7  parada  reposo
-  ────┐       ┌───────────────┐       ┌───┐       ┌───────────
-      │       │ 1   1   1   1 │ 0   0 │ 1 │ 0     │ 1
-      └───────┘               └───────┘   └───────┘
-        0
-```
+![Cronograma de la línea de la UART al enviar la O (0x4F = 0100 1111) en 8N1. La línea está en alto en reposo; baja durante el bit de inicio (0); luego van los bits de datos del b0 al b7: 1, 1, 1, 1, 0, 0, 1, 0, el menos significativo primero; después sube en el bit de parada (1) y se queda en alto, en reposo.](figures/20-uart-frame.svg "La trama 8N1 de la O: inicio, ocho bits empezando por b0 y parada")
 
 La UART del ATmega328P (sección 20 de la hoja de datos, «USART0») admite de 5 a 9 bits de datos, paridad par, impar o ninguna, y uno o dos bits de parada: las 30 combinaciones. La **velocidad** se da en **baudios**, símbolos por segundo; aquí cada símbolo es un bit. A 9600 baudios, un bit dura 104 µs y un byte 8N1, diez bits: 1,04 ms, unos 960 bytes por segundo. El 20 % de la línea se va en inicio y parada.
 

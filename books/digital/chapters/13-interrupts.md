@@ -325,14 +325,7 @@ Sin el primer `_delay_ms(20)` cuenta dos (mi primera versión): el bucle llega d
 
 Monta un pulsador entre PD2 (D2) y masa, sin resistencia: el *pull-up* interno (de 20 a 50 kΩ, tabla 30-1 de la hoja de datos) lo mantiene alto. Graba un programa que cuente flancos de bajada con INT0 y que el bucle principal imprima el contador cuando cambie:
 
-```text
-              ATmega328P
-   +5 V      +-----------+
-     +-[Rpu]-+ PD2 (D2)  |---- pulsador ---- masa
-   (interno) |           |
-             | PD1 (TXD) |---- USB-serie ---- PC
-             +-----------+
-```
+![Esquema de la práctica. La patilla PD2 (D2) del ATmega328P va por un pulsador a masa; en su nudo, el pull-up interno R_pu, de 20 a 50 kΩ, la une a +5 V dentro del chip. La patilla PD1 (TXD) va al adaptador USB-serie y este al PC.](figures/13-int0-button-serial.svg "Un pulsador en INT0 y la UART hacia el PC")
 
 Pulsa diez veces mirando el terminal serie (capítulo 10). Con el programa ingenuo lo esperado **no** es 10: saltos de 1, 2 o más por pulsación, según el pulsador (eso el simulador no lo sabe). Con antirrebote, diez y diez. El analizador lógico (capítulo 19) a 1 MHz o más te enseña los rebotes.
 

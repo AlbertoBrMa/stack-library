@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 316" width="560" height="316" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<path d="M 166.04 45.32 Q 280 20 386.15 43.59" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="393.96,45.32 384.2,47.77 386.15,38.98" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="196.96" y="9.66" width="166.08" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="280" y="18.66" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">lee pulsado: cuenta = 1</text>
+<path d="M 393.96 74.68 Q 280 100 173.85 76.41" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="166.04,74.68 175.8,72.23 173.85,81.02" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="190" y="92.34" width="180" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="280" y="101.34" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">lee suelto: era un rebote</text>
+<path d="M 460 86 Q 460 155 460 216" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="460,224 455.5,215 464.5,215" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="316.88" y="138.5" width="138.24" height="33" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="386" y="147.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">5 lecturas pulsado:</text>
+<text x="386" y="162.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">avisa (pulsación)</text>
+<path d="M 393.96 264.68 Q 280 290 173.85 266.41" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="166.04,264.68 175.8,262.23 173.85,271.02" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="200.44" y="282.34" width="159.12" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="280" y="291.34" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">lee suelto: cuenta = 1</text>
+<path d="M 166.04 235.32 Q 280 210 386.15 233.59" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="393.96,235.32 384.2,237.77 386.15,228.98" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="186.52" y="199.66" width="186.96" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="280" y="208.66" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">lee pulsado: era un rebote</text>
+<path d="M 100 224 Q 100 155 100 94" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="100,86 104.5,95 95.5,95" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="110.2" y="138.5" width="75.6" height="33" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="148" y="147.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">5 lecturas</text>
+<text x="148" y="162.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">suelto</text>
+<circle cx="60" cy="20" r="4" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="60,20 69.62,29.62" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="75.27,35.27 65.73,32.09 72.09,25.73" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<ellipse cx="100" cy="60" rx="80" ry="26" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="100" y="60" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SUELTO</text>
+<ellipse cx="460" cy="60" rx="80" ry="26" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="460" y="60" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">QUIZA_PULSADO</text>
+<ellipse cx="460" cy="250" rx="80" ry="26" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="460" y="250" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PULSADO</text>
+<ellipse cx="100" cy="250" rx="80" ry="26" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="100" y="250" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">QUIZA_SUELTO</text>
+</svg>

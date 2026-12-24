@@ -18,25 +18,7 @@ Junta casi todo lo de las partes II y III: el NTC y su divisor (proyecto 12 de *
 
 ## El circuito
 
-```text
-  +5V ──── NTC 10k ──┬──────────── PC0 / ADC0 (A0)
-                     │
-                    10k 1%   100nF
-                     │        │
-  GND ───────────────┴────────┘
-
-  +5V ──┬─────────────┐
-        │  diodo      │ ventilador
-        └──|<|────────┤ (5 V)
-                      │
-        PB1 (D9) ─100Ω─┤ G   MOSFET N de nivel lógico
-                      │ D ── al ventilador
-               100k   │ S ── GND
-        G ───────────GND
-
-  PD2 (D2) ── pulsador ── GND    (subir consigna, pull-up interno)
-  PD3 (D3) ── pulsador ── GND    (bajar consigna, pull-up interno)
-```
+![Esquema eléctrico del termostato. A la izquierda, el divisor: el NTC de 10 kΩ va de +5 V al nudo de PC0 / ADC0 (A0), y de ese nudo a masa van, en paralelo, la resistencia de 10 kΩ al 1 % y el condensador de 100 nF. Abajo, PD2 (D2) y PD3 (D3) van a masa cada uno a través de un pulsador, el de subir y el de bajar la consigna, con los pull-ups internos. A la derecha, PB1 (D9) llega a la puerta de un MOSFET de canal N de nivel lógico a través de una resistencia de 100 Ω; entre la puerta y masa hay otra de 100 kΩ. La fuente del MOSFET va a masa y el drenador, al ventilador de 5 V, cuyo otro extremo va a +5 V. En paralelo con el ventilador, el diodo (1N4148 o 1N5819), con el cátodo hacia +5 V.](figures/18-thermostat-circuit.svg "El circuito del termostato: sensor, carga y pulsadores")
 
 El NTC va **arriba**, como en *Circuitos*: la tensión de ADC0 sube con la temperatura. El divisor se alimenta de los mismos 5 V que AVCC, la referencia del ADC: la lectura es **ratiométrica**, `ADC = 1024·Rf/(Rf + R_NTC)`, y no depende de lo que valgan exactamente los 5 V del USB. El condensador de 100 nF da al condensador de muestreo del ADC una fuente de baja impedancia (capítulo 16). El diodo va en paralelo con el ventilador, con el cátodo hacia +5 V.
 

@@ -20,15 +20,7 @@ La idea que hace funcionar un RTOS: guardar registros, SREG y PC (35 bytes) **en
 
 Una tarea nueva no ha corrido nunca, pero el núcleo la reanuda igual que a las demás. El truco es **fabricarle una pila como si la hubieran interrumpido en la primera instrucción de su función**:
 
-```text
- pila[159]  PC, byte bajo   ┐ lo que deja una interrupción: reti
- pila[158]  PC, byte alto   ┘ salta a la función de la tarea
- pila[157]  r0
- pila[156]  SREG = 0x80     ← I = 1: arranca con interrupciones
- pila[155]  r1 = 0  ...  pila[125]  r31 = 0
- pila[124]  ← sp de la tarea: el primer hueco libre
- pila[0..]  relleno 0xA5, para medir cuánto se usa
-```
+![Mapa de la pila inicial de una tarea, con las direcciones altas arriba (la pila crece hacia abajo). pila[159] guarda el byte bajo del PC y pila[158] el byte alto: es lo que deja una interrupción, y reti salta con él a la función de la tarea. pila[157] guarda r0; pila[156], SREG = 0x80, con I = 1 para que la tarea arranque con interrupciones; de pila[155] a pila[125], los 31 registros r1 a r31, a 0. pila[124] está vacía: es el primer hueco libre, al que apunta el sp de la tarea. De pila[123] a pila[0] hay relleno 0xA5, para medir cuánta pila se usa.](figures/25-initial-task-stack.svg "La pila de una tarea nueva, como si la hubiera interrumpido el tick")
 
 `PUSH` escribe y luego decrementa SP (tabla 7-1), así que SP apunta al primer hueco libre. Un puntero a función en avr-gcc ya es una dirección en palabras de flash, como el PC. (En el ATmega2560 el PC es de 3 bytes y el marco cambia.)
 

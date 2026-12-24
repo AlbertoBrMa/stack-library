@@ -10,15 +10,7 @@ Una entrada CMOS es la puerta de dos MOSFET (capítulo 2): unos picofaradios con
 
 Un pulsador suelto no fija nada. Por eso todo lo que se puede desconectar lleva una resistencia que da a la entrada un valor por defecto: hacia la alimentación (***pull-up***) o hacia masa (***pull-down***).
 
-```text
-       +5 V                             +5 V
-         |                                |
-     [R pull-up]                       pulsador
-         |                                |
- entrada +--- pulsador --- masa   entrada +---[R pull-down]--- masa
-
-  suelto = 1, pulsado = 0          suelto = 0, pulsado = 1
-```
+![Dos esquemas de un pulsador con su resistencia. A la izquierda, pull-up: +5 V, una resistencia «R pull-up» hasta el nudo de la entrada y, del nudo a masa, el pulsador; suelto = 1, pulsado = 0. A la derecha, pull-down: +5 V, el pulsador hasta el nudo de la entrada y, del nudo a masa, una resistencia «R pull-down»; suelto = 0, pulsado = 1.](figures/06-pull-up-pull-down.svg "Pull-up y pull-down: la resistencia fija el valor cuando el pulsador está suelto")
 
 El *pull-up* con el pulsador a masa es el más habitual: el ATmega lo lleva dentro, y la masa es más fácil de llevar por la placa.
 
@@ -76,15 +68,7 @@ La salida normal CMOS es ***push-pull***: un MOSFET de canal P la lleva a VCC pa
 
 Una salida de **drenador abierto** (*open-drain*; con BJT, colector abierto) solo tiene el MOSFET de abajo: tira a 0 o suelta. El 1 lo pone un *pull-up* compartido, y varias salidas pueden ir al mismo cable:
 
-```text
-              +5 V
-               |
-           [R pull-up]
-               |
-   bus --------+-----------+-----------+
-               |           |           |
-            chip A      chip B      chip C    (tirar a 0 o soltar)
-```
+![Esquema de un bus de drenador abierto. Una resistencia «R pull-up» une +5 V con el cable del bus. Del bus cuelgan tres salidas, chip A, chip B y chip C, cada una con un único MOSFET de canal N: el drenador al bus y la fuente a masa; su puerta, gobernada por el chip, tira el bus a 0 o lo suelta.](figures/06-open-drain-bus.svg "Drenador abierto: cada chip solo puede tirar a 0; el 1 lo pone el pull-up")
 
 El cable vale 1 solo si **todas** sueltan y 0 en cuanto **una** tira: una **AND cableada** sin puertas, en la que nadie puede dañar a nadie. Es lo que necesita un bus donde varios hablan por turnos, detectan si otro habla o piden esperar sujetando la línea: el I2C (capítulo 22). El precio es la subida, que es un RC.
 
@@ -174,13 +158,7 @@ Si una entrada puede recibir más tensión de la debida (un cable que sale de la
 
 En el capítulo 18 de *Circuitos* filtraste el rebote con un RC; en el 5, con una máquina de estados. La versión hardware completa es RC + Schmitt:
 
-```text
-   +5 V ---[R1 10k]---+---[R2 10k]---+------ entrada del 74HC14 ---> salida
-                      a              |
-                      o  /  pulsador === C
-                      o /            |
-   masa --------------+--------------+
-```
+![Esquema del antirrebote en hardware. De +5 V, R1 de 10 kΩ hasta el nudo a; de a, R2 de 10 kΩ hasta el nudo c, que es la entrada de un inversor Schmitt del 74HC14, cuya salida es la salida del circuito. El pulsador va del nudo a a masa y el condensador C de 1 µF, del nudo c a masa.](figures/06-rc-schmitt-debounce.svg "RC + Schmitt: el condensador filtra el rebote y la histéresis limpia el flanco")
 
 Suelto, C se carga a 5 V. Al pulsar, se descarga por R2 (τ = R2·C) y la salida sube cuando C baja de VT−. Al soltar, se carga por R1 + R2 (τ doble) y la salida baja cuando C pasa de VT+. Un rebote dura décimas de milisegundo: C apenas se mueve, y la histéresis se come el resto.
 

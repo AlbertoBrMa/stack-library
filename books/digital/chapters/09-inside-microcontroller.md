@@ -8,19 +8,7 @@ Este capítulo abre la caja del **ATmega328P**, el chip de un Arduino Uno o Nano
 
 La CPU T16 tenía cuatro registros y una memoria de 256 palabras para todo. Un ordenador pone la CPU en un chip y la memoria y los periféricos en otros, unidos por buses. Un microcontrolador lo mete todo dentro:
 
-```text
-  +--------------------- ATmega328P ----------------------+
-  |                                                       |
-  |  FLASH 32 KB ---> CPU AVR (32 registros, ALU) <--+    |
-  |  (programa)         |   ^                        |    |
-  |                     v   |                        |    |
-  |              bus de datos de 8 bits              |    |
-  |   |       |       |        |       |        |    |    |
-  | SRAM   EEPROM  puertos  tempori-  UART    ADC   ...   |
-  | 2 KB    1 KB   B, C, D  zadores  SPI, TWI             |
-  +-------------------|-------------------|---------------+
-                   patillas            patillas
-```
+![Diagrama de bloques del ATmega328P. Dentro del chip, la flash de 32 KB, con el programa, alimenta a la CPU AVR (32 registros y la ALU) por su propio camino. La CPU, la SRAM de 2 KB y la EEPROM de 1 KB se comunican en ambos sentidos con el bus de datos de 8 bits. Debajo del bus, también conectados en ambos sentidos, están los periféricos: los puertos B, C y D, los temporizadores 0, 1 y 2, los puertos serie (UART, SPI y TWI), el ADC de 10 bits y otros más. Los puertos, los temporizadores y los puertos serie llegan a las patillas en ambos sentidos; al ADC le llegan entradas desde las patillas.](figures/09-atmega328p-blocks.svg "El ATmega328P: CPU, memorias y periféricos en un solo chip")
 
 Las cifras salen de la primera página de la hoja de datos de Microchip («ATmega48A/PA/88A/PA/168A/PA/328/P», DS40002061B, *Features*): 32 KB de flash, 2 KB de SRAM, 1 KB de EEPROM, 23 líneas de E/S, dos temporizadores de 8 bits y uno de 16, seis canales de PWM, un ADC de 10 bits (6 canales en la cápsula DIP, 8 en las de montaje superficial), USART, SPI, un bus compatible con I2C, *watchdog* y comparador analógico. Funciona de 1,8 a 5,5 V, y hasta 20 MHz con más de 4,5 V. En un Arduino va a 5 V y 16 MHz, la configuración de todo el libro.
 
@@ -107,12 +95,7 @@ No hay una instrucción «enciende el pin 13». Cada periférico expone unos **r
 
 La figura 8-3 de la hoja de datos da el **mapa de la memoria de datos**:
 
-```text
-  0x0000 - 0x001F   32 registros R0..R31
-  0x0020 - 0x005F   64 registros de E/S (PORTB, SREG, SPL...)
-  0x0060 - 0x00FF   160 registros de E/S extendida (UDR0, TCCR1B...)
-  0x0100 - 0x08FF   2048 bytes de SRAM
-```
+![Mapa de la memoria de datos del ATmega328P, con la dirección 0 arriba. De 0x0000 a 0x001F, los 32 registros de la CPU, R0..R31; desde 0x0020, los 64 registros de E/S (PORTB, SREG, SPL…); desde 0x0060, los 160 registros de E/S extendida (UDR0, TCCR1B…); y de 0x0100 a 0x08FF, los 2048 bytes de SRAM, para las variables y la pila.](figures/09-atmega328p-data-memory.svg "La memoria de datos: registros, E/S y SRAM en un solo espacio de direcciones")
 
 Hasta los 32 registros de la CPU tienen dirección. Los 64 primeros de E/S tienen además una dirección «de E/S» (la de datos menos 0x20) para las instrucciones cortas `in` y `out`; los de 0x60 en adelante solo se alcanzan con `lds`/`sts`. En C da igual: `PORTB` es una macro de avr-libc que se expande, más o menos, a `*(volatile uint8_t *)0x25`, y el compilador elige la instrucción. El `volatile` le prohíbe saltarse o reordenar esos accesos, porque no son memoria normal (capítulo 11). En el programa de la sección siguiente, un puntero cualquiera a la dirección 0x25 basta para cambiar `PORTB`: en la placa, eso enciende el LED de PB5 (el pin D13 de Arduino).
 

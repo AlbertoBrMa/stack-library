@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 314" width="588" height="314" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="102" y="12" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">direcciones altas arriba; la pila crece hacia abajo</text>
+<rect x="102" y="30" width="210" height="32" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="92" y="46" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pila[159]</text>
+<text x="207" y="46" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PC, byte bajo</text>
+<text x="326" y="46" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">lo que deja una interrupción:</text>
+<rect x="102" y="62" width="210" height="32" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="92" y="78" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pila[158]</text>
+<text x="207" y="78" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PC, byte alto</text>
+<text x="326" y="78" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">reti salta a la función de la tarea</text>
+<rect x="102" y="94" width="210" height="32" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="92" y="110" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pila[157]</text>
+<text x="207" y="110" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">r0</text>
+<rect x="102" y="126" width="210" height="32" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="92" y="142" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pila[156]</text>
+<text x="207" y="142" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SREG = 0x80</text>
+<text x="326" y="142" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">I = 1: arranca con interrupciones</text>
+<rect x="102" y="158" width="210" height="56" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="92" y="186" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pila[155…125]</text>
+<text x="207" y="186" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">r1 = 0 … r31 = 0</text>
+<text x="326" y="186" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">31 registros, a 0</text>
+<rect x="102" y="214" width="210" height="32" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="92" y="230" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pila[124]</text>
+<text x="326" y="230" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">← sp de la tarea: el primer hueco libre</text>
+<rect x="102" y="246" width="210" height="56" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="92" y="274" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pila[123…0]</text>
+<text x="207" y="274" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">relleno 0xA5</text>
+<text x="326" y="274" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">para medir cuánto se usa</text>
+<polyline points="320,36 320,88" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

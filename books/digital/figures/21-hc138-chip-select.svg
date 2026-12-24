@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11.8 -202.2 564.64 317.2" width="564.64" height="317.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="246.6" cy="21.6" r="5.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<circle cx="246.6" cy="-21.6" r="5.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<circle cx="365.4" cy="-64.8" r="5.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<circle cx="365.4" cy="-108" r="5.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<circle cx="365.4" cy="-151.2" r="5.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 0.0,-0.0 L 93.6,-0 L 93.6,-172.8 L 0,-172.8 L 0,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 93.6,-21.6 L 111.6,-21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 93.6,-64.8 L 111.6,-64.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 93.6,-108.0 L 111.6,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 93.6,-151.2 L 111.6,-151.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 252.0,86.4 L 360,86.4 L 360,-172.8 L 252,-172.8 L 252,86.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 252.0,64.8 L 234,64.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 241.2,21.6 L 234,21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 241.2,-21.6 L 234,-21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 252.0,-64.8 L 234,-64.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 252.0,-108.0 L 234,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 252.0,-151.2 L 234,-151.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 370.8,-64.8 L 378,-64.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 370.8,-108.0 L 378,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 370.8,-151.2 L 378,-151.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 111.6,-151.2 L 172.8,-151.2 L 234,-151.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 111.6,-108.0 L 172.8,-108 L 234,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 111.6,-64.8 L 172.8,-64.8 L 234,-64.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 111.6,-21.6 L 172.8,-21.6 L 234,-21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 234.0,21.6 L 212.4,21.6 L 190.8,21.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 190.8,21.6 L 190.8,36 L 181.8,36 L 199.8,36 M 184.5,40.32 L 197.1,40.32 M 189,44.64 L 192.6,44.64" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 234.0,64.8 L 190.8,64.8 L 147.6,64.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 147.6,64.8 L 147.6,50.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 147.6,50.4 L 140.85,50.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 147.6,50.4 L 154.35,50.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 378.0,-151.2 L 406.8,-151.2 L 435.6,-151.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 378.0,-108.0 L 406.8,-108 L 435.6,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 378.0,-64.8 L 406.8,-64.8 L 435.6,-64.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="88.2" y="-35.6" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="88.2" dy="14">PB2</tspan></text>
+<text x="88.2" y="-78.8" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="88.2" dy="14">PC2</tspan></text>
+<text x="88.2" y="-122.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="88.2" dy="14">PC1</tspan></text>
+<text x="88.2" y="-165.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="88.2" dy="14">PC0</tspan></text>
+<text x="55.8" y="-190.4" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="55.8" dy="14">ATmega328P</tspan></text>
+<text x="249.3" y="50.1" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="end"><tspan x="249.3" dy="12">6</tspan></text>
+<text x="257.4" y="50.8" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="257.4" dy="14">G1</tspan></text>
+<text x="238.5" y="6.9" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="end"><tspan x="238.5" dy="12">5</tspan></text>
+<text x="257.4" y="7.6" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="257.4" dy="14">G2B</tspan></text>
+<text x="238.5" y="-36.3" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="end"><tspan x="238.5" dy="12">4</tspan></text>
+<text x="257.4" y="-35.6" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="257.4" dy="14">G2A</tspan></text>
+<text x="249.3" y="-79.5" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="end"><tspan x="249.3" dy="12">3</tspan></text>
+<text x="257.4" y="-78.8" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="257.4" dy="14">C</tspan></text>
+<text x="249.3" y="-122.7" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="end"><tspan x="249.3" dy="12">2</tspan></text>
+<text x="257.4" y="-122.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="257.4" dy="14">B</tspan></text>
+<text x="249.3" y="-165.9" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="end"><tspan x="249.3" dy="12">1</tspan></text>
+<text x="257.4" y="-165.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="257.4" dy="14">A</tspan></text>
+<text x="373.5" y="-79.5" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="start"><tspan x="373.5" dy="12">13</tspan></text>
+<text x="354.6" y="-78.8" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="354.6" dy="14">Y2</tspan></text>
+<text x="373.5" y="-122.7" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="start"><tspan x="373.5" dy="12">14</tspan></text>
+<text x="354.6" y="-122.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="354.6" dy="14">Y1</tspan></text>
+<text x="373.5" y="-165.9" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="start"><tspan x="373.5" dy="12">15</tspan></text>
+<text x="354.6" y="-165.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="354.6" dy="14">Y0</tspan></text>
+<text x="306.0" y="-190.4" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="306.0" dy="14">74HC138</tspan></text>
+<text x="147.6" y="32.8" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="147.6" dy="14">+5 V</tspan></text>
+<text x="93.6" y="85.2" dominant-baseline="central" fill="var(--mute, #5b626c)" font-size="12" text-anchor="middle"><tspan x="93.6" dy="12">con PB2 a 1, todas las salidas a 1</tspan></text>
+<circle cx="435.6" cy="-151.2" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="441.9" y="-163.2" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="start"><tspan x="441.9" dy="12">SS de la flash</tspan></text>
+<circle cx="435.6" cy="-108" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="441.9" y="-120.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="start"><tspan x="441.9" dy="12">SS del convertidor</tspan></text>
+<circle cx="435.6" cy="-64.8" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="441.9" y="-76.8" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="start"><tspan x="441.9" dy="12">SS de la pantalla</tspan></text>
+</svg>

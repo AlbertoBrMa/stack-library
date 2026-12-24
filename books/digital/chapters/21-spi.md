@@ -8,17 +8,7 @@ Al terminar sabrás qué viaja por cada uno de sus cuatro hilos, qué significan
 
 El maestro y el esclavo tienen cada uno un registro de desplazamiento de 8 bits (el del capítulo 4), unidos **formando un anillo**:
 
-```text
-        MAESTRO (ATmega328P)                 ESCLAVO
-   +-------------------------+       +-------------------------+
-   | [7 6 5 4 3 2 1 0] ------+ MOSI  |                         |
-   |  ^                      +------>+-> [7 6 5 4 3 2 1 0] --+ |
-   |  |                      | MISO  |                       | |
-   |  +----------------------+<------+-----------------------+ |
-   | generador de reloj -----+------>+ SCK                     |
-   | un pin cualquiera ------+------>+ SS (activa a nivel bajo)|
-   +-------------------------+       +-------------------------+
-```
+![Diagrama de bloques. A la izquierda, el maestro (el ATmega328P), con un registro de desplazamiento de 8 bits, del bit 7 a la izquierda al 0 a la derecha; a la derecha, el esclavo, con otro igual. Los dos desplazan un bit hacia la izquierda en cada pulso. El bit 7 del maestro sale por MOSI y entra por el extremo del bit 0 del esclavo; el bit 7 del esclavo sale por MISO y entra por el extremo del bit 0 del maestro, de modo que los dos registros forman un anillo. Además, el generador de reloj del maestro lleva SCK al esclavo, y un pin cualquiera del maestro lleva SS, activa a nivel bajo.](figures/21-spi-ring.svg "Maestro y esclavo SPI: dos registros de desplazamiento en anillo")
 
 - **SCK** (*serial clock*): el reloj. Solo lo genera el maestro.
 - **MOSI** (*master out, slave in*) y **MISO** (*master in, slave out*): los datos en cada sentido.
@@ -44,14 +34,7 @@ La combinación es el **modo** (tabla 19-2 de la hoja de datos):
 
 El modo 0, el más común, con el byte 0xA5 = 1010 0101 y el bit más significativo primero:
 
-```text
- SS   ‾‾\____________________________________________/‾‾‾
- SCK  ____/‾\_/‾\_/‾\_/‾\_/‾\_/‾\_/‾\_/‾\_______________
- MOSI ===X 1 X 0 X 1 X 0 X 0 X 1 X 0 X 1 X===============
-           ^   ^   ^   ^   ^   ^   ^   ^
-           el esclavo lee en cada flanco de subida;
-           el dato cambia en el de bajada
-```
+![Cronograma del SPI en modo 0 con tres señales. SS está a 1, baja a 0 antes del primer pulso y vuelve a 1 después del último. SCK está a 0 en reposo y da ocho pulsos. MOSI lleva los bits 1, 0, 1, 0, 0, 1, 0, 1 (0xA5, el bit 7 primero): cada bit cambia en un flanco de bajada de SCK y está estable en el flanco de subida siguiente, marcado con una línea de puntos, que es cuando el esclavo lo lee. Antes y después del byte, MOSI no importa.](figures/21-spi-mode0-timing.svg "Modo 0: el esclavo lee en los flancos de subida de SCK")
 
 Con CPHA = 0, el primer bit tiene que estar en la línea **antes** del primer flanco, así que el esclavo lo pone en MISO al ver bajar SS: por eso muchos esclavos necesitan ese flanco para sincronizarse, y con SS siempre a 0 se desalinean.
 
@@ -219,13 +202,7 @@ Un detalle del banco: el 595 real copia en el flanco de **subida** de RCLK y el 
 
 MOSI, MISO y SCK se comparten; cada esclavo lleva su SS, y solo uno a 0 a la vez. Si te faltan pines, el **74HC138** del capítulo 3 es justo lo que hace falta: tres pines de dirección y ocho salidas activas a nivel bajo, de las que solo una está a 0.
 
-```text
- PC0 ---> A (1)    74HC138     Y0 (15) ---> SS de la flash
- PC1 ---> B (2)                Y1 (14) ---> SS del convertidor
- PC2 ---> C (3)                Y2 (13) ---> SS de la pantalla
- PB2 ---> G2A (4)  (con PB2 a 1, todas las salidas a 1)
- masa --> G2B (5), +5 V --> G1 (6)
-```
+![Esquema eléctrico. Los pines PC0, PC1 y PC2 del ATmega328P van a las entradas de selección A (patilla 1), B (patilla 2) y C (patilla 3) de un 74HC138, y PB2 va a su habilitación G2A (patilla 4, activa a nivel bajo). La otra habilitación activa a nivel bajo, G2B (patilla 5), va a masa, y G1 (patilla 6, activa a nivel alto), a +5 V. Las salidas activas a nivel bajo Y0 (patilla 15), Y1 (patilla 14) e Y2 (patilla 13) son el SS de la flash, el del convertidor y el de la pantalla. Con PB2 a 1, todas las salidas quedan a 1.](figures/21-hc138-chip-select.svg "Tres SS con cuatro pines: el 74HC138 como selector de esclavos")
 
 Cambia la dirección con el decodificador desactivado (PB2 a 1): mientras las líneas cambian una a una, el 138 daría pulsos espurios de SS (los *glitches* del capítulo 3). Y los esclavos sin seleccionar tienen que soltar MISO; algunos módulos baratos no lo hacen.
 

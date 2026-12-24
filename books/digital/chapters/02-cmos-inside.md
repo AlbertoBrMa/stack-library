@@ -8,19 +8,7 @@ Entenderlo explica casi todo lo que verás fallar en la mesa: por qué una entra
 
 Un MOSFET de canal N conduce cuando su puerta supera en su umbral a su fuente; uno de canal P, cuando su puerta está *por debajo* de su fuente en más de su umbral. El inversor pone un P arriba, con la fuente en VCC, y un N abajo, con la fuente en masa, y une sus puertas (la entrada) y sus drenadores (la salida):
 
-```text
-               VCC
-                |
-            ||--+ fuente
-       +---o||        MOSFET P
-       |    ||--+ drenador
-  in --+        +------ out
-       |    ||--+ drenador
-       +----||        MOSFET N
-            ||--+ fuente
-                |
-               0 V
-```
+![Esquema eléctrico del inversor CMOS: un MOSFET P arriba, con la fuente a VCC, y un MOSFET N abajo, con la fuente a 0 V. Sus puertas están unidas y forman la entrada in; sus drenadores están unidos en el punto medio, que es la salida out.](figures/02-cmos-inverter.svg "El inversor CMOS: un MOSFET P que empuja hacia VCC y uno N que tira hacia masa")
 
 - **Entrada a 0 V**: el P conduce, el N está cortado. La salida queda unida a VCC a través del canal del P: un 1.
 - **Entrada a VCC**: el N conduce, el P está cortado. La salida, unida a masa: un 0.
@@ -239,17 +227,7 @@ Diez entradas más 20 pF de pistas (120 pF) llevan el retardo de 39 a unos 47 ns
 
 Vas a buscar el umbral de un inversor real y a ver la corriente de cortocircuito. Material: un 74HC04, un potenciómetro de 10 kΩ, un LED rojo, 1 kΩ, un condensador de 100 nF y la placa Arduino como fuente de 5 V.
 
-```text
-   5V ──[mA]──+── pin 14 (VCC)         pin 7 (GND) ── GND
-              |
-            100 nF (entre 14 y 7, pegado al chip)
-
-   5V ──[ pot 10k ]── GND
-            |
-            +──── pin 1 (1A)     pin 2 (1Y) ──[1 kΩ]──|>|── GND
-                                                       LED
-   pines 3, 5, 9, 11, 13 (entradas sin usar) ── GND
-```
+![Esquema eléctrico del montaje con un 74HC04. +5 V pasa por un multímetro en mA hasta la patilla 14 (VCC); entre ese punto y masa hay un condensador de 100 nF, y la patilla 7 (GND) va a masa. Un potenciómetro de 10 kΩ entre +5 V y masa lleva su cursor a la patilla 1 (1A). La patilla 2 (1Y) va a una resistencia de 1 kΩ y a un LED con el cátodo a masa. Las entradas sin usar, patillas 3 (2A), 5 (3A), 9 (4A), 11 (5A) y 13 (6A), van unidas a masa.](figures/02-hc04-bench.svg "Montaje para buscar el umbral de un inversor del 74HC04")
 
 El multímetro va en serie con el pin 14, en mA, y las cinco entradas sin usar, a masa. El condensador de 100 nF entre 14 y 7 es el **desacoplo**: la reserva de carga para los picos de cada conmutación.
 

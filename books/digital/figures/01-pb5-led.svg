@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11.8 -93.21 387.9 105.01" width="387.9" height="105.01" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polygon points="270.9,-37.8 283.5,-28.8 270.9,-19.8 " style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,-0.0 L 115.2,-0 L 115.2,-57.6 L 0,-57.6 L 0,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 115.2,-28.8 L 133.2,-28.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 133.2,-28.8 L 144,-28.8 L 154.8,-28.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 154.8,-28.8 L 180,-28.8 L 183,-37.8 L 189,-19.8 L 195,-37.8 L 201,-19.8 L 207,-37.8 L 213,-19.8 L 216,-28.8 L 241.2,-28.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 241.2,-28.8 L 270.9,-28.8 M 283.5,-37.8 L 283.5,-19.8 M 283.5,-28.8 L 313.2,-28.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 279.9,-42.3 L 285.33,-51.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 287.91 -56.31 L 287.83 -50.37 L 282.83 -53.23 Z" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-linecap:butt;stroke-linejoin:miter;" />
+<path d="M 271.8,-42.3 L 277.23,-51.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 279.81 -56.31 L 279.73 -50.37 L 274.73 -53.23 Z" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-linecap:butt;stroke-linejoin:miter;" />
+<path d="M 313.2,-28.8 L 322.2,-28.8 L 331.2,-28.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 331.2,-28.8 L 331.2,-14.4 L 322.2,-14.4 L 340.2,-14.4 M 324.9,-10.08 L 337.5,-10.08 M 329.4,-5.76 L 333,-5.76" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="109.8" y="-42.8" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="109.8" dy="14">PB5 (D13)</tspan></text>
+<text x="66.6" y="-75.2" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="66.6" dy="14">ATmega328P</tspan></text>
+<text x="198.0" y="-55.4" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="198.0" dy="14">R</tspan></text>
+<text x="198.0" y="-28.2" dominant-baseline="hanging" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="198.0" dy="12">según el modelo</tspan></text>
+<text x="277.2" y="-81.41" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="277.2" dy="14">LED</tspan></text>
+<text x="343.8" y="-31.28" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="343.8" dy="14">0 V</tspan></text>
+</svg>
