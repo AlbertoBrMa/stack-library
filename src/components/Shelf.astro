@@ -1,7 +1,6 @@
 ---
 // Un área de la biblioteca es un mueble: cada serie es una balda con sus libros de pie, en orden de
 // lectura, y un sujetalibros al final.
-import { countEntries, plural } from "../lib/library";
 import type { Area } from "../lib/shelves";
 import "../styles/bookcase.css";
 import BookCard from "./BookCard.astro";
@@ -14,17 +13,15 @@ interface Props {
 
 const { area, index } = Astro.props;
 const headingId = `${area.id}-title`;
-const counts = countEntries(area.series);
 ---
 
 <section class="area" id={area.id} aria-labelledby={headingId}>
   <header class="area-head">
     <span class="area-index" aria-hidden="true">{String(index).padStart(2, "0")}</span>
     <div class="area-text">
-      <h2 id={headingId}>{area.name}</h2>
+      <h3 id={headingId}>{area.name}</h3>
       {area.description && <p>{area.description}</p>}
     </div>
-    <p class="area-count">{plural(counts.books, "libro", "libros")}</p>
   </header>
   <div class="bookcase">
     {

@@ -5,17 +5,18 @@ import BrandMark from "../components/BrandMark.astro";
 import ContinueReading from "../components/ContinueReading.astro";
 import HeroShelf from "../components/HeroShelf.astro";
 import LibrarySearch from "../components/LibrarySearch.astro";
-import Shelf from "../components/Shelf.astro";
+import Wing from "../components/Wing.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { libraryTotals } from "../lib/library";
 import { NOTES_PAGE } from "../lib/notes";
 import { url } from "../lib/paths";
-import { loadShelves } from "../lib/shelves";
+import { allAreas, loadShelves } from "../lib/shelves";
 import { parseFirebaseConfig, storageSentence } from "../lib/sync-config";
 import "../styles/library.css";
 import "../styles/shelf.css";
 
-const areas = await loadShelves();
+const wings = await loadShelves();
+const areas = allAreas(wings);
 const syncConfig = parseFirebaseConfig(import.meta.env.PUBLIC_FIREBASE_CONFIG as string | undefined);
 const entries = areas.flatMap((area) => area.series.flatMap((series) => series.entries));
 const books = entries.flatMap((entry) => (entry.kind === "book" ? [entry.book] : []));
@@ -64,11 +65,9 @@ const features = [
 
     <ContinueReading />
 
-    <AreaNav areas={areas} />
+    <AreaNav wings={wings} />
 
-    <div class="library-wall">
-      {areas.map((area, i) => <Shelf area={area} index={i + 1} />)}
-    </div>
+    {wings.map((wing, i) => <Wing wing={wing} number={i + 1} firstAreaIndex={allAreas(wings.slice(0, i)).length + 1} />)}
 
     <section class="features" aria-labelledby="features-title">
       <h2 id="features-title" class="features-title">Cómo son estos libros</h2>

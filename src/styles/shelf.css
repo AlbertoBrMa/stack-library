@@ -21,6 +21,26 @@
   content: "";
 }
 
+.area-nav-wings {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+  gap: 16px 28px;
+}
+
+.area-nav-wing-name {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.area-nav-wing-name:hover {
+  text-decoration: underline;
+}
+
 .area-nav ul {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
@@ -30,7 +50,7 @@
   list-style: none;
 }
 
-.area-nav a {
+.area-nav li a {
   display: grid;
   grid-template-columns: auto 1fr;
   column-gap: 12px;
@@ -44,7 +64,7 @@
   transition: border-color 0.15s ease, transform 0.15s var(--ease);
 }
 
-.area-nav a:hover {
+.area-nav li a:hover {
   border-color: var(--line-strong);
   transform: translateY(-2px);
 }
@@ -67,8 +87,8 @@
 
 /*
  * Las áreas forman una pared de muebles: cada mueble mide lo que sus libros (el ancho de la cabecera
- * no cuenta, por contain) y los de una misma fila crecen hasta llenarla, con los muebles alineados
- * abajo aunque las cabeceras tengan alturas distintas.
+ * no cuenta, por contain), con los muebles de una fila alineados abajo aunque las cabeceras tengan
+ * alturas distintas.
  */
 .library-wall {
   display: flex;
@@ -77,9 +97,10 @@
   padding-top: 72px;
 }
 
+/* Sin crecer: un mueble solo en su fila quedaría ancho y medio vacío. */
 .area {
   display: flex;
-  flex: 1 1 auto;
+  flex: 0 1 auto;
   flex-direction: column;
   min-width: 0;
   max-width: 100%;
@@ -92,7 +113,7 @@
 
 .area-head {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-columns: auto minmax(0, 1fr);
   align-items: baseline;
   gap: 4px 16px;
   margin-bottom: 24px;
@@ -106,7 +127,7 @@
   font: 500 0.95rem var(--font-mono);
 }
 
-.area-head h2 {
+.area-head h3 {
   margin: 0;
   font-family: var(--font-serif);
   font-size: clamp(1.5rem, 2.6vw, 1.9rem);
@@ -121,11 +142,6 @@
   max-width: 62ch;
 }
 
-.area-head .area-count {
-  margin: 0;
-  font-size: 0.85rem;
-  white-space: nowrap;
-}
 
 @media (max-width: 599px) {
   .library-wall {
@@ -141,8 +157,11 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .area-head .area-count {
-    display: none;
+}
+
+@media (max-width: 899px) {
+  .area-nav-wings {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

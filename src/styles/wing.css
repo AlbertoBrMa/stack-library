@@ -1,0 +1,59 @@
+/* Las alas de la portada (software, electrónica): cada una abre con una cabecera grande y tiene su
+   propia pared de muebles (src/components/Wing.astro). */
+.wing {
+  margin-top: 96px;
+  scroll-margin-top: 24px;
+}
+
+.wing + .wing {
+  margin-top: 128px;
+}
+
+.wing-head {
+  padding-top: 22px;
+  border-top: 3px solid var(--ink);
+}
+
+.wing-kicker {
+  display: flex;
+  gap: 12px;
+  margin: 0 0 6px;
+  color: var(--mute);
+  font: 600 0.78rem/1.4 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.wing-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.wing-text {
+  max-width: 60ch;
+  margin: 10px 0 0;
+  color: var(--mute);
+  font-size: 1.05rem;
+}
+
+.wing .library-wall {
+  padding-top: 48px;
+}
+
+@media (max-width: 599px) {
+  .wing {
+    margin-top: 64px;
+  }
+
+  .wing + .wing {
+    margin-top: 88px;
+  }
+
+  .wing .library-wall {
+    padding-top: 36px;
+  }
+}

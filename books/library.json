@@ -1,16 +1,115 @@
 {
-  "areas": [
+  "wings": [
     {
-      "id": "fundamentos",
-      "name": "Fundamentos de informática",
-      "description": "Lo que hay debajo de todo lo demás: la máquina, el sistema operativo, la red y los algoritmos.",
-      "series": [
+      "id": "software",
+      "name": "Software",
+      "description": "Cómo funcionan por dentro el ordenador, los lenguajes y los sistemas que se construyen con ellos.",
+      "areas": [
         {
-          "books": [
-            {"book": "computer"},
-            {"book": "os"},
-            {"book": "networks"},
-            {"planned": "Estructuras de datos y algoritmos", "summary": "Complejidad, árboles, grafos, hashing y ordenación."}
+          "id": "fundamentos",
+          "name": "Fundamentos de informática",
+          "description": "Lo que hay debajo de todo lo demás: la máquina, el sistema operativo, la red y los algoritmos.",
+          "series": [
+            {
+              "books": [
+                {"book": "computer"},
+                {"book": "os"},
+                {"book": "networks"},
+                {"planned": "Estructuras de datos y algoritmos", "summary": "Complejidad, árboles, grafos, hashing y ordenación."}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "datos",
+          "name": "Datos",
+          "description": "Dónde viven los datos y qué hace la base de datos cuando le pides algo.",
+          "series": [
+            {
+              "books": [
+                {"book": "databases"},
+                {"planned": "SQL a fondo", "summary": "Joins, funciones de ventana, CTE y pensar en conjuntos."},
+                {"planned": "Redis y NoSQL", "summary": "Modelos de datos, cuándo sí y cuándo no."}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "devops",
+          "name": "DevOps e infraestructura",
+          "description": "Del código en tu máquina al servicio funcionando y vigilado.",
+          "series": [
+            {
+              "books": [
+                {"planned": "Linux y la terminal", "summary": "Shell, permisos, procesos y systemd."},
+                {"planned": "Git por dentro", "summary": "Objetos, ramas, rebase y cómo recuperar cosas."},
+                {"planned": "Docker y contenedores", "summary": "Namespaces, cgroups, capas de imagen y redes."},
+                {"planned": "CI/CD", "summary": "Pipelines, GitHub Actions y estrategias de despliegue."},
+                {"planned": "Kubernetes", "summary": "Pods, servicios, despliegues y el plano de control."},
+                {"planned": "Observabilidad", "summary": "Logs, métricas y trazas."}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lenguajes",
+          "name": "Lenguajes y frameworks",
+          "description": "Cada lenguaje por dentro y, después, sus frameworks: cómo funcionan, no solo cómo se usan.",
+          "series": [
+            {
+              "name": "Python",
+              "books": [
+                {"book": "python"},
+                {"book": "fastapi"},
+                {"book": "sqlalchemy-pydantic"},
+                {"book": "django"}
+              ]
+            },
+            {
+              "name": "JavaScript y TypeScript",
+              "books": [
+                {"book": "javascript"},
+                {"book": "typescript"},
+                {"planned": "Node.js", "summary": "libuv, streams, módulos y el servidor por dentro."},
+                {"planned": "React por dentro", "summary": "Render, reconciliación, hooks y estado."},
+                {"planned": "Next.js", "summary": "Renderizado en servidor, rutas y caché."}
+              ]
+            },
+            {
+              "name": "Java",
+              "books": [
+                {"planned": "Java y la JVM", "summary": "Bytecode, recolector de basura, JIT y concurrencia."},
+                {"planned": "Spring Boot por dentro", "summary": "Contenedor de dependencias, autoconfiguración y JPA."}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "web-backend",
+          "name": "Web y backend",
+          "description": "Cómo hablan los programas por la red y cómo se diseña un servicio que aguante en producción.",
+          "series": [
+            {
+              "books": [
+                {"planned": "HTTP y APIs", "summary": "HTTP/1.1, 2 y 3, REST, versionado, errores e idempotencia."},
+                {"planned": "Autenticación y seguridad web", "summary": "Sesiones, JWT, OAuth2/OIDC, CORS y OWASP."},
+                {"planned": "Arquitectura backend", "summary": "Capas, colas, caché, eventos; monolito frente a microservicios."}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ia",
+          "name": "Inteligencia artificial",
+          "description": "Qué hay dentro de un modelo y cómo construir aplicaciones que lo usen bien.",
+          "series": [
+            {
+              "books": [
+                {"planned": "Fundamentos de machine learning", "summary": "Qué es aprender, regresión y redes neuronales."},
+                {"planned": "LLMs por dentro", "summary": "Tokens, transformers, atención y por qué alucinan."},
+                {"planned": "Construir con LLMs", "summary": "Prompts, RAG, agentes y evaluación."}
+              ]
+            }
           ]
         }
       ]
@@ -18,109 +117,24 @@
     {
       "id": "electronica",
       "name": "Electrónica",
-      "description": "Construir, medir y reparar circuitos: de la ley de Ohm a los microcontroladores, la potencia y el diseño de placas.",
-      "series": [
+      "description": "El hardware: medir, diseñar y reparar circuitos, desde la ley de Ohm hasta el aparato terminado.",
+      "areas": [
         {
-          "books": [
-            {"book": "circuits"},
-            {"book": "digital"},
-            {"book": "analog"},
-            {"planned": "Electrónica de potencia", "summary": "Reguladores, convertidores conmutados, motores, baterías, disipación y seguridad."},
-            {"planned": "Diseño de placas", "summary": "KiCad, hojas de datos, masas, ruido, interferencias, fabricación y soldadura SMD."},
-            {"planned": "Señales y control", "summary": "Fourier, Laplace, muestreo, realimentación y PID."},
-            {"planned": "Fiabilidad y reparación", "summary": "Diagnóstico de aparatos reales, tolerancias, fallos típicos y normativa."}
-          ]
-        }
-      ]
-    },
-    {
-      "id": "lenguajes",
-      "name": "Lenguajes y frameworks",
-      "description": "Cada lenguaje por dentro y, después, sus frameworks: cómo funcionan, no solo cómo se usan.",
-      "series": [
-        {
-          "name": "Python",
-          "books": [
-            {"book": "python"},
-            {"book": "fastapi"},
-            {"book": "sqlalchemy-pydantic"},
-            {"book": "django"}
-          ]
-        },
-        {
-          "name": "JavaScript y TypeScript",
-          "books": [
-            {"book": "javascript"},
-            {"book": "typescript"},
-            {"planned": "Node.js", "summary": "libuv, streams, módulos y el servidor por dentro."},
-            {"planned": "React por dentro", "summary": "Render, reconciliación, hooks y estado."},
-            {"planned": "Next.js", "summary": "Renderizado en servidor, rutas y caché."}
-          ]
-        },
-        {
-          "name": "Java",
-          "books": [
-            {"planned": "Java y la JVM", "summary": "Bytecode, recolector de basura, JIT y concurrencia."},
-            {"planned": "Spring Boot por dentro", "summary": "Contenedor de dependencias, autoconfiguración y JPA."}
-          ]
-        }
-      ]
-    },
-    {
-      "id": "web-backend",
-      "name": "Web y backend",
-      "description": "Cómo hablan los programas por la red y cómo se diseña un servicio que aguante en producción.",
-      "series": [
-        {
-          "books": [
-            {"planned": "HTTP y APIs", "summary": "HTTP/1.1, 2 y 3, REST, versionado, errores e idempotencia."},
-            {"planned": "Autenticación y seguridad web", "summary": "Sesiones, JWT, OAuth2/OIDC, CORS y OWASP."},
-            {"planned": "Arquitectura backend", "summary": "Capas, colas, caché, eventos; monolito frente a microservicios."}
-          ]
-        }
-      ]
-    },
-    {
-      "id": "datos",
-      "name": "Datos",
-      "description": "Dónde viven los datos y qué hace la base de datos cuando le pides algo.",
-      "series": [
-        {
-          "books": [
-            {"book": "databases"},
-            {"planned": "SQL a fondo", "summary": "Joins, funciones de ventana, CTE y pensar en conjuntos."},
-            {"planned": "Redis y NoSQL", "summary": "Modelos de datos, cuándo sí y cuándo no."}
-          ]
-        }
-      ]
-    },
-    {
-      "id": "devops",
-      "name": "DevOps e infraestructura",
-      "description": "Del código en tu máquina al servicio funcionando y vigilado.",
-      "series": [
-        {
-          "books": [
-            {"planned": "Linux y la terminal", "summary": "Shell, permisos, procesos y systemd."},
-            {"planned": "Git por dentro", "summary": "Objetos, ramas, rebase y cómo recuperar cosas."},
-            {"planned": "Docker y contenedores", "summary": "Namespaces, cgroups, capas de imagen y redes."},
-            {"planned": "CI/CD", "summary": "Pipelines, GitHub Actions y estrategias de despliegue."},
-            {"planned": "Kubernetes", "summary": "Pods, servicios, despliegues y el plano de control."},
-            {"planned": "Observabilidad", "summary": "Logs, métricas y trazas."}
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ia",
-      "name": "Inteligencia artificial",
-      "description": "Qué hay dentro de un modelo y cómo construir aplicaciones que lo usen bien.",
-      "series": [
-        {
-          "books": [
-            {"planned": "Fundamentos de machine learning", "summary": "Qué es aprender, regresión y redes neuronales."},
-            {"planned": "LLMs por dentro", "summary": "Tokens, transformers, atención y por qué alucinan."},
-            {"planned": "Construir con LLMs", "summary": "Prompts, RAG, agentes y evaluación."}
+          "id": "del-circuito-al-producto",
+          "name": "Del circuito al producto",
+          "description": "Construir, medir y reparar circuitos: de la ley de Ohm a los microcontroladores, la potencia y el diseño de placas.",
+          "series": [
+            {
+              "books": [
+                {"book": "circuits"},
+                {"book": "digital"},
+                {"book": "analog"},
+                {"planned": "Electrónica de potencia", "summary": "Reguladores, convertidores conmutados, motores, baterías, disipación y seguridad."},
+                {"planned": "Diseño de placas", "summary": "KiCad, hojas de datos, masas, ruido, interferencias, fabricación y soldadura SMD."},
+                {"planned": "Señales y control", "summary": "Fourier, Laplace, muestreo, realimentación y PID."},
+                {"planned": "Fiabilidad y reparación", "summary": "Diagnóstico de aparatos reales, tolerancias, fallos típicos y normativa."}
+              ]
+            }
           ]
         }
       ]

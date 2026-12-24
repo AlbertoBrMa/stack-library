@@ -4,12 +4,18 @@ import { BOOK, CHAPTER, expect, overflowX, test } from "./fixtures";
 
 // Una tarjeta por cada carpeta de books/ con book.json: añadir un libro no rompe el test.
 const PUBLISHED_BOOKS = readdirSync("books").filter((dir) => existsSync(join("books", dir, "book.json"))).length;
-// Una estantería por área de library.json: añadir un área tampoco lo rompe.
-const AREAS = (JSON.parse(readFileSync(join("books", "library.json"), "utf8")) as { areas: unknown[] }).areas.length;
+// Una estantería por área de library.json (dentro de sus alas): añadir un área tampoco lo rompe.
+const LIBRARY = JSON.parse(readFileSync(join("books", "library.json"), "utf8")) as { wings: { areas: unknown[] }[] };
+const WINGS = LIBRARY.wings.length;
+const AREAS = LIBRARY.wings.reduce((total, wing) => total + wing.areas.length, 0);
 
 test("la biblioteca agrupa por áreas y series y enlaza al libro", async ({ page, errors }, info) => {
   await page.goto("/");
+  await expect(page.locator("section.wing")).toHaveCount(WINGS);
   await expect(page.locator("section.area")).toHaveCount(AREAS);
+  // Cada ala tiene su propia pared: la electrónica no comparte fila con el software.
+  await expect(page.locator('section.wing#electronica .book-card[data-book="circuits"]')).toHaveCount(1);
+  await expect(page.locator('section.wing#software .book-card[data-book="circuits"]')).toHaveCount(0);
   await expect(page.locator(".book-card")).toHaveCount(PUBLISHED_BOOKS);
   await expect(page.locator(".planned-card").first()).toContainText("Próximamente");
   const python = page.locator('.book-card[data-book="python"]');
