@@ -1,6 +1,6 @@
 ---
-// Balda de pared del héroe: los libros publicados, de pie tras un sujetalibros, uno inclinado y los
-// últimos tumbados en una pila (el más largo abajo, como se apilan de verdad).
+// Balda de pared del héroe: los libros publicados, de pie tras un sujetalibros, uno inclinado y unos
+// pocos tumbados en una pila (el más largo abajo, como se apilan de verdad).
 import type { Book } from "../lib/books";
 import { bookUrl } from "../lib/paths";
 import { spineGeometry } from "../lib/spines";
@@ -17,11 +17,15 @@ const MIN_UPRIGHT = 3;
 
 const { books } = Astro.props;
 const lyingCount = Math.min(LYING_BOOKS, Math.max(0, books.length - MIN_UPRIGHT));
-const standing = books.slice(0, books.length - lyingCount);
-const leaning = standing.length > MIN_UPRIGHT ? standing.at(-1) : undefined;
-const upright = leaning ? standing.slice(0, -1) : standing;
+// Tumbados e inclinado van los de título más corto: en esos lomos solo caben dos líneas.
+const byTitleLength = [...books].sort((a, b) => a.meta.title.length - b.meta.title.length);
+const lyingIds = new Set(byTitleLength.slice(0, lyingCount).map((book) => book.id));
+const standing = books.filter((book) => !lyingIds.has(book.id));
+const leaning =
+  standing.length > MIN_UPRIGHT ? byTitleLength.find((book) => standing.includes(book)) : undefined;
+const upright = standing.filter((book) => book !== leaning);
 const lengthOf = (book: Book): number => spineGeometry(book.id, book.pages).heightFactor;
-const lying = books.slice(books.length - lyingCount).sort((a, b) => lengthOf(b) - lengthOf(a));
+const lying = books.filter((book) => lyingIds.has(book.id)).sort((a, b) => lengthOf(b) - lengthOf(a));
 const lyingStyle = (book: Book): string => {
   const geometry = spineGeometry(book.id, book.pages);
   return `--wn: ${String(geometry.width)}; --hf: ${String(geometry.heightFactor)}`;

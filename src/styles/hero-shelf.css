@@ -9,10 +9,10 @@
 }
 
 .hero-row {
-  --u: min(1px, 0.155cqi);
-  --book-h: 232;
+  --u: min(1px, 0.14cqi);
+  --book-h: 262;
   --title-size: 11.5;
-  --wscale: 0.74;
+  --wscale: 0.84;
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -69,13 +69,16 @@
   margin-left: calc(14 * var(--u));
 }
 
+/* Un lomo tumbado lleva el título en horizontal: necesita grosor para dos líneas. */
 .hero-lying {
   --book-h: 196;
+  --lying-w: max(var(--wn), 52);
   width: calc(var(--book-h) * var(--hf) * var(--u));
-  height: calc(var(--wn) * var(--wscale) * var(--u));
+  height: calc(var(--lying-w) * var(--wscale) * var(--u));
 }
 
 .hero-lying .spine {
+  width: calc(var(--lying-w) * var(--wscale) * var(--u));
   position: absolute;
   top: 50%;
   left: 50%;
