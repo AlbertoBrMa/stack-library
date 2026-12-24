@@ -49,3 +49,15 @@ export function pickMostRecent<T>(items: T[], markOf: (item: T) => ReadingMark):
 export function plural(count: number, singular: string, pluralForm: string): string {
   return `${String(count)} ${count === 1 ? singular : pluralForm}`;
 }
+
+export interface ShelfCounts {
+  books: number;
+  planned: number;
+}
+
+/** Libros publicados y previstos de un área (para la navegación de la portada). */
+export function countEntries(series: { entries: { kind: "book" | "planned" }[] }[]): ShelfCounts {
+  const entries = series.flatMap((s) => s.entries);
+  const books = entries.filter((entry) => entry.kind === "book").length;
+  return { books, planned: entries.length - books };
+}

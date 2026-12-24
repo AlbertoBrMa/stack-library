@@ -3,22 +3,28 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 8px;
   min-width: 0;
-  padding: 18px 18px 16px;
-  border-radius: 12px;
+  border-radius: var(--radius);
 }
 
 .book-card {
+  --spine-soft: color-mix(in srgb, var(--spine) 11%, var(--card));
+  overflow: hidden;
   border: 1px solid var(--line);
-  border-top: 5px solid var(--spine);
   background: var(--card);
   box-shadow: var(--shadow);
-  transition: transform 0.15s ease;
+  transition: transform 0.2s var(--ease), box-shadow 0.2s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  .book-card {
+    --spine-soft: color-mix(in srgb, var(--spine) 24%, var(--card));
+  }
 }
 
 .book-card:hover {
-  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -32,9 +38,54 @@
   }
 }
 
+.book-art {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 5 / 3.4;
+  padding: 14px 18px 10px;
+  border-bottom: 1px solid var(--line);
+  border-top: 4px solid var(--spine);
+  background:
+    radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--card) 55%, transparent), transparent 70%),
+    var(--spine-soft);
+}
+
+.book-art svg {
+  width: 100%;
+  height: 100%;
+}
+
+.book-monogram {
+  color: var(--spine);
+  font: 600 4rem var(--font-serif);
+}
+
+.book-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 18px 18px;
+}
+
 .planned-card {
-  border: 1px dashed var(--line);
+  align-self: start;
+  gap: 6px;
+  padding: 16px 18px;
+  border: 1px dashed var(--line-strong);
+  background:
+    repeating-linear-gradient(-45deg, transparent 0 10px, color-mix(in srgb, var(--line) 35%, transparent) 10px 11px);
   color: var(--mute);
+}
+
+.planned-card .book-title {
+  color: var(--ink);
+  font-size: 1.05rem;
+  opacity: 0.85;
+}
+
+.planned-card .book-subtitle {
+  font-size: 0.86rem;
 }
 
 .book-stats {
@@ -43,8 +94,9 @@
   gap: 8px;
   margin: 0;
   color: var(--mute);
-  font-size: 0.75rem;
-  letter-spacing: 0.04em;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
@@ -54,14 +106,15 @@
   justify-content: center;
   width: 22px;
   height: 22px;
+  border: 1px solid var(--line-strong);
   border-radius: 50%;
-  background: var(--bg-soft);
   color: var(--ink);
-  font-weight: 700;
+  font: 700 0.72rem var(--font-mono);
   letter-spacing: 0;
 }
 
 .book-card .book-step {
+  border-color: var(--spine);
   background: var(--spine);
   color: var(--on-spine);
 }
@@ -69,8 +122,10 @@
 .book-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.25rem;
+  font-size: 1.28rem;
+  font-weight: 600;
   line-height: 1.2;
+  letter-spacing: -0.01em;
 }
 
 .book-link {
@@ -100,7 +155,8 @@
   overflow: hidden;
   color: var(--mute);
   font-family: var(--font-serif);
-  font-size: 0.92rem;
+  font-size: 0.93rem;
+  line-height: 1.5;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
   line-clamp: 3;
@@ -111,21 +167,23 @@
   align-items: center;
   gap: 10px;
   margin-top: auto;
-  padding-top: 6px;
+  padding-top: 8px;
 }
 
 .progress-track {
   flex: 1;
-  height: 6px;
+  height: 5px;
   overflow: hidden;
   border-radius: 999px;
-  background: var(--line);
+  background: var(--bg-soft);
+  box-shadow: inset 0 0 0 1px var(--line);
 }
 
 .progress-fill {
   display: block;
   width: 0;
   height: 100%;
+  border-radius: inherit;
   background: var(--spine);
   transition: width 0.3s ease;
 }
@@ -142,7 +200,8 @@
   display: block;
   max-width: 100%;
   overflow: hidden;
-  font-size: 0.85rem;
+  border-color: color-mix(in srgb, var(--spine) 50%, var(--line));
+  font-size: 0.84rem;
   text-overflow: ellipsis;
   white-space: nowrap;
 }

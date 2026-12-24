@@ -1,44 +1,4 @@
-.cover {
-  text-align: center;
-}
-
-.cover-art {
-  max-width: 460px;
-  margin: 0 auto 12px;
-}
-
-.cover-title {
-  margin: 0.2em 0;
-  font-size: clamp(2rem, 7vw, 3rem);
-}
-
-.cover-subtitle {
-  margin: 0 auto 1.5em;
-  color: var(--mute);
-}
-
-.cover-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 2em;
-  font-family: var(--font-sans);
-}
-
-.cover .how-to,
-.cover .cover-parts {
-  text-align: left;
-}
-
-.cover-note {
-  color: var(--mute);
-  font-size: 0.9rem;
-}
-
-.cover-parts ol {
-  padding-left: 1.6em;
-}
+@import "./cover.css";
 
 .search-results {
   position: absolute;
@@ -49,9 +9,9 @@
   max-height: min(70vh, 520px);
   overflow-y: auto;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: var(--card);
-  box-shadow: var(--shadow);
+  box-shadow: var(--shadow-lg);
 }
 
 @media (max-width: 599px) {
@@ -102,21 +62,31 @@ mark {
 
 .copy-btn {
   position: absolute;
-  top: 6px;
-  right: 6px;
-  padding: 2px 8px;
+  top: 8px;
+  right: 8px;
+  padding: 3px 10px;
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius: 999px;
   background: var(--card);
   color: var(--mute);
   font: 600 0.72rem var(--font-sans);
-  opacity: 0.85;
   cursor: pointer;
+  transition: opacity 0.15s ease;
 }
 
 .copy-btn:hover {
   color: var(--ink);
-  opacity: 1;
+}
+
+@media (hover: hover) {
+  .copy-btn {
+    opacity: 0;
+  }
+
+  pre:hover .copy-btn,
+  .copy-btn:focus-visible {
+    opacity: 1;
+  }
 }
 
 .ask-dialog {
@@ -124,14 +94,15 @@ mark {
   max-height: calc(100vh - 32px);
   padding: 0;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: var(--radius-lg);
   background: var(--card);
   color: var(--ink);
-  box-shadow: var(--shadow);
+  box-shadow: var(--shadow-lg);
 }
 
 .ask-dialog::backdrop {
-  background: rgba(0, 0, 0, 0.45);
+  background: rgba(10, 12, 16, 0.5);
+  backdrop-filter: blur(3px);
 }
 
 .ask-form {
@@ -145,7 +116,8 @@ mark {
 .ask-form h2 {
   margin: 0;
   padding-right: 40px;
-  font-size: 1.2rem;
+  font: 600 1.35rem var(--font-serif);
+  letter-spacing: -0.01em;
 }
 
 .ask-context {
@@ -201,7 +173,7 @@ mark {
   width: max-content;
   max-width: calc(100vw - 32px);
   padding: 12px 16px;
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: var(--ink);
   color: var(--bg);
   box-shadow: var(--shadow);

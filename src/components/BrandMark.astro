@@ -1,0 +1,15 @@
+---
+// Logotipo de la biblioteca: tres lomos sobre una balda. Usa colores de la página para el modo oscuro.
+interface Props {
+  size?: number;
+}
+
+const { size = 28 } = Astro.props;
+---
+
+<svg class="brand-mark" width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
+  <rect x="4" y="6" width="6" height="20" rx="1.5" fill="var(--accent)"></rect>
+  <rect x="11.5" y="3" width="5.5" height="23" rx="1.5" fill="var(--yel)"></rect>
+  <rect x="19" y="8" width="6" height="18" rx="1.5" transform="rotate(12 22 26)" fill="var(--blue)" opacity="0.75"></rect>
+  <rect x="2" y="26" width="28" height="3" rx="1.5" fill="currentColor"></rect>
+</svg>

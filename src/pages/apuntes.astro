@@ -1,5 +1,6 @@
 ---
 import AccountButton from "../components/AccountButton.astro";
+import BrandMark from "../components/BrandMark.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { loadBooks } from "../lib/books";
 import { IDS } from "../lib/dom-names";
@@ -13,7 +14,7 @@ const catalog = buildCatalog(await loadBooks());
 
 <BaseLayout title="Mis apuntes" description="Los apuntes que has dejado en las secciones de los libros">
   <main class="notes-page">
-    <a class="notes-back" href={url()}>← Biblioteca</a>
+    <a class="notes-back" href={url()}><BrandMark size={24} /> Biblioteca técnica</a>
     <div class="page-account"><AccountButton /></div>
     <h1>Mis apuntes</h1>
     <p class="notes-lead">Todo lo que has anotado en los libros, por capítulo. {storageSentence(parseFirebaseConfig(import.meta.env.PUBLIC_FIREBASE_CONFIG as string | undefined))}</p>

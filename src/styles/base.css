@@ -1,23 +1,33 @@
+@import "./fonts.css";
+
 :root {
   --accent: #2b5b84;
-  --bg: #fbfaf7;
-  --bg-soft: #f2efe8;
+  --bg: #faf8f4;
+  --bg-soft: #f2eee6;
   --card: #ffffff;
   --on-spine: #ffffff;
-  --ink: #1f2328;
-  --mute: #5f6670;
-  --line: #e2ddd2;
+  --ink: #1c1f24;
+  --mute: #5b626c;
+  --line: #e5dfd4;
+  --line-strong: #d3cbbd;
   --blue: #2b5b84;
-  --blue-bg: #e7eff7;
-  --yel: #c99a12;
-  --yel-bg: #fdf6dd;
+  --blue-bg: #e8f0f7;
+  --yel: #b8890b;
+  --yel-bg: #fcf5dc;
   --mark: #ffe58a;
-  --shadow: 0 6px 24px rgba(20, 24, 30, 0.12);
+  --shadow-sm: 0 1px 2px rgba(28, 31, 36, 0.06), 0 1px 1px rgba(28, 31, 36, 0.04);
+  --shadow: 0 2px 6px rgba(28, 31, 36, 0.05), 0 10px 28px rgba(28, 31, 36, 0.09);
+  --shadow-lg: 0 4px 12px rgba(28, 31, 36, 0.06), 0 24px 56px rgba(28, 31, 36, 0.14);
   --accent-text: var(--accent);
-  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, "Liberation Mono", monospace;
-  --topbar-h: 56px;
+  --accent-soft: color-mix(in srgb, var(--accent) 10%, var(--card));
+  --font-serif: "Literata", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --topbar-h: 60px;
   --sidebar-w: 300px;
   --measure: 70ch;
   color-scheme: light dark;
@@ -25,20 +35,24 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #15181d;
-    --bg-soft: #1c2026;
-    --card: #1f242b;
-    --ink: #e6e3dc;
-    --mute: #9aa3ad;
-    --line: #2f353e;
-    --blue: #7fb0dc;
-    --blue-bg: #1d2a38;
+    --bg: #121418;
+    --bg-soft: #1a1d23;
+    --card: #1e2229;
+    --ink: #e9e6df;
+    --mute: #a0a8b3;
+    --line: #2c3139;
+    --line-strong: #3b414b;
+    --blue: #86b6e0;
+    --blue-bg: #1b2836;
     --yel: #e2b93b;
-    --yel-bg: #2e2914;
+    --yel-bg: #2a2614;
     --mark: #6b5510;
-    --shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow: 0 2px 6px rgba(0, 0, 0, 0.3), 0 10px 28px rgba(0, 0, 0, 0.35);
+    --shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.35), 0 24px 56px rgba(0, 0, 0, 0.5);
     /* Los colores de libro oscuros no se leen sobre fondo oscuro: el texto usa una versión aclarada. */
     --accent-text: color-mix(in srgb, var(--accent) 45%, #ffffff);
+    --accent-soft: color-mix(in srgb, var(--accent) 22%, var(--card));
   }
 }
 
@@ -52,6 +66,13 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   scroll-padding-top: calc(var(--topbar-h) + 16px);
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
@@ -60,10 +81,15 @@ body {
   color: var(--ink);
   font-family: var(--font-sans);
   line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 a {
   color: var(--blue);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
 }
 
 img,
@@ -76,32 +102,47 @@ svg {
   display: none !important;
 }
 
+code,
+kbd,
+pre {
+  font-variant-ligatures: none;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.4em;
-  padding: 0.55em 1.1em;
-  border: 1px solid var(--line);
-  border-radius: 8px;
+  gap: 0.45em;
+  padding: 0.6em 1.15em;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
   background: var(--card);
   color: var(--ink);
-  font: 600 0.95rem var(--font-sans);
+  font: 600 0.93rem/1.2 var(--font-sans);
   text-decoration: none;
   cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
 }
 
 .btn:hover {
-  border-color: var(--accent);
+  border-color: var(--accent-text);
+  background: var(--accent-soft);
 }
 
 .btn-primary {
   background: var(--accent);
   border-color: var(--accent);
   color: #fff;
+  box-shadow: var(--shadow-sm);
 }
 
 .btn-primary:hover {
+  background: var(--accent);
+  border-color: var(--accent);
   filter: brightness(1.1);
 }
 
@@ -112,10 +153,10 @@ svg {
   width: 40px;
   height: 40px;
   border: 0;
-  border-radius: 8px;
+  border-radius: 10px;
   background: transparent;
   color: inherit;
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   cursor: pointer;
 }
 
@@ -126,4 +167,13 @@ svg {
 :focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

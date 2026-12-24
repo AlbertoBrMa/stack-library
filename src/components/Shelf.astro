@@ -1,20 +1,27 @@
 ---
+import { countEntries, plural } from "../lib/library";
 import type { Area } from "../lib/shelves";
 import BookCard from "./BookCard.astro";
 import PlannedCard from "./PlannedCard.astro";
 
 interface Props {
   area: Area;
+  index: number;
 }
 
-const { area } = Astro.props;
+const { area, index } = Astro.props;
 const headingId = `${area.id}-title`;
+const counts = countEntries(area.series);
 ---
 
 <section class="area" id={area.id} aria-labelledby={headingId}>
   <header class="area-head">
-    <h2 id={headingId}>{area.name}</h2>
-    {area.description && <p>{area.description}</p>}
+    <span class="area-index" aria-hidden="true">{String(index).padStart(2, "0")}</span>
+    <div class="area-text">
+      <h2 id={headingId}>{area.name}</h2>
+      {area.description && <p>{area.description}</p>}
+    </div>
+    <p class="area-count">{plural(counts.books, "libro", "libros")}</p>
   </header>
   {
     area.series.map((series) => (

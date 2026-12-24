@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { describeProgress, libraryTotals, pickMostRecent, plural } from "../src/lib/library";
+import { countEntries, describeProgress, libraryTotals, pickMostRecent, plural } from "../src/lib/library";
 
 describe("describeProgress", () => {
   it("dice «Sin empezar» si no hay nada leído o el libro está vacío", () => {
@@ -47,5 +47,13 @@ describe("pickMostRecent", () => {
 
   it("en empate se queda con el primero", () => {
     expect(pick([{ last: "c1", at: 7 }, { last: "c2", at: 7 }])).toBe(0);
+  });
+});
+
+describe("countEntries", () => {
+  it("cuenta publicados y previstos de todas las series", () => {
+    const series = [{ entries: [{ kind: "book" as const }, { kind: "planned" as const }] }, { entries: [{ kind: "book" as const }] }];
+    expect(countEntries(series)).toEqual({ books: 2, planned: 1 });
+    expect(countEntries([])).toEqual({ books: 0, planned: 0 });
   });
 });

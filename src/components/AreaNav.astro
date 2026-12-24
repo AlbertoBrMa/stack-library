@@ -1,0 +1,35 @@
+---
+import { countEntries, plural } from "../lib/library";
+import type { Area } from "../lib/shelves";
+
+interface Props {
+  areas: Area[];
+}
+
+const { areas } = Astro.props;
+const items = areas.map((area, i) => {
+  const counts = countEntries(area.series);
+  const detail = [plural(counts.books, "libro", "libros")];
+  if (counts.planned > 0) {
+    detail.push(plural(counts.planned, "previsto", "previstos"));
+  }
+  return { id: area.id, name: area.name, index: String(i + 1).padStart(2, "0"), detail: detail.join(" · ") };
+});
+---
+
+<nav class="area-nav" aria-label="Áreas">
+  <p class="area-nav-title">Explora por áreas</p>
+  <ul>
+    {
+      items.map((item) => (
+        <li>
+          <a href={`#${item.id}`}>
+            <span class="area-nav-index" aria-hidden="true">{item.index}</span>
+            <span class="area-nav-name">{item.name}</span>
+            <span class="area-nav-detail">{item.detail}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>

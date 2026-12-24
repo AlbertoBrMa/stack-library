@@ -15,7 +15,13 @@ const { book, currentChapter } = Astro.props;
 ---
 
 <aside id={IDS.sidebar} class="sidebar" aria-label="Índice del libro">
-  <a class="toc-cover" href={bookUrl(book.id)}>Portada</a>
+  <a class="toc-cover" href={bookUrl(book.id)}>
+    <span class="toc-cover-spine" aria-hidden="true"></span>
+    <span class="toc-cover-text">
+      <span class="toc-cover-title">{book.meta.title}</span>
+      <span class="toc-cover-hint">Portada</span>
+    </span>
+  </a>
   <nav class="toc">
     <PartList bookId={book.id} parts={book.parts} currentChapter={currentChapter} />
   </nav>

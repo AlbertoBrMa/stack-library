@@ -1,0 +1,41 @@
+---
+// Estantería decorativa de la portada: un lomo por libro publicado, con su color y una altura que
+// crece con el número de páginas.
+import type { Book } from "../lib/books";
+import { bookUrl } from "../lib/paths";
+
+interface Props {
+  books: Book[];
+}
+
+const MIN_HEIGHT = 62;
+const MAX_HEIGHT = 100;
+const WIDTHS = [34, 30, 38, 32, 36];
+
+const { books } = Astro.props;
+const maxPages = Math.max(1, ...books.map((book) => book.pages));
+const spines = books.map((book, i) => ({
+  href: bookUrl(book.id),
+  title: book.meta.title,
+  color: book.meta.color,
+  height: Math.round(MIN_HEIGHT + ((MAX_HEIGHT - MIN_HEIGHT) * book.pages) / maxPages),
+  width: WIDTHS[i % WIDTHS.length] ?? WIDTHS[0],
+}));
+---
+
+<nav class="hero-shelf" aria-label="Libros publicados">
+  <div class="hero-shelf-row">
+    {
+      spines.map((spine) => (
+        <a
+          class="spine"
+          href={spine.href}
+          style={`--spine: ${spine.color}; --h: ${String(spine.height)}%; --w: ${String(spine.width)}px`}
+        >
+          <span class="spine-title">{spine.title}</span>
+        </a>
+      ))
+    }
+  </div>
+  <div class="hero-shelf-board" aria-hidden="true"></div>
+</nav>

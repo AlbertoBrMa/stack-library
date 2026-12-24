@@ -4,6 +4,7 @@ import type { GetStaticPaths } from "astro";
 import PartList from "../../components/PartList.astro";
 import BookLayout from "../../layouts/BookLayout.astro";
 import { type Book, loadBooks } from "../../lib/books";
+import { plural } from "../../lib/library";
 import { chapterUrl } from "../../lib/paths";
 
 export const getStaticPaths = (async () => {
@@ -17,17 +18,26 @@ interface Props {
 
 const { book } = Astro.props;
 const first = book.chapters[0];
+const facts = [plural(book.chapters.length, "capítulo", "capítulos"), plural(book.parts.length, "parte", "partes"), `~${String(book.pages)} páginas`];
 ---
 
 <BookLayout book={book} title={book.meta.title}>
   <section class="cover reading">
-    {book.coverSvg && <div class="cover-art" set:html={book.coverSvg} />}
-    <h1 class="cover-title">{book.meta.title}</h1>
-    <p class="cover-subtitle">{book.meta.subtitle}</p>
-    <div class="cover-actions">
-      {first && <a class="btn btn-primary" href={chapterUrl(book.id, first.slug)}>Empezar</a>}
-      <a class="btn" id={IDS.continueButton} href="#" hidden>Continuar</a>
-    </div>
+    <header class="cover-hero">
+      {book.coverSvg && <div class="cover-art" set:html={book.coverSvg} />}
+      <div class="cover-text">
+        <p class="cover-kicker">Libro-guía</p>
+        <h1 class="cover-title">{book.meta.title}</h1>
+        <p class="cover-subtitle">{book.meta.subtitle}</p>
+        <ul class="cover-facts">
+          {facts.map((fact) => <li>{fact}</li>)}
+        </ul>
+        <div class="cover-actions">
+          {first && <a class="btn btn-primary" href={chapterUrl(book.id, first.slug)}>Empezar <span aria-hidden="true">→</span></a>}
+          <a class="btn" id={IDS.continueButton} href="#" hidden>Continuar</a>
+        </div>
+      </div>
+    </header>
     <div class="how-to">
       <h2>Cómo usar este libro</h2>
       <ul>

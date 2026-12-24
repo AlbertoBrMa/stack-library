@@ -26,12 +26,17 @@ const stats = `${plural(book.chapters.length, "capítulo", "capítulos")} · ~${
   data-total={book.chapters.length}
   data-chapters={chapterTitles}
 >
-  <p class="book-stats"><span class="book-step">{step}</span>{stats}</p>
-  <h3 class="book-title"><a class="book-link" href={href}>{book.meta.title}</a></h3>
-  <p class="book-subtitle">{book.meta.subtitle}</p>
-  <div class="book-progress">
-    <span class="progress-track"><span class={CLASSES.progressFill}></span></span>
-    <span class={CLASSES.progressLabel}>Sin empezar</span>
+  <div class="book-art" aria-hidden="true">
+    {book.coverSvg ? <Fragment set:html={book.coverSvg} /> : <span class="book-monogram">{book.meta.title.charAt(0)}</span>}
   </div>
-  <a class:list={["btn", CLASSES.continueLink]} href={href} hidden>Continuar</a>
+  <div class="book-body">
+    <p class="book-stats"><span class="book-step">{step}</span>{stats}</p>
+    <h3 class="book-title"><a class="book-link" href={href}>{book.meta.title}</a></h3>
+    <p class="book-subtitle">{book.meta.subtitle}</p>
+    <div class="book-progress">
+      <span class="progress-track"><span class={CLASSES.progressFill}></span></span>
+      <span class={CLASSES.progressLabel}>Sin empezar</span>
+    </div>
+    <a class:list={["btn", CLASSES.continueLink]} href={href} hidden>Continuar</a>
+  </div>
 </article>

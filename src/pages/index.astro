@@ -1,10 +1,13 @@
 ---
 import AccountButton from "../components/AccountButton.astro";
+import AreaNav from "../components/AreaNav.astro";
+import BrandMark from "../components/BrandMark.astro";
 import ContinueReading from "../components/ContinueReading.astro";
+import HeroShelf from "../components/HeroShelf.astro";
 import LibrarySearch from "../components/LibrarySearch.astro";
 import Shelf from "../components/Shelf.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { libraryTotals, plural } from "../lib/library";
+import { libraryTotals } from "../lib/library";
 import { NOTES_PAGE } from "../lib/notes";
 import { url } from "../lib/paths";
 import { loadShelves } from "../lib/shelves";
@@ -18,64 +21,73 @@ const entries = areas.flatMap((area) => area.series.flatMap((series) => series.e
 const books = entries.flatMap((entry) => (entry.kind === "book" ? [entry.book] : []));
 const totals = libraryTotals(books, entries.length - books.length);
 const stats = [
-  plural(totals.books, "libro publicado", "libros publicados"),
-  plural(totals.planned, "previsto", "previstos"),
-  plural(totals.chapters, "capítulo", "capítulos"),
-  `~${String(totals.pages)} páginas`,
+  { value: totals.books, label: totals.books === 1 ? "libro publicado" : "libros publicados" },
+  { value: totals.chapters, label: totals.chapters === 1 ? "capítulo" : "capítulos" },
+  { value: `~${totals.pages.toLocaleString("es-ES", { useGrouping: "always" })}`, label: "páginas" },
+  { value: totals.planned, label: "en preparación" },
 ];
 const features = [
-  { icon: "¿", title: "Del porqué al cómo", text: "Cada idea empieza por el problema que resuelve y baja hasta el mecanismo interno." },
-  { icon: "▶", title: "Ejemplos que se ejecutan", text: "Código corto con su salida real comprobada, ejercicios con solución y proyectos sin IA." },
-  { icon: "↗", title: "Pregunta a tu chat", text: "Cada sección tiene un botón Preguntar que copia tu duda con su contexto y abre el chat." },
+  { title: "Del porqué al cómo", text: "Cada idea empieza por el problema que resuelve y baja hasta el mecanismo interno." },
+  { title: "Ejemplos que se ejecutan", text: "Código corto con su salida real comprobada, ejercicios con solución y proyectos sin IA." },
+  { title: "Pregunta a tu chat", text: "Cada sección tiene un botón Preguntar que copia tu duda con su contexto y abre el chat." },
 ];
 ---
 
 <BaseLayout title="Mi biblioteca técnica">
   <main class="library">
-    <div class="page-account"><AccountButton /></div>
-    <header class="library-hero">
-      <svg class="hero-shelf" viewBox="0 0 120 64" aria-hidden="true">
-        <rect x="8" y="14" width="14" height="46" rx="2" fill="var(--accent)"></rect>
-        <rect x="25" y="6" width="12" height="54" rx="2" fill="var(--yel)"></rect>
-        <rect x="40" y="18" width="16" height="42" rx="2" fill="var(--blue)" opacity="0.55"></rect>
-        <rect x="60" y="10" width="11" height="50" rx="2" fill="var(--mute)" opacity="0.6"></rect>
-        <rect x="76" y="20" width="14" height="40" rx="2" transform="rotate(14 83 60)" fill="var(--accent)" opacity="0.7"></rect>
-        <rect x="2" y="60" width="116" height="4" rx="2" fill="var(--ink)" opacity="0.8"></rect>
-      </svg>
-      <p class="library-kicker">Biblioteca personal</p>
-      <h1>Mi biblioteca técnica</h1>
-      <p class="library-lead">Libros-guía para entender cómo funcionan las cosas por dentro, no solo para saber usarlas.</p>
-      <ul class="library-stats">
-        {stats.map((stat) => <li>{stat}</li>)}
-      </ul>
+    <header class="masthead">
+      <a class="masthead-brand" href={url()}><BrandMark /> <span>Biblioteca técnica</span></a>
+      <div class="masthead-links">
+        <a href={url(NOTES_PAGE)}>Mis apuntes</a>
+        <AccountButton />
+      </div>
     </header>
 
-    <nav class="area-nav" aria-label="Áreas">
-      {areas.map((area) => <a href={`#${area.id}`}>{area.name}</a>)}
-    </nav>
-
-    <LibrarySearch books={books} />
+    <section class="library-hero">
+      <div class="hero-text">
+        <p class="library-kicker">Biblioteca personal</p>
+        <h1>Mi biblioteca técnica</h1>
+        <p class="library-lead">Libros-guía para entender cómo funcionan las cosas por dentro, no solo para saber usarlas.</p>
+        <LibrarySearch books={books} />
+        <ul class="library-stats">
+          {
+            stats.map((stat) => (
+              <li>
+                <strong>{stat.value}</strong> {stat.label}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <HeroShelf books={books} />
+    </section>
 
     <ContinueReading />
 
-    {areas.map((area) => <Shelf area={area} />)}
+    <AreaNav areas={areas} />
 
-    <section class="features" aria-label="Cómo son estos libros">
-      {
-        features.map((feature) => (
-          <div class="feature">
-            <span class="feature-icon" aria-hidden="true">
-              {feature.icon}
-            </span>
-            <h2>{feature.title}</h2>
-            <p>{feature.text}</p>
-          </div>
-        ))
-      }
+    {areas.map((area, i) => <Shelf area={area} index={i + 1} />)}
+
+    <section class="features" aria-labelledby="features-title">
+      <h2 id="features-title" class="features-title">Cómo son estos libros</h2>
+      <div class="features-grid">
+        {
+          features.map((feature, i) => (
+            <div class="feature">
+              <span class="feature-num" aria-hidden="true">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <h3>{feature.title}</h3>
+              <p>{feature.text}</p>
+            </div>
+          ))
+        }
+      </div>
     </section>
 
     <footer class="library-footer">
-      <a href={url(NOTES_PAGE)}>Mis apuntes</a> · Funciona sin conexión. Tu progreso y tus apuntes: {storageSentence(syncConfig)}
+      <span class="library-footer-brand"><BrandMark size={22} /> Biblioteca técnica</span>
+      <p><a href={url(NOTES_PAGE)}>Mis apuntes</a> · Funciona sin conexión. Tu progreso y tus apuntes: {storageSentence(syncConfig)}</p>
     </footer>
   </main>
   <script>

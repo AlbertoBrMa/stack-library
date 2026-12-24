@@ -4,6 +4,7 @@ import { IDS } from "../lib/dom-names";
 import { bookUrl, searchIndexUrl } from "../lib/paths";
 import type { LibraryBook } from "../lib/search";
 import "../styles/library-search.css";
+import SearchIcon from "./SearchIcon.astro";
 
 interface Props {
   books: Book[];
@@ -21,15 +22,18 @@ const searchable: LibraryBook[] = books.map((book) => ({
 
 <section class="library-search" id={IDS.librarySearch} aria-label="Buscar en la biblioteca" data-books={JSON.stringify(searchable)}>
   <label class="library-search-label" for={IDS.librarySearchInput}>Buscar en toda la biblioteca</label>
-  <input
-    class="library-search-input"
-    type="search"
-    id={IDS.librarySearchInput}
-    placeholder="Un concepto, una función, un error…"
-    autocomplete="off"
-    aria-controls={IDS.librarySearchResults}
-    aria-describedby={IDS.librarySearchStatus}
-  />
+  <div class="library-search-field">
+    <SearchIcon />
+    <input
+      class="library-search-input"
+      type="search"
+      id={IDS.librarySearchInput}
+      placeholder="Un concepto, una función, un error…"
+      autocomplete="off"
+      aria-controls={IDS.librarySearchResults}
+      aria-describedby={IDS.librarySearchStatus}
+    />
+  </div>
   <p class="library-search-status" id={IDS.librarySearchStatus} role="status"></p>
   <div class="library-search-results" id={IDS.librarySearchResults} hidden></div>
 </section>

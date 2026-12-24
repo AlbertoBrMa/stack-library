@@ -1,6 +1,8 @@
 ---
 import { IDS } from "../lib/dom-names";
 import AccountButton from "./AccountButton.astro";
+import BrandMark from "./BrandMark.astro";
+import SearchIcon from "./SearchIcon.astro";
 import { url } from "../lib/paths";
 
 interface Props {
@@ -14,10 +16,11 @@ const { bookTitle, total } = Astro.props;
 <header class="topbar">
   <button type="button" id={IDS.menuButton} class="icon-btn menu-btn" aria-label="Abrir índice" aria-controls={IDS.sidebar} aria-expanded="false">☰</button>
   <a class="brand" href={url()} title="Volver a la biblioteca">
-    <span class="brand-logo" aria-hidden="true">▤</span>
+    <BrandMark size={26} />
     <span class="brand-title">{bookTitle}</span>
   </a>
   <div class="search">
+    <SearchIcon />
     <input type="search" id={IDS.searchInput} placeholder="Buscar en el libro…" autocomplete="off" aria-label="Buscar en el libro" />
     <div id={IDS.searchResults} class="search-results" hidden></div>
   </div>

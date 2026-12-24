@@ -27,12 +27,16 @@ const { book, chapter, previous, next } = Astro.props;
 <BookLayout book={book} chapter={chapter} title={`${chapter.number}. ${chapter.title} · ${book.meta.title}`}>
   <article class="chapter reading">
     <header class="chapter-head">
-      <p class="chapter-kicker">Capítulo {chapter.number}</p>
+      <p class="chapter-kicker">
+        <span>Capítulo {chapter.number}</span>
+        <span class="chapter-kicker-book">{book.meta.title}</span>
+      </p>
       <h1>{chapter.title}</h1>
     </header>
     {
       chapter.sections.length > 0 && (
         <nav class="mini-toc" aria-label="Secciones">
+          <p class="mini-toc-title">En este capítulo</p>
           <ol>
             {chapter.sections.map((section) => (
               <li>

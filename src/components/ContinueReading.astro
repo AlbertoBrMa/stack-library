@@ -1,12 +1,16 @@
 ---
 import { IDS } from "../lib/dom-names";
+import "../styles/continue.css";
 ---
 
 <section class="continue-reading" id={IDS.continueReading} aria-label="Sigue leyendo" hidden>
   <a class="continue-card" id={IDS.continueReadingLink} href="#">
-    <span class="continue-kicker">Sigue leyendo</span>
-    <span class="continue-book" id={IDS.continueReadingBook}></span>
-    <span class="continue-chapter" id={IDS.continueReadingChapter}></span>
-    <span class="continue-go" aria-hidden="true">→</span>
+    <span class="continue-spine" aria-hidden="true"></span>
+    <span class="continue-text">
+      <span class="continue-kicker">Sigue leyendo</span>
+      <span class="continue-chapter" id={IDS.continueReadingChapter}></span>
+      <span class="continue-book" id={IDS.continueReadingBook}></span>
+    </span>
+    <span class="continue-go">Continuar <span aria-hidden="true">→</span></span>
   </a>
 </section>
