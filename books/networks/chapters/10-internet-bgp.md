@@ -151,17 +151,7 @@ class Internet:
 
 La topología: dos redes de nivel 1 (64496 y 64497) que son pares; dos proveedores regionales (64500 y 64501) que se conectan en un punto neutro; tu empresa (64510), con dos proveedores, uno al final de una cadena larga; y el proveedor de un usuario (64511):
 
-```text
-        64496 ======= 64497            ===  pares
-          |          /     \            |   proveedor arriba,
-        64500 ==== 64501   64503            cliente abajo
-          |          |       |
-          |        64511   64504
-          |                  |
-          |                64502
-           \                 |
-            +---- 64510 -----+
-```
+![Grafo de sistemas autónomos. Arriba, las dos redes de nivel 1, 64496 y 64497, unidas por una doble línea de pares. Debajo de 64496 cuelga, como cliente, el regional 64500; de 64497 cuelgan el regional 64501 y 64503. 64500 y 64501 también son pares, con otra doble línea. Bajo 64501 está 64511, el proveedor del usuario. Bajo 64503 baja una cadena: 64504 y, debajo, 64502. Abajo del todo, 64510, tu empresa, tiene dos proveedores: 64500 por la izquierda y 64502, al final de la cadena larga, por la derecha. La leyenda dice que la doble línea une pares y que, en las líneas sencillas, el proveedor está arriba y el cliente abajo.](figures/10-as-topology.svg "La topología del simulador")
 
 ```python
 def montar():

@@ -32,6 +32,8 @@ Arriba están los **servidores raíz**: 13 nombres, de `a.root-servers.net` a `m
 
 El recursivo hace la **resolución iterativa**: el raíz contesta «pregunta a los de `org`, aquí tienes sus nombres e IPs»; los de `org`, «pregunta a `ns0.wikimedia.org`»; y ese responde con el *flag* **AA** (*authoritative answer*). Cada paso intermedio es una **referencia** (*referral*): una respuesta sin respuesta, con NS en la sección de autoridad y el *glue* en la adicional. `dig +trace` hace ese recorrido él mismo. En mi red (recortado):
 
+![Diagrama de secuencia de la resolución iterativa de wikipedia.org entre cinco participantes: tu programa (el resolutor stub), el resolutor recursivo con caché, los servidores raíz (la zona «.»), los autoritativos del TLD org y ns0.wikimedia.org. Tu programa pregunta «¿wikipedia.org A?» al recursivo, con RD = 1. El recursivo pregunta lo mismo a la raíz, que contesta con una referencia: los NS de org y su glue. Pregunta a los servidores de org, que contestan con otra referencia: el NS ns0.wikimedia.org y su glue. Pregunta a ns0.wikimedia.org, que devuelve la respuesta A con el flag AA (autoritativa). El recursivo pasa la respuesta A a tu programa y la deja en caché.](figures/18-dns-iterative.svg "La resolución iterativa")
+
 ```bash
 dig +trace wikipedia.org A
 ```
@@ -113,14 +115,7 @@ La segunda sale de la caché de systemd-resolved. Y ahora, «el DNS tarda 48 hor
 
 Consultas y respuestas tienen el mismo formato (RFC 1035, sección 4): una cabecera de 12 bytes y cuatro secciones (pregunta, respuesta, autoridad y adicional).
 
-```text
- 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15
-+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+
-|                      ID                       |
-|QR|  Opcode   |AA|TC|RD|RA|   Z    |   RCODE   |
-|      QDCOUNT, ANCOUNT, NSCOUNT, ARCOUNT       |
-+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+
-```
+![Cabecera de un mensaje DNS en filas de 16 bits, con los bits numerados de 0 a 15 y el desplazamiento en bytes a la izquierda. Byte 0: ID (16 bits). Byte 2, los flags: QR (bit 0), Opcode (bits 1 a 4), AA (5), TC (6), RD (7), RA (8), Z (9 a 11) y RCODE (12 a 15). Bytes 4, 6, 8 y 10: QDCOUNT, ANCOUNT, NSCOUNT y ARCOUNT, de 16 bits cada uno, que cuentan las entradas de las secciones de pregunta, respuesta, autoridad y adicional.](figures/18-dns-header.svg "La cabecera DNS: 12 bytes")
 
 - **ID**: 16 bits que elige quien pregunta; la respuesta los copia, para emparejarlas.
 - **QR**: 0 consulta, 1 respuesta. **AA**: autoritativa. **TC**: truncada. **RD**: «quiero recursión». **RA**: «la ofrezco». **RCODE**: 0 sin error, 2 SERVFAIL, 3 NXDOMAIN, 5 REFUSED.

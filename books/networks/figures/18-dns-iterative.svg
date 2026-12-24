@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 676 432" width="676" height="432" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="12" y="12" width="124" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="74" y="29" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Tu programa</text>
+<text x="74" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">resolutor stub</text>
+<polyline points="74,62 74,420" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="144" y="12" width="124" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="206" y="29" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Recursivo</text>
+<text x="206" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">con caché</text>
+<polyline points="206,62 206,420" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="276" y="12" width="124" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="338" y="29" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Raíz</text>
+<text x="338" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">zona «.»</text>
+<polyline points="338,62 338,420" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="408" y="12" width="124" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="470" y="29" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">TLD org</text>
+<text x="470" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">autoritativos</text>
+<polyline points="470,62 470,420" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="540" y="12" width="124" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="602" y="29" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Wikipedia</text>
+<text x="602" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ns0.wikimedia.org</text>
+<polyline points="602,62 602,420" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="74,89.08 198,89.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="206,89.08 197,93.58 197,84.58" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="77.84" y="72.08" width="124.32" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="140" y="79.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">¿wikipedia.org A?</text>
+<rect x="116.12" y="94.08" width="47.76" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="140" y="101.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">RD = 1</text>
+<polyline points="206,139.08 330,139.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="338,139.08 329,143.58 329,134.58" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="209.84" y="122.08" width="124.32" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="272" y="129.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">¿wikipedia.org A?</text>
+<polyline points="338,173.08 214,173.08" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="206,173.08 215,168.58 215,177.58" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<rect x="234.2" y="156.08" width="75.6" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="272" y="163.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">referencia</text>
+<rect x="213.32" y="178.08" width="117.36" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="272" y="185.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">NS de org + glue</text>
+<polyline points="206,223.08 462,223.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="470,223.08 461,227.58 461,218.58" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="275.84" y="206.08" width="124.32" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="338" y="213.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">¿wikipedia.org A?</text>
+<polyline points="470,257.08 214,257.08" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="206,257.08 215,252.58 215,261.58" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<rect x="300.2" y="240.08" width="75.6" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="338" y="247.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">referencia</text>
+<rect x="241.04" y="262.08" width="193.92" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="338" y="269.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">NS ns0.wikimedia.org + glue</text>
+<polyline points="206,307.08 594,307.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="602,307.08 593,311.58 593,302.58" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="341.84" y="290.08" width="124.32" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="404" y="297.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">¿wikipedia.org A?</text>
+<polyline points="602,341.08 214,341.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="206,341.08 215,336.58 215,345.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="362.72" y="324.08" width="82.56" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="404" y="331.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">respuesta A</text>
+<rect x="324.44" y="346.08" width="159.12" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="404" y="353.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">flag AA (autoritativa)</text>
+<polyline points="206,391.08 82,391.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="74,391.08 83,386.58 83,395.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="98.72" y="374.08" width="82.56" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="140" y="381.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">respuesta A</text>
+<rect x="88.28" y="396.08" width="103.44" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="140" y="403.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">queda en caché</text>
+</svg>

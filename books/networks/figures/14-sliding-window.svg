@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 160" width="620" height="160" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="30" y="70" width="140" height="30" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<polyline points="50,70 50,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,70 70,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,70 90,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="110,70 110,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,70 130,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,70 150,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">confirmados</text>
+<rect x="170" y="70" width="140" height="30" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="190,70 190,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="210,70 210,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,70 230,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250,70 250,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="270,70 270,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290,70 290,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">enviados, sin ACK</text>
+<rect x="310" y="70" width="140" height="30" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<polyline points="330,70 330,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="350,70 350,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370,70 370,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,70 390,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="410,70 410,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430,70 430,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">se pueden enviar</text>
+<rect x="450" y="70" width="140" height="30" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="470,70 470,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="490,70 490,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="510,70 510,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="530,70 530,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="550,70 550,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="570,70 570,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="520" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">no aún</text>
+<text x="16" y="85" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">…</text>
+<text x="604" y="85" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">…</text>
+<polyline points="170,130 170,111" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="170,103 174.5,112 165.5,112" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="170" y="142" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">último ACK</text>
+<polyline points="310,130 310,111" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="310,103 314.5,112 305.5,112" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="142" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">siguiente</text>
+<polyline points="450,130 450,111" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450,103 454.5,112 445.5,112" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="450" y="142" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">ACK + ventana</text>
+<polyline points="172,36 172,30 448,30 448,36" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="310" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">ventana: avanza con cada ACK →</text>
+</svg>

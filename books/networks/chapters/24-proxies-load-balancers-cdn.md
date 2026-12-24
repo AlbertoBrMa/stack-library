@@ -11,14 +11,7 @@ Un **proxy** es un intermediario: acepta la conexión de un cliente y abre otra 
 - Un **proxy de salida** (*forward proxy*) representa a los **clientes**. Lo configura quien navega (`HTTPS_PROXY`, la red de la empresa). Con HTTPS, el cliente le pide `CONNECT servidor:443` y el proxy abre un túnel TCP por el que pasa el TLS cifrado: sabe a qué servidor vas, pero no qué pides.
 - Un **proxy inverso** (*reverse proxy*) representa a los **servidores**. Lo pone quien publica el servicio, y el cliente no sabe que existe: para él, el proxy *es* el servidor. nginx delante de uvicorn, un balanceador o una CDN son proxies inversos.
 
-```text
- proxy de salida                      proxy inverso
- (lo elige el cliente)                (lo pone el servidor)
-
- [navegador]--+                                    +--[uvicorn 1]
- [navegador]--+--[proxy]==internet==[nginx/CDN]----+--[uvicorn 2]
- [navegador]--+                                    +--[uvicorn 3]
-```
+![Diagrama de bloques con los dos tipos de proxy. A la izquierda, el proxy de salida, que elige el cliente: tres navegadores se conectan a un mismo proxy. En el centro, ese proxy se une por internet al proxy inverso de la derecha, que pone el servidor: nginx o una CDN, que reparte las peticiones entre uvicorn 1, uvicorn 2 y uvicorn 3.](figures/24-forward-reverse-proxy.svg "Proxy de salida y proxy inverso")
 
 En los dos casos hay **dos conexiones TCP** distintas, con su handshake, su ventana de congestión (capítulo 15) y sus timeouts. Un proxy no deja pasar paquetes como un router (capítulo 7): lee bytes de un socket y los escribe en otro. Por eso puede leerlos, cambiarlos, guardarlos o contestar él mismo.
 

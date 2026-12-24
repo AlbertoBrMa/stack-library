@@ -56,17 +56,7 @@ En el anfitrión, lo habitual es dar al proceso solo esa *capability* (`AmbientC
 
 UDP se define en el RFC 768, de 1980, que ocupa tres páginas. La cabecera tiene cuatro campos de 16 bits:
 
-```text
- 0                   1                   2                   3
- 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
-+-------------------------------+-------------------------------+
-|        Puerto de origen       |       Puerto de destino       |
-+-------------------------------+-------------------------------+
-|            Longitud           |           Checksum            |
-+-------------------------------+-------------------------------+
-|                     datos (carga útil) ...                    |
-+---------------------------------------------------------------+
-```
+![Cabecera UDP en filas de 32 bits, con los bits numerados de 0 a 31 y el desplazamiento en bytes a la izquierda. Byte 0: Puerto de origen (bits 0 a 15) y Puerto de destino (16 a 31). Byte 4: Longitud (bits 0 a 15) y Checksum (16 a 31). Desde el byte 8, en línea discontinua, los datos (la carga útil).](figures/12-udp-header.svg "La cabecera UDP: 8 bytes")
 
 La **longitud** cuenta cabecera más datos (mínimo 8). El **checksum** es el de internet (complemento a uno, RFC 1071, capítulo 4), calculado sobre el datagrama y una **pseudocabecera**: IP de origen y de destino, un byte a cero, el protocolo (17) y la longitud UDP. Así, un datagrama que llegara a la máquina equivocada por un error en la cabecera IP fallaría el checksum, aunque UDP no lleve las direcciones.
 

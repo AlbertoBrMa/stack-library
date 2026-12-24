@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 124" width="580" height="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="120" height="66" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="70" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">preámbulo+SFD</text>
+<text x="70" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">8 B</text>
+<text x="70" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">solo en el cable</text>
+<rect x="130" y="10" width="80" height="66" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="170" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">destino</text>
+<text x="170" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">6 B</text>
+<text x="170" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">MAC</text>
+<rect x="210" y="10" width="80" height="66" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="250" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">origen</text>
+<text x="250" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">6 B</text>
+<text x="250" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">MAC</text>
+<rect x="290" y="10" width="76" height="66" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="328" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">tipo</text>
+<text x="328" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2 B</text>
+<text x="328" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">EtherType</text>
+<rect x="366" y="10" width="132" height="66" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="432" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">datos</text>
+<text x="432" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">46 a 1500 B</text>
+<text x="432" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la carga</text>
+<rect x="498" y="10" width="72" height="66" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="534" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">FCS</text>
+<text x="534" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">4 B</text>
+<text x="534" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">CRC-32</text>
+<polyline points="132,86 132,92 568,92 568,86" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="104" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">64 a 1518 B</text>
+</svg>

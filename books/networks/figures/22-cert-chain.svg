@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 292" width="460" height="292" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="10" width="290" height="64" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="165" y="26" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">raíz</text>
+<text x="165" y="43" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">CN=CA raíz</text>
+<text x="165" y="59" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">autofirmada, en el almacén de confianza</text>
+<rect x="20" y="114" width="290" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="165" y="138" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">intermedia</text>
+<text x="165" y="155" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">CN=CA intermedia</text>
+<rect x="20" y="218" width="290" height="64" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="165" y="242" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">hoja</text>
+<text x="165" y="259" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">CN=localhost</text>
+<polyline points="165,218 165,186" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="165,178 169.5,187 160.5,187" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="175" y="198" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">firmada por</text>
+<polyline points="165,114 165,82" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="165,74 169.5,83 160.5,83" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="175" y="94" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">firmada por</text>
+<text x="324" y="42" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">la tiene el cliente</text>
+<text x="324" y="198" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">las envía el servidor</text>
+<polyline points="312,114 316,114 316,282 312,282" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

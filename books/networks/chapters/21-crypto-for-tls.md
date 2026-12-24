@@ -46,13 +46,7 @@ Un hash da integridad solo si el resumen llega por un canal fiable: quien puede 
 
 La idea ingenua, `sha256(clave + mensaje)`, está rota. SHA-256 sigue la construcción de **Merkle-Damgård**: rellena el mensaje hasta un múltiplo de 64 bytes (un `0x80`, ceros y la longitud en bits) y lo procesa por bloques, actualizando un estado interno de 32 bytes. El resumen final **es** ese estado, así que quien lo ve puede seguir alimentándolo:
 
-```text
-sha256(clave + "importe=10")  ──►  estado S (el resumen publicado)
-
-atacante, sin la clave:
-  arranca SHA-256 desde S y añade "&importe=9999"
-  ──► sha256(clave + "importe=10" + relleno + "&importe=9999")
-```
+![Diagrama del ataque de extensión de longitud. Arriba, quien tiene la clave calcula sha256(clave + "importe=10") y obtiene el estado S, que es el resumen publicado. Una flecha baja desde S a un recuadro titulado «atacante, sin la clave»: el atacante arranca SHA-256 desde S y añade "&importe=9999", y obtiene sha256(clave + "importe=10" + relleno + "&importe=9999"), un resumen válido calculado sin conocer la clave.](figures/21-length-extension.svg "El ataque de extensión de longitud")
 
 Es el **ataque de extensión de longitud** (basta adivinar la longitud de la clave para calcular el relleno); así cayó en 2009 la firma de la API de Flickr. **HMAC** (RFC 2104) lo evita hasheando dos veces, con la clave mezclada con dos constantes:
 

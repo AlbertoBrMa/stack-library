@@ -10,11 +10,7 @@ Una dirección IP hace dos trabajos. El primero es obvio: **identificar** una in
 
 Piensa en un código postal. Una oficina de correos de Sevilla no necesita conocer todas las calles de Bilbao: le basta saber que lo que empieza por 48 va hacia allí. Con IP pasa lo mismo. Una dirección IPv4 tiene 32 bits divididos en dos partes:
 
-```text
- 192.168.0.206/24
- 11000000 10101000 00000000 | 11001110
- └──── 24 bits de red ────┘   └ 8 bits de máquina
-```
+![La dirección 192.168.0.206/24 en binario, en cuatro casillas de un byte: 11000000 (192), 10101000 (168), 00000000 (0) y 11001110 (206). Una llave bajo los tres primeros bytes marca los 24 bits de red (el prefijo) y otra bajo el último, los 8 bits de máquina.](figures/05-ipv4-prefix.svg "Un /24: 24 bits de red y 8 de máquina")
 
 - La **parte de red** (el **prefijo**) es común a todas las interfaces de una misma red local.
 - La **parte de máquina** distingue a cada interfaz dentro de esa red.
@@ -189,23 +185,7 @@ Desde entonces, las direcciones se **compran y venden** en un mercado de transfe
 
 Todo paquete IPv4 empieza con una cabecera de al menos 20 bytes, definida en el RFC 791. En el formato de los RFC, cada fila son 32 bits:
 
-```text
- 0                   1                   2                   3
- 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
-+-------+-------+-----------+---+-------------------------------+
-|Versión|  IHL  |   DSCP    |ECN|        Longitud total         |
-+-------+-------+-----------+---+-----+-------------------------+
-|        Identificación         |Flags|  Desplazamiento de frag. |
-+---------------+---------------+-----+-------------------------+
-|      TTL      |   Protocolo   |     Checksum de cabecera      |
-+---------------+---------------+-------------------------------+
-|                       Dirección de origen                     |
-+---------------------------------------------------------------+
-|                       Dirección de destino                    |
-+---------------------------------------------------------------+
-|                    Opciones (si IHL > 5)                      |
-+---------------------------------------------------------------+
-```
+![Cabecera IPv4 en filas de 32 bits, con los bits numerados de 0 a 31 y el desplazamiento en bytes de cada fila a la izquierda. Byte 0: Versión (bits 0 a 3), IHL (4 a 7), DSCP (8 a 13), ECN (14 y 15) y Longitud total (16 a 31). Byte 4: Identificación (bits 0 a 15), Flags (16 a 18) y Desplazamiento de fragmento (19 a 31). Byte 8: TTL (bits 0 a 7), Protocolo (8 a 15) y Checksum de cabecera (16 a 31). Bytes 12 y 16: Dirección de origen y Dirección de destino, de 32 bits cada una. Desde el byte 20, en línea discontinua, las Opciones, que solo existen si IHL es mayor que 5.](figures/05-ipv4-header.svg "La cabecera IPv4 (RFC 791)")
 
 - **Versión**: 4. **IHL**: longitud de la cabecera en palabras de 32 bits; 5 = 20 bytes, sin opciones (casi nunca se usan).
 - **DSCP y ECN** (el antiguo *Type of Service*): prioridad y notificación de congestión (capítulo 15).

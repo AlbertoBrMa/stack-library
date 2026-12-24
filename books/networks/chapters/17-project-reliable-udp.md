@@ -190,20 +190,7 @@ def comprobar(empaquetar, desempaquetar, Emisor, Receptor):
 
 La cabecera tiene 16 bytes en orden de red, al estilo de los RFC:
 
-```text
- 0                   1                   2                   3
- 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|                      Número de secuencia                      |
-+---------------------------------------------------------------+
-|                         Número de ACK                         |
-+-------------------------------+-------------------------------+
-|     Flags (SYN=1 ACK=2 FIN=4) |    Ventana (bytes libres)     |
-+-------------------------------+-------------------------------+
-|                            CRC-32                             |
-+---------------------------------------------------------------+
-|                    Datos (0 a 1.000 bytes)                    |
-```
+![Cabecera de 16 bytes del protocolo del proyecto, en filas de 32 bits, con los bits numerados de 0 a 31 y el desplazamiento en bytes a la izquierda. Byte 0: Número de secuencia (32 bits). Byte 4: Número de ACK (32 bits). Byte 8: Flags (bits 0 a 15; SYN=1, ACK=2, FIN=4) y Ventana, los bytes libres (bits 16 a 31). Byte 12: CRC-32. Desde el byte 16, en línea discontinua, los Datos, de 0 a 1.000 bytes.](figures/17-segment-header.svg "La cabecera del segmento")
 
 El CRC-32 (`zlib.crc32`, el mismo de Ethernet, capítulo 2) se calcula sobre la cabecera **con el campo del CRC a cero** más los datos. TCP usa la suma de complemento a uno del capítulo 4, mucho más débil: un CRC-32 detecta con seguridad cualquier error en una ráfaga de hasta 32 bits, y las pruebas cambian cada byte del paquete por turnos para comprobarlo.
 

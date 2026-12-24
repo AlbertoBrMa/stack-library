@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 330" width="580" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="300" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="160" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">sha256(clave + "importe=10")</text>
+<text x="160" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">calcula quien tiene la clave</text>
+<rect x="380" y="10" width="190" height="56" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="475" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">estado S</text>
+<text x="475" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">el resumen publicado</text>
+<polyline points="310,38 372,38" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380,38 371,42.5 371,33.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="10" y="100" width="560" height="220" rx="10" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="2"/>
+<text x="22" y="119" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)" font-weight="700">atacante, sin la clave</text>
+<rect x="30" y="140" width="300" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="180" y="160" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">arranca SHA-256 desde S</text>
+<text x="180" y="177" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y añade "&amp;importe=9999"</text>
+<polyline points="475,66 475,168 338,168" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="330,168 339,163.5 339,172.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="30" y="240" width="520" height="56" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="290" y="260" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">sha256(clave + "importe=10" + relleno + "&amp;importe=9999")</text>
+<text x="290" y="277" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">un resumen válido, calculado sin conocer la clave</text>
+<polyline points="180,196 180,232" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,240 175.5,231 184.5,231" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

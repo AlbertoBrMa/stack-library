@@ -19,23 +19,7 @@ Lo que **no** promete es que la otra aplicación haya **procesado** los datos: q
 
 Un **segmento** TCP lleva una cabecera de al menos 20 bytes (RFC 9293, sección 3.1):
 
-```text
- 0                   1                   2                   3
- 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
-+-------------------------------+-------------------------------+
-|        Puerto de origen       |       Puerto de destino       |
-+-------------------------------+-------------------------------+
-|                     Número de secuencia                       |
-+---------------------------------------------------------------+
-|                 Número de confirmación (ACK)                  |
-+-------+-------+-+-+-+-+-+-+-+-+-------------------------------+
-|Desplaz|  Res. |C|E|U|A|P|R|S|F|            Ventana            |
-+-------+-------+-+-+-+-+-+-+-+-+-------------------------------+
-|           Checksum            |      Puntero de urgencia      |
-+-------------------------------+-------------------------------+
-|                 Opciones (de 0 a 40 bytes)                    |
-+---------------------------------------------------------------+
-```
+![Cabecera TCP en filas de 32 bits, con los bits numerados de 0 a 31 y el desplazamiento en bytes a la izquierda. Byte 0: Puerto de origen (bits 0 a 15) y Puerto de destino (16 a 31). Byte 4: Número de secuencia. Byte 8: Número de confirmación (ACK). Byte 12: Desplazamiento (bits 0 a 3), Reservado (4 a 7), los ocho flags de un bit C, E, U, A, P, R, S y F (CWR, ECE, URG, ACK, PSH, RST, SYN y FIN, bits 8 a 15) y Ventana (16 a 31). Byte 16: Checksum (bits 0 a 15) y Puntero de urgencia (16 a 31). Desde el byte 20, en línea discontinua, las Opciones, de 0 a 40 bytes.](figures/13-tcp-header.svg "La cabecera TCP (RFC 9293)")
 
 - **Número de secuencia**: la posición, dentro del flujo, del primer byte de este segmento. TCP numera **bytes**, no paquetes.
 - **Número de confirmación**: el siguiente byte que espero del otro lado («tengo todo hasta aquí»). Vale si está el *flag* ACK.
@@ -114,21 +98,7 @@ Diez segmentos para diez bytes. En una red real, a menudo falta el ACK de la lí
 
 El RFC 9293 describe TCP como una máquina de estados. El camino habitual, con el cliente cerrando primero:
 
-```text
-      cliente                                     servidor
-                                                  LISTEN
-connect()  SYN_SENT    ------- SYN ------->       SYN_RECV
-           ESTABLISHED <---- SYN+ACK ------
-                       ------- ACK ------->       ESTABLISHED
-                ...  datos en los dos sentidos  ...
-close()    FIN_WAIT_1  ------- FIN ------->       CLOSE_WAIT
-           FIN_WAIT_2  <------ ACK --------    (la app aún no
-                                                 ha cerrado)
-                       <------ FIN --------  close()  LAST_ACK
-           TIME_WAIT   ------- ACK ------->       CLOSED
-   (espera 2×MSL)
-           CLOSED
-```
+![Diagrama de secuencia entre cliente y servidor, con el estado de cada lado junto a su línea de vida. El servidor empieza en LISTEN. El cliente llama a connect(), pasa a SYN_SENT y envía SYN; el servidor pasa a SYN_RECV. El servidor responde SYN+ACK y el cliente pasa a ESTABLISHED; el cliente envía ACK y el servidor pasa a ESTABLISHED. Una línea discontinua marca los datos en los dos sentidos. Después, el cliente llama a close(), pasa a FIN_WAIT_1 y envía FIN; el servidor pasa a CLOSE_WAIT y responde ACK, y el cliente pasa a FIN_WAIT_2 mientras la aplicación del servidor aún no ha cerrado. El servidor llama a close(), pasa a LAST_ACK y envía su FIN; el cliente responde ACK y pasa a TIME_WAIT, y el servidor, a CLOSED. El cliente espera 2×MSL y pasa a CLOSED.](figures/13-tcp-states.svg "Los estados del saludo y del cierre")
 
 Desde fuera ves los estados con `ss -tan`; desde dentro del programa, con la opción `TCP_INFO` de Linux (`man 7 tcp`), cuyo primer byte es el estado (los números son los de `include/net/tcp_states.h` del kernel):
 

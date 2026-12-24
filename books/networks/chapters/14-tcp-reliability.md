@@ -126,12 +126,7 @@ El receptor dice «espero el 28961, pero tengo del 30409 al 43441». El emisor r
 
 Si el emisor esperase el ACK de cada segmento antes de enviar el siguiente (*stop-and-wait*), enviaría un segmento por RTT: con 1.448 bytes y 50 ms, 29 KB/s. Por eso TCP mantiene una **ventana**: puede tener en vuelo, sin confirmar, todos los bytes que quepan en ella. Cada ACK desliza la ventana hacia delante y deja enviar más:
 
-```text
-           confirmados  | enviados, sin ACK |  se pueden enviar | no aún
-  flujo: ...############|===================|-------------------|.......
-                        ^                   ^                   ^
-                     último ACK          siguiente           ACK + ventana
-```
+![El flujo de bytes del emisor como una tira de casillas, dividida en cuatro zonas de izquierda a derecha: confirmados, enviados sin ACK, se pueden enviar y no aún. Tres flechas debajo marcan las fronteras: el último ACK (entre confirmados y enviados sin ACK), el siguiente byte que se enviará (entre enviados sin ACK y los que se pueden enviar) y ACK + ventana (el límite de lo que se puede enviar). Una llave encima de las dos zonas centrales es la ventana, que avanza hacia la derecha con cada ACK.](figures/14-sliding-window.svg "La ventana deslizante del emisor")
 
 Para llenar el camino, la ventana tiene que cubrir el **producto ancho de banda × retardo** (BDP): con 100 Mbit/s y 100 ms de RTT, 1,25 MB en vuelo. El tamaño de la ventana lo limitan dos cosas: la **red** (la ventana de congestión, capítulo 15) y el **receptor**, que es el **control de flujo**.
 

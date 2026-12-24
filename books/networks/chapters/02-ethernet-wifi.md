@@ -12,11 +12,7 @@ La capa física convierte bits en voltajes, pulsos de luz u ondas de radio. No b
 
 Una trama Ethernet (en su formato habitual, llamado Ethernet II) tiene esta forma:
 
-```text
- preámbulo+SFD │ destino │ origen │ tipo │ datos         │ FCS
-     8 B       │   6 B   │  6 B   │ 2 B  │ 46 a 1500 B   │ 4 B
- (solo cable)  └──────────── 64 a 1518 B ───────────────────┘
-```
+![Campos de una trama Ethernet II, de izquierda a derecha: preámbulo y SFD (8 B, solo en el cable), MAC de destino (6 B), MAC de origen (6 B), tipo o EtherType (2 B), datos (de 46 a 1500 B) y FCS (4 B, un CRC-32). Una llave bajo los campos que van del destino al FCS indica que la trama mide de 64 a 1518 B; el preámbulo queda fuera.](figures/02-ethernet-frame.svg "La trama Ethernet II")
 
 - **Preámbulo y SFD** (8 bytes): `10101010…` para sincronizar el reloj, terminado en `…10101011`. Lo consume la tarjeta.
 - **Destino y origen**: MAC de 6 bytes. El destino va primero para que un switch decida en cuanto lo lee.

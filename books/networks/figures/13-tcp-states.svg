@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 606.32 440" width="606.32" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="103.36" y="12" width="120" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="163.36" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">cliente</text>
+<polyline points="163.36,48 163.36,428" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="343.36" y="12" width="120" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="403.36" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">servidor</text>
+<polyline points="403.36,48 403.36,428" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="413.36" y="75.08" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">LISTEN</text>
+<polyline points="163.36,109.08 395.36,109.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="403.36,109.08 394.36,113.58 394.36,104.58" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="267.34" y="91.08" width="32.04" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="283.36" y="99.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SYN</text>
+<text x="153.36" y="109.08" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">connect()  SYN_SENT</text>
+<text x="413.36" y="109.08" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SYN_RECV</text>
+<polyline points="403.36,143.08 171.36,143.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="163.36,143.08 172.36,138.58 172.36,147.58" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="249.98" y="125.08" width="66.76" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="283.36" y="133.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SYN+ACK</text>
+<text x="153.36" y="143.08" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ESTABLISHED</text>
+<polyline points="163.36,177.08 395.36,177.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="403.36,177.08 394.36,181.58 394.36,172.58" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="267.34" y="159.08" width="32.04" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="283.36" y="167.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ACK</text>
+<text x="413.36" y="177.08" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ESTABLISHED</text>
+<polyline points="163.36,207.08 403.36,207.08" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="190.36" y="198.08" width="186" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="283.36" y="207.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">datos en los dos sentidos</text>
+<polyline points="163.36,245.08 395.36,245.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="403.36,245.08 394.36,249.58 394.36,240.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="267.34" y="227.08" width="32.04" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="283.36" y="235.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">FIN</text>
+<text x="153.36" y="245.08" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">close()  FIN_WAIT_1</text>
+<text x="413.36" y="245.08" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">CLOSE_WAIT</text>
+<polyline points="403.36,279.08 171.36,279.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="163.36,279.08 172.36,274.58 172.36,283.58" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="267.34" y="261.08" width="32.04" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="283.36" y="269.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ACK</text>
+<text x="153.36" y="279.08" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">FIN_WAIT_2</text>
+<text x="413.36" y="279.08" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">(la app aún no ha cerrado)</text>
+<polyline points="403.36,313.08 171.36,313.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="163.36,313.08 172.36,308.58 172.36,317.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="267.34" y="295.08" width="32.04" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="283.36" y="303.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">FIN</text>
+<text x="413.36" y="313.08" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">close()  LAST_ACK</text>
+<polyline points="163.36,347.08 395.36,347.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="403.36,347.08 394.36,351.58 394.36,342.58" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="267.34" y="329.08" width="32.04" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="283.36" y="337.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ACK</text>
+<text x="153.36" y="347.08" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">TIME_WAIT</text>
+<text x="413.36" y="347.08" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">CLOSED</text>
+<text x="153.36" y="381.08" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">(espera 2×MSL)</text>
+<text x="153.36" y="415.08" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">CLOSED</text>
+</svg>

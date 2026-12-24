@@ -95,15 +95,7 @@ Las capas se componen **envolviendo**: cada una toma lo que le da la de arriba c
 
 Una trama Ethernet que lleva un trozo de respuesta HTTPS, con los tamaños típicos en Linux:
 
-```text
- ┌─────────┬──────────┬──────────┬───────────┬─────────────────┬─────┐
- │Ethernet │  IPv4    │  TCP     │ TLS       │ datos de la     │ FCS │
- │ 14 B    │  20 B    │  32 B    │ 5 B       │ aplicación      │ 4 B │
- │MAC, tipo│IP, TTL…  │puertos,  │ tipo,     │ (HTTP cifrado + │CRC32│
- │         │          │seq, ack… │ longitud  │ 17 B de TLS)    │     │
- └─────────┴──────────┴──────────┴───────────┴─────────────────┴─────┘
-           └───────────── paquete IP: hasta 1500 B (MTU) ──────┘
-```
+![Diagrama de una trama Ethernet que lleva un trozo de respuesta HTTPS, como una fila de casillas de izquierda a derecha: cabecera Ethernet (14 B: MAC y tipo), cabecera IPv4 (20 B: direcciones IP, TTL…), cabecera TCP (32 B: puertos, números de secuencia y ACK…), cabecera de registro TLS (5 B: tipo y longitud), datos de la aplicación (HTTP cifrado más 17 B de TLS) y FCS (4 B, el CRC32). Una llave bajo las casillas que van de IPv4 a los datos de la aplicación marca el paquete IP: hasta 1500 B, la MTU.](figures/01-encapsulation.svg "Cada capa envuelve la carga de la de arriba")
 
 La cabecera TCP mide 20 bytes más opciones; Linux manda por defecto la opción de marcas de tiempo, que ocupa 12, de ahí los 32 (capítulo 13). Los 17 bytes de TLS 1.3 son un byte con el tipo real del registro y 16 de la etiqueta de autenticación (capítulo 22). Y en el cable, además, cada trama va precedida por 8 bytes de preámbulo y seguida de un silencio obligatorio equivalente a 12 bytes (capítulo 2). ¿Cuánto de lo que circula por el cable son datos tuyos?
 

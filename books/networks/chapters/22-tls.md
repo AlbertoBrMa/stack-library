@@ -19,19 +19,7 @@ Para el SNI hay solución estandarizada: **ECH** (*Encrypted Client Hello*, RFC 
 
 TLS 1.2 necesitaba dos idas y vueltas (2 RTT) antes de enviar datos. TLS 1.3 (RFC 8446, de 2018) lo bajó a **una**, con una idea simple: el cliente **adivina** qué intercambio de claves aceptará el servidor y envía ya su parte en el primer mensaje.
 
-```text
-Cliente                                          Servidor
-ClientHello  (versiones, cipher suites, key_share,
-              SNI, ALPN, algoritmos de firma)  ─────►
-                                    ◄───── ServerHello (key_share)
-                    ── a partir de aquí, todo cifrado ──
-                                    ◄───── EncryptedExtensions (ALPN…)
-                                    ◄───── Certificate
-                                    ◄───── CertificateVerify
-                                    ◄───── Finished
-Finished  ─────►
-datos de la aplicación  ◄────►  datos de la aplicación
-```
+![Diagrama de secuencia del handshake de TLS 1.3 entre cliente y servidor. El cliente envía ClientHello, con las versiones, las cipher suites, key_share, SNI, ALPN y los algoritmos de firma. El servidor responde ServerHello, con su key_share. Una línea discontinua marca que, a partir de aquí, todo va cifrado (los mensajes en azul): el servidor envía EncryptedExtensions (con el ALPN…), Certificate, CertificateVerify y Finished; el cliente responde Finished, y desde entonces los datos de la aplicación van en los dos sentidos.](figures/22-tls13-handshake.svg "El handshake de TLS 1.3: una ida y vuelta")
 
 Cada mensaje usa una pieza del capítulo 21:
 
@@ -113,11 +101,7 @@ Lo que importa: **Issuer** (quién lo firma), **Subject** y, sobre todo, **Subje
 
 El cliente no conoce a la «CA intermedia de juguete». Conoce una lista corta de **CA raíz**: en mi máquina, el paquete `ca-certificates` deja 113 en `/etc/ssl/certs/ca-certificates.crt`, las que usan OpenSSL, `curl` y el `ssl` de Python (Firefox y Chrome tienen las suyas). La verificación sube por una **cadena**:
 
-```text
-hoja: CN=localhost          firmada por ─► intermedia
-intermedia: CN=CA intermedia firmada por ─► raíz
-raíz: CN=CA raíz            autofirmada, en el almacén de confianza
-```
+![Diagrama de la cadena de confianza, de abajo arriba: la hoja (CN=localhost) está firmada por la intermedia (CN=CA intermedia), y esta, por la raíz (CN=CA raíz), que es autofirmada y está en el almacén de confianza. A la derecha se indica que la hoja y la intermedia las envía el servidor y que la raíz ya la tiene el cliente.](figures/22-cert-chain.svg "La cadena de confianza")
 
 En cada eslabón, el cliente comprueba la firma con la clave del de arriba, las fechas y que el de arriba sea una CA (`CA:TRUE`). Las raíces se guardan desconectadas; las intermedias firman el día a día y, si una se compromete, se revoca sin tocar los almacenes de todo el mundo. El servidor debe enviar **la hoja y las intermedias** (la raíz ya la tiene el cliente):
 

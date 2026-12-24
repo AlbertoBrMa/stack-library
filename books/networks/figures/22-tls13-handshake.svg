@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 436" width="464" height="436" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="12" y="12" width="120" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="72" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cliente</text>
+<polyline points="72,48 72,424" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="332" y="12" width="120" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="392" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Servidor</text>
+<polyline points="392,48 392,424" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="72,75.08 384,75.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="392,75.08 383,79.58 383,70.58" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="181.26" y="57.08" width="101.48" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="65.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ClientHello</text>
+<rect x="103.72" y="80.08" width="256.56" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="87.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">versiones, cipher suites, key_share,</text>
+<rect x="124.6" y="96.08" width="214.8" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="103.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">SNI, ALPN, algoritmos de firma</text>
+<polyline points="392,141.08 80,141.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="72,141.08 81,136.58 81,145.58" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="181.26" y="123.08" width="101.48" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="131.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ServerHello</text>
+<rect x="197.68" y="146.08" width="68.64" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="153.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">key_share</text>
+<polyline points="72,187.08 392,187.08" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="121.6" y="178.08" width="220.8" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="187.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">a partir de aquí, todo cifrado</text>
+<polyline points="392,225.08 80,225.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="72,225.08 81,220.58 81,229.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="146.54" y="207.08" width="170.92" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="215.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">EncryptedExtensions</text>
+<rect x="211.6" y="230.08" width="40.8" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="237.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ALPN…</text>
+<polyline points="392,275.08 80,275.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="72,275.08 81,270.58 81,279.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="181.26" y="257.08" width="101.48" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="265.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Certificate</text>
+<polyline points="392,309.08 80,309.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="72,309.08 81,304.58 81,313.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="155.22" y="291.08" width="153.56" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="299.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">CertificateVerify</text>
+<polyline points="392,343.08 80,343.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="72,343.08 81,338.58 81,347.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="194.28" y="325.08" width="75.44" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="333.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Finished</text>
+<polyline points="72,377.08 384,377.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="392,377.08 383,381.58 383,372.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="194.28" y="359.08" width="75.44" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="367.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Finished</text>
+<polygon points="72,411.08 81,406.58 81,415.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="80,411.08 384,411.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="392,411.08 383,415.58 383,406.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="139.68" y="393.08" width="184.64" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="232" y="401.08" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">datos de la aplicación</text>
+</svg>

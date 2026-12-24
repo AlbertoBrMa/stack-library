@@ -232,11 +232,7 @@ Estos *buffers* son la base de la **contrapresión**: si tu servidor no lee, la 
 
 ¿Qué pasa entre que un paquete llega al cable y tu `recv` vuelve con los datos? En Linux, a grandes rasgos:
 
-```text
- tarjeta ─DMA─► anillo de RX en RAM ─IRQ─► NAPI (softirq): sk_buff
-   ─► Ethernet ─► IP (rutas, netfilter) ─► TCP (buscar socket por la tupla)
-   ─► cola de recepción del socket ─► despertar al proceso (recv/epoll)
-```
+![Diagrama de bloques del camino de un paquete recibido, de arriba abajo: la tarjeta de red (hardware) escribe la trama por DMA en el anillo de RX en RAM; una interrupción (IRQ) pone en marcha NAPI, en una softirq, que crea el sk_buff; después, ya en el kernel, pasan por Ethernet (mira el EtherType), IP (rutas y netfilter), TCP (busca el socket por la tupla) y la cola de recepción del socket; al final se despierta el proceso de usuario que esperaba en recv o epoll.](figures/03-rx-path.svg "De la tarjeta a tu recv")
 
 1. **DMA**: la tarjeta escribe la trama directamente en un **anillo de recepción**, una zona de memoria que el *driver* preparó, sin pasar por la CPU (*Cómo funciona un ordenador*, capítulo 21).
 2. **Interrupción**: la tarjeta avisa con una interrupción. Pero con millones de paquetes por segundo, una interrupción por paquete ahogaría a la CPU, así que Linux usa **NAPI**: el manejador de la interrupción solo desactiva las interrupciones de la tarjeta y programa una tarea diferida (una *softirq*); esa tarea recoge en bucle todos los paquetes del anillo, hasta un presupuesto (`net.core.netdev_budget`, 300 en mi máquina), y solo cuando el anillo queda vacío vuelve a activar las interrupciones. Con poco tráfico, una interrupción por paquete; con mucho, sondeo.

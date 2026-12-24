@@ -151,19 +151,13 @@ sysctl -w net.ipv4.ip_forward=1
 
 En mi máquina real vale 1 porque lo activa Docker. Aun así el `ping` falla: la petición llega con origen `172.30.0.2`, e `internet` no tiene ruta de vuelta hacia `172.30.0.0/24` (ejercicio 1). La solución es la del capítulo 8: **NAT**.
 
+![Diagrama de la red de juguete. Arriba, tres namespaces: c2, con eth0 y la dirección 172.30.0.2/24; c3, con eth0 y la 172.30.0.3/24; e internet, con la 198.51.100.1. Cada uno se une al anfitrión con un par veth. En el anfitrión, los extremos veth-c2 y veth-c3, sin IP, son puertos del bridge br0, que tiene la 172.30.0.1/24; el extremo del veth que va a internet es up0, con la 198.51.100.2.](figures/23-netns-topology.svg "Los contenedores de juguete y su «internet»")
+
 ## netfilter y nftables
 
 **netfilter** son los **ganchos** (*hooks*) del kernel en el camino de cada paquete, donde se cuelgan cadenas de reglas que lo aceptan, lo tiran o reescriben sus direcciones. El recorrido de un paquete IPv4:
 
-```text
- entra ──► PREROUTING ──► ¿es para mí? ──sí──► INPUT ──► proceso local
-                               │                              │
-                               no                             ▼
-                               ▼                           OUTPUT
-                            FORWARD ──► POSTROUTING ◄─────────┘
-                                             │
-                                             ▼ sale
-```
+![Diagrama de flujo de los ganchos de netfilter para un paquete IPv4. El paquete entra y pasa por PREROUTING; luego se decide si es para esta máquina. Si lo es, va a INPUT y al proceso local. Si no, va a FORWARD y después a POSTROUTING. Lo que envía el proceso local pasa por OUTPUT, que también lleva a POSTROUTING, y de POSTROUTING el paquete sale.](figures/23-netfilter-hooks.svg "Los ganchos de netfilter")
 
 El **DNAT** (cambiar el destino) va en PREROUTING, porque el destino decide la ruta; el **SNAT/masquerade** (cambiar el origen), en POSTROUTING, cuando ya se sabe por dónde sale. Un cortafuegos de escritorio filtra en INPUT (lo que va a procesos locales); un router o un anfitrión de contenedores, también en FORWARD (lo que solo pasa por él).
 

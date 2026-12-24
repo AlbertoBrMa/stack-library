@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 618 140" width="618" height="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="88" height="82" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="54" y="35" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Ethernet</text>
+<text x="54" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">14 B</text>
+<text x="54" y="68" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">MAC, tipo</text>
+<rect x="98" y="10" width="80" height="82" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="138" y="35" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">IPv4</text>
+<text x="138" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">20 B</text>
+<text x="138" y="68" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">IP, TTL…</text>
+<rect x="178" y="10" width="96" height="82" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="226" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">TCP</text>
+<text x="226" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">32 B</text>
+<text x="226" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">puertos,</text>
+<text x="226" y="76" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">seq, ack…</text>
+<rect x="274" y="10" width="80" height="82" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="314" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">TLS</text>
+<text x="314" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">5 B</text>
+<text x="314" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tipo,</text>
+<text x="314" y="76" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">longitud</text>
+<rect x="354" y="10" width="190" height="82" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="449" y="35" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">datos de la aplicación</text>
+<text x="449" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(HTTP cifrado +</text>
+<text x="449" y="68" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">17 B de TLS)</text>
+<rect x="544" y="10" width="64" height="82" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="576" y="35" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">FCS</text>
+<text x="576" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">4 B</text>
+<text x="576" y="68" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">CRC32</text>
+<polyline points="100,102 100,108 542,108 542,102" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="321" y="120" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">paquete IP: hasta 1500 B (MTU)</text>
+</svg>

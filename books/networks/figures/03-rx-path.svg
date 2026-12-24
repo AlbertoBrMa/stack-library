@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 512" width="370" height="512" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="84" y="10" width="270" height="44" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="219" y="32" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Tarjeta de red</text>
+<polyline points="219,54 219,66" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="219,74 214.5,65 223.5,65" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="227" y="64" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">DMA</text>
+<rect x="84" y="74" width="270" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="219" y="96" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Anillo de RX en RAM</text>
+<polyline points="219,118 219,130" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="219,138 214.5,129 223.5,129" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="227" y="128" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">IRQ</text>
+<rect x="84" y="138" width="270" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="219" y="152" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">NAPI (softirq)</text>
+<text x="219" y="169" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">crea el sk_buff</text>
+<polyline points="219,182 219,194" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="219,202 214.5,193 223.5,193" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="84" y="202" width="270" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="219" y="216" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Ethernet</text>
+<text x="219" y="233" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">mira el EtherType</text>
+<polyline points="219,246 219,258" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="219,266 214.5,257 223.5,257" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="84" y="266" width="270" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="219" y="280" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">IP</text>
+<text x="219" y="297" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">rutas, netfilter</text>
+<polyline points="219,310 219,322" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="219,330 214.5,321 223.5,321" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="84" y="330" width="270" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="219" y="344" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">TCP</text>
+<text x="219" y="361" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">busca el socket por la tupla</text>
+<polyline points="219,374 219,386" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="219,394 214.5,385 223.5,385" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="84" y="394" width="270" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="219" y="416" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cola de recepción del socket</text>
+<polyline points="219,438 219,450" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="219,458 214.5,449 223.5,449" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="84" y="458" width="270" height="44" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="219" y="472" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Proceso</text>
+<text x="219" y="489" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">despierta en recv/epoll</text>
+<polyline points="78,10 74,10 74,54 78,54" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="68" y="32" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">hardware</text>
+<polyline points="78,74 74,74 74,438 78,438" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="68" y="256" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">kernel</text>
+<polyline points="78,458 74,458 74,502 78,502" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="68" y="480" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">usuario</text>
+</svg>
