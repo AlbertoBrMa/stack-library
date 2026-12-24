@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-42.81 -227.8 284.88 262.64" width="284.88" height="262.64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="0" cy="-108" r="18" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 0.0,-0.0 L 0,-90 L 0,-90 M 0,-126 L 0,-126 L 0,-216" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 3.6,-99.0 L -3.6,-99" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-113.4 L 0,-120.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 3.6,-117.0 L -3.6,-117" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-216.0 L 54,-216 L 108,-216" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 108,-216.0 L 108,-180 L 117,-177 L 99,-171 L 117,-165 L 99,-159 L 117,-153 L 99,-147 L 108,-144 L 108,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 108.0,-108.0 L 108,-72 L 117,-69 L 99,-63 L 117,-57 L 99,-51 L 117,-45 L 99,-39 L 108,-36 L 108,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 108,-0.0 L 54,-0 L 0,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 54,0 L 54,14.4 L 45,14.4 L 63,14.4 M 47.7,18.72 L 60.3,18.72 M 52.2,23.04 L 55.8,23.04" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 108.0,-108.0 L 151.2,-108 L 194.4,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="-21.6" y="-122.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-21.6" dy="14">V</tspan></text>
+<text x="95.4" y="-176.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="95.4" dy="14">R1</tspan></text>
+<text x="95.4" y="-68.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="95.4" dy="14">R2</tspan></text>
+<circle cx="108" cy="-108" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="194.4" cy="-108" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="200.7" y="-122.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="200.7" dy="14">Vout</tspan></text>
+</svg>

@@ -174,7 +174,11 @@ Ojo con `printf` en sí: espera activamente a que salga cada byte. Un mensaje de
 
 **Un límite del simulador:** simavr guarda los bytes entrantes en una cola de 64 posiciones y no modela el desbordamiento. Un programa que espera 30 ms y luego lee con `uart_leer` recibe en el simulador los diez bytes de `abcdefghij`; en el chip, según la hoja de datos, leería tres y DOR0 a 1. Por eso esa versión no sale aquí como ejemplo.
 
-La solución: una **ISR** (USART_RX, habilitada con RXCIE0) saca cada byte en cuanto llega y lo deja en un **búfer circular** del que el bucle lee cuando puede. Con un productor y un consumidor no hace falta deshabilitar interrupciones: cada índice lo escribe solo uno de los dos y, con 8 bits, se lee de una vez (capítulo 13). Primero, probado en el PC:
+La solución: una **ISR** (USART_RX, habilitada con RXCIE0) saca cada byte en cuanto llega y lo deja en un **búfer circular** del que el bucle lee cuando puede. Con un productor y un consumidor no hace falta deshabilitar interrupciones: cada índice lo escribe solo uno de los dos y, con 8 bits, se lee de una vez (capítulo 13).
+
+![Un búfer circular de 8 casillas dibujado dos veces. A la izquierda, como un anillo de casillas numeradas de 0 a 7 en el sentido del reloj; las casillas 2 a 5 guardan 'h', 'o', 'l' y 'a', y el resto están vacías. Una flecha marca la cola en la casilla 2 (el siguiente byte que leerá el bucle) y otra la cabeza en la casilla 6 (donde escribirá la ISR el siguiente byte). A la derecha, el mismo búfer como el array datos[8] que lo guarda en memoria, con la cola en el índice 2 y la cabeza en el 6. Al pasar de la casilla 7, los índices vuelven a la 0.](figures/20-ring-buffer.svg "Búfer circular: la ISR escribe en la cabeza y el bucle lee en la cola; los dos índices dan la vuelta")
+
+Primero, probado en el PC:
 
 ```c
 // archivo: cola.h

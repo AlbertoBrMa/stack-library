@@ -51,21 +51,7 @@ Y como las instrucciones son números, cambiar la casilla 2 de 2 a 1 convierte l
 
 El mismo informe describía cómo organizar la máquina, y ochenta años después la estructura sigue siendo esa. Se conoce como **arquitectura de von Neumann**:
 
-```text
-   +------------------------------+
-   |             CPU              |
-   |   unidad de control (PC)     |
-   |   ALU (cálculo)  registros   |
-   +--------------+---------------+
-                  |
-   ===============+================  bus: direcciones,
-        |                  |          datos y control
-   +----+-------+   +------+------+
-   |  memoria   |   |  entrada y  |
-   | (programa  |   |  salida     |
-   |  y datos)  |   | (disco, red)|
-   +------------+   +-------------+
-```
+![Diagrama de bloques de la arquitectura de von Neumann. Arriba, la CPU, que contiene tres bloques: la unidad de control (lleva el contador de programa, PC), la ALU (suma, compara y opera con bits) y los registros (R0, R1…). Debajo, una barra horizontal es el bus, por el que viajan direcciones, datos y señales de control. La CPU se une al bus con una flecha de doble sentido, y del bus bajan otras dos flechas de doble sentido: a la memoria (programa y datos, en casillas numeradas por su dirección) y a la entrada y salida (disco, red, teclado, pantalla).](figures/01-von-neumann.svg "La arquitectura de von Neumann: CPU, memoria y E/S unidas por un bus")
 
 - La **CPU** (*central processing unit*) ejecuta las instrucciones. Tiene una **unidad de control**, que lleva el contador de programa y decide qué hacer en cada paso; una **ALU** (*arithmetic logic unit*), que suma, resta, compara y opera con bits; y unos pocos **registros**, casillas diminutas y rapidísimas con los operandos del momento.
 - La **memoria** guarda programa y datos: una fila enorme de casillas numeradas. El número de cada casilla es su **dirección**, y se puede leer cualquiera en cualquier orden (por eso se llama RAM, *random access memory*).

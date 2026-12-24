@@ -88,10 +88,7 @@ No todos los circuitos se dejan reducir así: en cuanto hay dos fuentes o un «p
 
 Dos resistencias en serie entre una tensión V y masa, y una salida en el punto medio:
 
-```text
-  V ●───[R1]───● Vout ───[R2]───┐
-                                 0
-```
+![Esquema de un divisor de tensión: una fuente de tensión V alimenta dos resistencias en serie, R1 arriba y R2 abajo, que vuelven a masa. Del nodo entre R1 y R2 sale un cable hacia la derecha que termina en un terminal abierto, Vout.](figures/08-divider.svg "Divisor de tensión: la salida Vout es la tensión en extremos de R2")
 
 Por las dos pasa la misma corriente, I = V / (R1 + R2), y la tensión de salida es la caída en R2:
 

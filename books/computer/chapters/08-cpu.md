@@ -69,13 +69,7 @@ Y estas 16 instrucciones, cada una con su **código de operación** (*opcode*), 
 
 La T16 guarda cada instrucción en **una palabra de 16 bits**, dividida en cuatro campos:
 
-```text
- 15     12 11 10 9   8 7                 0
-+---------+-----+-----+-------------------+
-| opcode  | ra  | rb  |   inm (o dir)     |
-| 4 bits  | 2 b | 2 b |      8 bits       |
-+---------+-----+-----+-------------------+
-```
+![Formato de una instrucción de 16 bits de la T16, del bit 15 (izquierda) al 0 (derecha): opcode en los bits 15 a 12 (4 bits), ra en los bits 11 y 10 (2 bits), rb en los bits 9 y 8 (2 bits) e inm (o dir) en los bits 7 a 0 (8 bits).](figures/08-t16-format.svg "Los cuatro campos de una instrucción de la T16")
 
 Cuatro bits dan 16 opcodes; dos bits eligen uno de los cuatro registros; ocho bits dan un número de 0 a 255, justo lo que hace falta para una dirección de una memoria de 256 palabras. Los campos que una instrucción no usa valen 0. Empaquetar los campos es lo que viste en el capítulo 5: desplazar y combinar con OR.
 

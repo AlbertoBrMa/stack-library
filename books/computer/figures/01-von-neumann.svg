@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 350" width="440" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="26" y="10" width="388" height="140" rx="10" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="38" y="29" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">CPU</text>
+<rect x="40" y="52" width="140" height="78" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="110" y="75" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Unidad de control</text>
+<text x="110" y="92" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lleva el contador</text>
+<text x="110" y="108" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de programa (PC)</text>
+<rect x="190" y="52" width="106" height="78" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="243" y="75" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ALU</text>
+<text x="243" y="92" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">suma, compara,</text>
+<text x="243" y="108" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">opera con bits</text>
+<rect x="306" y="52" width="94" height="78" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="353" y="83" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Registros</text>
+<text x="353" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">R0, R1, …</text>
+<rect x="10" y="190" width="420" height="12" rx="3" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="220" y="218" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">bus: direcciones, datos y control</text>
+<polygon points="220,150 224.5,159 215.5,159" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="220,158 220,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,189 215.5,180 224.5,180" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="14" y="250" width="196" height="86" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="112" y="277" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Memoria</text>
+<text x="112" y="294" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">programa y datos,</text>
+<text x="112" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">en casillas numeradas</text>
+<rect x="230" y="250" width="196" height="86" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="328" y="277" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Entrada y salida</text>
+<text x="328" y="294" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">disco, red,</text>
+<text x="328" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">teclado, pantalla</text>
+<polygon points="112,250 107.5,241 116.5,241" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="112,242 112,211" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="112,203 116.5,212 107.5,212" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polygon points="328,250 323.5,241 332.5,241" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="328,242 328,211" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="328,203 332.5,212 323.5,212" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

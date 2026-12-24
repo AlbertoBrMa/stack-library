@@ -207,7 +207,11 @@ except IntegrityError as e:
 
 ## Muchos a muchos: la tabla `secondary`
 
-Un libro tiene varias etiquetas y una etiqueta, varios libros. En SQL eso es una tabla intermedia con dos claves foráneas; en el ORM se declara como una `Table` de Core (capítulo 13), sin clase, y se pasa en `secondary`:
+Un libro tiene varias etiquetas y una etiqueta, varios libros. En SQL eso es una tabla intermedia con dos claves foráneas:
+
+![Diagrama de tres tablas. libros tiene id (clave primaria, int) y titulo (text); etiquetas tiene id (clave primaria, int) y nombre (text). En medio, libro_etiqueta tiene libro_id y etiqueta_id (int), que forman juntas la clave primaria y son además claves foráneas: libro_id apunta a libros.id y etiqueta_id a etiquetas.id. Las líneas de relación llevan pata de gallo en el lado de libro_etiqueta (muchas filas) y doble raya en el de libros y etiquetas (una fila).](figures/17-many-to-many.svg "Muchos a muchos: cada fila de libro_etiqueta une un libro con una etiqueta")
+
+En el ORM se declara como una `Table` de Core (capítulo 13), sin clase, y se pasa en `secondary`:
 
 ```python
 from datetime import date

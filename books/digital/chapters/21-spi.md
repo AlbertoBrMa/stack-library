@@ -176,15 +176,7 @@ La regla: **PB2 siempre como salida** en modo maestro, aunque el esclavo use otr
 
 El 74HC595 del capítulo 4 es un registro de desplazamiento (entrada SER, reloj SRCLK) seguido de un registro de almacenamiento (reloj RCLK) que sostiene las salidas QA–QH. Encaja con SPI sin esfuerzo:
 
-```text
- ATmega328P                74HC595
- PB3 MOSI (D11) ---------> SER     (14)        QA (15) --[470]--|>|-- masa
- PB5 SCK  (D13) ---------> SRCLK   (11)        QB  (1) --[470]--|>|-- masa
- PB2 SS   (D10) ---------> RCLK    (12)        ...
-                  +5 V --> SRCLR   (10)        QH  (7) --[470]--|>|-- masa
-                  masa --> OE      (13)        QH' (9) -> al siguiente 595
-                  +5 V --> VCC (16), masa --> GND (8), 100 nF entre los dos
-```
+![Esquema del ATmega328P conectado a un 74HC595. PB3 MOSI (D11) va a SER (patilla 14), PB5 SCK (D13) a SRCLK (patilla 11) y PB2 SS (D10) a RCLK (patilla 12). SRCLR (patilla 10, activa a nivel bajo) va a +5 V y OE (patilla 13, activa a nivel bajo) a masa. VCC (patilla 16) va a +5 V con un condensador de 100 nF a masa, y GND (patilla 8) a masa. Cada salida, QA (patilla 15), QB (patilla 1) … QH (patilla 7), lleva una resistencia de 470 Ω y un LED a masa; QH' (patilla 9) sale hacia el siguiente 595.](figures/21-hc595-spi.svg "El 74HC595 en el SPI del ATmega328P (de QC a QG, igual que QA y QB)")
 
 El 595 no tiene MISO ni un SS de verdad: RCLK hace de «fin de mensaje». Mientras llegan los bits, las salidas no cambian; en el **flanco de subida de RCLK** (tabla 8-1), los 8 bits pasan de golpe a las salidas. Es el *latch*: sin él, las salidas mostrarían el byte deslizándose.
 

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 138" width="680" height="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="230,59 200,59 200,59 170,59" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,52 218,59 230,66" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="214,52 214,66" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="176,52 176,66" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="181,52 181,66" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450,85 480,85 480,85 510,85" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450,78 462,85 450,92" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="466,78 466,92" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="504,78 504,92" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="499,78 499,92" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="10" y="12" width="160" height="86" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<path d="M10 46 V18 Q10 12 16 12 H164 Q170 12 170 18 V46 Z" fill="var(--blue-bg, #e8f0f7)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="90" y="29" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">libros</text>
+<rect x="18" y="51" width="24" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="30" y="59" font-size="9" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">PK</text>
+<text x="49" y="59" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">id</text>
+<text x="158" y="59" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">int</text>
+<polyline points="10,72 170,72" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="49" y="85" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">titulo</text>
+<text x="158" y="85" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">text</text>
+<rect x="230" y="12" width="220" height="86" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<path d="M230 46 V18 Q230 12 236 12 H444 Q450 12 450 18 V46 Z" fill="var(--blue-bg, #e8f0f7)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="340" y="29" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">libro_etiqueta</text>
+<rect x="238" y="51" width="24" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="250" y="59" font-size="9" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">PK</text>
+<rect x="265" y="51" width="24" height="16" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="277" y="59" font-size="9" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-weight="700">FK</text>
+<text x="296" y="59" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">libro_id</text>
+<text x="438" y="59" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">int</text>
+<polyline points="230,72 450,72" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="238" y="77" width="24" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="250" y="85" font-size="9" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">PK</text>
+<rect x="265" y="77" width="24" height="16" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="277" y="85" font-size="9" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-weight="700">FK</text>
+<text x="296" y="85" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">etiqueta_id</text>
+<text x="438" y="85" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">int</text>
+<rect x="510" y="38" width="160" height="86" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<path d="M510 72 V44 Q510 38 516 38 H664 Q670 38 670 44 V72 Z" fill="var(--blue-bg, #e8f0f7)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="590" y="55" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">etiquetas</text>
+<rect x="518" y="77" width="24" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="530" y="85" font-size="9" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">PK</text>
+<text x="549" y="85" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">id</text>
+<text x="658" y="85" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">int</text>
+<polyline points="510,98 670,98" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="549" y="111" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">nombre</text>
+<text x="658" y="111" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">text</text>
+</svg>
