@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 228" width="616" height="228" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="152" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">63</text>
+<text x="338" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">3</text>
+<rect x="140" y="30" width="210" height="40" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="245" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">tamaño del chunk</text>
+<rect x="350" y="30" width="32" height="40" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="366" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">A</text>
+<text x="366" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<rect x="382" y="30" width="32" height="40" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="398" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">M</text>
+<text x="398" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1</text>
+<rect x="414" y="30" width="32" height="40" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="430" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">P</text>
+<text x="430" y="20" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0</text>
+<text x="458" y="50" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">8 bytes de cabecera</text>
+<rect x="140" y="70" width="306" height="74" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="154" y="92" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">tus datos …</text>
+<polyline points="70,70 130,70" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="138,70 129,74.5 129,65.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="64" y="62" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">malloc</text>
+<text x="64" y="78" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">devuelve</text>
+<text x="140" y="166" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">P = el chunk anterior está en uso</text>
+<text x="140" y="186" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">M = viene de mmap</text>
+<text x="140" y="206" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">A = no es de la arena principal</text>
+</svg>

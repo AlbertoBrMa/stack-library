@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 596 218" width="596" height="218" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="16" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">región (1 MiB, de mmap)</text>
+<rect x="20" y="104" width="46" height="56" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="43" y="124" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">cab</text>
+<text x="43" y="143" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">16</text>
+<rect x="66" y="104" width="96" height="56" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="114" y="124" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">datos</text>
+<text x="114" y="143" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ocupado</text>
+<rect x="162" y="104" width="46" height="56" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="185" y="124" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">cab</text>
+<text x="185" y="143" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">16</text>
+<rect x="208" y="104" width="66" height="56" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="241" y="132" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">libre</text>
+<rect x="274" y="104" width="46" height="56" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="297" y="124" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">cab</text>
+<text x="297" y="143" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">16</text>
+<rect x="320" y="104" width="210" height="56" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="425" y="132" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">libre</text>
+<rect x="530" y="104" width="46" height="56" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="553" y="124" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">fin</text>
+<text x="553" y="143" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">16</text>
+<polygon points="241,101 236.5,92 245.5,92" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="241,93 241,76 425,76 425,93" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="425,101 420.5,92 429.5,92" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="333" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">lista de libres</text>
+<text x="333" y="62" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(enlaces dentro de los propios bloques libres)</text>
+<polyline points="66,200 66,171" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="66,163 70.5,172 61.5,172" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="74" y="194" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">mi_malloc devuelve esto</text>
+</svg>

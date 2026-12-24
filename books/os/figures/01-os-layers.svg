@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 310" width="560" height="310" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="540" height="66" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="176,20 176,66" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24" y="34" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">Espacio de usuario</text>
+<text x="24" y="53" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">anillo 3</text>
+<text x="190" y="33" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">tu API · PostgreSQL · bash · systemd …</text>
+<text x="190" y="53" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">glibc · libssl · libpython …</text>
+<polygon points="120,80 124.5,89 115.5,89" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="120,88 120,110" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="120,118 115.5,109 124.5,109" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="134" y="99" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">llamadas al sistema</text>
+<rect x="10" y="122" width="540" height="66" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="176,132 176,178" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24" y="146" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">Kernel</text>
+<text x="24" y="165" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">anillo 0</text>
+<text x="190" y="145" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">procesos · memoria · ficheros · red</text>
+<text x="190" y="165" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">planificador · drivers · seguridad</text>
+<polygon points="120,192 124.5,201 115.5,201" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="120,200 120,222" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="120,230 115.5,221 124.5,221" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="134" y="211" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">interrupciones, MMU, E/S</text>
+<rect x="10" y="234" width="540" height="66" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<polyline points="176,244 176,290" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24" y="267" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">Hardware</text>
+<text x="190" y="267" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">CPU · RAM · NVMe · red · GPU · teclado</text>
+</svg>

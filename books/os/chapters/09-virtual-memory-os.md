@@ -12,6 +12,8 @@ Por eso el kernel lleva una segunda descripción: la lista de **áreas de memori
 
 El reparto de papeles: las **VMA dicen lo que el proceso tiene derecho a usar**; la **tabla de páginas, lo que ya está en RAM**. `mmap`, `munmap`, `mprotect` o `brk` (capítulo 10) solo cambian VMA, sin reservar un solo marco. Los marcos llegan después, fallo a fallo.
 
+![Diagrama de las dos capas sobre las direcciones virtuales, de izquierda a derecha. Arriba, las VMA, lo que el proceso puede usar: código (r-x, de un fichero), heap (rw-, anónima), un hueco sin VMA y la pila (rw-, anónima). Debajo, la tabla de páginas, lo que ya está en RAM: una casilla por página bajo cada VMA, y solo unas pocas tienen entrada presente con una flecha hacia su marco (tres del código, dos del heap y una de la pila); las demás están en discontinua, sin entrada, y la primera vez que se toquen darán un fallo de página. Bajo el hueco sin VMA no hay casillas.](figures/09-vma-page-table.svg "Las VMA dicen lo que el proceso puede usar; la tabla de páginas, lo que ya está en RAM")
+
 ## Leer las VMA: `/proc/<pid>/maps` y `smaps`
 
 Cada línea de `/proc/<pid>/maps` es una VMA. Las de un `cat` en mi máquina (recortadas):
@@ -101,19 +103,7 @@ El `madvise` impide que el kernel use páginas grandes de 2 MiB (THP, en modo `a
 
 Cuando la MMU no puede traducir, la CPU deja la dirección culpable en el registro CR2 y salta a la rutina de fallo de página (en x86-64, `exc_page_fault`). Simplificando mucho, el kernel razona así:
 
-```text
-  fallo en la dirección D (lectura, escritura o ejecución)
-  ├─ ¿hay una VMA que contenga D?
-  │    no ───────────────────────────► SIGSEGV (SEGV_MAPERR)
-  ├─ ¿la VMA permite ese acceso?
-  │    no ───────────────────────────► SIGSEGV (SEGV_ACCERR)
-  └─ sí: falta la página
-       ├─ anónima, nunca tocada ─────► marco a ceros     (menor)
-       ├─ de fichero, en la caché ───► enlazar el marco  (menor)
-       ├─ de fichero, no en caché ───► leer del disco    (MAYOR)
-       ├─ en swap (capítulo 11) ─────► leer del swap     (MAYOR)
-       └─ escritura en página COW ───► copiar el marco   (menor)
-```
+![Diagrama de flujo de un fallo en la dirección D (de lectura, escritura o ejecución). Primera pregunta: ¿hay una VMA que contenga D? Si no, el proceso recibe SIGSEGV con SEGV_MAPERR. Si sí, segunda pregunta: ¿la VMA permite ese acceso? Si no, SIGSEGV con SEGV_ACCERR. Si sí, falta la página, y lo que hace el kernel depende del tipo: anónima y nunca tocada, un marco a ceros (fallo menor); de fichero y en la caché, enlazar el marco (menor); de fichero y no en caché, leer del disco (MAYOR); en swap (capítulo 11), leer del swap (MAYOR); escritura en una página COW, copiar el marco (menor).](figures/09-page-fault.svg "Cómo atiende el kernel un fallo de página, simplificado")
 
 Un fallo es **mayor** si hay que esperar a un dispositivo y **menor** si se resuelve en memoria. En ambos casos el kernel rellena la entrada de la tabla y la CPU **repite la instrucción**: el programa solo nota el tiempo.
 
@@ -193,6 +183,8 @@ La dirección 8 no está en ninguna VMA (Linux no deja mapear por debajo de `vm.
 1. El hijo recibe una copia de las VMA y de las **tablas de páginas** del padre: sus entradas apuntan a los **mismos marcos**.
 2. En las páginas privadas escribibles, el kernel quita el permiso de escritura en ambas tablas (la VMA sigue diciendo `rw-p`).
 3. Cuando uno escribe, hay fallo de permisos; el kernel ve que la VMA sí lo permite, copia **esa página** a un marco nuevo, se la da a quien escribió y repite la instrucción.
+
+![Diagrama de la copia al escribir en dos momentos. Justo después de fork, la tabla de páginas del padre y la del hijo tienen las páginas A y B sin permiso de escritura, y las dos apuntan a los mismos marcos de RAM: la página A al marco 1 y la página B al marco 2. Después de que el hijo escribe en B, la tabla del padre sigue igual, la página A del hijo sigue apuntando al marco 1, y su página B, ahora con permiso de escritura, apunta a un marco 3 nuevo con una copia de B. Una nota aclara que «r-» significa sin permiso de escritura en la tabla, aunque la VMA diga rw-p.](figures/09-fork-cow.svg "La copia al escribir: solo se copia la página que se escribe")
 
 Se puede medir. El padre llena 64 MiB; el hijo lee todo, escribe la mitad, cuenta sus fallos y lee el `smaps` de la zona. El hijo no debe imprimir ni seguir ejecutando el capítulo: manda sus números por una tubería y termina con `os._exit`.
 

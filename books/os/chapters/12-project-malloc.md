@@ -20,16 +20,7 @@ Un asignador con la interfaz de `malloc`, `free` y `realloc`, en un fichero `mim
 
 Así queda una región después de unas cuantas operaciones:
 
-```text
- región (1 MiB, de mmap)
- ┌─────┬────────┬─────┬──────┬─────┬────────────────────┬─────┐
- │ cab │ datos  │ cab │ ···· │ cab │       libre        │ fin │
- │ 16  │ ocup.  │ 16  │ libre│ 16  │                    │ 16  │
- └─────┴────────┴─────┴──────┴─────┴────────────────────┴─────┘
-         ▲ mi_malloc devuelve esto          lista de libres:
-                                            ···· ⇄ libre (enlaces dentro
-                                            de los propios bloques libres)
-```
+![Diagrama de una región de 1 MiB pedida con mmap, partida en bloques contiguos de izquierda a derecha: cabecera de 16 bytes, datos ocupados, cabecera de 16, un bloque libre pequeño, cabecera de 16, un bloque libre grande y la cabecera de fin de 16 bytes. Una flecha marcada «mi_malloc devuelve esto» apunta al principio de los datos, justo después de la primera cabecera. Una flecha de doble sentido une los dos bloques libres: es la lista de libres, cuyos enlaces van dentro de los propios bloques libres.](figures/12-malloc-region.svg "Una región después de unas cuantas operaciones")
 
 La interfaz va en `mimalloc.h`. Además de las tres funciones, declara cuatro de inspección que usan las pruebas, como haría un depurador del asignador:
 

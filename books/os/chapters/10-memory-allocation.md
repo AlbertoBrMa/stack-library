@@ -54,16 +54,7 @@ write(1, "-- fin\n", 7)                 = 7
 
 glibc reparte el *heap* en ***chunks*** (trozos). Cada uno lleva delante una cabecera de 8 bytes con su tamaño, y el puntero que te devuelve `malloc` apunta justo **después**. Los tamaños son múltiplos de 16 (la alineación que garantiza `malloc` en x86-64, suficiente para cualquier tipo, incluidos `long double` e instrucciones SSE), así que los 3 bits bajos del tamaño siempre valdrían 0, y glibc los usa como indicadores:
 
-```text
-           ┌──────────────────────────────┐
-           │ tamaño del chunk  | A | M | P │  8 bytes de cabecera
- malloc ──►├──────────────────────────────┤
- devuelve  │ tus datos …                  │
-           │                              │
-           └──────────────────────────────┘
-  P = el chunk anterior está en uso   M = viene de mmap
-  A = no es de la arena principal
-```
+![Diagrama de un chunk de glibc. Arriba, la cabecera de 8 bytes: los bits 63 a 3 guardan el tamaño del chunk, y los tres bits bajos son indicadores: A en el bit 2, M en el bit 1 y P en el bit 0. Debajo de la cabecera van tus datos. Una flecha marcada «malloc devuelve» apunta justo al final de la cabecera, donde empiezan los datos. Leyenda: P, el chunk anterior está en uso; M, viene de mmap; A, no es de la arena principal.](figures/10-malloc-chunk.svg "Un chunk de glibc: la cabecera va delante del puntero que te dan")
 
 Es un **detalle de implementación de glibc**, nada que garantice C ni POSIX; pero mirarlo enseña mucho. Leer `((size_t *)p)[-1]` es leer la cabecera:
 
@@ -206,13 +197,7 @@ Python añade su propia capa para los objetos de hasta 512 bytes, que son la inm
 
 Así quedan las capas de un programa Python:
 
-```text
-  objetos ≤ 512 bytes ──► pymalloc (arenas de 1 MiB) ─┐
-  objetos  > 512 bytes ──────────────────────────────►├─► malloc de glibc
-  extensiones en C (numpy, drivers…) ─────────────────┘    (tcache, bins, arenas)
-                                                              │
-                                                   brk / mmap │ kernel (capítulo 9)
-```
+![Diagrama de bloques de las capas de asignadores de un programa Python. Los objetos de hasta 512 bytes van a pymalloc (arenas de 1 MiB), y pymalloc pide memoria al malloc de glibc. Los objetos de más de 512 bytes y las extensiones en C (numpy, drivers…) van directamente al malloc de glibc (tcache, bins, arenas). El malloc de glibc pide memoria al kernel (capítulo 9) con brk y mmap.](figures/10-python-allocators.svg "Las capas de asignadores de un programa Python")
 
 `PYTHONMALLOC=malloc` se salta pymalloc, útil para depurar con Valgrind o AddressSanitizer.
 

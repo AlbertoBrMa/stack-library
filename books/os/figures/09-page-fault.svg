@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 526" width="640" height="526" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="260" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="140" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Fallo en la dirección D</text>
+<text x="140" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(lectura, escritura o ejecución)</text>
+<rect x="10" y="80" width="260" height="42" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="140" y="101" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">¿Hay una VMA que contenga D?</text>
+<polyline points="140,60 140,72" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,80 135.5,71 144.5,71" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="360" y="80" width="270" height="42" rx="6" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="495" y="101" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SIGSEGV (SEGV_MAPERR)</text>
+<polyline points="270,101 352,101" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,101 351,105.5 351,96.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="315" y="90" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">no</text>
+<rect x="10" y="150" width="260" height="42" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="140" y="171" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">¿La VMA permite ese acceso?</text>
+<polyline points="140,122 140,142" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,150 135.5,141 144.5,141" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="156" y="136" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">sí</text>
+<rect x="360" y="150" width="270" height="42" rx="6" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="495" y="171" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SIGSEGV (SEGV_ACCERR)</text>
+<polyline points="270,171 352,171" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,171 351,175.5 351,166.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="315" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">no</text>
+<rect x="10" y="220" width="260" height="42" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="140" y="241" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Falta la página: ¿de qué tipo?</text>
+<polyline points="140,192 140,212" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,220 135.5,211 144.5,211" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="156" y="206" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">sí</text>
+<polyline points="30,262 30,496" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="52" y="276" width="218" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="161" y="296" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">anónima, nunca tocada</text>
+<polyline points="30,296 52,296" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="360" y="276" width="270" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="495" y="288" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">marco a ceros</text>
+<text x="495" y="305" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fallo menor: en memoria</text>
+<polyline points="270,296 352,296" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,296 351,300.5 351,291.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<rect x="52" y="326" width="218" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="161" y="346" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">de fichero, en la caché</text>
+<polyline points="30,346 52,346" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="360" y="326" width="270" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="495" y="338" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">enlazar el marco</text>
+<text x="495" y="355" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fallo menor: en memoria</text>
+<polyline points="270,346 352,346" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,346 351,350.5 351,341.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<rect x="52" y="376" width="218" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="161" y="396" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">de fichero, no en caché</text>
+<polyline points="30,396 52,396" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="360" y="376" width="270" height="40" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="495" y="388" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">leer del disco</text>
+<text x="495" y="405" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fallo MAYOR: espera a un dispositivo</text>
+<polyline points="270,396 352,396" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,396 351,400.5 351,391.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<rect x="52" y="426" width="218" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="161" y="446" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">en swap (capítulo 11)</text>
+<polyline points="30,446 52,446" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="360" y="426" width="270" height="40" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="495" y="438" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">leer del swap</text>
+<text x="495" y="455" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fallo MAYOR: espera a un dispositivo</text>
+<polyline points="270,446 352,446" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,446 351,450.5 351,441.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<rect x="52" y="476" width="218" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="161" y="496" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">escritura en página COW</text>
+<polyline points="30,496 52,496" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="360" y="476" width="270" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="495" y="488" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">copiar el marco</text>
+<text x="495" y="505" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fallo menor: en memoria</text>
+<polyline points="270,496 352,496" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,496 351,500.5 351,491.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+</svg>

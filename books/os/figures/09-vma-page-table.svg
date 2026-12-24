@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 206" width="610" height="206" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="10" y="47" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">VMA</text>
+<text x="10" y="65" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">lo que puede usar</text>
+<text x="10" y="120" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">Tabla de páginas</text>
+<text x="10" y="138" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">lo que ya está en RAM</text>
+<text x="160" y="12" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">direcciones virtuales →</text>
+<rect x="160" y="30" width="110" height="52" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="215" y="48" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">código</text>
+<text x="215" y="66" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">r-x, fichero</text>
+<rect x="160" y="118" width="22" height="22" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="171,140 171,156" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="171,164 166.5,155 175.5,155" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="182" y="118" width="22" height="22" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="193,140 193,156" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="193,164 188.5,155 197.5,155" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="204" y="118" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="226" y="118" width="22" height="22" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="237,140 237,156" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="237,164 232.5,155 241.5,155" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="248" y="118" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="270" y="30" width="154" height="52" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="347" y="48" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">heap</text>
+<text x="347" y="66" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">rw-, anónima</text>
+<rect x="270" y="118" width="22" height="22" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="281,140 281,156" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="281,164 276.5,155 285.5,155" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="292" y="118" width="22" height="22" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="303,140 303,156" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="303,164 298.5,155 307.5,155" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="314" y="118" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="336" y="118" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="358" y="118" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="380" y="118" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="402" y="118" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="424" y="30" width="66" height="52" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="457" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sin VMA</text>
+<rect x="490" y="30" width="110" height="52" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="545" y="48" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">pila</text>
+<text x="545" y="66" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">rw-, anónima</text>
+<rect x="490" y="118" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="512" y="118" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="534" y="118" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="556" y="118" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="578" y="118" width="22" height="22" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="589,140 589,156" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="589,164 584.5,155 593.5,155" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="160" y="182" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">con flecha: entrada presente, con su marco en RAM</text>
+<text x="160" y="199" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">discontinua: sin entrada (al tocarla, fallo de página)</text>
+</svg>

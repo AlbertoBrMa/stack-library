@@ -78,19 +78,7 @@ También se puede mover la posición más allá del final: lo que queda en medio
 
 ¿Qué hay detrás del número? El kernel mantiene **tres niveles** de estructuras, y casi todas las sorpresas de este capítulo se explican con ellos:
 
-```text
- proceso A                 tabla de ficheros          inodos
- descriptores              abiertos (del sistema)     (uno por fichero)
- ┌───┬────────┐           ┌──────────────────┐
- │ 3 │ ───────┼─────────► │ posición: 5      │       ┌──────────────┐
- │ 4 │ ───────┼──┐        │ flags: O_RDONLY  │ ────► │ inodo 141967 │
- │ 5 │ ───────┼──┼──────► │ (dup de 3)       │       │ tamaño, dueño│
- └───┴────────┘  │        └──────────────────┘       │ bloques…     │
-                 │        ┌──────────────────┐ ────► └──────────────┘
-                 └──────► │ posición: 0      │
-                          │ flags: O_RDONLY  │
-                          └──────────────────┘
-```
+![Diagrama de los tres niveles. A la izquierda, la tabla de descriptores del proceso A, con los descriptores 3, 4 y 5. En el centro, la tabla de ficheros abiertos del sistema, con dos entradas: la primera tiene posición 5 y flags O_RDONLY; la segunda, posición 0 y flags O_RDONLY. El descriptor 3 apunta a la primera entrada, y el 5, que es un dup del 3, también; el descriptor 4 apunta a la segunda. A la derecha, los inodos (uno por fichero): las dos entradas apuntan al mismo inodo, el 141967, que guarda el tamaño, el dueño y los bloques.](figures/17-fd-levels.svg "Descriptor, fichero abierto e inodo")
 
 1. **La tabla de descriptores**, una por proceso: un *array* de punteros indexado por el número. Además guarda un único *flag* por descriptor, `FD_CLOEXEC`.
 2. **La tabla de ficheros abiertos** (en Linux, cada entrada es una `struct file`): una por cada `open`. Guarda la **posición**, el modo de apertura (`O_RDONLY`, `O_APPEND`, `O_NONBLOCK`…) y un contador de cuántos descriptores la apuntan.

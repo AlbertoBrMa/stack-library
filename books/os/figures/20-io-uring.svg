@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 236" width="620" height="236" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="40" width="170" height="170" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="95" y="62" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">Tu programa</text>
+<text x="95" y="87.5" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">escribe SQE</text>
+<text x="95" y="104.5" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">(leer, …)</text>
+<text x="95" y="170" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">lee CQE</text>
+<rect x="440" y="40" width="170" height="170" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="525" y="62" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">Kernel</text>
+<text x="525" y="87.5" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">ejecuta las</text>
+<text x="525" y="104.5" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">operaciones</text>
+<text x="525" y="161.5" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">deja el</text>
+<text x="525" y="178.5" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">resultado</text>
+<rect x="204" y="18" width="212" height="210" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="310" y="32" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">memoria compartida</text>
+<rect x="230" y="76" width="40" height="40" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="250" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SQE</text>
+<rect x="270" y="76" width="40" height="40" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="290" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SQE</text>
+<rect x="310" y="76" width="40" height="40" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="330" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SQE</text>
+<rect x="350" y="76" width="40" height="40" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="230" y="150" width="40" height="40" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="250" y="170" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">CQE</text>
+<rect x="270" y="150" width="40" height="40" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="290" y="170" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">CQE</text>
+<rect x="310" y="150" width="40" height="40" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="350" y="150" width="40" height="40" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="180,96 220,96" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="228,96 219,100.5 219,91.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="390,96 432,96" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="440,96 431,100.5 431,91.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="440,170 400,170" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="392,170 401,165.5 401,174.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="230,170 188,170" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,170 189,165.5 189,174.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="129" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">cola de envío (SQ)</text>
+<text x="310" y="203" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">cola de terminación (CQ)</text>
+</svg>

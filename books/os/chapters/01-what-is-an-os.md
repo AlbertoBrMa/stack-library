@@ -32,15 +32,7 @@ El kernel se carga al arrancar (capítulo 3) y se queda en memoria hasta que apa
 
 Todo lo demás, incluidos tus programas, corre en el **espacio de usuario** (*user space*), con privilegios reducidos. La memoria también se divide así: en x86-64, la mitad alta de las direcciones virtuales es del kernel (capítulo 14 del libro anterior), en páginas con el bit **usuario** a 0 que un programa no puede leer ni escribir.
 
-```text
-   espacio de usuario   │ tu API   PostgreSQL   bash   systemd …
-   (anillo 3)           │ glibc    libssl       libpython …
-  ──────────────────────┼──────────── llamadas al sistema ──────────
-   kernel               │ procesos · memoria · ficheros · red
-   (anillo 0)           │ planificador · drivers · seguridad
-  ──────────────────────┼──────────── interrupciones, MMU, E/S ─────
-   hardware             │ CPU   RAM   NVMe   red   GPU   teclado
-```
+![Diagrama de capas, de arriba abajo. Arriba, el espacio de usuario (anillo 3): tu API, PostgreSQL, bash, systemd… y, debajo, las bibliotecas glibc, libssl, libpython… En medio, el kernel (anillo 0): procesos, memoria, ficheros y red; planificador, drivers y seguridad. Abajo, el hardware: CPU, RAM, NVMe, red, GPU y teclado. Entre el espacio de usuario y el kernel, una flecha de doble sentido: las llamadas al sistema. Entre el kernel y el hardware, otra: interrupciones, MMU y E/S.](figures/01-os-layers.svg "Las tres capas y lo que las comunica")
 
 ## Los modos de la CPU: por qué tu programa no puede tocar el hardware
 

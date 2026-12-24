@@ -28,20 +28,7 @@ En x86-64, `read` es la 0, `write` la 1, `getpid` la 39, `getppid` la 110, `exit
 
 Desde `syscall` hasta la vuelta, en Linux sobre x86-64, a grandes rasgos:
 
-```text
-  programa (anillo 3)              kernel (anillo 0)
-  rax=1 rdi=1 rsi=buf rdx=5
-  syscall ──────────────────────►  entry_SYSCALL_64:
-                                     cambia a la pila del kernel del hilo
-                                     guarda todos los registros (pt_regs)
-                                     comprueba el número (¿existe?)
-                                     llama a la función: ksys_write(…)
-                                       comprueba fd, permisos, puntero
-                                       copia los datos desde tu memoria
-                                     pone el resultado en rax
-  ◄──────────────────────────────  restaura registros, sysret
-  sigue en la instrucción siguiente
-```
+![Diagrama en dos columnas: el programa (anillo 3) a la izquierda y el kernel (anillo 0) a la derecha. El programa pone rax=1, rdi=1, rsi=buf y rdx=5 y ejecuta syscall; una flecha lleva al kernel, a entry_SYSCALL_64, que cambia a la pila del kernel del hilo, guarda todos los registros (pt_regs) y comprueba el número (¿existe?). Después llama a la función ksys_write(…), que comprueba el descriptor, los permisos y el puntero y copia los datos desde tu memoria. Al volver, el kernel pone el resultado en rax y restaura los registros; una flecha marcada sysret vuelve al programa, que sigue en la instrucción siguiente.](figures/02-syscall-path.svg "Una llamada al sistema en Linux sobre x86-64, a grandes rasgos")
 
 Tres detalles importan:
 

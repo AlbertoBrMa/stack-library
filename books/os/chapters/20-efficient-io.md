@@ -216,15 +216,7 @@ El socket de escucha (6) se pone listo, se acepta en un bucle hasta `EAGAIN` (pu
 
 `epoll` responde a «¿cuándo puedo leer sin esperar?» (modelo de **preparación**), y luego hay que hacer la llamada. Son al menos dos llamadas al sistema por operación, y no sirve para ficheros. **`io_uring`** (Linux 5.1, 2019, de Jens Axboe) cambia la pregunta por «haz esto y avísame cuando termine» (modelo de **terminación**), y elimina casi todas las llamadas al sistema con una idea que ya viste en el NVMe (capítulo 21 de *Cómo funciona un ordenador*): **dos colas circulares en memoria compartida** entre el proceso y el kernel.
 
-```text
-   tu programa                              kernel
-  ┌──────────────┐   cola de envío (SQ)   ┌──────────────┐
-  │ escribe SQE  │ ─────────────────────► │ ejecuta las  │
-  │ (leer, ...)  │                        │ operaciones  │
-  │ lee CQE      │ ◄───────────────────── │ deja el      │
-  └──────────────┘ cola de terminación    │ resultado    │
-                   (CQ)                   └──────────────┘
-```
+![Diagrama de io_uring. A la izquierda, tu programa; a la derecha, el kernel; en medio, en memoria compartida entre los dos, dos colas. Arriba, la cola de envío (SQ): el programa escribe entradas SQE (leer, …) y el kernel las recoge y ejecuta las operaciones. Abajo, la cola de terminación (CQ): el kernel deja en ella el resultado como entradas CQE y el programa las lee.](figures/20-io-uring.svg "io_uring: dos colas en memoria compartida entre el programa y el kernel")
 
 Escribes en la **cola de envío** entradas (*SQE*) como «lee 7 bytes del descriptor 3 en la posición 8», avanzas su índice y con **una** llamada a `io_uring_enter` envías decenas de operaciones. Los resultados llegan a la **cola de terminación** (*CQE*) con el `user_data` que pusiste. Sirve para ficheros (asíncronos de verdad), sockets, `accept`, `fsync`…, y con `IORING_SETUP_SQPOLL` un hilo del kernel vigila la cola y sobra hasta esa llamada.
 

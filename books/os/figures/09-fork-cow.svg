@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 384" width="580" height="384" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="10" y="10" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">Justo después de fork: los dos apuntan a los mismos marcos</text>
+<text x="70" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">tabla del padre</text>
+<rect x="10" y="56" width="120" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="70" y="74" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pág. A: r-</text>
+<rect x="10" y="92" width="120" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="70" y="110" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pág. B: r-</text>
+<text x="510" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">tabla del hijo</text>
+<rect x="450" y="56" width="120" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="510" y="74" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pág. A: r-</text>
+<rect x="450" y="92" width="120" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="510" y="110" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pág. B: r-</text>
+<rect x="220" y="50" width="150" height="36" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="295" y="68" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">marco 1: A</text>
+<rect x="220" y="96" width="150" height="36" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="295" y="114" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">marco 2: B</text>
+<text x="295" y="34" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">RAM</text>
+<polyline points="130,74 212.02,68.53" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,68 211.32,73.09 210.72,64.11" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="130,110 212.01,113.64" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,114 210.81,118.1 211.21,109.1" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="450,74 377.98,68.6" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,68 379.31,64.19 378.64,73.16" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="450,110 377.99,113.6" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,114 378.76,109.06 379.21,118.04" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="10,150 570,150" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="10" y="172" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">Después de que el hijo escribe en B</text>
+<text x="70" y="206" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">tabla del padre</text>
+<rect x="10" y="218" width="120" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="70" y="236" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pág. A: r-</text>
+<rect x="10" y="254" width="120" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="70" y="272" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pág. B: r-</text>
+<text x="510" y="206" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">tabla del hijo</text>
+<rect x="450" y="218" width="120" height="36" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="510" y="236" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pág. A: r-</text>
+<rect x="450" y="254" width="120" height="36" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="510" y="272" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pág. B: rw</text>
+<rect x="220" y="212" width="150" height="36" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="295" y="230" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">marco 1: A</text>
+<rect x="220" y="258" width="150" height="36" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="295" y="276" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">marco 2: B</text>
+<rect x="220" y="304" width="150" height="36" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="295" y="322" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">marco 3: copia de B</text>
+<text x="295" y="196" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">RAM</text>
+<polyline points="130,236 212.02,230.53" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,230 211.32,235.09 210.72,226.11" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="130,272 212.01,275.64" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,276 210.81,280.1 211.21,271.1" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="450,236 377.98,230.6" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,230 379.31,226.19 378.64,235.16" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="450,272 376.78,317.76" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,322 375.25,313.41 380.02,321.05" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="10" y="366" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">r- = sin permiso de escritura en la tabla, aunque la VMA diga rw-p</text>
+</svg>
