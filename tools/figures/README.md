@@ -1,0 +1,113 @@
+# Figuras de los libros
+
+Los diagramas de los capítulos (esquemas eléctricos, diagramas de bloques, tablas de bases de datos, colas, campos de bits, mapas de memoria, secuencias de mensajes…) son **SVG generados desde Python**, no arte ASCII. Esta guía explica cómo se escribe uno y cómo se sustituye un diagrama ASCII por una figura.
+
+## En el capítulo
+
+Una figura es una imagen de Markdown estándar, **sola en su párrafo**:
+
+```markdown
+![Texto alternativo que describe la figura con detalle](figures/08-divider.svg "Pie de figura")
+```
+
+- La ruta es siempre `figures/<nombre>.svg`, dentro del propio libro (`books/<libro>/figures/`). Nada de `..`, de subcarpetas ni de imágenes externas (`http…`): el build falla con un mensaje que empieza por el `.md`.
+- El **pie** (entre comillas) es una frase corta que sale bajo la figura. Es opcional, pero conviene ponerlo.
+- El **texto alternativo** es obligatorio y es lo que reciben la búsqueda y el botón *Preguntar* en lugar de la figura (`[Figura: <texto alternativo>]`): las etiquetas sueltas de dentro del SVG no llegan a la IA. Tiene que bastar para entender el diagrama sin verlo, como bastaba el ASCII:
+  - qué tipo de diagrama es (esquema eléctrico, diagrama de bloques, tablas…);
+  - todos los elementos con sus nombres y valores (R1, 470 Ω, patilla 14, `cliente_id`…);
+  - cómo se conectan y en qué sentido (qué va a qué patilla, qué flecha apunta adónde, qué columna referencia a cuál);
+  - lo que se lee en la figura y el texto no repite (orden de los campos y sus bits, posición de la cabeza y la cola…).
+
+  Frases completas, sin «imagen de…». Mira los del piloto: `books/computer/chapters/01-what-is-a-computer.md`, `books/digital/chapters/21-spi.md`.
+
+La web inserta el SVG en línea dentro de `<figure class="fig">`, con `role="img"` y `aria-label`, le quita el tamaño fijo para que escale con su `viewBox`, numera sus `id` para que no choquen dos figuras de la misma página y le aplica `src/styles/figures.css`.
+
+## Nombres y ficheros
+
+- `books/<libro>/figures/src/NN-nombre.py`: la fuente (se versiona).
+- `books/<libro>/figures/NN-nombre.svg`: la figura generada (se versiona también: el build de la web no necesita Python).
+- `NN` es el número del capítulo donde sale por primera vez; `nombre`, en inglés, en minúsculas y con guiones, como los capítulos (`01-von-neumann`, `21-hc595-spi`).
+- El nombre tiene que ser **único en toda la biblioteca**, no solo en el libro: mypy comprueba todas las fuentes juntas. `build.py` avisa si se repite.
+
+## Regenerar
+
+```bash
+.venv/bin/python tools/figures/build.py              # todos los libros
+.venv/bin/python tools/figures/build.py computer os  # solo esos libros
+.venv/bin/python tools/figures/build.py --check      # ¿coinciden los SVG con sus fuentes? (código 1 si no)
+```
+
+`tools/tests/test_figures_schem_build.py` ejecuta el `--check`, así que el CI falla si alguien cambia una fuente y olvida regenerar. Para revisar una figura fuera del navegador: `rsvg-convert -z 2 figura.svg -o /tmp/figura.png` (los colores salen con su valor de reserva, el del modo claro).
+
+Cada fuente define una función `draw() -> str` que devuelve el SVG; el resto lo hace `build.py`. Pasa el linter y mypy como cualquier otro Python del repositorio.
+
+El SVG se inserta tal cual en la página, así que la web solo acepta dibujo: los elementos y atributos de la lista blanca de `src/lib/markdown/svg-allowlist.ts` (formas, texto, marcadores, degradados, recortes), sin enlaces (`href`), `<use>`, `<image>`, `<style>`, animaciones, comentarios ni entidades en los atributos, y `url(…)` solo hacia ids de la propia figura. Si una figura necesita algo más, se amplía la lista allí, con su test.
+
+## Estilo
+
+Todo lo comparte `style.py`:
+
+- **Colores**: solo las variables CSS de la página, con un valor de reserva: `INK` (líneas y texto), `MUTE` (detalles, índices, notas), `BG` (fondo de las cajas), `BLUE`/`BLUE_BG` (lo destacado), `YEL`/`YEL_BG` (lo que se distingue de lo destacado). Así la figura cambia sola en modo oscuro. Nunca un color fijo.
+- **Tonos de caja**: `PLAIN` (normal), `ACCENT` (azul: lo principal), `WARM` (amarillo: lo secundario o «el otro lado»), `MUTED` (gris: lo que no importa ahora), `SOLID`.
+- **Letra**: la de la página (el SVG no fija la fuente: la pone el CSS); 14 px el texto normal y 12 px los detalles, nunca menos. Monoespaciada (`TextStyle(mono=True)`) para lo que es código: nombres de registros, columnas, variables, valores.
+- **Tamaño**: las coordenadas son píxeles a tamaño real. La columna de texto mide unos **700 px**: diseña para un ancho de 300 a 680 px. La web nunca agranda una figura y solo la reduce hasta el 80 %; si en un móvil (unos 330 px de columna) no cabe a ese tamaño, sale con scroll horizontal dentro de su caja. Si una figura tiene dos vistas, mejor una encima de otra que al lado (mira `ring_buffer(stacked=True)`).
+- Grosor de línea 1,5 px, esquinas redondeadas de 6 px en las cajas, flechas con punta rellena.
+
+## Qué herramienta para cada figura
+
+| Figura | Módulo | Ejemplo |
+|---|---|---|
+| Esquema eléctrico, chip con patillas | `schem` + `schemdraw.elements` | `books/circuits/figures/src/08-divider.py`, `books/digital/figures/src/21-hc595-spi.py` |
+| Puertas lógicas, cronograma, diagrama de flujo | `schem` + `schemdraw.logic`, `schemdraw.logic.TimingDiagram`, `schemdraw.flow` | — |
+| Diagrama de bloques (CPU, capas, arquitectura) | `blocks.BlockDiagram` | `books/computer/figures/src/01-von-neumann.py` |
+| Campos de bits: registros, instrucciones, cabeceras | `bitfields.bitfield` | `books/computer/figures/src/08-t16-format.py` |
+| Búfer circular, cola, pila | `queues.ring_buffer`, `queues.fifo`, `queues.stack` | `books/digital/figures/src/20-ring-buffer.py` |
+| Tablas y relaciones de una base de datos | `er.er_diagram` | `books/sqlalchemy-pydantic/figures/src/17-many-to-many.py` |
+| Mapa de memoria | `memmap.memory_map` | — |
+| Secuencia de mensajes (cliente/servidor, TCP) | `sequence.sequence` | — |
+
+Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
+
+### schemdraw
+
+```python
+"""Capítulo 8: el divisor de tensión."""
+
+# schemdraw no tipa los constructores de sus elementos.
+# mypy: disable-error-code="no-untyped-call"
+
+import schemdraw.elements as elm
+from figures import schem
+
+
+def draw() -> str:
+    with schem.drawing() as d:
+        elm.SourceV().up().length(d.unit * 2).label("V")
+        ...
+    return schem.to_svg(d)
+```
+
+- Abre siempre el dibujo con `schem.drawing()` (estilo común: letra de 14, línea de 1,5, sin fondo) y devuélvelo con `schem.to_svg(d)`, que cambia los colores por las variables CSS, quita la fuente fija y acorta los números.
+- Para colorear, usa las constantes de `schem` (`schem.BLUE_LINE`, `schem.GRAY`, `schem.BLUE_FILL`…), que son nombres de color que `to_svg` sabe traducir. Otro color se quedaría fijo.
+- La línea `# mypy: disable-error-code="no-untyped-call"` hace falta en todas las fuentes con schemdraw. Pon la dirección antes de `.at(...)` (`elm.Line().right(1).at(p)`, no al revés): `.at()` devuelve un `Element` genérico y mypy no deja pasarle la longitud.
+- `elm.Ground().theta(0)` y `elm.Vdd().theta(0)`: sin el `theta(0)` heredan la dirección del último elemento y salen girados.
+- En `elm.Ic`, las patillas de los lados izquierdo y derecho se colocan **de abajo arriba** en el orden de la lista; pasa `plblsize=12` para que los números de patilla no bajen de 12 px. Los nombres de patilla de las hojas de datos, tal cual; las activas a nivel bajo, con `invert=True`.
+- Valores con su unidad y espacio (`470 Ω`, `100 nF`, `+5 V`), con coma decimal (`3,3 V`).
+
+## Cuándo un diagrama ASCII se queda como texto
+
+Solo se convierten los **dibujos**: circuitos, cajas y flechas, tablas relacionadas, colas, bits, memoria, mensajes en el tiempo. Se quedan en su bloque ```` ```text ````:
+
+- salidas de programas y herramientas (`strace`, `EXPLAIN`, `ip addr`, `tcpdump`, la consola de un ejemplo);
+- tablas de verdad, tablas de valores y trazas paso a paso (mejor como tabla de Markdown si caben);
+- árboles de directorios y de llamadas, listados de ensamblador, volcados hexadecimales;
+- fórmulas y cuentas alineadas.
+
+En la duda: si cambiar una línea de sitio cambia el significado (porque es una conexión o una posición), es un diagrama; si es texto que se lee de arriba abajo, se queda como texto.
+
+## Al convertir un capítulo
+
+1. Escribe la fuente en `books/<libro>/figures/src/` y regenera con `build.py <libro>`.
+2. Sustituye el bloque ```` ```text ```` por la figura, con su texto alternativo y su pie. El resto del capítulo no se toca (si una frase anunciaba el diagrama con dos puntos, sigue valiendo).
+3. Revísala en la web (`npm run build` y `npx astro preview`) en escritorio y en un móvil de 360 px, en modo claro y oscuro: que nada se solape, que el texto se lea y que no queden colores fijos.
+4. `ruff`, `mypy` y `pytest` en verde, y el comprobador de ejemplos del capítulo si tiene código.
