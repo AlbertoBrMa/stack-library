@@ -1,0 +1,57 @@
+/* Figuras de los capítulos (src/lib/markdown/figures.ts). Los SVG pintan con las variables de color
+   de la página, así que siguen solos al modo claro y oscuro. */
+.fig {
+  /* Escala mínima antes de pasar a scroll horizontal: con letra de 14 px en la figura, unos 11 px. */
+  --fig-min-scale: 0.8;
+  margin: 2rem 0;
+  padding: 0;
+}
+
+/* Sombras en los bordes solo cuando hay más figura que ver (las capas «local» las tapan al llegar
+   al final del scroll): avisan en el móvil de que la figura sigue a un lado. */
+.fig-scroll {
+  --fig-shade: color-mix(in srgb, var(--ink) 22%, transparent);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  background:
+    linear-gradient(to right, var(--bg) 40%, transparent) left / 32px 100%,
+    linear-gradient(to left, var(--bg) 40%, transparent) right / 32px 100%,
+    radial-gradient(farthest-side at 0 50%, var(--fig-shade), transparent) left / 12px 100%,
+    radial-gradient(farthest-side at 100% 50%, var(--fig-shade), transparent) right / 12px 100%;
+  background-repeat: no-repeat;
+  background-attachment: local, local, scroll, scroll;
+}
+
+.fig svg {
+  display: block;
+  width: 100%;
+  max-width: var(--fig-w, 100%);
+  min-width: min(var(--fig-w, 100%), calc(var(--fig-w, 100%) * var(--fig-min-scale)));
+  height: auto;
+  margin: 0 auto;
+  font-family: var(--font-sans);
+  color: var(--ink);
+  overflow: visible;
+}
+
+.fig figcaption {
+  max-width: 60ch;
+  margin: 0.75rem auto 0;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--mute);
+  text-align: center;
+}
+
+.fig figcaption::before {
+  content: "Figura · ";
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* La caja con scroll recibe el foco para poder desplazarla con el teclado. */
+.fig-scroll:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 4px;
+}

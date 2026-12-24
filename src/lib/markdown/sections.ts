@@ -2,7 +2,7 @@ import type { Element, ElementContent, Root, RootContent } from "hast";
 import { toString } from "hast-util-to-string";
 import type { VFile } from "vfile";
 import { CLASSES, IDS } from "../dom-names";
-import { slugify, uniqueSlug } from "../text";
+import { figurePlaceholder, slugify, uniqueSlug } from "../text";
 
 export interface SectionInfo {
   slug: string;
@@ -32,9 +32,28 @@ function asContent(nodes: RootContent[]): ElementContent[] {
   return nodes.filter((node): node is ElementContent => node.type !== "doctype");
 }
 
+function isFigure(node: Element): boolean {
+  const className = node.properties["className"];
+  return Array.isArray(className) && className.includes(CLASSES.figure);
+}
+
+// Las etiquetas sueltas de dentro de un SVG no dicen nada: la figura cuenta como su descripción.
+function nodeText(node: ElementContent): string {
+  if (node.type === "text") {
+    return node.value;
+  }
+  if (node.type !== "element") {
+    return "";
+  }
+  if (isFigure(node)) {
+    return ` ${figurePlaceholder(String(node.properties["dataAlt"] ?? ""))} `;
+  }
+  return node.children.map(nodeText).join("");
+}
+
 function plainText(nodes: ElementContent[]): string {
   return nodes
-    .map((node) => toString(node))
+    .map(nodeText)
     .join(" ")
     .replace(/\s+/g, " ")
     .trim();

@@ -28,3 +28,9 @@ export function countWords(text: string): number {
 export function chapterSlug(chapterNumber: number): string {
   return `cap-${String(chapterNumber).padStart(2, "0")}`;
 }
+
+// Lo que ocupa una figura en el texto de una sección (búsqueda y Preguntar): su descripción, no
+// las etiquetas sueltas de dentro del SVG.
+export function figurePlaceholder(alt: string): string {
+  return `[Figura: ${alt.trim()}]`;
+}

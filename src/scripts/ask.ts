@@ -1,5 +1,6 @@
 import { IDS, SELECTORS } from "../lib/dom-names";
 import { type AskContext, buildPrompt, type ChatTarget, chatUrl, FULL_SECTION_CHARS } from "../lib/ask";
+import { figurePlaceholder } from "../lib/text";
 import { copyText } from "./clipboard";
 import { type BookContext, byId } from "./dom";
 import { showToast } from "./toast";
@@ -49,6 +50,9 @@ function sectionText(section: HTMLElement): string {
   }
   for (const button of body.querySelectorAll(SELECTORS.copyButton)) {
     button.remove();
+  }
+  for (const figure of body.querySelectorAll<HTMLElement>(SELECTORS.figure)) {
+    figure.replaceWith(`\n${figurePlaceholder(figure.dataset["alt"] ?? "")}\n`);
   }
   return body.textContent.replace(/\n{3,}/g, "\n\n").trim();
 }

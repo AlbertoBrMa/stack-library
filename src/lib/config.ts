@@ -5,6 +5,7 @@ export const BOOKS_DIR = path.resolve(process.cwd(), "books");
 export const BOOK_META_FILE = "book.json";
 export const COVER_FILE = "cover.svg";
 export const CHAPTERS_DIR = "chapters";
+export const FIGURES_DIR = "figures";
 export const LIBRARY_FILE = "library.json";
 
 export const DEFAULT_COLOR = "#2b5b84";

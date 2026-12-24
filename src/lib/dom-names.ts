@@ -49,6 +49,8 @@ export const CLASSES = {
   introTools: "intro-tools",
   noteButton: "note-btn",
   note: "note",
+  figure: "fig",
+  figureScroll: "fig-scroll",
 } as const;
 
 export const SELECTORS = {
@@ -65,4 +67,5 @@ export const SELECTORS = {
   searchResult: `a.${CLASSES.searchResult}`,
   noteButton: `.${CLASSES.noteButton}`,
   noteBar: `.${CLASSES.sectionHead}, .${CLASSES.introTools}`,
+  figure: `figure.${CLASSES.figure}`,
 } as const;

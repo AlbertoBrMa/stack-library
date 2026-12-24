@@ -7,6 +7,7 @@ import remarkRehype from "remark-rehype";
 import { unified } from "unified";
 import { SHIKI_LANGS, SHIKI_THEMES } from "../config";
 import { BuildError } from "../errors";
+import { rehypeFigures, rehypeNoHtmlImages } from "./figures";
 import { preprocessMarkdown, splitTitle } from "./preprocess";
 import { rehypeSections, type SectionInfo } from "./sections";
 
@@ -22,7 +23,9 @@ const processor = unified()
   .use(remarkParse)
   .use(remarkGfm)
   .use(remarkRehype, { allowDangerousHtml: true })
+  .use(rehypeFigures)
   .use(rehypeRaw)
+  .use(rehypeNoHtmlImages)
   .use(rehypeShiki, {
     themes: SHIKI_THEMES,
     defaultColor: false,
@@ -37,7 +40,7 @@ const processor = unified()
 export async function renderChapter(file: string, source: string): Promise<RenderedChapter> {
   const { title, body } = splitTitle(file, source);
   try {
-    const result = await processor.process(preprocessMarkdown(body));
+    const result = await processor.process({ value: preprocessMarkdown(body), path: file });
     return {
       title,
       html: String(result),
@@ -46,6 +49,9 @@ export async function renderChapter(file: string, source: string): Promise<Rende
       body,
     };
   } catch (error) {
+    if (error instanceof BuildError) {
+      throw error;
+    }
     throw new BuildError(file, "no se ha podido convertir el Markdown", { cause: error });
   }
 }
