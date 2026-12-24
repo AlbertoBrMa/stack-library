@@ -8,14 +8,7 @@ Verás por qué dos uniones PN espalda con espalda no son dos diodos, de dónde 
 
 Un **NPN** es un sándwich: un **emisor** N muy dopado, una **base** P fina y poco dopada y un **colector** N, menos dopado que el emisor y más grande. Tiene dos uniones PN (capítulo 2): base-emisor y base-colector.
 
-```text
-  emisor (E)       base (B)       colector (C)
-  +----------+---+-----------+-------------+
-  |  N++     | P (fina)      |  N          |
-  +----------+---+-----------+-------------+
-        unión B-E         unión B-C
-        (directa)         (inversa)
-```
+![Corte esquemático de un transistor NPN: tres regiones en fila. A la izquierda, el emisor (E), N++ (muy dopado); en el centro, la base (B), P, mucho más estrecha que las otras dos («fina»); a la derecha, el colector (C), N, la región más grande. Cada región tiene su terminal encima. La frontera emisor-base es la unión B-E, en directa en la zona activa, y la frontera base-colector es la unión B-C, en inversa.](figures/05-npn-structure.svg "Un NPN: emisor N++, base P fina y colector N, con sus dos uniones")
 
 Con el polímetro en la escala de diodos ves dos diodos de unos 0,6–0,7 V. Pero dos 1N4148 unidos por el ánodo no son un transistor. Lo que lo hace es la geometría: **la base es mucho más fina que la distancia que recorre un electrón antes de recombinarse** con un hueco.
 
@@ -337,16 +330,7 @@ print veb  $ => 0,653 V
 
 Vas a medir el β de tus 2N3904 con dos resistencias y el polímetro:
 
-```text
-  +9 V ---+------------+
-          |            |
-       [RB 470k]    [RC 1k]
-          |            |
-          b            c
-          +-----|< Q1 (2N3904)
-                 |
-  0 V -----------+ e
-```
+![Esquema eléctrico para medir β. De +9 V bajan dos resistencias: RB de 470 kΩ hasta la base (nudo b) del transistor Q1, un 2N3904, y RC de 1 kΩ hasta su colector (nudo c). El emisor va directo a 0 V.](figures/05-beta-measurement.svg "Medida de β con RB en la base y RC en el colector")
 
 Mide V_CE y las tensiones en RB y RC: I_B = V_RB/470 kΩ, I_C = V_RC/1 kΩ y β = I_C/I_B. I_B ≈ (9 − 0,65)/470 kΩ es casi igual para cualquier transistor; lo que cambia con β es I_C:
 

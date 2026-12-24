@@ -89,17 +89,7 @@ De 38,3 dB (82 veces) a −1,6 dB (0,84 veces). A mano: la etapa es una fuente d
 
 En **clase A**, el transistor conduce durante todo el ciclo: su corriente de reposo es mayor que el pico que pide la carga. El ejemplo más sencillo es un seguidor de emisor con una resistencia a la alimentación negativa, con ±9 V (dos pilas de 9 V en serie, con la unión entre ellas como masa):
 
-```text
-  +9 V ------------+ c
-                   |
-  ent -----------|< Q1 (2N3904)
-                   |  e
-                   +------- sal ---||---+--- car
-                   |          CO 1000 µF |
-                [RE 470]             [RL 100]
-                   |                     |
-  -9 V ------------+                    0 V
-```
+![Esquema eléctrico del seguidor en clase A. La entrada ent va a la base del transistor Q1, un 2N3904, con el colector a +9 V. Del emisor (nudo sal) baja la resistencia RE de 470 Ω a −9 V, y en serie sale el condensador CO de 1000 µF hasta el nudo car, con la carga RL de 100 Ω a 0 V.](figures/13-class-a-follower.svg "Seguidor de emisor en clase A con RE a la alimentación negativa")
 
 En reposo pasan (9 − 0,7)/470 ≈ 17,6 mA por R_E. Cuando la señal sube, el transistor conduce más y empuja corriente a la carga. Cuando baja, quien tira de la carga es R_E, y con el transistor cortado la salida solo baja hasta que la corriente de reposo se reparte entre R_E y la carga: se recorta en −I_q·(R_E‖R_L).
 
@@ -133,18 +123,7 @@ Ni el caso ideal es bueno: con la carga en serie con la alimentación y el punto
 
 En **clase B** nadie conduce sin motivo. Un seguidor NPN empuja la salida en el semiciclo positivo y uno PNP tira de ella en el negativo; en reposo los dos están cortados. Es el **push-pull** complementario:
 
-```text
-  +9 V ---------+ c
-                |
-          +---|< Q1 (2N3904)
-          |     | e
-  ent ----+     +------+--- sal
-          |     | e    |
-          +---|< Q2    [RL 100]
-                | c    |
-  -9 V ---------+     0 V
-          (2N3906)
-```
+![Esquema eléctrico del push-pull en clase B. La entrada ent va a las dos bases, unidas: la del NPN Q1 (2N3904), arriba, con el colector a +9 V, y la del PNP Q2 (2N3906), abajo, con el colector a −9 V. Los dos emisores se unen en la salida sal, con la carga RL de 100 Ω a 0 V.](figures/13-class-b-push-pull.svg "Push-pull complementario en clase B: un NPN empuja y un PNP tira")
 
 El problema está en el cero. Cada seguidor necesita unos 0,6 V entre base y emisor para conducir: mientras la entrada está entre −0,6 y +0,6 V, ninguno conduce y la salida se queda a 0 V. La senoidal sale con una muesca plana en cada cruce: la **distorsión de cruce**.
 
@@ -180,24 +159,7 @@ La cura es dejar los dos transistores **a punto de conducir**: con unos 1,3 V en
 
 Los 1,3 V salen de **dos diodos** alimentados por dos resistencias: cada diodo copia aproximadamente la V_BE de su transistor, porque son uniones PN de silicio con corrientes parecidas (capítulo 2). Las resistencias de emisor son para la estabilidad térmica, que verás enseguida:
 
-```text
-  +9 V ----+------------------+ c
-           |                  |
-        [R1 4k7]              |
-           | b1               |
-           +----------------|< Q1 (2N3904)
-          D1 ▼                | e1
-           | m             [Re1 4,7]
-          [Rx]                +------+--- sal
-           |                  |      |
-  ent -----+               [Re2 4,7] [RL 100]
-          D2 ▼                | e2   |
-           | b2               |     0 V
-           +----------------|< Q2 (2N3906)
-        [R2 4k7]              | c
-           |                  |
-  -9 V ----+------------------+
-```
+![Esquema eléctrico del push-pull en clase AB. A la izquierda, una cadena vertical de +9 V a −9 V: R1 de 4,7 kΩ, el nudo b1, el diodo D1 (ánodo en b1), el nudo m, la resistencia Rx, el nudo de la entrada ent, el diodo D2 (ánodo en ent), el nudo b2 y R2 de 4,7 kΩ. b1 va a la base del NPN Q1 (2N3904), con el colector a +9 V, y b2 a la base del PNP Q2 (2N3906), con el colector a −9 V. Del emisor de Q1 (e1) baja Re1 de 4,7 Ω hasta la salida sal, y de sal baja Re2 de 4,7 Ω hasta el emisor de Q2 (e2). La carga RL de 100 Ω va de sal a 0 V.](figures/13-class-ab-push-pull.svg "Clase AB: dos diodos separan las bases y Re1 y Re2 estabilizan la corriente de reposo")
 
 Por los diodos pasan unos (9 − 0,65)/4.700 ≈ 1,8 mA. La simulación empieza con Rx = 0 (un cable) y luego le da 68 Ω:
 

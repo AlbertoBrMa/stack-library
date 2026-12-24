@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="70" width="170" height="80" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="105" y="110" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">N++</text>
+<polyline points="105,70 105,44" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="105" cy="44" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="105" y="26" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">emisor (E)</text>
+<rect x="190" y="70" width="90" height="80" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="235" y="101" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">P</text>
+<text x="235" y="119" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">(fina)</text>
+<polyline points="235,70 235,44" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="235" cy="44" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="235" y="26" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">base (B)</text>
+<rect x="280" y="70" width="260" height="80" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="410" y="110" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">N</text>
+<polyline points="410,70 410,44" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="410" cy="44" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="410" y="26" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">colector (C)</text>
+<polyline points="190,150 190,168 120,186" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="202" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">unión B-E</text>
+<text x="120" y="220" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(directa)</text>
+<polyline points="280,150 280,168 350,186" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="202" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">unión B-C</text>
+<text x="350" y="220" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(inversa)</text>
+</svg>

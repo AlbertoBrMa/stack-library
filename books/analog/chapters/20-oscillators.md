@@ -32,15 +32,7 @@ print(round(abs(beta(500)), 3), round(math.degrees(cmath.phase(beta(500))), 1)) 
 
 A 1061 Hz, β = 1/3 con fase 0°; a 500 Hz, la fase ya se ha ido 29°. Para cumplir Barkhausen, el amplificador tiene que dar **ganancia 3 sin invertir**: un no inversor con Rf = 2·Rg. Con el MCP6002 a 5 V y la masa virtual a 2,5 V:
 
-```text
-          Rs 10k    Cs 15n
-   out --/\/\/--a--||---+-- p ----(+)
-    |                   |          MCP6002 ---+-- out
-    |              Rp 10k || Cp 15n     (−)--+
-    |                   |               n    |
-    |                  ref (2,5 V)      Rg 10k a ref
-    +---------------- Rf -----------------+
-```
+![Esquema del oscilador de puente de Wien con el MCP6002. Desde la salida out, Rs de 10 kΩ va al nodo a y Cs de 15 nF de a al nodo p, la entrada + del operacional. De p a ref están, en paralelo, Rp de 10 kΩ y Cp de 15 nF. La entrada − es el nodo n: Rg de 10 kΩ va de n a ref y Rf, igual a 2·Rg, va de out a n. ref es la masa virtual de 2,5 V.](figures/20-wien-bridge.svg "Puente de Wien: la red RC realimenta la entrada + y Rf con Rg dan ganancia 3")
 
 Los modelos del libro (capítulos 2, 5, 6 y 17), que usan todas las netlists del capítulo:
 

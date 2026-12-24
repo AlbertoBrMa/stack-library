@@ -22,34 +22,7 @@ Los dos chips se reparten así: el primero lleva el Wien (A1) y el seguidor de l
 
 Este es el circuito completo. Todos los nodos `ref` son el mismo: la masa virtual de 2,5 V que da A4.
 
-```text
-  Masa virtual                    Oscilador de Wien (A1)
-  5 V                              R1 16k    C1 10n
-   |                       sen o--[    ]--||--+--- inp (+ A1)
-  Rd1 10k                      |              |
-   |                           |        R2 16k || C2 10n
-   +--- d ---(+ A4) A4 --- ref |              |
-   |         (- A4 = ref)      |             ref
-  Rd2 10k   Cd 10u (d-0)       +--[Ra 11k]--m--[Rb 10k]--+-- fb (- A1)
-   |                                        |  D1  D2    |
-   0                                        +-->|--|<|---+
-                                                         |
-                                                     Rg 10k
-                                                         |
-                                                        ref
-
-  Cuadrada y triangular (A2 Schmitt, A3 integrador)
-           R1 10k          R2 22k
-  tri o---[    ]--- s ---[    ]----o cua (salida de A2)
-                    |
-               (+ A2), (- A2 = ref)
-                     Ri 56k
-  cua o-------------[    ]--- n --(- A3)   (+ A3 = ref)
-                              |
-                         Ci 10n
-                              |
-                             tri (salida de A3)
-```
+![Esquema completo del generador de funciones en tres partes. Masa virtual: Rd1 de 10 kΩ va de 5 V al nodo d y Rd2 de 10 kΩ de d a masa, con el electrolítico Cd de 10 µF de d a masa; d entra por la entrada + de A4, montado como seguidor, cuya salida es ref. Oscilador de Wien con A1: desde la salida sen, R1 de 16 kΩ va al nodo a y C1 de 10 nF de a al nodo inp, la entrada + de A1; de inp a ref están, en paralelo, R2 de 16 kΩ y C2 de 10 nF. La entrada − de A1 es el nodo fb: Rg de 10 kΩ va de fb a ref, Ra de 11 kΩ va de sen al nodo m y Rb de 10 kΩ de m a fb, con dos diodos en antiparalelo sobre Rb, D1 de m a fb y D2 de fb a m. Cuadrada y triangular: la triangular tri pasa por R1 de 10 kΩ al nodo s, la entrada + de A2, y la cuadrada cua, la salida de A2, vuelve a s por R2 de 22 kΩ; la entrada − de A2 va a ref. La cuadrada pasa por Ri de 56 kΩ al nodo n, la entrada − de A3; Ci de 10 nF va de n a la salida de A3, que es tri, y la entrada + de A3 va a ref.](figures/25-function-generator.svg "El generador completo: masa virtual (A4), Wien (A1), Schmitt (A2) e integrador (A3)")
 
 Primero, lo que sale a mano. La frecuencia del Wien es la del capítulo 20, f₀ = 1/(2π·R·C). La del generador de triangular sale de que el integrador recorre, con pendiente (V_alta − V_ref)/(Ri·Ci), la distancia entre los dos umbrales del Schmitt, que están a ±(V_alta − V_ref)·R1/R2 de la referencia; la amplitud de la cuadrada se va y queda f = R2/(4·R1·Ri·Ci). Los márgenes por tolerancias salen de un Monte Carlo de 500 montajes (capítulo 8), con las resistencias al 5 % y los condensadores al 10 %, quedándonos con el 98 % central:
 

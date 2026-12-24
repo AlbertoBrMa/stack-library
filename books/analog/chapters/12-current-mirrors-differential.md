@@ -30,19 +30,7 @@ Unos 2 MΩ, catorce veces r_o (el límite, con la base a una tensión perfecta y
 
 El **espejo** usa un transistor conectado como diodo (colector unido a la base) para «medir» la V_BE que hace falta para una corriente de referencia, y se la aplica a otro transistor igual, que copia esa corriente.
 
-```text
-     +9 V                      +9 V
-       |                         |
-   [Rref 8,2k]                [carga]
-       |                         |
-   d   +--------+                + y
-       |        |                |
-       c        |                c
-   Q1  b -------+-------------b  Q2
-       e                         e
-       |                         |
-     masa                      masa
-```
+![Esquema eléctrico del espejo de corriente. Dos transistores NPN frente a frente con las bases unidas y los emisores a masa. A la izquierda, Q1 conectado como diodo: Rref de 8,2 kΩ baja de +9 V al nudo d, que es su colector y que está unido a las dos bases. A la derecha, Q2: su colector, el nudo y, va a +9 V a través de la carga.](figures/12-current-mirror.svg "Espejo de corriente: Q1 conectado como diodo fija la V_BE que copia Q2")
 
 Rref fija la referencia: (9 − 0,66)/8,2 kΩ ≈ 1,02 mA. Con la misma V_BE, dos transistores iguales y a la misma temperatura llevan la misma corriente. Hay dos errores:
 
@@ -185,15 +173,7 @@ Con doble área copia el doble (el 5 % extra es Early); con 1 kΩ en los emisore
 
 Dos transistores iguales con los emisores unidos y una corriente fija que sale de ese nudo (la **cola**): es el **par diferencial**, la entrada de todos los operacionales. Con ±9 V (dos pilas de 9 V en serie con la toma central a masa), RC = 10 kΩ en cada colector y la cola de 1 mA:
 
-```text
-     +9 V ---[RC1 10k]--- c1      c2 ---[RC2 10k]--- +9 V
-                          |        |
-             in1 ------|< Q1      Q2 >|------ in2
-                          \        /
-                           +-- t --+
-                               |
-                   cola: RT 8,2k a −9 V, o un espejo de 1 mA
-```
+![Esquema eléctrico del par diferencial. Dos transistores NPN, Q1 y Q2, con las entradas in1 e in2 en sus bases. Los colectores, c1 y c2, van a +9 V a través de RC1 y RC2, de 10 kΩ cada una. Los dos emisores se unen en el nudo t, del que baja la cola RT de 8,2 kΩ a −9 V (en su lugar puede ir un espejo de 1 mA).](figures/12-differential-pair.svg "Par diferencial con cola de resistencia (o de espejo de 1 mA)")
 
 La cola se reparte según la diferencia entre las bases, v_d = v_in1 − v_in2. Si las dos suben juntas (**modo común**), los emisores las siguen y el reparto no cambia; si una sube y la otra baja (**modo diferencial**), una corriente crece y la otra baja lo mismo. En pequeña señal, cada transistor lleva 0,5 mA (g_m ≈ 20 mS) y, por simetría, el nudo de emisores no se mueve con la señal diferencial: cada mitad es un emisor común que recibe v_d/2, y tomando un solo colector A_d = g_m·RC/2 ≈ 98. En modo común el nudo sí se mueve: la cola R_T hace de resistencia de emisor compartida, cada mitad ve 2R_T y A_cm ≈ RC/(2R_T). El cociente es el **CMRR** (*common-mode rejection ratio*):
 

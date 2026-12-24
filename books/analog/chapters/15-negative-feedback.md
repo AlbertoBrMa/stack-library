@@ -14,12 +14,7 @@ Con transistores discretos pasa lo mismo a menor escala. El emisor común con el
 
 El 2 de agosto de 1927, Harold Black, ingeniero de los laboratorios Bell, cruzaba el río Hudson en el transbordador de Lackawanna cuando se le ocurrió cómo hacer amplificadores estables para la telefonía de larga distancia, donde había que encadenar decenas de repetidores y cada uno sumaba su deriva y su distorsión. Lo publicó en 1934, en *Stabilized Feedback Amplifiers*. La idea, en un diagrama:
 
-```text
-  x ---->(+)---- e ---->[ A ]-----+----> y
-          ^ −                     |
-          |                       |
-          +-------[ β ]<----------+
-```
+![Diagrama de bloques del lazo de realimentación. La entrada x llega con signo más a un sumador; su salida, e = x − β·y, entra en un amplificador A, grande e imprecisa, cuya salida es y. Desde la salida, una rama devuelve y a un bloque β, y la salida de β, β·y, entra con signo menos en el sumador.](figures/15-black-feedback.svg "La idea de Black: restar a la entrada una fracción β de la salida")
 
 Un amplificador de ganancia A, grande e imprecisa, recibe la diferencia e = x − β·y entre la entrada y una fracción β de su propia salida. Si y = A·e, despejando:
 
@@ -150,18 +145,7 @@ Los tres montajes básicos salen de esas dos reglas:
 
 Con una sola alimentación de 5 V el operacional no puede sacar tensiones negativas, así que la señal se monta sobre una **masa virtual** de 2,5 V: un divisor de dos resistencias de 10 kΩ desacoplado con 10 µF, que en alterna es casi un cortocircuito a masa. La entrada se acopla con un condensador. En el no inversor, R_g va a la masa virtual y no a masa: así la ganancia en continua es 1 y la salida en reposo queda en 2,5 V. Los dos amplificadores del encapsulado, uno de cada tipo:
 
-```text
-  ent --||--+-- p1 --[+ X1]--+-- s1      Masa virtual (ref):
-       1µ   |    n1 -[- X1]  |           +5 V --[10k]--+--[10k]-- 0 V
-        [Rp 100k]   |        |                         |
-            |       +-[Rf1 100k]                     10 µF
-           ref      |                                  |
-                [Rg1 10k]--ref                        0 V
-
-  ent --||--[R2 10k]--+-- n2 --[- X2]--+-- s2
-       1µ             |   ref -[+ X2]  |
-                      +---[Rf2 100k]---+
-```
+![Esquema de los dos amplificadores con el MCP6002 y de la masa virtual. No inversor X1: la entrada ent pasa por un condensador de 1 µF al nodo p1, que va a la entrada + de X1 y, por Rp de 100 kΩ, a ref; la salida s1 vuelve por Rf1 de 100 kΩ al nodo n1, la entrada − de X1, y de n1 sale Rg1 de 10 kΩ a ref. Inversor X2: la misma entrada ent pasa por un condensador de 1 µF y por R2 de 10 kΩ al nodo n2, la entrada − de X2; Rf2 de 100 kΩ va de la salida s2 a n2, y la entrada + de X2 va a ref. Masa virtual: Ra de 10 kΩ de +5 V al nodo ref y Rb de 10 kΩ de ref a masa, con Cr de 10 µF de ref a masa.](figures/15-ac-amplifiers.svg "No inversor (X1) e inversor (X2) sobre una masa virtual de 2,5 V")
 
 ```spice
 Inversor y no inversor con el MCP6002 a 5 V

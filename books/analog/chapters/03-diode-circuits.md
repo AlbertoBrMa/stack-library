@@ -14,14 +14,7 @@ A mano: si la carga consume una corriente I casi constante y el condensador no r
 
 Con cuatro diodos en **puente**, los dos semiciclos llegan a la carga con el mismo signo: en cada uno conducen dos diodos en diagonal. El condensador se recarga dos veces por periodo y el rizado se reduce a la mitad, `ΔV = I/(2·f·C)`, a cambio de **dos** caídas de diodo en serie.
 
-```text
-           +--|>|D1--+--- sal           sal ---+------+
-  a1 o-----+         |                         |      |
-           +--|<|D3--+--- 0 V                  C1     RL
-           +--|>|D2--+--- sal                220u     1k
-   b o-----+         |                         |      |
-           +--|<|D4--+--- 0 V         0 V -----+------+
-```
+![Esquema eléctrico del puente de diodos con filtro. Los cuatro diodos forman un rombo: la entrada de alterna llega por los terminales a1 (vértice izquierdo) y b (vértice derecho); D1 va de a1 a sal y D2 de b a sal, con los cátodos en el vértice de arriba (sal); D3 va de 0 V a a1 y D4 de 0 V a b, con los ánodos en el vértice de abajo (0 V, a masa). Entre sal y 0 V están en paralelo el condensador electrolítico C1 de 220 µF (positivo hacia sal) y la carga RL de 1 kΩ.](figures/03-bridge-rectifier.svg "Puente de cuatro diodos con condensador de filtrado y carga")
 
 Un transformador de pared de 9 V eficaces da `9·√2 ≈ 12,7 V` de pico. Con dos caídas de diodo de unos 0,85 V (los diodos conducen pulsos de decenas de miliamperios), una carga de 1 kΩ y 220 µF:
 
@@ -162,13 +155,7 @@ Un diodo seguido de un condensador a masa es un **detector de pico**: el condens
 
 Encadena los dos y tienes un **doblador de tensión**. El fijador desplaza una senoide de 5 V de pico para que vaya de −0,6 a +9,4 V, y el detector de pico se queda con el máximo:
 
-```text
-  ent o---||-----+------|>|----+---- sal
-          C1     |      D2     |
-         10u    D1 (ánodo     C2 10u    RL 100k
-                 |  a 0 V)     |
-  0 V -----------+-------------+-----
-```
+![Esquema eléctrico del doblador de tensión. Desde el terminal ent, el condensador C1 de 10 µF en serie llega al nudo f. En f, el diodo D1 va a 0 V con el ánodo a 0 V y el cátodo en f (es el fijador), y el diodo D2 sigue en serie con el ánodo en f y el cátodo en el nudo sal. Entre sal y 0 V están en paralelo el condensador C2 de 10 µF (el detector de pico) y la carga RL de 100 kΩ.](figures/03-voltage-doubler.svg "Doblador de tensión: un fijador (C1 y D1) seguido de un detector de pico (D2 y C2)")
 
 ```spice
 Doblador de tension: fijador y detector de pico
@@ -197,12 +184,7 @@ De 5 V de pico salen 8,7 V de continua: `2·V_p` menos dos caídas de diodo. Enc
 
 Toda entrada de un chip CMOS lleva diodos de protección a la alimentación y a masa (capítulo 6 de *Electrónica digital*), pensados para descargas electrostáticas, no para corriente continua. Si a una entrada del ATmega a 5 V puede llegar algo de 12 V (un sensor de coche, un cable cambiado), hace falta limitar la corriente con una **resistencia en serie** y, si es posible, dar a esa corriente un camino fuera del chip con **diodos externos a los raíles**:
 
-```text
-  ent o---[ R1 10k ]---+------> pin del ATmega
-                        |
-                       D1 (ánodo en pin, cátodo a +5 V)
-                       D2 (ánodo a 0 V, cátodo en pin)
-```
+![Esquema eléctrico de la protección de una entrada. Desde el terminal ent, la resistencia R1 de 10 kΩ llega al nudo pin, que sigue con una flecha hacia el pin del ATmega. Del nudo pin salen dos diodos: D1 hacia arriba, con el ánodo en pin y el cátodo a +5 V, y D2 hacia abajo, con el ánodo a masa (0 V) y el cátodo en pin.](figures/03-input-protection.svg "Resistencia en serie y diodos a los raíles delante de un pin del ATmega")
 
 ```spice
 Proteccion de una entrada con resistencia y diodos a los railes

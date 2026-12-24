@@ -74,6 +74,8 @@ Orden 4: dos Sallen-Key. El truco de todos los ADC modernos es **sobremuestrear*
 
 La hoja de datos del ATmega328P (sección 24.6.1, figura 24-8) describe la entrada: un condensador de **14 pF** que se conecta al pin a través de 1 a 100 kΩ internos durante 1,5 ciclos de reloj del ADC (12 µs a 125 kHz), y recomienda fuentes de **10 kΩ o menos**. El capítulo 16 de *Electrónica digital* simuló una sola muestra; un programa que lee dos canales seguidos hace que el condensador llegue a cada uno con la tensión del **anterior**, una y otra vez. La simulación alterna un canal a masa con otro a 2,5 V, una conversión de 104 µs cada uno, con cuatro fuentes para el de 2,5 V; los interruptores del multiplexor son interruptores controlados (`S`) y la resistencia interna, el peor caso:
 
+![Esquema de la entrada del ADC con dos canales. El canal A, el pin pa, es un cable a masa. El canal B es una fuente VB de 2,5 V que pasa por Rb (10 kΩ o 125 kΩ) al pin pb. Dentro del ATmega328P, el interruptor SA une pa al nodo m y el interruptor SB une pb a m, uno cada vez; de m, Ri de 1 a 100 kΩ va al nodo c, y Cs de 14 pF va de c a masa.](figures/24-adc-mux-input.svg "La entrada del ADC: el multiplexor conecta cada canal, por turnos, al mismo condensador de 14 pF")
+
 ```spice
 Multiplexor del ADC: un canal a masa y otro a 2,5 V, alternados
 .include modelos.lib
@@ -142,12 +144,11 @@ La regla: **o fuente de baja impedancia, o condensador en el pin y muestreo lent
 
 Una señal de ±5 V (un sensor alimentado a ±5 V, audio, un generador) hay que **atenuarla** y **desplazarla** a 0–5 V. Bastan tres resistencias y un seguidor: la señal entra por R1, los 5 V por R2 y R3 va a masa; el nodo es una media ponderada (superposición, capítulo 10 de *Circuitos*):
 
+![Esquema de la red que escala y desplaza. La señal vin pasa por R1 al nodo Va; R2 va de 5 V a Va y R3 de Va a masa. Va entra por la entrada + de un operacional montado como seguidor, con la salida unida a la entrada −, y su salida va al ADC.](figures/24-scale-and-shift.svg "Tres resistencias suman la señal y los 5 V; el seguidor da baja impedancia al ADC")
+
 ```text
- vin ──R1──┬──── + ┐
- 5 V ──R2──┤        >──┬── al ADC      Va = (vin/R1 + 5/R2) · Rp
-           R3  ┌── − ┘ │               Rp = R1 ∥ R2 ∥ R3
-           │   └───────┘
-          GND
+Va = (vin/R1 + 5/R2) · Rp
+Rp = R1 ∥ R2 ∥ R3
 ```
 
 La ganancia es `Rp/R1` y el centro `5·Rp/R2`. Para llevar ±5 V a 0,5–4,5 V (ganancia 0,4, centro 2,5 V) con `Rp` = 4 kΩ:

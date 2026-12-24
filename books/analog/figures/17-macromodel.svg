@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 526" width="520" height="526" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="180" y="16" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">inp, inn</text>
+<polyline points="180,26 180,32" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,40 175.5,31 184.5,31" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="40" y="40" width="280" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="180" y="55" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Entradas</text>
+<text x="180" y="72" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Rin = 10 MΩ entre inp e inn</text>
+<text x="180" y="88" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Iinp, Iinn: ib en cada patilla</text>
+<rect x="40" y="136" width="280" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="180" y="159" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Bg: transconductancia</text>
+<text x="180" y="176" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">I = imax·tanh(gm·(vd + vos)/imax)</text>
+<polyline points="180,102 180,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,136 175.5,127 184.5,127" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="40" y="232" width="280" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="180" y="247" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Nodo n1: polo dominante</text>
+<text x="180" y="264" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">C1 = Cc = 1 nF en paralelo con</text>
+<text x="180" y="280" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">R1 = ro1 = avol/gm, hacia mid</text>
+<polyline points="180,198 180,224" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,232 175.5,223 184.5,223" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="40" y="328" width="280" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="180" y="351" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">E2, R2 y C2: segundo polo</text>
+<text x="180" y="368" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">buffer y RC de 1 kΩ con polo en fp2</text>
+<polyline points="180,294 180,320" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,328 175.5,319 184.5,319" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="40" y="424" width="280" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="180" y="447" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Eo y Ro: salida</text>
+<text x="180" y="464" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fuente ideal con 50 Ω en serie</text>
+<polyline points="180,390 180,416" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,424 175.5,415 184.5,415" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="180,486 180,500" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,508 175.5,499 184.5,499" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="180" y="518" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">out</text>
+<rect x="360" y="232" width="150" height="62" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="435" y="247" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Pinzas</text>
+<text x="435" y="264" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Dh, Dl: n1 entre</text>
+<text x="435" y="280" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">vee + vlo y vcc − vhi</text>
+<polyline points="320,263 360,263" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="360" y="40" width="150" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="435" y="63" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Bmid</text>
+<text x="435" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">mid = (vcc + vee)/2</text>
+<rect x="360" y="424" width="150" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="435" y="447" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Iq</text>
+<text x="435" y="464" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">consumo de vcc a vee</text>
+</svg>

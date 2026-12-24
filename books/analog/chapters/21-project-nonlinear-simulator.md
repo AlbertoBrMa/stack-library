@@ -200,6 +200,8 @@ Con muchos nodos, `f` es un vector (una KCL por nodo) y `f'`, una matriz, el **j
 
 Escribe `diodo` y amplía `leer_netlist` con `.model`, `D` y `Q`. En SPICE el modelo suele ir después del elemento: lee todas las líneas y resuelve los modelos al final. El modelo compañero de un diodo entre `a` y `k`, linealizado en `vd`, es una conductancia `g` entre `a` y `k` y una fuente de corriente `i − g·vd` de `a` a `k`. Guarda en cada elemento sus **uniones** `(ánodo, cátodo, IS, N)`: el diodo tiene una y el bipolar, dos (etapa 5), y así la etapa 3 se escribe una vez.
 
+![Esquema del modelo compañero. A la izquierda, un diodo entre los nodos a (ánodo, arriba) y k (cátodo, abajo); a la derecha, su aproximación entre los mismos nodos a y k: una conductancia g en paralelo con una fuente de corriente i − g·vd que va de a hacia k.](figures/21-diode-companion.svg "El diodo linealizado en vd: una conductancia g y una fuente de corriente i − g·vd")
+
 <details class="ej" markdown="1">
 <summary>Pista: ¿de dónde sale la fuente <code>i − g·vd</code>?</summary>
 

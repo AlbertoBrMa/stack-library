@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" width="520" height="290" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="96" width="480" height="150" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="260" y="208" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">sustrato P</text>
+<rect x="50" y="96" width="120" height="52" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="110" y="122" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">N++</text>
+<rect x="350" y="96" width="120" height="52" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="410" y="122" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">N++</text>
+<rect x="170" y="96" width="180" height="14" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="260" y="126" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">canal N (si V_GS &gt; V_T)</text>
+<rect x="160" y="78" width="200" height="18" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="260" y="87" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">óxido aislante</text>
+<rect x="172" y="52" width="176" height="26" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="260" y="65" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">puerta</text>
+<polyline points="110,96 110,34" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="110" cy="34" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="110" y="16" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">fuente (S)</text>
+<polyline points="260,52 260,34" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="260" cy="34" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="260" y="16" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">puerta (G)</text>
+<polyline points="410,96 410,34" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="410" cy="34" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="410" y="16" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">drenador (D)</text>
+<polyline points="260,246 260,266" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="260" cy="266" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="270" y="268" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">sustrato (B)</text>
+</svg>

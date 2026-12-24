@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-38.26 -86.88 290.53 306.96" width="290.53" height="306.96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="73.8" cy="-0" r="19.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 0.0,-0.0 L 27,-0 L 54,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 54.0,-0.0 L 67.2,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 67.2,-13.2 L 67.2,13.2" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 67.2,-6.6 L 81.06,-18.48 L 81.06,-25.08" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 67.2,6.6 L 81.06,18.48 L 81.06,25.08" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 67.2,6.6 L 74.23,12.62" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 79.54 17.18 L 71.88 15.36 L 76.57 9.89 Z" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-linecap:butt;stroke-linejoin:miter;" />
+<path d="M 81.06,-25.08 L 81.06,-34.08 L 81.06,-43.08" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 81.06,-43.08 L 81.06,-57.48" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 81.06,-57.48 L 74.31,-57.48" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 81.06,-57.48 L 87.81,-57.48" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 81.06,25.08 L 81.06,46.68 L 81.06,68.28" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 81.06,68.28 L 81.06,104.28 L 90.06,107.28 L 72.06,113.28 L 90.06,119.28 L 72.06,125.28 L 90.06,131.28 L 72.06,137.28 L 81.06,140.28 L 81.06,176.28" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 81.06,176.28 L 81.06,190.68" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 81.06,190.68 L 74.31,190.68" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 81.06,190.68 L 87.81,190.68" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 81.06,68.28 L 131.82,68.28 M 131.82,59.28 L 131.82,77.28 M 138.3,59.28 L 138.3,77.28 M 138.3,68.28 L 189.06,68.28" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 189.06,68.28 L 189.06,104.28 L 198.06,107.28 L 180.06,113.28 L 198.06,119.28 L 180.06,125.28 L 198.06,131.28 L 180.06,137.28 L 189.06,140.28 L 189.06,176.28" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 189.06,176.28 L 189.06,190.68 L 180.06,190.68 L 198.06,190.68 M 182.76,195 L 195.36,195 M 187.26,199.32 L 190.86,199.32" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="100.8" y="-20.7" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="100.8" dy="14">Q1</tspan><tspan x="100.8" dy="14">2N3904</tspan></text>
+<text x="81.06" y="-75.08" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="81.06" dy="14">+9 V</tspan></text>
+<text x="68.46" y="101.28" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="68.46" dy="14">RE</tspan><tspan x="68.46" dy="14">470 Ω</tspan></text>
+<text x="81.06" y="180.28" dominant-baseline="hanging" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="81.06" dy="14">−9 V</tspan></text>
+<text x="135.06" y="27.68" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="135.06" dy="14">CO</tspan><tspan x="135.06" dy="14">1000 µF</tspan></text>
+<text x="201.66" y="101.28" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="201.66" dy="14">RL</tspan><tspan x="201.66" dy="14">100 Ω</tspan></text>
+<text x="205.26" y="177.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="205.26" dy="14">0 V</tspan></text>
+<circle cx="0" cy="-0" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="-6.3" y="-14.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-6.3" dy="14">ent</tspan></text>
+<circle cx="81.06" cy="68.28" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="74.76" y="54.28" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="74.76" dy="14">sal</tspan></text>
+<circle cx="189.06" cy="68.28" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="189.06" y="47.98" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="189.06" dy="14">car</tspan></text>
+</svg>

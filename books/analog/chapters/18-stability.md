@@ -25,17 +25,7 @@ Un operacional con un solo polo nunca pasa de −90°: es incondicionalmente est
 
 Para medir T hay que abrir el lazo sin cambiar el punto de trabajo: si se corta la realimentación sin más, el operacional se va a un raíl con su ganancia de 100 dB. El truco clásico en SPICE es una **bobina enorme** en la realimentación, que en continua es un cable (el punto de trabajo se calcula con el lazo cerrado) y en alterna un circuito abierto; y un **condensador enorme** que inyecta la señal de prueba en la entrada inversora, que en continua no hace nada. Con 1 kH y 1 kF, a partir de unos pocos hercios el lazo está abierto. La salida del operacional, cambiada de signo, es T (con 1 V de prueba):
 
-```text
-            MCP6002
-  ref --(+)        +--- o1 ----+
-        (−)--+     |           |
-             |               L1 1 kH
-             f1 -------------+
-             |
-           C1 1 kF
-             |
-             x -- Vt (ac 1)
-```
+![Esquema para medir la ganancia de lazo. La entrada + del MCP6002 va a ref. Su entrada − es el nodo f1. La bobina L1 de 1 kH va de la salida o1 a f1, y el condensador C1 de 1 kF va de f1 al nodo x, donde la fuente Vt (ac 1 V) inyecta la señal de prueba respecto a masa. La ganancia de lazo es T = −v(o1).](figures/18-loop-gain-probe.svg "La bobina cierra el lazo en continua y lo abre en alterna; el condensador inyecta la prueba")
 
 Su defecto es que la impedancia que ve la salida no es exactamente la del circuito cerrado. El método de **Middlebrook** inyecta en el lazo una tensión y una corriente y combina las dos medidas, lo que lo hace exacto aun con impedancias que interactúan; en el laboratorio se usa con un transformador de inyección. Con una salida de baja impedancia y resistencias de kilohmios, la bobina basta.
 

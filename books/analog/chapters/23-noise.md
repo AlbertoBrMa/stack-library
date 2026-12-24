@@ -108,15 +108,11 @@ Consecuencia: **manda la fuente mayor**. Un operacional de 28 nV/√Hz con 1 kΩ
 
 El modelo de ruido de un operacional en su hoja de datos son una tensión `en` en serie con la entrada y una corriente `in` en cada entrada. En un no inversor de ganancia `G = 1 + RF/RG` con una fuente de resistencia `Rs`, todo se **refiere a la entrada** y se multiplica por G (la **ganancia de ruido**):
 
+![Esquema del no inversor cuyo ruido se calcula. La fuente entra por Rs a la entrada + del operacional. La entrada − es el nodo n: RF va de la salida out a n y RG de n a mid, la masa virtual.](figures/23-noninverting-noise.svg "No inversor con resistencia de fuente Rs: RF y RG fijan la ganancia de ruido")
+
 ```text
-          Rs
- fuente ─/\/\/──── + ┐            densidad a la entrada:
-                     >──┬── out    √(en² + (in·Rs)² + 4kT·Rs + (in·Rp)² + 4kT·Rp)
-            ┌───── − ┘  │          con Rp = RF ∥ RG
-            ├──── RF ───┘
-            RG
-            │
-           mid
+densidad a la entrada:   √(en² + (in·Rs)² + 4kT·Rs + (in·Rp)² + 4kT·Rp)
+con Rp = RF ∥ RG
 ```
 
 RF y RG cuentan como su paralelo, la resistencia que ve la entrada inversora. Para el ancho de banda: el lazo cerrado corta en `GBW/G` como un primer orden, y el **ancho de banda equivalente de ruido** de un primer orden es `π/2` veces su corte (la cola de −20 dB por década deja pasar ruido). Con el MCP6002 (`en` = 28 nV/√Hz típico a 1 kHz, `in` = 0,6 fA/√Hz):

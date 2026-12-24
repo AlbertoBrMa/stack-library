@@ -177,15 +177,7 @@ Los «0,6 V» del diodo y los «2 V» del LED rojo del capítulo 25 de *Circuito
 
 Vista desde su entrada, toda etapa es una carga: su **impedancia de entrada**. Vista desde su salida, es un equivalente de Thévenin (capítulo 10 de *Circuitos*) con su **impedancia de salida**. Al encadenar dos etapas, las dos forman un **divisor de tensión** y parte de la señal se pierde: el **efecto de carga**.
 
-```text
-   etapa 1 (Thévenin)        etapa 2
-   s     Rs        a
-   o---/\/\/---+---o----+
-   |            |        |
-  (Vs)          |       Rin
-   |            |        |
-   o------------+--------+--- 0 V
-```
+![Esquema eléctrico del efecto de carga. A la izquierda, en un recuadro discontinuo rotulado «etapa 1 (Thévenin)», una fuente de tensión Vs con su positivo en el nudo s y su negativo a masa, y la resistencia Rs entre s y el terminal de salida a. A la derecha, en otro recuadro rotulado «etapa 2», la resistencia de entrada Rin, conectada entre a y la línea de 0 V. Rs y Rin forman un divisor de tensión.](figures/01-loading-effect.svg "El Thévenin de una etapa cargado por la entrada de la siguiente")
 
 Con una fuente de 1 V y 10 kΩ de salida (un divisor con una NTC, por ejemplo) y dos etapas posibles, una de 10 kΩ de entrada y otra de 1 MΩ:
 

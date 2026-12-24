@@ -106,16 +106,7 @@ Z_in ≈ 4,38 kΩ, la misma que el capítulo 9 sacó directamente de la corrient
 
 Ahora la entrada va a la base, la salida sale del **emisor** y el colector va directo a la alimentación (masa para la señal). Es el **colector común**, más conocido como **seguidor de emisor**: el emisor sigue a la base a una V_BE por debajo.
 
-```text
-           +9 V (vcc)
-              |
-       c -----| Q2
-  (entrada)   |\
-              | s ----| Cout 220 uF |---- out
-            [RE2 2,2k]                  |
-              |                       [RL]
-  masa -------+-------------------------+
-```
+![Esquema eléctrico del seguidor de emisor. La entrada, el colector c de Q1, va directa a la base del transistor Q2, un 2N3904, cuyo colector va a +9 V (vcc). Del emisor (nudo s) baja la resistencia RE2 de 2,2 kΩ a masa, y en serie sale el electrolítico Cout de 220 µF, con el positivo hacia s, hasta el terminal out; entre out y masa está la carga RL.](figures/10-emitter-follower.svg "Seguidor de emisor: Q2 con RE2 a masa y la carga acoplada con Cout")
 
 Sus tres propiedades salen del híbrido-π con una resistencia R = RE2‖RL en el emisor (la misma cuenta del emisor sin desacoplar del capítulo 9):
 
@@ -194,14 +185,7 @@ La regla de las cadenas: **cada etapa debe tener una impedancia de entrada mucho
 
 La tercera: la base a masa para la señal (con un condensador de 10 µF del divisor a masa), la entrada por el emisor y la salida por el colector. Con la polarización del amplificador de referencia y sin CE:
 
-```text
-  vin --| Cin 100 uF |-- e --+-- Q1 emisor
-                             |       base -- b --+-- R1/R2 (polarización)
-                         [RE 1k]                 |
-                             |              | CB 10 uF |
-  masa ----------------------+-----------------+-- masa
-            colector: RC 4,7k a +9 V, Cout y RL 10k como siempre
-```
+![Esquema eléctrico del amplificador en base común, dibujado con el transistor Q1 (2N3904) de lado: el emisor a la izquierda, el colector a la derecha y la base abajo. Desde el terminal vin, el electrolítico Cin de 100 µF (positivo hacia el emisor) llega al emisor (e), y de e baja RE de 1 kΩ a masa. La base (b) va a masa por R2 de 10 kΩ y por el condensador CB de 10 µF, y a +9 V por R1 de 56 kΩ. El colector (c) va a +9 V por RC de 4,7 kΩ y, por el electrolítico Cout de 10 µF (positivo hacia c), al terminal out, con la carga RL de 10 kΩ a masa.](figures/10-common-base.svg "Base común: la señal entra por el emisor y CB fija la base en alterna")
 
 La señal de entrada mueve el emisor con la base quieta, así que v_be = −v_in: la corriente de colector es la misma g_m·v_in de siempre y la ganancia vale **+g_m·(RC‖RL‖r_o)**, igual que el emisor común pero sin invertir. La diferencia está en la entrada: toda la corriente de emisor sale de la fuente, así que Z_in = RE ‖ 1/g_m ≈ 37 Ω. Por eso el condensador de entrada es de 100 µF: con 10 µF, sus 16 Ω a 1 kHz serían comparables a la entrada.
 

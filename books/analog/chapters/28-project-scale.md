@@ -20,23 +20,7 @@ Repasa el puente y el amplificador de instrumentación (capítulo 26), el presup
 
 ## El circuito
 
-```text
-          5 V (AVCC)                 Ajuste de cero
-     +-------+-------+              5 V --[trimmer 10k]-- 0
-     |               |                        | cursor w
-  rojo: excit+    Rz 100k desde w ----------+
-     |               |                       |
-  [ célula ]  outp (verde) ---(+ A1) A1 o1 ---+--[R8 10k]-- np --[R10 82k]-- ref
-  [ 1 kg   ]  outn (blanco) --(+ A2) A2 o2    |   C10 220n entre np y ref
-     |                                        |                (+ A3)
-  negro: 0            o1 -[R5 47k]- f1 -[RG 1k]- f2 -[R6 47k]- o2
-                      (f1 = - A1, f2 = - A2)               A3 --- o3
-                                                            (- A3) = nm
-  o2 --[R7 10k]-- nm --[R9 82k || C9 220n]-- o3
-
-  ref: 5 V --[R11 91k]-- dr --[R12 10k]-- 0, C11 1u en dr, A4 seguidor -> ref
-  o3 --[R13 10k]-- adc (ADC0 del ATmega), C13 1u de adc a 0
-```
+![Esquema completo de la báscula. La célula de carga de 1 kg tiene el hilo rojo (excitación +) a 5 V de AVCC, el negro a masa, el verde en outp y el blanco en outn. Ajuste de cero: un trimmer de 10 kΩ va de 5 V a masa y su cursor w inyecta corriente en outp a través de Rz de 100 kΩ. Amplificador: outp entra por la entrada + de A1 y outn por la + de A2; la entrada − de A1 es f1 y la de A2, f2; RG de 1 kΩ va de f1 a f2, R5 de 47 kΩ de o1 (salida de A1) a f1 y R6 de 47 kΩ de o2 (salida de A2) a f2. o1 pasa por R8 de 10 kΩ al nodo np, entrada + de A3, y de np a ref están en paralelo R10 de 82 kΩ y C10 de 220 nF. o2 pasa por R7 de 10 kΩ al nodo nm, entrada − de A3, y de nm a la salida o3 están en paralelo R9 de 82 kΩ y C9 de 220 nF. o3 pasa por R13 de 10 kΩ al nodo adc, el pin ADC0 del ATmega, con C13 de 1 µF de adc a masa. Referencia: R11 de 91 kΩ de 5 V al nodo dr, R12 de 10 kΩ y C11 de 1 µF de dr a masa, y A4 como seguidor de dr, cuya salida es ref.](figures/28-scale-circuit.svg "La báscula: célula, ajuste de cero, amplificador de instrumentación filtrado y entrada del ADC")
 
 El primer MCP6002 lleva A1 y A2; el segundo, A3 y A4. La célula se alimenta de AVCC (medida **ratiométrica**, capítulo 26). El trimmer inyecta por Rz una pequeña corriente en `outp` que compensa los offsets y el desequilibrio de la célula **antes** de amplificar. C9 y C10 hacen del diferencial un paso bajo; R13 y C13 añaden otro polo y un depósito para el muestreo del ADC (capítulo 24).
 

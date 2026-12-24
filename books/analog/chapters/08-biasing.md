@@ -42,18 +42,7 @@ La solución clásica tiene dos ideas:
 
 Es el amplificador de referencia de esta parte:
 
-```text
-  +9 V ---+--------------+
-          |              |
-       [R1 56k]       [RC 4k7]
-          |              |
-          b              c
-          +-----|< Q1 (Q2N3904)
-          |        |
-       [R2 10k]    e
-          |     [RE 1k]
-  0 V ----+--------+
-```
+![Esquema eléctrico del amplificador de referencia en continua. De +9 V a 0 V, el divisor R1 de 56 kΩ y R2 de 10 kΩ, con su punto medio en la base (b) del transistor Q1, un Q2N3904. La resistencia RC de 4,7 kΩ va de +9 V al colector (c) y la resistencia RE de 1 kΩ va del emisor (e) a 0 V.](figures/08-divider-bias.svg "El amplificador de referencia: divisor R1-R2 en la base, RC en el colector y RE en el emisor")
 
 El cálculo a mano, con el **equivalente de Thévenin** de la base (capítulo 10 de *Circuitos*): el divisor visto desde la base es una fuente V_TH = V_CC·R2/(R1 + R2) con una resistencia R_TH = R1‖R2. La malla base-emisor da:
 

@@ -169,15 +169,7 @@ Las referencias: Vishay, *1N4148 Small Signal Fast Switching Diode*, documento 8
 
 El principio es el de cualquier trazador: una tensión variable empuja corriente a través de una resistencia de medida conocida y del componente; la corriente se calcula con la tensión en la resistencia.
 
-```text
-  +9 V ---+
-          |
-       [pot 10k]<---- cursor -----[ Rm ]----+---- a
-          |                                 |
-          |                              componente
-          |                                 |
-  0 V ----+---------------------------------+
-```
+![Esquema eléctrico del trazador para componentes de dos terminales. El potenciómetro pot de 10 kΩ va de +9 V a 0 V. Desde su cursor, la resistencia de medida Rm llega al nudo a, del que sale un terminal para medir; entre a y 0 V está el componente que se mide.](figures/07-tracer-two-terminal.svg "El cursor del potenciómetro empuja corriente por Rm y por el componente")
 
 Mide V_Rm y la tensión del componente, V_a. La corriente es I = V_Rm/Rm. Elige Rm según la corriente:
 
@@ -228,16 +220,7 @@ Porque no es una fuente de tensión ideal: tiene una resistencia dinámica, como
 
 Para el bipolar hacen falta dos resistencias de medida, una en la base y otra en el colector:
 
-```text
-  +9 V ---+--------------------------+
-          |                          |
-       [pot 10k]                  [ RC ]
-          | cursor                   |
-          +----[ RB ]---- b          c
-                          +---|< Q1 (2N3904)
-                               |
-  0 V -------------------------+ e
-```
+![Esquema eléctrico del trazador para el 2N3904. El potenciómetro pot de 10 kΩ va de +9 V a 0 V. Desde su cursor, la resistencia RB llega a la base (b) del transistor Q1, un 2N3904. La resistencia RC va de +9 V a su colector (c) y el emisor (e) va a 0 V.](figures/07-tracer-bjt.svg "Para el bipolar, RB mide la corriente de base y RC la de colector")
 
 Mide V_BE, V_RB y V_RC: I_B = V_RB/RB, I_C = V_RC/RC y β = I_C/I_B. Dos escalas:
 

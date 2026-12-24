@@ -115,20 +115,7 @@ Una señal lenta que cruza un umbral con un poco de ruido lo cruza varias veces:
 
 El **Schmitt inversor** con alimentación única: la señal entra por la inversora; un divisor R1 (a 5 V) y R2 (a masa) fija el umbral en la no inversora, y R3 de la salida a la no inversora lo desplaza. Con el MCP6002, cuya salida va de 25 mV a 4,975 V:
 
-```text
-                 5 V
-                  |
-                 R1 120k
-                  |
-          +-------+ p ---------+
-          |       |            |
-         R2      (+)           |
-        100k      MCP6002 ----+-- out
-          |      (−)          |
-         0 V      |          R3 1M
-                  in          |
-                              +--- (a p)
-```
+![Esquema del Schmitt inversor con el MCP6002. R1 de 120 kΩ va de 5 V al nodo p y R2 de 100 kΩ de p a masa; p es la entrada + del operacional. La señal in entra por la entrada −. R3 de 1 MΩ va de la salida out al nodo p.](figures/19-schmitt-inverting.svg "Schmitt inversor: R1 y R2 fijan el umbral y R3 lo desplaza con la salida")
 
 Los umbrales se calculan por superposición (capítulo 10 de *Circuitos*), con la misma función que usaste para el comparador del ATmega en el capítulo 17 de *Electrónica digital*:
 
@@ -218,15 +205,7 @@ Diecinueve cambios sin histéresis, uno con ella. La cuenta a mano explica el 19
 
 A veces la pregunta es si una tensión está **dentro** de un rango: la batería entre 3,0 y 4,2 V, la temperatura entre dos límites. El **comparador de ventana** usa dos comparadores: uno compara la señal con el límite superior (señal en la inversora) y otro con el inferior (señal en la no inversora). Con salidas de colector abierto unidas a un solo *pull-up*, la salida está alta solo si ninguno tira a masa, es decir, si la señal está entre los dos límites:
 
-```text
-   VH ---(+)                5 V
-          LM393 ---+         |
-   sig --(−)       |      pull-up
-                   +---------+---- dentro (alto = en rango)
-   sig --(+)       |
-          LM393 ---+
-   VL ---(−)
-```
+![Esquema del comparador de ventana con dos comparadores LM393. En el de arriba, el límite VH entra por la entrada + y la señal sig por la −; en el de abajo, sig entra por la + y el límite VL por la −. Las dos salidas, de colector abierto, están unidas en un mismo nodo, que una resistencia de pull-up lleva a 5 V y que es la salida «dentro», alta solo cuando la señal está en rango.](figures/19-window-comparator.svg "Comparador de ventana: la salida solo queda alta si ningún comparador tira a masa")
 
 Los dos límites salen de un mismo divisor de tres resistencias desde la referencia, de modo que se mueven juntos si la referencia cambia. Cada comparador puede llevar su propia histéresis, que aquí importa todavía más: la señal pasa cerca de dos umbrales.
 

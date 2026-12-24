@@ -20,27 +20,7 @@ Repasa la polarización (capítulo 8), la pequeña señal (capítulo 9), las imp
 
 ## El circuito
 
-```text
-  +9 V --+-----------+-------------------------+
-         |           |                         | c
-      [R1 56k]    [RC 4k7]                     |
-         |           | b1 ---------------------|< Q2 (2N3904)
-  C1 10µ |+       [RV 1k]                      | e2
- ent -||-+ b         | d1                   [RE2 2,2]
-         |          D1 ▼                       |
-         |           | d2                      +---- sal0 --||-- sal
-         |          D2 ▼                       |       +  CO 470µ |
-         |           | c                    [RE3 2,2]          [RL 32]
-         |           +--------+                | e3              |
-         |           | c      +----------------|< Q3 (2N3906)    |
-         +---------|< Q1 (2N3904)              | c               |
-         |           | e                       |                 |
-      [R2 10k]       +------+                  |                 |
-         |        [RE 1k] [RG 680]             |                 |
-         |           |      | x                |                 |
-         |           |   CE 100µ +             |                 |
-  0 V ---+-----------+------+------------------+-----------------+
-```
+![Esquema eléctrico del amplificador de auriculares, con una sola alimentación de +9 V. La entrada ent llega por el electrolítico C1 de 10 µF (positivo hacia la base) a la base (b) de Q1, un 2N3904, polarizada por R1 de 56 kΩ a +9 V y R2 de 10 kΩ a 0 V. Del emisor de Q1 (e) bajan RE de 1 kΩ a 0 V y, en otra rama, RG de 680 Ω hasta el nudo x y el electrolítico CE de 100 µF (positivo hacia x) a 0 V. El colector de Q1 (c) sube por el diodo D2 (nudo d2), el diodo D1 (nudo d1) y el trimmer RV de 1 kΩ hasta el nudo b1, y de b1 sube RC de 4,7 kΩ a +9 V; los dos diodos conducen hacia c. b1 va a la base del NPN Q2 (2N3904), con el colector a +9 V, y c a la base del PNP Q3 (2N3906), con el colector a 0 V. Del emisor de Q2 (e2) baja RE2 de 2,2 Ω hasta el nudo sal0, y de sal0 baja RE3 de 2,2 Ω hasta el emisor de Q3 (e3). De sal0 sale el electrolítico CO de 470 µF (positivo hacia sal0) hasta la salida sal, con la carga RL de 32 Ω a 0 V.](figures/14-headphone-amplifier.svg "El amplificador de auriculares: Q1 en emisor común y el push-pull Q2-Q3 en clase AB")
 
 Q1 es el amplificador de referencia: R1, R2, RC = 4,7 kΩ, RE = 1 kΩ y C1 = 10 µF, con su punto de trabajo de los capítulos 8 y 9. Hay dos variantes, dichas:
 

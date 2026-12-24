@@ -30,6 +30,8 @@ Un átomo de cada cinco millones multiplica los electrones libres por un millón
 
 Junta un trozo P y uno N. A un lado hay muchísimos huecos y al otro muchísimos electrones, y los portadores hacen lo que cualquier gas con distinta concentración: se **difunden**. Los electrones cruzan al lado P y se recombinan con huecos; los huecos cruzan al N. Pero al irse dejan atrás los átomos dopantes ionizados, fijos en la red: cargas positivas en el lado N junto a la unión, negativas en el lado P. Esa franja sin portadores libres es la **zona de agotamiento**.
 
+![Diagrama de una unión PN en equilibrio. A la izquierda, la región P, con huecos libres (círculos con un signo más); a la derecha, la región N, con electrones libres (puntos). En el centro, entre las dos, la zona de agotamiento, sin portadores libres: en su mitad del lado P hay iones fijos negativos y en su mitad del lado N, iones fijos positivos. Debajo, una flecha de los iones positivos a los negativos indica el campo eléctrico, de N a P, que empuja a los portadores al revés que la difusión (la deriva) y deja la tensión de contacto V_bi a través de la zona.](figures/02-pn-junction.svg "La unión PN: la zona de agotamiento, sus iones fijos y su campo")
+
 Las cargas fijas crean un campo eléctrico que empuja a los portadores en sentido contrario a la difusión: es la corriente de **deriva**. El equilibrio llega cuando las dos se compensan, con una diferencia de potencial a través de la zona, la **tensión de contacto** (o barrera de potencial):
 
 ```text

@@ -8,14 +8,7 @@ Verás la estructura MOS, el umbral, la ley cuadrática y la zona óhmica, la mo
 
 Un MOSFET de canal N de los sencillos es un bloque de silicio P (el **sustrato**) con dos islas N muy dopadas, la **fuente** y el **drenador**. Entre ellas, sobre la superficie, una capa finísima de óxido y encima un electrodo, la **puerta**: metal, óxido y semiconductor, de ahí el nombre.
 
-```text
-         fuente (S)    puerta (G)     drenador (D)
-            |        ===========          |
-         +--+--+   óxido aislante     +--+--+
-         | N++ |......canal N.........| N++ |
-         +-----+                      +-----+
-                   sustrato P (B)
-```
+![Corte esquemático de un MOSFET de canal N. Un bloque de sustrato P, con el terminal del sustrato (B) debajo. En su superficie, a los lados, dos islas N++: la de la izquierda es la fuente (S) y la de la derecha el drenador (D), cada una con su terminal encima. Entre ellas, sobre la superficie, una capa fina de óxido aislante y encima el electrodo de puerta, con el terminal G. Bajo el óxido, entre las dos islas, una franja discontinua marca dónde se forma el canal N cuando V_GS supera el umbral V_T.](figures/06-nmos-structure.svg "Un MOSFET de canal N: fuente y drenador N++ en un sustrato P, y la puerta sobre el óxido")
 
 Sin tensión en la puerta, entre fuente y drenador hay dos uniones PN espalda con espalda: no pasa corriente. Puerta y sustrato forman un condensador con el óxido como dieléctrico. Al hacer la puerta positiva:
 
@@ -253,18 +246,7 @@ Bipolar para ganancia y precisión; MOSFET cuando la fuente no puede dar corrien
 
 Vas a trazar la curva I_D–V_GS de un BS170 (o 2N7000; mira la hoja, el orden de patas cambia) con la pila de 9 V:
 
-```text
-  +9 V ---+--------------------+
-          |                    |
-       [Rtop 10k]          [RD 220]
-          |                    |
-          +---- pot 10k        d
-          |       |cursor      |
-          |       +--------- g |
-          |               M1 --+ (BS170)
-          |                    | s
-  0 V ----+--------------------+
-```
+![Esquema eléctrico para trazar la curva del BS170. De +9 V baja la resistencia Rtop de 10 kΩ en serie con el potenciómetro pot de 10 kΩ hasta 0 V. El cursor del potenciómetro va a la puerta (g) del MOSFET M1, un BS170. La resistencia RD de 220 Ω va de +9 V al drenador (d), y la fuente (s), unida al sustrato, va a 0 V.](figures/06-bs170-tracer.svg "El cursor del potenciómetro fija V_GS y RD limita la corriente de drenador")
 
 El cursor va de 0 a 4,5 V, suficiente para cualquier umbral de la hoja, y RD limita la corriente a unos 40 mA. Como la puerta no consume corriente, V_GS es la tensión del cursor (en la simulación, una fuente). Mide V_GS y la tensión en RD (I_D = V_RD/220 Ω):
 

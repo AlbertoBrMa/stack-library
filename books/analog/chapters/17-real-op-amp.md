@@ -227,6 +227,8 @@ Un **macromodelo** imita en los terminales las decenas de transistores de un ope
 7. `E2`, `R2`, `C2`: un buffer y un RC de 1 kΩ, el **segundo polo** en fp2. Es lo que quita margen de fase al seguidor (capítulo 18).
 8. `Eo`, `Ro`: la salida, una fuente ideal con 50 Ω en serie.
 
+![Diagrama de bloques del macromodelo de operacional del libro, de arriba abajo. Las entradas inp e inn llegan a «Entradas»: Rin de 10 MΩ entre inp e inn, e Iinp e Iinn, la corriente ib de cada patilla. De ahí, una flecha a «Bg: transconductancia», una fuente de corriente I = imax·tanh(gm·(vd + vos)/imax). Otra flecha al «Nodo n1: polo dominante», con C1 = Cc = 1 nF en paralelo con R1 = ro1 = avol/gm hacia mid; al lado, unidas a n1, las «Pinzas» Dh y Dl, que mantienen n1 entre vee + vlo y vcc − vhi. Otra flecha a «E2, R2 y C2: segundo polo», un buffer y un RC de 1 kΩ con su polo en fp2, y otra a «Eo y Ro: salida», una fuente ideal con 50 Ω en serie, que da out. Aparte, Bmid fija mid = (vcc + vee)/2 e Iq es el consumo de vcc a vee.](figures/17-macromodel.svg "El macromodelo del libro: de la transconductancia de entrada a la salida con 50 Ω")
+
 Las cuentas para las dos variantes:
 
 ```python

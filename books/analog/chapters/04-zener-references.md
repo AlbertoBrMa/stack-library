@@ -39,13 +39,7 @@ El de 5,1 V, el del libro, queda a ±1 mV/K en el peor caso. Eso es la mejor der
 
 El montaje clásico es una resistencia en serie desde una tensión mayor y el zener en paralelo con la carga. La resistencia fija una corriente total; el zener se queda con la que la carga no usa y, mientras le llegue la suficiente, mantiene la tensión casi constante:
 
-```text
-  ent o---[ R1 ]---+------+---- sal
-                   |      |
-                  DZ     RL
-          (cátodo arriba) |
-  0 V -------------+------+----
-```
+![Esquema eléctrico del regulador paralelo. Desde el terminal ent, la resistencia R1 de 270 Ω llega a la línea de salida, que termina en el terminal sal. Entre esa línea y la de 0 V están en paralelo el zener DZ de 5,1 V, con el cátodo arriba (hacia sal) y el ánodo a 0 V, y la carga RL.](figures/04-zener-regulator.svg "Regulador paralelo con zener: R1 en serie y DZ en paralelo con la carga")
 
 El diseño parte del caso peor: **tensión de entrada mínima con la carga máxima**, que es cuando menos corriente le queda al zener. Hay que dejarle una corriente mínima para que siga en la zona de ruptura: la hoja del BZX55 especifica su resistencia dinámica a 5 mA (como mucho 35 Ω) y en el codo, a 1 mA (como mucho 550 Ω); por debajo de 1 mA, la tensión cae deprisa. Para una pila de 9 V que se gastará hasta 7 V y una carga de hasta 5 mA:
 
@@ -252,16 +246,7 @@ Entre −20 y 80 °C, V_BE se mueve 177 mV y la suma, 1,2 mV: unas 10 ppm/K, cie
 
 El TL431 es una *bandgap* de 2,5 V con un amplificador y un transistor de salida en tres patas, que se usa como **zener programable**: absorbe corriente por el cátodo hasta que su patilla de referencia vale V_ref (TI, TL431, TL432, documento SLVS543S). Con un divisor desde el cátodo:
 
-```text
-            R3 (desde la alimentación)
-  ent o---[    ]---+--------+---- sal (cátodo, V_KA)
-                   |        |
-                   |       [R1]
-                TL431       |
-                (ref) ------+
-                   |       [R2]
-  0 V -------------+--------+----
-```
+![Esquema eléctrico del TL431 como zener ajustable. Desde el terminal ent, la resistencia R3 (que viene de la alimentación) llega al cátodo del TL431 y al terminal sal, donde está V_KA. El TL431 se dibuja como un zener con el cátodo arriba y el ánodo a 0 V, y con una tercera patilla, ref, a un lado. Desde sal baja el divisor R1 de 6,49 kΩ y R2 de 10 kΩ hasta 0 V, y el punto medio del divisor va a la patilla ref.](figures/04-tl431.svg "El TL431 con el divisor R1-R2 desde el cátodo hasta su patilla de referencia")
 
 ```text
 V_KA = V_ref · (1 + R1/R2) + I_ref · R1

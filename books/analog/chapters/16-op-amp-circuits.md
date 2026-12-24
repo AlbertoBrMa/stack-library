@@ -135,17 +135,7 @@ Con resistencias del 5 %, el modo común puede salir atenuado solo diez veces; d
 
 El diferencial carga al sensor (su entrada es de 10–20 kΩ) y cambiar su ganancia exige cambiar dos resistencias sin desemparejarlas. El **amplificador de instrumentación** de tres operacionales pone delante dos no inversores que comparten una sola resistencia R_g entre sus entradas inversoras. Por el cortocircuito virtual, la diferencia de entrada aparece entera sobre R_g; su corriente, (v₊ − v₋)/R_g, pasa también por las dos R_f, así que la diferencia entre las salidas de la primera etapa es (v₊ − v₋)·(1 + 2R_f/R_g). El **modo común**, en cambio, pasa por la primera etapa con ganancia 1: no circula corriente por R_g si las dos entradas suben a la vez. Después, el diferencial de ganancia 1 resta y refiere el resultado a v_ref:
 
-```text
-  v₊ --[+ XA]---+-- oa --[R7 10k]--+-- d --[+ XC]--+-- si
-       [- XA]   |                  [R8 10k]        |
-         na ----+[Rfa 10k]         ref     c -[- XC]
-         |                                 |       |
-       [Rg 1k]               ob --[R5 10k]-+-[R6 10k]
-         |                    |
-         nb ----+[Rfb 10k]    |
-       [- XB]   |             |
-  v₋ --[+ XB]---+-- ob -------+
-```
+![Esquema del amplificador de instrumentación de tres operacionales. v₊ entra por la entrada + de XA y v₋ por la entrada + de XB. La entrada − de XA es el nodo na y la de XB, el nodo nb; entre na y nb está Rg de 1 kΩ. Rfa de 10 kΩ va de la salida oa a na y Rfb de 10 kΩ de la salida ob a nb. En la segunda etapa, oa pasa por R7 de 10 kΩ al nodo d, la entrada + de XC, y R8 de 10 kΩ va de d a ref; ob pasa por R5 de 10 kΩ al nodo c, la entrada − de XC, y R6 de 10 kΩ va de c a la salida si.](figures/16-instrumentation-amp.svg "El amplificador de instrumentación: dos no inversores que comparten Rg y un diferencial")
 
 En la simulación anterior, con R_f = 10 kΩ y R_g = 1 kΩ, la ganancia es 1 + 20 = 21, y se cambia con una sola resistencia. La usarás para la báscula del capítulo 28. Sus límites con alimentación única: las salidas de la primera etapa son el modo común más y menos la diferencia amplificada, y las dos tienen que caber entre los raíles.
 

@@ -162,20 +162,7 @@ Con una fuente de 50 Ω (el generador directo) el polo de entrada se iría a dec
 
 Si el problema es que el colector de Q1 se mueve mucho, la cura es que no se mueva. Pon encima de Q1 un segundo transistor en **base común** (capítulo 10), con la base fija para la señal. El emisor de Q2 es una entrada de 1/g_m ≈ 38 Ω: la corriente de colector de Q1 entra por ahí sin apenas mover la tensión, y Q2 la entrega íntegra a RC. Q1 ve en su colector 38 Ω, así que su ganancia de tensión es de una vez (g_m·38 Ω ≈ 1) y su C_μ se multiplica por 2, no por 84. La ganancia total no cambia: la misma corriente g_m·v_in llega a la misma RC.
 
-```text
-                 +9 V
-                  |
-                [RC 4,7k]
-                  |
-         bc --|< Q2 (base común) ---- c ---| Cout |--- out
-         |        |
-    R3 47k / R4 22k, CB 10 uF a masa (bc ≈ 2,8 V)
-                  x  (≈ 2,2 V)
-                  |
-   in --| Cin |-- b --|< Q1 (emisor común, la polarización de siempre)
-                  |
-                  e -- RE 1k ‖ CE 100 uF -- masa
-```
+![Esquema eléctrico del cascodo. Abajo, Q1 en emisor común con la polarización de siempre: desde el terminal in, Cin de 10 µF llega a la base (b), con R1 de 56 kΩ a +9 V y R2 de 10 kΩ a masa; del emisor (e) bajan RE de 1 kΩ y, en paralelo, el electrolítico CE de 100 µF a masa. Encima, Q2 en base común: el colector de Q1 va al emisor de Q2 por el nudo x (unos 2,2 V). La base de Q2 (nudo bc, unos 2,8 V) está fijada por R3 de 47 kΩ a +9 V y R4 de 22 kΩ a masa, con el condensador CB de 10 µF a masa. El colector de Q2 (c) va a +9 V por RC de 4,7 kΩ y, por el electrolítico Cout de 10 µF, al terminal out, con RL de 10 kΩ a masa.](figures/11-cascode.svg "El cascodo: Q2 en base común encima de Q1 en emisor común")
 
 ```spice
 Cascodo con la polarización de referencia, fuentes de 1 y 10 kOhm

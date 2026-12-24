@@ -12,19 +12,7 @@ Casi toda etapa de sensor **multiplica** (ganancia) y **suma** (desplazamiento) 
 
 Una galga cambia su resistencia un 0,2 % como mucho: en un divisor, milivoltios encima de 2,5 V, y cualquier deriva de esos 2,5 V se confunde con la señal. El **puente de Wheatstone** los resta con otro divisor igual: su salida es la diferencia entre los dos puntos medios, cero en equilibrio.
 
-```text
-              Vexc
-          +----+----+
-          |         |
-        R(1-x)   R(1+x)
-          |         |
-  outp ---+         +--- outn
-          |         |
-        R(1+x)   R(1-x)
-          |         |
-          +----+----+
-               0
-```
+![Esquema del puente de Wheatstone completo. Vexc alimenta dos ramas que van a masa. En la izquierda, R(1 − x) va de Vexc al nodo outp y R(1 + x) de outp a masa. En la derecha, R(1 + x) va de Vexc al nodo outn y R(1 − x) de outn a masa. La salida es la diferencia entre outp y outn.](figures/26-wheatstone-bridge.svg "Puente completo: dos galgas estiradas, R(1 + x), y dos comprimidas, R(1 − x)")
 
 Con una sola resistencia activa (**cuarto de puente**), la salida es Vexc·x/(4 + 2x): casi lineal para x pequeña, pero no del todo. Con cuatro galgas, dos estiradas y dos comprimidas como en el dibujo (**puente completo**, lo que lleva una célula de carga), la salida es exactamente Vexc·x, cuatro veces más señal y sin error de linealidad del puente:
 
@@ -64,20 +52,7 @@ Con 5 V de excitación, la célula de 1 kg da 5 mV a plena carga: **5 µV por gr
 
 La salida del puente son milivoltios sobre 2,5 V de modo común, con unos 500 Ω en cada rama. Un diferencial de un operacional (capítulo 16) cargaría al puente con sus resistencias de entrada, que se sumarían a esos 500 Ω y desequilibrarían el rechazo del modo común. El **amplificador de instrumentación de tres operacionales** (capítulo 16) entra por dos entradas no inversoras, que no cargan, amplifica solo la diferencia, y su diferencial final quita el modo común y suma la referencia.
 
-```text
-  outp ---(+ A1) A1 --- o1 ---[R8 10k]--- np ---[R10 82k]--- ref
-          (- A1) = f1                      (+ A3)
-                  |                                     A3 --- sal
-               R5 47k                      (- A3)       |
-                  |                         |           |
-                 f1 --[RG 1k]-- f2          nm --[R9 82k]
-                                |           |
-               R6 47k                      [R7 10k]
-                  |                         |
-  outn ---(+ A2) A2 --- o2 -----------------+
-          (- A2) = f2
-  ref: divisor de 91 k y 10 k desde 5 V, con A4 de seguidor (0,495 V)
-```
+![Esquema del amplificador de instrumentación del puente. outp entra por la entrada + de A1 y outn por la entrada + de A2. La entrada − de A1 es el nodo f1 y la de A2, el nodo f2; RG de 1 kΩ va de f1 a f2, R5 de 47 kΩ de la salida o1 a f1 y R6 de 47 kΩ de la salida o2 a f2. o1 pasa por R8 de 10 kΩ al nodo np, la entrada + de A3, y R10 de 82 kΩ va de np a ref. o2 pasa por R7 de 10 kΩ al nodo nm, la entrada − de A3, y R9 de 82 kΩ va de nm a la salida sal. La referencia: R11 de 91 kΩ de 5 V al nodo dr y R12 de 10 kΩ de dr a masa; dr entra en A4, montado como seguidor, que da ref, 0,495 V.](figures/26-bridge-amplifier.svg "Instrumentación de tres operacionales con la referencia de 0,495 V del seguidor A4")
 
 La primera etapa tiene ganancia diferencial 1 + 2·R5/RG = 95 y ganancia 1 para el modo común; el diferencial, R9/R7 = 8,2. En total, 779: los 5 mV se convierten en 3,9 V sobre los 0,495 V de la referencia. Dos MCP6002 dan los cuatro operacionales. Los modelos del libro (capítulos 2, 5, 6 y 17), escritos en `modelos.lib`:
 

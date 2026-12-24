@@ -65,16 +65,7 @@ H(s) = ─────────────────        ω0: frecuenci
 
 La sección más usada es la **Sallen-Key** de ganancia unidad: el operacional como seguidor, dos resistencias en serie y dos condensadores, C2 a masa y C1 realimentado desde la salida.
 
-```text
-          R1          R2
- in ──/\/\/──┬──/\/\/──┬───────┐
-             x         p     ┌─┴──┐
-             │         C2    │ +  ├──┬── out
-             │         │   ┌─┤ −  │  │
-             │        mid  │ └────┘  │
-             │             └─────────┤
-             └──────────C1───────────┘
-```
+![Esquema de la sección Sallen-Key paso bajo de ganancia unidad. La entrada in pasa por R1 al nodo x y por R2 de x al nodo p, la entrada + del operacional. C2 va de p a mid, la masa virtual. La salida out está unida a la entrada −, como un seguidor, y C1 va de out al nodo x.](figures/22-sallen-key-lowpass.svg "Sallen-Key paso bajo: el operacional es un seguidor y C1 realimenta el nodo x")
 
 Cerca de `f0`, C1 devuelve al nodo `x` parte de la salida **en fase** y levanta la Q por encima del 0,5 que nunca supera un RC-RC pasivo. Del análisis nodal (capítulo 9 de *Circuitos*):
 
@@ -149,16 +140,7 @@ La otra variante clásica es la de **componentes iguales**: R1 = R2 = R, C1 = C2
 
 Para un paso banda se usa la **realimentación múltiple** (MFB): el operacional como inversor, con C1 del nodo `x` a la salida y R3 de la salida a la entrada inversora `n`.
 
-```text
-          ┌─────────────C1────────────┐
-          │                R3         │
- in ─R1───x───C2───n────/\/\/─────────┤
-          │        │   ┌────┐         │
-          R2       └───┤ −  │         │
-          │            │    ├─────────┴── out
-         mid   mid ────┤ +  │
-                       └────┘
-```
+![Esquema del paso banda de realimentación múltiple. La entrada in pasa por R1 al nodo x; R2 va de x a mid, la masa virtual, y C2 de x al nodo n, la entrada − del operacional. C1 va del nodo x a la salida out y R3 de out a n. La entrada + va a mid.](figures/22-mfb-bandpass.svg "Paso banda MFB: C1 y R3 son las dos realimentaciones desde la salida")
 
 Con los condensadores iguales, para una frecuencia central `f0`, una Q y una ganancia G en el centro (invertida), las resistencias se despejan una detrás de otra:
 

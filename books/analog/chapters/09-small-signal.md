@@ -59,13 +59,7 @@ Es decir, g_m ≈ 26,7 mS, r_π ≈ 8,6 kΩ y r_o ≈ 152 kΩ. La hoja de datos 
 
 Con esos tres elementos, el transistor se dibuja así para la señal:
 
-```text
-  base  b o----+-----------+              +-----------o c  colector
-               |           |              |     |
-              r_pi      v_be          g_m·v_be  r_o
-               |           |            (↓)     |
-  emisor e o---+-----------+--------------+-----+-----o e
-```
+![Esquema eléctrico del modelo híbrido-π. Entre el terminal de base (b) y la línea de emisor (e) está la resistencia r_π; la tensión en ella es v_be, con el positivo en la base. Entre el terminal de colector (c) y la línea de emisor están, en paralelo, una fuente de corriente controlada de valor g_m·v_be, con la flecha hacia abajo (la corriente entra por el colector y sale por el emisor), y la resistencia r_o. Las dos mitades solo comparten el emisor.](figures/09-hybrid-pi.svg "El modelo híbrido-π: r_π en la entrada, g_m·v_be y r_o en la salida")
 
 Es el **modelo híbrido-π**; a frecuencias altas se le añaden dos condensadores, C_π y C_μ, protagonistas del capítulo 11. Para usarlo, el resto del esquema se pasa a «pequeña señal» con dos reglas que salen de la superposición (capítulo 10 de *Circuitos*):
 
@@ -74,14 +68,7 @@ Es el **modelo híbrido-π**; a frecuencias altas se le añaden dos condensadore
 
 El amplificador de referencia queda así:
 
-```text
- vin o--+-------+--------+ b              c +-------+-------+--o vout
-        |       |        |                  |       |       |
-       R1      R2      r_pi            g_m·v_be  RC 4,7k  RL 10k
-       56k     10k       |                  |       |       |
-        |       |        | e (a masa por CE)|       |       |
- masa --+-------+--------+------------------+-------+-------+
-```
+![Esquema eléctrico del amplificador de referencia en pequeña señal. A la izquierda, entre el terminal vin y la masa, están en paralelo R1 de 56 kΩ, R2 de 10 kΩ y r_π; el nudo de arriba es la base (b), y el emisor (e) está a masa por CE. A la derecha, entre el colector (c) y la masa, están en paralelo la fuente de corriente controlada g_m·v_be (flecha hacia abajo), r_o, RC de 4,7 kΩ y RL de 10 kΩ; el nudo de arriba es la salida, vout.](figures/09-small-signal-amplifier.svg "El amplificador de referencia en pequeña señal: la fuente de 9 V y los condensadores, en cortocircuito")
 
 El emisor está a masa a través de CE, así que v_be = v_in y la corriente g_m·v_in cae por RC, RL y r_o en paralelo. Con el signo menos porque la corriente que entra en el colector hace bajar su tensión:
 
@@ -259,13 +246,7 @@ Los resultados se guardan en un vector del plot `const`, que sobrevive a cada nu
 
 Monta el amplificador de referencia del capítulo 8 y comprueba la ganancia. El problema práctico es la señal: un generador de funciones normal no da 5 mV limpios. Ponle detrás un **atenuador** de 100 a 1: 10 kΩ en serie y 100 Ω a masa. El generador, a 1 kHz y 1 V pico a pico; el atenuador deja unos 10 mV pico a pico en la entrada.
 
-```text
- generador ---[ Ra 10k ]---+--- in ---| Cin 10 uF |--- b (amplificador)
- (1 Vpp, 1 kHz)            |
-                       [ Rb 100 ]
-                           |
- masa ---------------------+---------------------------- masa
-```
+![Esquema eléctrico del atenuador. El generador (1 Vpp, 1 kHz), con un borne a masa, alimenta la resistencia Ra de 10 kΩ, que llega al nudo in. De in baja la resistencia Rb de 100 Ω a masa, y en serie sigue el condensador Cin de 10 µF hasta la base b del amplificador. La línea de masa sigue hasta la masa del amplificador.](figures/09-attenuator.svg "Atenuador 1:100 (Ra y Rb) entre el generador y la entrada del amplificador")
 
 Mide con el osciloscopio la entrada (`in`, sonda en ×1 o con el canal en la escala más sensible) y la salida sobre la carga de 10 kΩ, y el emisor. La simulación, con los 50 Ω del generador:
 
