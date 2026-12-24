@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 324" width="500" height="324" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="190" height="40" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="105" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">main</text>
+<rect x="10" y="76" width="190" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="105" y="96" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">libros.router</text>
+<rect x="10" y="142" width="190" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="105" y="162" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">libros.servicio</text>
+<rect x="10" y="208" width="190" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="105" y="228" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">libros.repositorio</text>
+<rect x="10" y="274" width="190" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="105" y="294" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">libros.modelos</text>
+<polyline points="105,50 105,68" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="105,76 100.5,67 109.5,67" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="105,116 105,134" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="105,142 100.5,133 109.5,133" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="105,182 105,200" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="105,208 100.5,199 109.5,199" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="105,248 105,266" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="105,274 100.5,265 109.5,265" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="300" y="43" width="190" height="40" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="395" y="63" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">config</text>
+<polyline points="200,30 250,30 250,55 292,55" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,55 291,59.5 291,50.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="200,96 270,96 270,71 292,71" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,71 291,75.5 291,66.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="395" y="109" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">config, db y dependencias</text>
+<text x="395" y="127" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">no importan nada de la app</text>
+<text x="395" y="167" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cada flecha: «importa a»</text>
+</svg>

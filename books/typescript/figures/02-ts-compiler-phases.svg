@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 622 284" width="622" height="284" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="22" width="64" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="42" y="44" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">texto</text>
+<rect x="150" y="22" width="76" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="188" y="44" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">tokens</text>
+<rect x="302" y="22" width="58" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="331" y="44" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">AST</text>
+<rect x="436" y="22" width="176" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="524" y="36" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">símbolos</text>
+<text x="524" y="53" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">+ grafo de flujo</text>
+<polyline points="74,44 142,44" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,44 141,48.5 141,39.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="112" y="30" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">scanner</text>
+<polyline points="226,44 294,44" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="302,44 293,48.5 293,39.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="264" y="30" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">parser</text>
+<polyline points="360,44 428,44" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="436,44 427,48.5 427,39.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="398" y="30" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">binder</text>
+<rect x="210" y="120" width="170" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="295" y="137" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">checker</text>
+<text x="295" y="154" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tipos, bajo demanda</text>
+<polyline points="524,66 524,145 388,145" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380,145 389,140.5 389,149.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="210" y="220" width="170" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="295" y="245" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">emitter</text>
+<polyline points="295,170 295,212" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="295,220 290.5,211 299.5,211" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="436" y="220" width="176" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="524" y="245" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">.js, .d.ts, .map</text>
+<polyline points="380,245 428,245" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="436,245 427,249.5 427,240.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+</svg>

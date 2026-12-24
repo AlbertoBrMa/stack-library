@@ -114,22 +114,7 @@ Si una tarea tarda más que un fotograma, ese fotograma se pierde; la API Long T
 
 Node ejecuta tu módulo principal y luego entra en el bucle de libuv, que da vueltas mientras haya algo pendiente. Cada vuelta recorre unas **fases**, cada una con su cola de *callbacks*:
 
-```text
-   ┌──────────────────────────┐
-┌─►│ timers                   │  setTimeout, setInterval vencidos
-│  ├──────────────────────────┤
-│  │ pending callbacks        │  algunos callbacks de E/S aplazados (errores de TCP…)
-│  ├──────────────────────────┤
-│  │ idle, prepare            │  uso interno
-│  ├──────────────────────────┤
-│  │ poll                     │  esperar E/S y ejecutar sus callbacks
-│  ├──────────────────────────┤
-│  │ check                    │  setImmediate
-│  ├──────────────────────────┤
-│  │ close callbacks          │  socket.on("close"), etc.
-│  └────────────┬─────────────┘
-└───────────────┘
-```
+![Diagrama de las fases de una vuelta del bucle de Node, de arriba abajo: timers (setTimeout y setInterval vencidos), pending callbacks (algunos callbacks de E/S aplazados, como errores de TCP), idle y prepare (uso interno), poll (esperar E/S y ejecutar sus callbacks), check (setImmediate) y close callbacks (socket.on("close"), etc.). Una flecha sale de la última fase y vuelve a timers: la siguiente vuelta.](figures/14-js-node-loop-phases.svg "Las fases de cada vuelta del bucle de libuv")
 
 En la fase **poll** el proceso duerme hasta que el sistema operativo (`epoll` en Linux, `kqueue` en macOS) avisa de datos en algún *socket* o vence el próximo temporizador. Es el `selector.select()` de asyncio.
 

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 370" width="554" height="370" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="104" y="10" width="180" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="194" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ana</text>
+<text x="194" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">instancia</text>
+<rect x="344" y="10" width="180" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="434" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Usuario</text>
+<text x="434" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">función constructora</text>
+<rect x="104" y="120" width="180" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="194" y="137" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Usuario.prototype</text>
+<text x="194" y="154" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">saluda, constructor</text>
+<rect x="344" y="120" width="180" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="434" y="137" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Function.prototype</text>
+<text x="434" y="154" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">call, apply, bind</text>
+<rect x="224" y="230" width="180" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="314" y="247" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Object.prototype</text>
+<text x="314" y="264" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">toString, hasOwnProperty…</text>
+<rect x="274" y="330" width="80" height="32" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="314" y="346" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">null</text>
+<polyline points="194,60 194,112" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="194,120 189.5,111 198.5,111" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="186" y="90" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">[[Prototype]]</text>
+<polyline points="434,60 434,112" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="434,120 429.5,111 438.5,111" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="442" y="90" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">[[Prototype]]</text>
+<polyline points="194,170 262.75,225" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="269,230 259.16,227.89 264.78,220.86" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="211.5" y="200" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">[[Prototype]]</text>
+<polyline points="434,170 365.25,225" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="359,230 363.22,220.86 368.84,227.89" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="416.5" y="200" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">[[Prototype]]</text>
+<polyline points="314,280 314,322" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="314,330 309.5,321 318.5,321" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="322" y="305" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">[[Prototype]]</text>
+<polyline points="344,50 263.23,114.98" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="257,120 261.19,110.85 266.83,117.86" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="310.5" y="95" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">.prototype</text>
+</svg>

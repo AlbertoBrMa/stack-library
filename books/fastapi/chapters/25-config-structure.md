@@ -238,11 +238,7 @@ El mecanismo está en el capítulo 17 de *Python por dentro*: `import main` crea
 
 La solución de fondo es que las importaciones vayan **en una sola dirección**:
 
-```text
-main  →  libros.router  →  libros.servicio  →  libros.repositorio  →  libros.modelos
-  ↓            ↓
-config ←───────┘  (config, db y dependencias no importan nada de la app)
-```
+![Diagrama de dependencias entre módulos, donde cada flecha significa «importa a». En una columna, de arriba abajo: main importa libros.router, que importa libros.servicio, que importa libros.repositorio, que importa libros.modelos. A la derecha, main y libros.router importan también config. Una nota aclara que config, db y las dependencias no importan nada de la app.](figures/25-import-direction.svg "Las importaciones van en una sola dirección")
 
 - **Nadie importa `main`.** Si un router necesita algo de la app, lo pide por `Depends` (la configuración) o por `request.state` (el estado que devolvió el lifespan con `yield`, capítulo 14).
 - Lo compartido (configuración, sesión, usuario actual) vive en módulos hoja como `config.py`, `db.py` o `dependencias.py`, que no importan routers.

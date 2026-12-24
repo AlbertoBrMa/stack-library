@@ -104,12 +104,7 @@ console.log(ana.constructor.name, ana.saluda()); // => Usuario soy Ana
 
 Cada función normal nace con un objeto `prototype` que solo tiene la propiedad `constructor`, apuntando de vuelta a la función. Así se escribían las «clases» antes de ES2015, y así siguen funcionando por debajo. El mapa completo, para una instancia:
 
-```text
-ana ──[[Prototype]]──▶ Usuario.prototype ──[[Prototype]]──▶ Object.prototype ──▶ null
-                           │  saluda, constructor                 toString, hasOwnProperty…
-Usuario ──[[Prototype]]──▶ Function.prototype ──▶ Object.prototype ──▶ null
-                               call, apply, bind
-```
+![Diagrama de las cadenas de prototipos. La instancia ana tiene como [[Prototype]] a Usuario.prototype, que guarda saluda y constructor; el [[Prototype]] de Usuario.prototype es Object.prototype, que guarda toString, hasOwnProperty…, y el de Object.prototype es null. La función constructora Usuario tiene como [[Prototype]] a Function.prototype, que guarda call, apply y bind, y cuyo [[Prototype]] es también Object.prototype. Una flecha discontinua, marcada .prototype, va de Usuario a Usuario.prototype: es una propiedad normal de la función, no su [[Prototype]].](figures/08-js-prototype-chain.svg "Las cadenas de prototipos de ana y de Usuario")
 
 ## Qué es `class` en realidad
 

@@ -8,13 +8,7 @@ Recorrerás las fases del compilador con salidas reales, verás cómo arma el *p
 
 El compilador de TypeScript tiene una arquitectura clásica, la misma en la 6 (escrita en TypeScript, en el repositorio microsoft/TypeScript) y en la 7 (escrita en Go, en microsoft/typescript-go, donde cada fase es un paquete con su nombre: `internal/scanner`, `internal/parser`, `internal/binder`, `internal/checker`…):
 
-```text
-texto ──scanner──▶ tokens ──parser──▶ AST ──binder──▶ símbolos + grafo de flujo
-                                                          │
-                                       checker ◀──────────┘  (tipos, bajo demanda)
-                                          │
-                                       emitter ──▶ .js, .d.ts, .map
-```
+![Diagrama de las fases del compilador. El texto pasa por el scanner y se convierte en tokens; los tokens pasan por el parser y se convierten en el AST; el AST pasa por el binder, que produce los símbolos y el grafo de flujo. De ahí, una flecha lleva al checker, que calcula los tipos bajo demanda; del checker, otra lleva al emitter, que escribe los ficheros .js, .d.ts y .map.](figures/02-ts-compiler-phases.svg "Las fases del compilador de TypeScript")
 
 - El **scanner** (analizador léxico) parte el texto en *tokens*.
 - El **parser** construye con ellos el **AST**, el árbol de sintaxis.

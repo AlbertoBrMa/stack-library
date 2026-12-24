@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 298" width="492" height="298" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="48" y="12" width="170" height="42" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="62" y="33" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">timers</text>
+<text x="232" y="33" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">setTimeout, setInterval vencidos</text>
+<rect x="48" y="54" width="170" height="42" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="62" y="75" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pending callbacks</text>
+<text x="232" y="67" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">algunos callbacks de E/S aplazados</text>
+<text x="232" y="83" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">(errores de TCP…)</text>
+<rect x="48" y="96" width="170" height="42" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="62" y="117" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">idle, prepare</text>
+<text x="232" y="117" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">uso interno</text>
+<rect x="48" y="180" width="170" height="42" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="62" y="201" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">check</text>
+<text x="232" y="201" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">setImmediate</text>
+<rect x="48" y="222" width="170" height="42" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="62" y="243" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">close callbacks</text>
+<text x="232" y="243" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">socket.on("close"), etc.</text>
+<rect x="48" y="138" width="170" height="42" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="62" y="159" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">poll</text>
+<text x="232" y="159" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">esperar E/S y ejecutar sus callbacks</text>
+<polyline points="133,264 133,284 22,284 22,33 38,33" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="46,33 37,37.5 37,28.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="143" y="284" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">siguiente vuelta</text>
+</svg>

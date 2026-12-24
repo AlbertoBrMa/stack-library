@@ -52,21 +52,7 @@ SQLAlchemy existe para tapar esos huecos sin esconder el SQL. Esa es su filosof�
 
 SQLAlchemy son dos librerías, una encima de otra:
 
-```text
-┌─────────────────────────────── ORM ───────────────────────────────┐
-│ Session (unidad de trabajo, mapa de identidad)  ·  mapper         │
-│ DeclarativeBase / Mapped / relationship  ·  carga de relaciones   │
-└────────────────────────────────┬──────────────────────────────────┘
-                                 │ genera sentencias Core y las ejecuta
-┌─────────────────────────────── Core ──────────────────────────────┐
-│ Lenguaje de expresiones SQL: select(), insert(), text(), tstring()│
-│ Metadatos y tipos: MetaData, Table, Column, TypeEngine            │
-│ Engine · Connection · Pool · Result                               │
-│ Dialecto: compilador SQL, tipos, aislamiento, errores             │
-└────────────────────────────────┬──────────────────────────────────┘
-                                 │ cursor.execute(sql, parámetros)
-                          driver DBAPI (sqlite3, psycopg…)
-```
+![Diagrama de capas. Arriba, el ORM: Session (unidad de trabajo, mapa de identidad) y el mapper; DeclarativeBase, Mapped, relationship y la carga de relaciones. Una flecha baja del ORM a Core: el ORM genera sentencias Core y las ejecuta. Core contiene el lenguaje de expresiones SQL (select(), insert(), text(), tstring()), los metadatos y tipos (MetaData, Table, Column, TypeEngine), Engine, Connection, Pool y Result, y el dialecto (compilador SQL, tipos, aislamiento y errores). Otra flecha baja de Core al driver DBAPI (sqlite3, psycopg…), con la llamada cursor.execute(sql, parámetros).](figures/10-sqlalchemy-layers.svg "Las dos mitades de SQLAlchemy y el driver debajo")
 
 **Core** es todo lo que no sabe nada de tus clases: describe tablas (`Table`), construye sentencias como objetos Python (`select(usuarios).where(...)`), las compila al SQL del dialecto, gestiona conexiones y devuelve filas. **El ORM** se apoya en Core: traduce tus clases a tablas, guarda los cambios de tus objetos y, cuando hace falta, genera sentencias Core y las ejecuta por una `Connection`.
 
@@ -120,10 +106,7 @@ Una regla de lectura: si un problema aparece igual con `conn.execute(select(tabl
 
 La URL de conexión decide dos cosas distintas:
 
-```text
-postgresql+psycopg://ana:secreto@db.example.com:5432/tienda
-└─dialecto─┘ └driver┘ └─usuario y contraseña─┘ └host:puerto┘ └base┘
-```
+![La URL postgresql+psycopg://ana:secreto@db.example.com:5432/tienda partida en sus piezas: postgresql es el dialecto; psycopg, después del signo más, el driver; ana:secreto, después de ://, el usuario y la contraseña; db.example.com:5432, después de la arroba, el host y el puerto; y tienda, después de la barra, la base de datos.](figures/10-database-url.svg "Las partes de una URL de conexión")
 
 - El **dialecto** sabe qué SQL entiende la base de datos: cómo se escribe un `LIMIT`, qué tipos existen, cómo se consultan las tablas del catálogo, qué niveles de aislamiento hay.
 - El **driver** es el módulo DBAPI que habla el protocolo: `psycopg`, `psycopg2`, `asyncpg`, `pg8000`… Cada combinación dialecto + driver es una clase de SQLAlchemy.

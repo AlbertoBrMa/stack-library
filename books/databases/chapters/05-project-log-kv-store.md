@@ -27,13 +27,7 @@ Almacen("pagos.log", fsync=True)          # cada poner y cada borrar esperan al 
 
 Cada registro tiene este formato, con los enteros sin signo de 32 bits en *little endian*:
 
-```text
-+-----------+--------------+--------------+----------------+-----------------+
-| crc (4 B) | len_clave(4) | len_valor(4) | clave (UTF-8)  | valor (bytes)   |
-+-----------+--------------+--------------+----------------+-----------------+
-  crc = zlib.crc32(len_clave + len_valor + clave + valor)
-  len_valor = 0xFFFFFFFF  ->  lápida (borrado), sin bytes de valor
-```
+![Diagrama del formato de un registro, de izquierda a derecha: crc (4 bytes, desde el byte 0), len_clave (4 bytes, desde el 4), len_valor (4 bytes, desde el 8), clave en UTF-8 (desde el byte 12, de longitud variable) y valor en bytes (desde 12 + len_clave, de longitud variable). Los tres primeros campos forman la cabecera de 12 bytes. El crc cubre todo lo que va detrás de él, de len_clave al final del valor: crc = zlib.crc32(len_clave + len_valor + clave + valor). Un len_valor de 0xFFFFFFFF marca una lápida (un borrado), sin bytes de valor.](figures/05-log-record.svg "El formato de cada registro del log")
 
 La cabecera ocupa 12 bytes. Un registro de `poner("usuario:1", b"Ana")` ocupa 12 + 9 + 3 = 24 bytes. El *checksum* cubre todo lo que va detrás de él, así que un byte cambiado en cualquier parte del registro lo invalida.
 

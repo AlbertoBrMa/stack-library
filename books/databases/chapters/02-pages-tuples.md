@@ -67,12 +67,7 @@ Y ningún fichero pasa de 1 GB: una tabla de 12 GB son doce «segmentos», `1638
 
 Una página tiene una estructura fija (`src/include/storage/bufpage.h`). Empieza con una **cabecera** de 24 bytes, seguida de un *array* de **punteros de línea** (`ItemId`, 4 bytes cada uno) que crece hacia el final. Las **tuplas** se colocan desde el final hacia el principio, y el hueco libre queda en medio:
 
-```text
-0         24              pd_lower          pd_upper                      8192
-+---------+-----+-----+-----+------------------+---------+---------+---------+
-| cabecera| lp1 | lp2 | lp3 |  espacio libre   | tupla 3 | tupla 2 | tupla 1 |
-+---------+-----+-----+-----+------------------+---------+---------+---------+
-```
+![Diagrama de una página de 8.192 bytes, de izquierda a derecha: la cabecera (bytes 0 a 24), los punteros de línea lp1, lp2 y lp3 (desde el byte 24 hasta pd_lower, que vale 36), el espacio libre en medio y las tuplas desde pd_upper, que vale 8.056, hasta el final: tupla 3 en 8.056, tupla 2 en 8.104 y tupla 1 en 8.144, hasta el byte 8.192. Dos flechas dentro del espacio libre indican que los punteros crecen hacia la derecha y las tuplas hacia la izquierda. Debajo, cada puntero de línea apunta a su tupla: lp1 a la tupla 1, lp2 a la tupla 2 y lp3 a la tupla 3.](figures/02-heap-page.svg "Una página de la tabla productos, con sus tres tuplas")
 
 `get_raw_page` lee la página (del *buffer pool* o del disco) y `page_header` descodifica su cabecera:
 

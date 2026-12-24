@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 392" width="560" height="392" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="540" height="94" rx="10" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="22" y="29" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">ORM</text>
+<text x="22" y="61" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Session (unidad de trabajo, mapa de identidad) · mapper</text>
+<text x="22" y="83" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">DeclarativeBase / Mapped / relationship · carga de relaciones</text>
+<polyline points="280,104 280,142" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,150 275.5,141 284.5,141" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="290" y="127" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">genera sentencias Core y las ejecuta</text>
+<rect x="10" y="150" width="540" height="138" rx="10" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="2"/>
+<text x="22" y="169" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">Core</text>
+<text x="22" y="201" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Lenguaje de expresiones SQL: select(), insert(), text(), tstring()</text>
+<text x="22" y="223" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Metadatos y tipos: MetaData, Table, Column, TypeEngine</text>
+<text x="22" y="245" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Engine · Connection · Pool · Result</text>
+<text x="22" y="267" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Dialecto: compilador SQL, tipos, aislamiento, errores</text>
+<polyline points="280,288 280,326" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,334 275.5,325 284.5,325" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="290" y="311" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">cursor.execute(sql, parámetros)</text>
+<rect x="130" y="334" width="300" height="48" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="280" y="350" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Driver DBAPI</text>
+<text x="280" y="367" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sqlite3, psycopg…</text>
+</svg>
