@@ -9,7 +9,7 @@ Repasa el puente y el amplificador de instrumentación (capítulo 26), el presup
 
 ## Lo que necesitas
 
-- Una **célula de carga de barra de 1 kg** (1,0 ± 0,15 mV/V, unos 1000 Ω, según las fichas genéricas del capítulo 26), con su soporte.
+- Una **célula de carga de barra de 1 kg** (1,0 ± 0,15 mV/V, unos 1000 Ω, como la TAL220F del capítulo 26), con su soporte.
 - **Dos MCP6002**.
 - **Resistencias al 1 %**, de película metálica: 47 kΩ (×2), 1 kΩ, 10 kΩ (×3), 82 kΩ (×2), 91 kΩ y 100 kΩ. Las seis primeras fijan la ganancia: si puedes, mide las parejas y empareja las más parecidas.
 - Un **trimmer multivuelta de 10 kΩ** (de 15 o 25 vueltas) para el ajuste de cero.
@@ -97,7 +97,7 @@ Ro no out {rout}
 .ends OPAMP
 * Valores típicos de las hojas de datos (un amplificador del encapsulado doble).
 .subckt LM358 inp inn vcc vee out
-X1 inp inn vcc vee out OPAMP avol=100k gbw=0.7meg sr=0.3meg fp2=1.4meg vos=2m ib=-20n
+X1 inp inn vcc vee out OPAMP avol=100k gbw=0.7meg sr=0.3meg fp2=1.4meg vos=3m ib=-20n
 + vhi=1.5 vlo=0.005 iq=0.35m
 .ends LM358
 .subckt MCP6002 inp inn vcc vee out

@@ -55,7 +55,7 @@ Una cadena ideal es una recta por el origen: lectura = k·magnitud. Los errores 
 - **No linealidad**: la de la célula (0,05 % del fondo de escala, capítulo 26) y la INL del ADC.
 - **Ruido** y **cuantificación** (escalones de 5/1024 V).
 - **Referencia**: aquí no cuenta, porque la medida es ratiométrica (capítulo 26).
-- **Deriva térmica**, **envejecimiento** y **fluencia** (*creep*: la célula cede bajo carga mantenida, de 0,05 a 0,1 % del fondo de escala en unos minutos según las fichas genéricas).
+- **Deriva térmica**, **envejecimiento** y **fluencia** (*creep*: la célula cede bajo carga mantenida, ±0,05 % del fondo de escala en 3 minutos en la hoja de la TAL221 de HT Sensor Technology, ±0,1 % en 30 minutos en la de la TAL220F).
 
 Offset y ganancia son errores de la recta, y **una calibración de dos puntos los quita del todo**, sean del tamaño que sean. La no linealidad, el ruido y la cuantificación no se calibran con dos puntos. Las derivas se calibran solo en el momento de calibrar: luego vuelven.
 

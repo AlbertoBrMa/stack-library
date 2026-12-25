@@ -61,7 +61,7 @@ Ro no out {rout}
 .ends OPAMP
 * Valores típicos de las hojas de datos (un amplificador del encapsulado doble).
 .subckt LM358 inp inn vcc vee out
-X1 inp inn vcc vee out OPAMP avol=100k gbw=0.7meg sr=0.3meg fp2=1.4meg vos=2m ib=-20n
+X1 inp inn vcc vee out OPAMP avol=100k gbw=0.7meg sr=0.3meg fp2=1.4meg vos=3m ib=-20n
 + vhi=1.5 vlo=0.005 iq=0.35m
 .ends LM358
 .subckt MCP6002 inp inn vcc vee out
@@ -93,14 +93,14 @@ R7 p3 0 91k
 X3 p3 n3 vcc vee out3 OPAMP ib=-20n
 .control
 op
-print v(out1)  $ => 199,8 mV
+print v(out1)  $ => 300,7 mV
 print v(out2)  $ => -20 mV
 print v(out3)  $ => 0 V ±0,001
 .endc
 .end
 ```
 
-El no inversor da los 2 mV de offset del modelo por 101, menos 2 mV que aporta IB al salir por R1‖R2. Tu chip tendrá otro offset entre −7 y +7 mV: la simulación dice cómo se propaga, no cuánto vale. En el inversor, 20 nA por 1 MΩ son −20 mV; con la compensación, casi cero. En el modelo las dos corrientes son idénticas y la cancelación es perfecta; en el chip queda IOS·Rf, 50 mV en el peor caso. Con el MCP6002 nada de esto importa salvo con resistencias de gigaohmios (un fotodiodo, capítulo 26).
+El no inversor da los 3 mV de offset del modelo por 101, menos 2 mV que aporta IB al salir por R1‖R2. Tu chip tendrá otro offset entre −7 y +7 mV: la simulación dice cómo se propaga, no cuánto vale. En el inversor, 20 nA por 1 MΩ son −20 mV; con la compensación, casi cero. En el modelo las dos corrientes son idénticas y la cancelación es perfecta; en el chip queda IOS·Rf, 50 mV en el peor caso. Con el MCP6002 nada de esto importa salvo con resistencias de gigaohmios (un fotodiodo, capítulo 26).
 
 ## Ganancia en lazo abierto y GBW
 
@@ -183,14 +183,14 @@ op
 let il = v(o4)/100
 print v(o1)  $ => 3,51 V
 print v(o2)  $ => 4 V
-print v(o3)  $ => 12 mV
+print v(o3)  $ => 13 mV
 print v(o4)  $ => 3,32 V
 print il  $ => 33,2 mA
 .endc
 .end
 ```
 
-El LM358 se queda en 3,5 V; el MCP6002 sigue a los 4 V; abajo, el LM358 sigue 10 mV (más sus 2 mV de offset). En la última línea el modelo miente: con 100 Ω, el MCP6002 simulado da 33 mA, porque su salida es una fuente ideal con 50 Ω en serie; la hoja da ±23 mA típicos de cortocircuito a 5,5 V. Para 100 Ω hace falta una etapa de salida (capítulo 13).
+El LM358 se queda en 3,5 V; el MCP6002 sigue a los 4 V; abajo, el LM358 sigue 10 mV (más sus 3 mV de offset). En la última línea el modelo miente: con 100 Ω, el MCP6002 simulado da 33 mA, porque su salida es una fuente ideal con 50 Ω en serie; la hoja da ±23 mA típicos de cortocircuito a 5,5 V. Para 100 Ω hace falta una etapa de salida (capítulo 13).
 
 El **CMRR** dice cuánto cambia el offset cuando las entradas se mueven juntas: 80 dB típicos y 65 mínimos en el LM358, 76 y 60 en el MCP6002. 60 dB son 1 mV de offset por voltio de modo común: en un seguidor, un 0,1 % de error de ganancia. El **PSRR** es lo mismo frente a la alimentación: 100 dB típicos (65 mínimos) en el LM358, 86 dB en el MCP6002. 100 mV de rizado de un cargador USB con 65 dB son 56 µV en la entrada: nada a ganancia 1, 56 mV a ganancia 1000. Los dos empeoran con la frecuencia.
 
@@ -201,7 +201,7 @@ La **corriente de salida** del LM358 es de 30 mA típicos dando, con 15 V; pero 
 | Parámetro | LM358 (hoja) | Modelo | MCP6002 (hoja) | Modelo |
 |---|---|---|---|---|
 | Alimentación | 3 a 30 V | — | 1,8 a 6,0 V | — |
-| Offset | 3 mV típ., 7 máx. | 2 mV | ±4,5 mV máx. | 0 |
+| Offset | 3 mV típ., 7 máx. | 3 mV | ±4,5 mV máx. | 0 |
 | Polarización | −20 nA típ., −250 máx. | −20 nA | ±1 pA típ. | 1 pA |
 | Entrada en modo común | V− a V+ − 1,5 V | sin límite | VSS − 0,3 a VDD + 0,3 V | sin límite |
 | Ganancia en lazo abierto | 100 dB típ., 88 mín. | 100 dB | 112 dB típ., 88 mín. | 112 dB |
@@ -212,7 +212,7 @@ La **corriente de salida** del LM358 es de 30 mA típicos dando, con 15 V; pero 
 | Consumo por amplificador | 350 µA típ. | 0,35 mA | 100 µA típ. | 0,1 mA |
 | Margen de fase (seguidor) | no lo da | 65,5° | 90° típ. (60 pF) | 65,5° |
 
-El modelo reproduce los típicos salvo el offset del LM358, que es el típico del LM358A (da igual: el de tu chip será otro), y el margen de fase del MCP6002, más pesimista que el de Microchip (capítulo 18). La regla práctica: a 5 V o 3,3 V, MCP6002; con ±9 V, LM358. **Nunca alimentes el MCP6002 con dos pilas de 9 V**: su máximo absoluto es 7 V.
+El modelo reproduce los típicos (el offset del LM358 es solo el típico: el de tu chip será otro) salvo el margen de fase del MCP6002, más pesimista que el de Microchip (capítulo 18). La regla práctica: a 5 V o 3,3 V, MCP6002; con ±9 V, LM358. **Nunca alimentes el MCP6002 con dos pilas de 9 V**: su máximo absoluto es 7 V.
 
 ## El macromodelo del libro, línea a línea
 
@@ -244,14 +244,14 @@ print(macromodelo(100e3, 0.7e6, 0.3e6))  # => {'gm_mS': 4.398, 'imax_uA': 300.0,
 print(macromodelo(400e3, 1e6, 0.6e6))  # => {'gm_mS': 6.283, 'imax_uA': 600.0, 'ro1_Mohm': 63.66, 'fp1_Hz': 2.5, 'lineal_mV': 95.5}
 ```
 
-`lineal_mV` es imax/gm: la tensión diferencial a partir de la cual la entrada se satura y manda el *slew rate*, unas decenas de milivoltios. El LM358 en lazo abierto, con su offset anulado por −2 mV en la entrada:
+`lineal_mV` es imax/gm: la tensión diferencial a partir de la cual la entrada se satura y manda el *slew rate*, unas decenas de milivoltios. El LM358 en lazo abierto, con su offset anulado por −3 mV en la entrada:
 
 ```spice
 Lazo abierto del LM358
 .include modelos.lib
 Vcc vcc 0 15
 Vee vee 0 -15
-Vin inp 0 dc -2m ac 1
+Vin inp 0 dc -3m ac 1
 X1 inp 0 vcc vee out LM358
 .control
 ac dec 50 0.1 10meg

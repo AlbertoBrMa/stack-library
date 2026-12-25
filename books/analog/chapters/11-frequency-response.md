@@ -79,7 +79,7 @@ Ro no out {rout}
 .ends OPAMP
 * Valores típicos de las hojas de datos (un amplificador del encapsulado doble).
 .subckt LM358 inp inn vcc vee out
-X1 inp inn vcc vee out OPAMP avol=100k gbw=0.7meg sr=0.3meg fp2=1.4meg vos=2m ib=-20n
+X1 inp inn vcc vee out OPAMP avol=100k gbw=0.7meg sr=0.3meg fp2=1.4meg vos=3m ib=-20n
 + vhi=1.5 vlo=0.005 iq=0.35m
 .ends LM358
 .subckt MCP6002 inp inn vcc vee out

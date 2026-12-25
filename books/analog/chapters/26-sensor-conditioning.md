@@ -44,7 +44,7 @@ Lo que más importa en la práctica: la salida es **proporcional a la excitació
 
 Una **galga extensiométrica** es una pista metálica en zigzag pegada a una pieza. Si la pieza se estira, la pista se alarga y se estrecha, y su resistencia sube: ΔR/R = GF·ε, con ε la deformación relativa y GF el **factor de galga**, alrededor de 2 en las metálicas. Con 1000 µε (1 mm por metro), 0,2 %: 2 Ω en una galga de 1000 Ω.
 
-Una **célula de carga** de barra, la de las básculas de cocina, es un bloque de aluminio con cuatro galgas cableadas en puente completo. Se especifica en **mV/V**: milivoltios de salida por voltio de excitación a la carga nominal. Las fichas genéricas que he consultado para células de barra de 1 kg dan **1,0 ± 0,15 mV/V**, no linealidad de 0,03 a 0,05 % del fondo de escala, desequilibrio de cero de ±0,1 mV/V, resistencia de entrada de unos 1000 Ω y excitación de 3 a 10 V. Los cuatro hilos suelen ser rojo y negro (excitación) y verde y blanco (salida), pero no hay un estándar: identifícalos con el óhmetro (unos 1000 Ω entre los de cada pareja, unos 750 Ω en cruz).
+Una **célula de carga** de barra, la de las básculas de cocina, es un bloque de aluminio con cuatro galgas cableadas en puente completo. Se especifica en **mV/V**: milivoltios de salida por voltio de excitación a la carga nominal. Como referencia, la TAL220F de HT Sensor Technology (la familia de células de barra que venden las tiendas de electrónica para estos montajes) da en su hoja, para 1 a 3 kg, **1,0 ± 0,15 mV/V**, no linealidad de ±0,05 % del fondo de escala, fluencia de ±0,1 % en 30 minutos, resistencia de entrada de 1050 ± 100 Ω y de salida de 1000 ± 10 Ω, y excitación de 3 a 10 V; la SC616C de 1 kg de Sensor and Control da lo mismo en sensibilidad y no linealidad y un desequilibrio de cero de ±0,1 mV/V. Las dos hojas ponen los hilos rojo y negro (excitación) y verde y blanco (salida), pero no hay un estándar entre fabricantes: identifícalos con el óhmetro (unos 1000 Ω entre los de cada pareja, unos 750 Ω en cruz).
 
 Con 5 V de excitación, la célula de 1 kg da 5 mV a plena carga: **5 µV por gramo**. Y los 5 V sobre 1000 Ω disipan 25 mW en las galgas, que se calientan (capítulo 27).
 
@@ -92,7 +92,7 @@ Ro no out {rout}
 .ends OPAMP
 * Valores típicos de las hojas de datos (un amplificador del encapsulado doble).
 .subckt LM358 inp inn vcc vee out
-X1 inp inn vcc vee out OPAMP avol=100k gbw=0.7meg sr=0.3meg fp2=1.4meg vos=2m ib=-20n
+X1 inp inn vcc vee out OPAMP avol=100k gbw=0.7meg sr=0.3meg fp2=1.4meg vos=3m ib=-20n
 + vhi=1.5 vlo=0.005 iq=0.35m
 .ends LM358
 .subckt MCP6002 inp inn vcc vee out
@@ -302,7 +302,7 @@ En el cuarto de puente, la resistencia que cambia está en un divisor cuya corri
 <details class="ej" markdown="1">
 <summary>2. Diseña la ganancia para un termopar K que mida de 0 a 250 °C en el ADC del ATmega</summary>
 
-Unos 10,2 mV a 250 °C (41 µV/°C × 250; para el diseño final, la tabla del NIST). Para 4 V, G ≈ 390: una primera etapa de 95 y un diferencial de 39 kΩ/10 kΩ dan 371 y unos 3,8 V. Pero el offset del MCP6002 (más de 100 °C) obliga a ajustar el cero o a usar un operacional de precisión, y el ATmega tiene que medir la temperatura de las bornas (una NTC en otro canal) para compensar la unión fría.
+Con 41 µV/°C, unos 10,2 mV a 250 °C; la tabla del NIST da 10,153 mV, porque la pendiente no es constante. Para 4 V, G ≈ 390: una primera etapa de 95 y un diferencial de 39 kΩ/10 kΩ dan 371 y unos 3,8 V. Pero el offset del MCP6002 (más de 100 °C) obliga a ajustar el cero o a usar un operacional de precisión, y el ATmega tiene que medir la temperatura de las bornas (una NTC en otro canal) para compensar la unión fría.
 </details>
 
 <details class="ej" markdown="1">
