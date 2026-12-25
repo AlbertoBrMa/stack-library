@@ -1,5 +1,6 @@
 ---
 import ChapterKeys from "../components/ChapterKeys.astro";
+import { url } from "../lib/paths";
 import "../styles/base.css";
 
 interface Props {
@@ -20,6 +21,8 @@ const accentStyle = accent ? `--accent: ${accent};` : undefined;
     <meta name="color-scheme" content="light dark" />
     <meta name="description" content={description} />
     <title>{title}</title>
+    <link rel="icon" href={url("favicon.svg")} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={url("apple-touch-icon.png")} />
   </head>
   <body>
     <slot />
