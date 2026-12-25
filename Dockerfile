@@ -15,6 +15,7 @@ RUN npm ci
 COPY astro.config.mjs tsconfig.json ./
 COPY src ./src
 COPY books ./books
+COPY public ./public
 ARG BASE_PATH=/
 ENV BASE_PATH=${BASE_PATH}
 ARG PUBLIC_FIREBASE_CONFIG=""
