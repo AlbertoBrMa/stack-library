@@ -41,8 +41,8 @@ jobs:
         env:
           LIBRO_PG_DSN: postgresql://postgres:libro@127.0.0.1:55433/libro
       # Los ejemplos de C se compilan y se ejecutan con GCC y con Clang.
-      - run: python tools/check_examples_c.py gcc books/computer/chapters/*.md books/os/chapters/*.md books/digital/chapters/*.md
-      - run: python tools/check_examples_c.py clang books/computer/chapters/*.md books/os/chapters/*.md books/digital/chapters/*.md
+      - run: python tools/check_examples_c.py gcc books/computer/chapters/*.md books/os/chapters/*.md books/digital/chapters/*.md books/power/chapters/*.md
+      - run: python tools/check_examples_c.py clang books/computer/chapters/*.md books/os/chapters/*.md books/digital/chapters/*.md books/power/chapters/*.md
       - run: npm ci
       # Los ejemplos de JavaScript se ejecutan con el mismo Node que genera la web.
       - run: node tools/check_examples_js.ts node books/javascript/chapters/*.md
@@ -76,8 +76,8 @@ jobs:
           git clone https://github.com/buserror/simavr.git /opt/simavr
           git -C /opt/simavr checkout 56ceb63de7a9529f24eddd3f5114c6a38fb3a1ae
           make -C /opt/simavr build-simavr RELEASE=1
-      - run: python tools/check_examples_spice.py ngspice books/circuits/chapters/*.md books/digital/chapters/*.md books/analog/chapters/*.md
-      - run: python tools/check_examples_avr.py /opt/simavr books/digital/chapters/*.md books/analog/chapters/*.md
+      - run: python tools/check_examples_spice.py ngspice books/circuits/chapters/*.md books/digital/chapters/*.md books/analog/chapters/*.md books/power/chapters/*.md
+      - run: python tools/check_examples_avr.py /opt/simavr books/digital/chapters/*.md books/analog/chapters/*.md books/power/chapters/*.md
 
   deploy:
     needs: [build, electronics]
