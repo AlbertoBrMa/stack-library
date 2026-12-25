@@ -1,7 +1,7 @@
 ---
 // Un ala de la biblioteca (software, electrónica): su cabecera y su propia pared de muebles, para
 // que sus áreas no compartan fila con las de otra ala.
-import { countEntries, plural } from "../lib/library";
+import { describeCounts } from "../lib/library";
 import type { Wing } from "../lib/shelves";
 import Shelf from "./Shelf.astro";
 import "../styles/wing.css";
@@ -15,16 +15,12 @@ interface Props {
 
 const { wing, number, firstAreaIndex } = Astro.props;
 const headingId = `${wing.id}-title`;
-const counts = countEntries(wing.areas.flatMap((area) => area.series));
-const detail = [plural(counts.books, "libro", "libros")];
-if (counts.planned > 0) {
-  detail.push(plural(counts.planned, "previsto", "previstos"));
-}
+const detail = describeCounts(wing.areas.flatMap((area) => area.series));
 ---
 
 <section class="wing" id={wing.id} aria-labelledby={headingId}>
   <header class="wing-head">
-    <p class="wing-kicker"><span aria-hidden="true">{String(number).padStart(2, "0")}</span> {detail.join(" · ")}</p>
+    <p class="wing-kicker"><span aria-hidden="true">{String(number).padStart(2, "0")}</span> {detail}</p>
     <h2 id={headingId}>{wing.name}</h2>
     {wing.description && <p class="wing-text">{wing.description}</p>}
   </header>

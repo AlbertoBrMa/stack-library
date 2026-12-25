@@ -1,5 +1,5 @@
 ---
-import { countEntries, plural } from "../lib/library";
+import { describeCounts } from "../lib/library";
 import type { Wing } from "../lib/shelves";
 
 interface Props {
@@ -13,12 +13,7 @@ const groups = wings.map((wing) => ({
   name: wing.name,
   items: wing.areas.map((area) => {
     index += 1;
-    const counts = countEntries(area.series);
-    const detail = [plural(counts.books, "libro", "libros")];
-    if (counts.planned > 0) {
-      detail.push(plural(counts.planned, "previsto", "previstos"));
-    }
-    return { id: area.id, name: area.name, index: String(index).padStart(2, "0"), detail: detail.join(" · ") };
+    return { id: area.id, name: area.name, index: String(index).padStart(2, "0"), detail: describeCounts(area.series) };
   }),
 }));
 ---

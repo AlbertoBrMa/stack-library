@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { countEntries, describeProgress, libraryTotals, pickMostRecent, plural } from "../src/lib/library";
+import { countEntries, describeCounts, describeProgress, libraryTotals, pickMostRecent, plural } from "../src/lib/library";
 
 describe("describeProgress", () => {
   it("dice «Sin empezar» si no hay nada leído o el libro está vacío", () => {
@@ -55,5 +55,13 @@ describe("countEntries", () => {
     const series = [{ entries: [{ kind: "book" as const }, { kind: "planned" as const }] }, { entries: [{ kind: "book" as const }] }];
     expect(countEntries(series)).toEqual({ books: 2, planned: 1 });
     expect(countEntries([])).toEqual({ books: 0, planned: 0 });
+  });
+
+  it("describe publicados y previstos, sin previstos si no hay", () => {
+    const book = { kind: "book" as const };
+    const planned = { kind: "planned" as const };
+    expect(describeCounts([{ entries: [book, planned, planned] }])).toBe("1 libro · 2 previstos");
+    expect(describeCounts([{ entries: [book, book] }])).toBe("2 libros");
+    expect(describeCounts([{ entries: [planned] }])).toBe("0 libros · 1 previsto");
   });
 });

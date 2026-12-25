@@ -64,3 +64,13 @@ export function countEntries(series: { entries: { kind: "book" | "planned" }[] }
   const books = entries.filter((entry) => entry.kind === "book").length;
   return { books, planned: entries.length - books };
 }
+
+/** «3 libros · 4 previstos» (sin la parte de previstos si no hay ninguno). */
+export function describeCounts(series: { entries: { kind: "book" | "planned" }[] }[]): string {
+  const counts = countEntries(series);
+  const parts = [plural(counts.books, "libro", "libros")];
+  if (counts.planned > 0) {
+    parts.push(plural(counts.planned, "previsto", "previstos"));
+  }
+  return parts.join(" · ");
+}
