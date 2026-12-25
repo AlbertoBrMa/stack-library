@@ -77,3 +77,8 @@ def test_ladder_sans_notes_are_muted() -> None:
     found = next(t for t in parse(svg).iter(f"{SVG}text") if t.text == "(espera)")
     assert "mute" in (found.get("fill") or "")
     assert found.get("font-family") is None
+
+
+def test_ladder_without_actors_says_so() -> None:
+    with pytest.raises(ValueError, match="al menos un participante"):
+        ladder([], [])

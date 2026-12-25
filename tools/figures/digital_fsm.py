@@ -4,7 +4,7 @@ import math
 from collections.abc import Sequence
 from dataclasses import dataclass
 
-from figures.style import ARROW_LENGTH, BG, INK, MUTE, PLAIN, SMALL_SIZE, STROKE, Tone
+from figures.style import ARROW_LENGTH, INK, MUTE, PLAIN, SMALL_SIZE, STROKE, Tone, text_width
 from figures.svg import Canvas, Point, TextStyle, arrow_head, num, shorten
 
 LINE_HEIGHT = 15
@@ -87,9 +87,9 @@ def draw_state(canvas: Canvas, state: State) -> None:
 def draw_label(canvas: Canvas, x: float, y: float, label: str) -> None:
     """Etiqueta en letra pequeña sobre un fondo del color de la página, para que tape la línea."""
     lines = label.split("\n")
-    width = max(len(line) for line in lines) * SMALL_SIZE * 0.58 + 2 * LABEL_PAD
+    width = max(text_width(line, SMALL_SIZE) for line in lines) + 2 * LABEL_PAD
     height = len(lines) * LINE_HEIGHT + LABEL_PAD
-    canvas.rect(x - width / 2, y - height / 2, width, height, tone=Tone(BG, BG), radius=3, width=0)
+    canvas.backdrop(x - width / 2, y - height / 2, width, height, radius=3)
     top = y - (len(lines) - 1) * LINE_HEIGHT / 2
     for i, line in enumerate(lines):
         canvas.text(x, top + i * LINE_HEIGHT, line, TextStyle(size=SMALL_SIZE, color=INK))
@@ -122,6 +122,10 @@ def state_diagram(
         missing |= {initial} - by_name.keys()
     if missing:
         msg = f"transiciones hacia estados que no existen: {', '.join(sorted(missing))}"
+        raise ValueError(msg)
+    loops = sorted({t.src for t in transitions if t.src == t.dst})
+    if loops:
+        msg = f"las transiciones de un estado a sí mismo no se saben dibujar: {', '.join(loops)}"
         raise ValueError(msg)
     canvas = Canvas(width, height)
     for item in transitions:

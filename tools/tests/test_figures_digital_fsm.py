@@ -56,3 +56,8 @@ def test_unknown_states_are_reported() -> None:
         state_diagram(100, 100, [State("A", 50, 50)], [Transition("A", "FANTASMA")])
     with pytest.raises(ValueError, match="B"):
         state_diagram(100, 100, [State("A", 50, 50)], [], initial="B")
+
+
+def test_self_loops_are_rejected_instead_of_drawn_as_a_point() -> None:
+    with pytest.raises(ValueError, match="a sí mismo no se saben dibujar: A"):
+        state_diagram(100, 100, [State("A", 50, 50)], [Transition("A", "A")])

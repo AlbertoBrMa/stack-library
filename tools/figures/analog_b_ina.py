@@ -13,7 +13,8 @@ from dataclasses import dataclass
 import schemdraw.elements as elm
 from schemdraw.util import Point
 
-SMALL = 12
+from figures.style import SMALL_SIZE
+
 MICRO = "\N{MICRO SIGN}"
 GAP = 5.0  # distancia vertical entre las salidas de A2 (arriba) y A1 (abajo)
 
@@ -29,7 +30,7 @@ class InaPoints:
 
 def ref_symbol(at: Point, name: str = "ref") -> None:
     """La tensión de referencia como símbolo de masa de señal con su nombre."""
-    elm.GroundSignal().theta(0).at(at).label(name, loc="right", fontsize=SMALL)
+    elm.GroundSignal().theta(0).at(at).label(name, loc="right", fontsize=SMALL_SIZE)
 
 
 def first_stage(origin: Point) -> tuple[Point, Point, Point, Point]:
@@ -40,15 +41,15 @@ def first_stage(origin: Point) -> tuple[Point, Point, Point, Point]:
     a1.label("A1", loc="center", ofst=(-0.5, 0))
     elm.Line().left(0.5).at(a2.in1)
     elm.Line().down(0.7)
-    f2 = elm.Dot().label("f2", loc="left", fontsize=SMALL)
+    f2 = elm.Dot().label("f2", loc="left", fontsize=SMALL_SIZE)
     elm.Line().left(0.5).at(a1.in1)
     elm.Line().up(0.7)
-    f1 = elm.Dot().label("f1", loc="left", fontsize=SMALL)
+    f1 = elm.Dot().label("f1", loc="left", fontsize=SMALL_SIZE)
     elm.Resistor().down().at(f2.center).to(f1.center).label("RG\n1 kΩ", loc="top")
     elm.Line().right(0.6).at(a2.out)
-    o2 = elm.Dot().label("o2", loc="top", fontsize=SMALL)
+    o2 = elm.Dot().label("o2", loc="top", fontsize=SMALL_SIZE)
     elm.Line().right(0.6).at(a1.out)
-    o1 = elm.Dot().label("o1", loc="bottom", fontsize=SMALL)
+    o1 = elm.Dot().label("o1", loc="bottom", fontsize=SMALL_SIZE)
     elm.Resistor().right().at(f2.center).tox(o2.center).label("R6  47 kΩ", loc="bottom")
     elm.Line().up().toy(o2.center)
     elm.Resistor().right().at(f1.center).tox(o1.center).label("R5  47 kΩ")
@@ -75,9 +76,9 @@ def difference_stage(o2: Point, o1: Point, out_name: str, *, filtered: bool) -> 
     a3 = elm.Opamp(leads=True).right().at(Point((o2.x + 5.4, mid))).anchor("center")
     a3.label("A3", loc="center", ofst=(-0.5, 0))
     elm.Line().left(0.8).at(a3.in1)
-    nm = elm.Dot().label("nm", loc="bottom", ofst=(-0.3, 0), fontsize=SMALL)
+    nm = elm.Dot().label("nm", loc="bottom", ofst=(-0.3, 0), fontsize=SMALL_SIZE)
     elm.Line().left(0.8).at(a3.in2)
-    np_ = elm.Dot().label("np", loc="top", ofst=(-0.3, 0), fontsize=SMALL)
+    np_ = elm.Dot().label("np", loc="top", ofst=(-0.3, 0), fontsize=SMALL_SIZE)
     top = Point((nm.center.x, o2.y))
     elm.Line().up().at(nm.center).toy(o2.y)
     elm.Resistor().left().tox(o2.x).label("R7  10 kΩ")
@@ -112,7 +113,7 @@ def reference(origin: Point, *, filtered: bool) -> None:
     """R11 y R12 desde 5 V (0,495 V en dr) y el seguidor A4, que da ref."""
     elm.Vdd().theta(0).at(origin).label("5 V")
     elm.Resistor().down().at(origin).length(2.0).label("R11\n91 kΩ", loc="top")
-    dr = elm.Dot().label("dr", loc="top", ofst=(0.35, 0), fontsize=SMALL)
+    dr = elm.Dot().label("dr", loc="top", ofst=(0.35, 0), fontsize=SMALL_SIZE)
     elm.Resistor().down().length(2.0).label("R12\n10 kΩ", loc="top")
     elm.Ground().theta(0)
     node = dr.center
@@ -127,7 +128,7 @@ def reference(origin: Point, *, filtered: bool) -> None:
     elm.Line().right(0.5).at(a4.out)
     out = elm.Dot()
     elm.Line().right(0.6)
-    elm.Dot(open=True).label("ref (0,495 V)", loc="right", fontsize=SMALL)
+    elm.Dot(open=True).label("ref (0,495 V)", loc="right", fontsize=SMALL_SIZE)
     elm.Line().left(0.4).at(a4.in1)
     elm.Line().down(1.0)
     elm.Line().right().tox(out.center)

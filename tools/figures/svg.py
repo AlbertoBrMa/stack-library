@@ -8,6 +8,7 @@ from xml.sax.saxutils import escape, quoteattr
 from figures.style import (
     ARROW_HALF_WIDTH,
     ARROW_LENGTH,
+    BG,
     FONT_SIZE,
     INK,
     MONO,
@@ -76,6 +77,10 @@ class Canvas:
             f'<rect x="{num(x)}" y="{num(y)}" width="{num(w)}" height="{num(h)}" rx="{num(radius)}"'
             f' fill="{tone.fill}" stroke="{tone.stroke}" stroke-width="{num(width)}"{dash}/>'
         )
+
+    def backdrop(self, x: float, y: float, w: float, h: float, *, radius: float) -> None:
+        """Recuadro del color del fondo, sin borde: tapa las líneas que cruzan un texto."""
+        self.rect(x, y, w, h, tone=Tone(BG, BG), radius=radius, width=0)
 
     def line(
         self, points: Sequence[Point], *,

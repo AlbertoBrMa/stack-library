@@ -9,28 +9,27 @@ sentidos o destacados.
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field
 
+from figures.sequence import HEAD_HEIGHT, draw_head, draw_lifeline
 from figures.style import (
-    ACCENT,
-    BG,
     BLUE,
     FONT_SIZE,
     INK,
     MUTE,
     PAD,
     SMALL_SIZE,
-    Tone,
     text_width,
 )
 from figures.svg import Canvas, TextStyle
 
 ROW = 34
 DETAIL_ROW = 16
-HEAD_HEIGHT = 36
 HEAD_DETAIL_HEIGHT = 50
 NOTE_GAP = 10
 LABEL_LIFT = 10
 DETAIL_DROP = 12
 BACK_PAD = 3
+DIVIDER_PAD = 6
+DIVIDER_HEIGHT = 18
 
 
 @dataclass(frozen=True)
@@ -94,6 +93,9 @@ def layout(
     actors: Sequence[Actor], steps: Sequence[Step], spacing: float, head_width: float,
 ) -> Layout:
     names = [a.name for a in actors]
+    if not names:
+        msg = "el diagrama necesita al menos un participante"
+        raise ValueError(msg)
     for step in steps:
         used = list(step.notes)
         if step.arrow:
@@ -122,24 +124,15 @@ def ladder(
     height = top + PAD / 2 + sum(s.height for s in steps) + PAD
     canvas = Canvas(plan.width, height)
     for actor in cast:
-        draw_head(canvas, actor, plan.xs[actor.name], head_width, plan.head_height)
-        canvas.line([(plan.xs[actor.name], top), (plan.xs[actor.name], height - PAD)],
-                    color=MUTE, dashed=True)
+        x = plan.xs[actor.name]
+        draw_head(canvas, x, actor.name, width=head_width, height=plan.head_height,
+                  detail=actor.detail)
+        draw_lifeline(canvas, x, top, height - PAD)
     y = top + PAD / 2
     for step in steps:
         draw_step(canvas, plan, cast, step, y)
         y += step.height
     return canvas.render()
-
-
-def draw_head(canvas: Canvas, actor: Actor, x: float, width: float, height: float) -> None:
-    canvas.rect(x - width / 2, PAD, width, height, tone=ACCENT)
-    if not actor.detail:
-        canvas.text(x, PAD + height / 2, actor.name, TextStyle(weight="600"))
-        return
-    canvas.text(x, PAD + height / 2 - 8, actor.name, TextStyle(weight="600"))
-    detail = TextStyle(size=SMALL_SIZE, color=MUTE)
-    canvas.text(x, PAD + height / 2 + 10, actor.detail, detail)
 
 
 def draw_step(
@@ -166,9 +159,9 @@ def draw_divider(
 ) -> None:
     x1, x2 = plan.xs[actors[0].name], plan.xs[actors[-1].name]
     canvas.line([(x1, y), (x2, y)], color=MUTE, dashed=True)
-    w = text_width(text, SMALL_SIZE) + 2 * 6
+    w = text_width(text, SMALL_SIZE) + 2 * DIVIDER_PAD
     middle = (x1 + x2) / 2
-    canvas.rect(middle - w / 2, y - 9, w, 18, tone=Tone(BG, BG), radius=3, width=0)
+    canvas.backdrop(middle - w / 2, y - DIVIDER_HEIGHT / 2, w, DIVIDER_HEIGHT, radius=3)
     canvas.text(middle, y, text, TextStyle(size=SMALL_SIZE, color=MUTE, italic=True))
 
 
@@ -190,6 +183,5 @@ def backed_text(canvas: Canvas, x: float, y: float, text: str, style: TextStyle)
     if not text:
         return
     w = text_width(text, style.size, mono=style.mono) + 2 * BACK_PAD
-    canvas.rect(x - w / 2, y - style.size / 2 - 1, w, style.size + 2, tone=Tone(BG, BG),
-                radius=2, width=0)
+    canvas.backdrop(x - w / 2, y - style.size / 2 - 1, w, style.size + 2, radius=2)
     canvas.text(x, y, text, style)

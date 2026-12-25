@@ -31,14 +31,29 @@ def sequence(actors: Sequence[str], messages: Sequence[Message], *, spacing: flo
     xs = {name: PAD + HEAD_WIDTH / 2 + i * spacing for i, name in enumerate(actors)}
     bottom = canvas.height - PAD
     for name, x in xs.items():
-        canvas.line([(x, PAD + HEAD_HEIGHT), (x, bottom)], color=MUTE, dashed=True)
-        canvas.rect(x - HEAD_WIDTH / 2, PAD, HEAD_WIDTH, HEAD_HEIGHT, tone=ACCENT)
-        canvas.text(x, PAD + HEAD_HEIGHT / 2, name, TextStyle(weight="600"))
+        draw_lifeline(canvas, x, PAD + HEAD_HEIGHT, bottom)
+        draw_head(canvas, x, name, width=HEAD_WIDTH, height=HEAD_HEIGHT)
     y = PAD + HEAD_HEIGHT + STEP / 2 + 6
     for message in messages:
         draw_message(canvas, xs[message.source], xs[message.target], y, message)
         y += STEP + message.slant
     return canvas.render()
+
+
+def draw_head(
+    canvas: Canvas, x: float, name: str, *, width: float, height: float, detail: str = "",
+) -> None:
+    """Caja del participante, arriba, con su nombre y, si lo hay, un detalle debajo."""
+    canvas.rect(x - width / 2, PAD, width, height, tone=ACCENT)
+    if not detail:
+        canvas.text(x, PAD + height / 2, name, TextStyle(weight="600"))
+        return
+    canvas.text(x, PAD + height / 2 - 8, name, TextStyle(weight="600"))
+    canvas.text(x, PAD + height / 2 + 10, detail, TextStyle(size=SMALL_SIZE, color=MUTE))
+
+
+def draw_lifeline(canvas: Canvas, x: float, top: float, bottom: float) -> None:
+    canvas.line([(x, top), (x, bottom)], color=MUTE, dashed=True)
 
 
 def draw_message(canvas: Canvas, x1: float, x2: float, y: float, message: Message) -> None:
