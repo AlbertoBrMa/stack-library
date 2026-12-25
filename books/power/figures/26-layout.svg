@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="14" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Mal: el lazo caliente es grande</text>
+<rect x="20" y="30" width="600" height="176" rx="8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<polygon points="80,56 275,56 275,180 80,180" fill="var(--blue-bg, #e8f0f7)" stroke="none" stroke-linejoin="round"/>
+<polyline points="80,56 275,56 275,180 80,180 80,56" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="178" y="118" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">lazo caliente</text>
+<rect x="60" y="90" width="40" height="56" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="80" y="118" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cin</text>
+<rect x="240" y="60" width="56" height="40" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="268" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">M1</text>
+<rect x="240" y="136" width="56" height="36" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="268" y="154" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">D1</text>
+<rect x="380" y="92" width="90" height="46" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="425" y="115" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">L</text>
+<rect x="520" y="88" width="44" height="56" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="542" y="116" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cout</text>
+<polyline points="80,90 80,70 240,70" fill="none" stroke="var(--yel, #b8890b)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="296,80 330,80 330,115 380,115" fill="none" stroke="var(--yel, #b8890b)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330,115 330,154 296,154" fill="none" stroke="var(--yel, #b8890b)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470,115 520,115" fill="none" stroke="var(--yel, #b8890b)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="240,160 80,160 80,146" fill="none" stroke="var(--yel, #b8890b)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="542,144 542,166 342,166 342,140" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="342" cy="140" r="3" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<text x="372" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la realimentación pasa junto a sw</text>
+<polyline points="160,168 160,200" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="166" y="196" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">ranura en el plano</text>
+<text x="330" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">sw</text>
+<text x="20" y="244" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Bien: Cin, M1 y D1 en un triángulo apretado</text>
+<rect x="20" y="260" width="600" height="176" rx="8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<polygon points="150,302 232,302 232,380 150,380" fill="var(--blue-bg, #e8f0f7)" stroke="none" stroke-linejoin="round"/>
+<text x="191" y="402" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">lazo caliente mínimo</text>
+<rect x="140" y="318" width="30" height="48" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="155" y="342" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cin</text>
+<rect x="186" y="292" width="50" height="36" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="211" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">M1</text>
+<rect x="186" y="356" width="50" height="34" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="211" y="373" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">D1</text>
+<polygon points="240,326 290,326 290,358 240,358" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="265" y="312" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">sw</text>
+<rect x="300" y="319" width="90" height="46" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="345" y="342" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">L</text>
+<rect x="440" y="314" width="44" height="56" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="462" y="342" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cout</text>
+<polyline points="155,318 155,310 186,310" fill="none" stroke="var(--yel, #b8890b)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,366 155,373 186,373" fill="none" stroke="var(--yel, #b8890b)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="236,310 252,310 252,326" fill="none" stroke="var(--yel, #b8890b)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="236,373 252,373 252,358" fill="none" stroke="var(--yel, #b8890b)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290,342 300,342" fill="none" stroke="var(--yel, #b8890b)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,342 440,342" fill="none" stroke="var(--yel, #b8890b)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="462,314 462,280 590,280" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="586" y="294" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">realimentación desde Cout,</text>
+<text x="586" y="310" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">lejos de sw</text>
+<text x="400" y="416" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">plano de masa continuo; la vuelta del lazo, justo debajo</text>
+</svg>

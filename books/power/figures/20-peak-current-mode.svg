@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="30" width="110" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="75" y="47" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Reloj</text>
+<text x="75" y="64" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100 kHz</text>
+<rect x="190" y="30" width="110" height="80" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="245" y="54" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Biestable RS</text>
+<text x="245" y="71" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">S: enciende</text>
+<text x="245" y="87" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">R: apaga</text>
+<polyline points="130,55 182,55" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190,55 181,59.5 181,50.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="178" y="45" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">S</text>
+<rect x="350" y="40" width="110" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="405" y="57" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Driver</text>
+<text x="405" y="74" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de lado alto</text>
+<polyline points="300,65 342,65" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="350,65 341,69.5 341,60.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="318" y="55" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Q</text>
+<rect x="510" y="30" width="150" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="585" y="49" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Buck</text>
+<text x="585" y="66" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">MOSFET P de Vin a sw,</text>
+<text x="585" y="82" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">diodo y bobina</text>
+<polyline points="460,65 502,65" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="510,65 501,69.5 501,60.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="660,65 668,65" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="676,65 667,69.5 667,60.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="640" y="118" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">Vout</text>
+<rect x="500" y="160" width="166" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="583" y="177" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Sensor de corriente</text>
+<text x="583" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Ri = 0,5 V/A: v_i</text>
+<polyline points="585,100 583.27,152" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="583,160 578.8,150.86 587.8,151.15" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<circle cx="420" cy="185" r="14" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="420" y="185" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">+</text>
+<polyline points="500,185 442,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="434,185 443,180.5 443,189.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="370" y="240" width="100" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="420" y="249" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Rampa</text>
+<text x="420" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">se reinicia</text>
+<text x="420" y="282" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">con el reloj</text>
+<polyline points="420,240 420,207" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="420,199 424.5,208 415.5,208" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="210" y="160" width="140" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="280" y="177" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Comparador</text>
+<text x="280" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">v_i + rampa &gt; vc</text>
+<polyline points="406,185 358,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="350,185 359,180.5 359,189.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="190" y="240" width="120" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="250" y="257" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Máscara</text>
+<text x="250" y="274" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">200 ns al empezar</text>
+<polyline points="280,240 280,210" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="252,160 252,118" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="252,110 256.5,119 247.5,119" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="238" y="128" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">R</text>
+<rect x="20" y="150" width="140" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="169" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Amplificador</text>
+<text x="90" y="186" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de error: Vout/2</text>
+<text x="90" y="202" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">frente a Vref</text>
+<polyline points="160,185 202,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="210,185 201,189.5 201,180.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="185" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">vc</text>
+<polyline points="650,100 650,370 90,370 90,228" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90,220 94.5,229 85.5,229" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

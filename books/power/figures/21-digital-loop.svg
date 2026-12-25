@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="30" y="120" width="450" height="200" rx="10" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="42" y="139" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">ATmega328P</text>
+<rect x="120" y="30" width="150" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="195" y="52" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Driver</text>
+<text x="195" y="69" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de lado alto (cap. 8)</text>
+<rect x="330" y="30" width="170" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="415" y="52" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Buck de referencia</text>
+<text x="415" y="69" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">12 V a 5 V, 1 A</text>
+<polyline points="270,60 322,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="330,60 321,64.5 321,55.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="500,60 668,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="676,60 667,64.5 667,55.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="560" y="48" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Vout</text>
+<rect x="520" y="150" width="140" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="590" y="167" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Divisor 10k/10k</text>
+<text x="590" y="184" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Vout / 2</text>
+<polyline points="668,60 668,120 590,120 590,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="590,150 585.5,141 594.5,141" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="340" y="160" width="125" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="402.5" y="176" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ADC0</text>
+<text x="402.5" y="193" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cada 50 µs, en 26 µs</text>
+<text x="402.5" y="209" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">código 0–1023</text>
+<polyline points="520,175 473,175" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="465,175 474,170.5 474,179.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="190" y="160" width="120" height="64" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="250" y="176" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PID</text>
+<text x="250" y="193" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">bucle principal</text>
+<text x="250" y="209" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ref. 512 en rampa</text>
+<polyline points="340,192 318,192" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="310,192 319,187.5 319,196.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="50" y="160" width="110" height="64" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="105" y="176" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Timer1</text>
+<text x="105" y="193" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cada 10 µs:</text>
+<text x="105" y="209" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">dithering</text>
+<polyline points="190,192 168,192" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,192 169,187.5 169,196.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="175" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">u</text>
+<rect x="50" y="250" width="260" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="180" y="270" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">OCR1A: 160 cuentas por periodo</text>
+<text x="180" y="287" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">salida OC1A en PB1</text>
+<polyline points="105,224 105,242" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="105,250 100.5,241 109.5,241" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="50,278 16,278 16,60 112,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="120,60 111,64.5 111,55.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="24" y="100" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">PB1</text>
+</svg>

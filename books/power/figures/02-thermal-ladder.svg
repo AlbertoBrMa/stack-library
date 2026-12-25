@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-29.8 -146.4 492.25 185.8" width="492.25" height="185.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="0" cy="-54" r="18" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<circle cx="360" cy="-54" r="18" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 0.0,-0.0 L 0,-36 L 0,-36 M 0,-72 L 0,-72 L 0,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-45.0 L 0,-54" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0 -61 L 2.7 -54 L -2.7 -54 Z" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-linecap:butt;stroke-linejoin:miter;" />
+<path d="M 0,-108.0 L 36,-108 L 39,-117 L 45,-99 L 51,-117 L 57,-99 L 63,-117 L 69,-99 L 72,-108 L 108,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 108.0,-108.0 L 144,-108 L 147,-117 L 153,-99 L 159,-117 L 165,-99 L 171,-117 L 177,-99 L 180,-108 L 216,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 216.0,-108.0 L 252,-108 L 255,-117 L 261,-99 L 267,-117 L 273,-99 L 279,-117 L 285,-99 L 288,-108 L 324,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 324.0,-108.0 L 342,-108 L 360,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 360.0,-0.0 L 360,-36 L 360,-36 M 360,-72 L 360,-72 L 360,-108" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 363.6,-45.0 L 356.4,-45" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 360.0,-59.4 L 360,-66.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 363.6,-63.0 L 356.4,-63" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 360.0,-0.0 L 180,-0 L 0,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 180.0,-0.0 L 180,14.4 L 171,14.4 L 189,14.4 M 173.7,18.72 L 186.3,18.72 M 178.2,23.04 L 181.8,23.04" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="21.6" y="-75.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="21.6" dy="14">P</tspan><tspan x="21.6" dy="14">(vatios)</tspan></text>
+<text x="54" y="-134.6" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="54" dy="14">RθJC</tspan></text>
+<text x="162.0" y="-134.6" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="162.0" dy="14">RθCS</tspan></text>
+<text x="270.0" y="-134.6" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="270.0" dy="14">RθSA</tspan></text>
+<text x="381.6" y="-75.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="381.6" dy="14">Ta</tspan><tspan x="381.6" dy="14">(ambiente)</tspan></text>
+<text x="219.6" y="9.6" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="219.6" dy="12">0 °C</tspan></text>
+<text x="50.4" y="-89.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="50.4" dy="12">unión → cápsula</tspan></text>
+<text x="158.4" y="-89.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="158.4" dy="12">pasta o aislante</tspan></text>
+<text x="266.4" y="-89.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="12" text-anchor="middle"><tspan x="266.4" dy="12">disipador → aire</tspan></text>
+<circle cx="0" cy="-108" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="0" y="-128.3" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="0" dy="14">Tj</tspan></text>
+<circle cx="108" cy="-108" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="108.0" y="-128.3" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="108.0" dy="14">Tc</tspan></text>
+<circle cx="216" cy="-108" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="216.0" y="-128.3" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="216.0" dy="14">Ts</tspan></text>
+<circle cx="324" cy="-108" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="324.0" y="-128.3" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="324.0" dy="14">Ta</tspan></text>
+<circle cx="360" cy="-108" r="0" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+</svg>

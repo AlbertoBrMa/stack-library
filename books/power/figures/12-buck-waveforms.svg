@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="78" y="75" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">v(sw)</text>
+<text x="78" y="200" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">iL</text>
+<polyline points="90,110 90,110 90,40 167.4,40 167.4,110 270,110 270,110 270,40 347.4,40 347.4,110 450,110 450,110 450,40 527.4,40 527.4,110 630,110" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,230 167.4,170 270,230 347.4,170 450,230 527.4,170 630,230" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,200 630,200" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="225" y="188" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">media = Isal</text>
+<text x="636" y="40" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Vin</text>
+<text x="636" y="110" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">≈ 0</text>
+<polygon points="90,22 99,17.5 99,26.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="98,22 159.4,22" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="167.4,22 158.4,26.5 158.4,17.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="128.7" y="10" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">D·T</text>
+<polygon points="167.4,22 176.4,17.5 176.4,26.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="175.4,22 262,22" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="270,22 261,26.5 261,17.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="218.7" y="10" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(1 − D)·T</text>
+<polyline points="527.4,170 662,170" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="630,230 662,230" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="656,170 660.5,179 651.5,179" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="656,178 656,222" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="656,230 651.5,221 660.5,221" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="666" y="200" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ΔI</text>
+<text x="126" y="168" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sube</text>
+<text x="225" y="168" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">baja</text>
+<polyline points="90,262 630,262" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="282" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tiempo →</text>
+</svg>

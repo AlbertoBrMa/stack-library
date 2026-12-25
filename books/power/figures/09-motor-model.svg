@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26.08 -182.4 586.45 232.6" width="586.45" height="232.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<path d="M 144 -144 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 153 -144 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 162 -144 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 171 -144 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 0.0,-144.0 L 36,-144 L 39,-153 L 45,-135 L 51,-153 L 57,-135 L 63,-153 L 69,-135 L 72,-144 L 108,-144" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 108.0,-144.0 L 144,-144 M 180,-144 L 216,-144" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 216.0,-144.0 L 225,-144 L 234,-144" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 234.0,-144.0 L 234,-90 M 234,-54 L 216,-72 L 234,-90 L 252,-72 L 234,-54 L 234,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 237.6,-63.0 L 230.4,-63" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 234.0,-84.6 L 234,-77.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 237.6,-81.0 L 230.4,-81" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 234,-0.0 L 117,-0 L 0,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 324.0,-0.0 L 324,-54 L 306,-72 L 324,-90 L 342,-72 L 324,-54 M 324,-90 L 324,-144" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 324.0,-63.0 L 324,-72" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 324 -79 L 326.7 -72 L 321.3 -72 Z" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-linecap:butt;stroke-linejoin:miter;" />
+<path d="M 324.0,-144.0 L 367.2,-144 L 410.4,-144" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 410.4,-144.0 L 410.4,-75.24 M 419.4,-75.24 L 401.4,-75.24 M 419.4,-68.76 L 401.4,-68.76 M 410.4,-68.76 L 410.4,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 410.4,-144.0 L 450,-144 L 489.6,-144" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 489.6,-144.0 L 489.6,-90 L 498.6,-87 L 480.6,-81 L 498.6,-75 L 480.6,-69 L 498.6,-63 L 480.6,-57 L 489.6,-54 L 489.6,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 489.6,-0.0 L 406.8,-0 L 324,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 360.0,-0.0 L 360,14.4 L 351,14.4 L 369,14.4 M 353.7,18.72 L 366.3,18.72 M 358.2,23.04 L 361.8,23.04" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="54.0" y="-170.6" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="54.0" dy="14">R  4,33 Ω</tspan></text>
+<text x="162.0" y="-166.1" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="162.0" dy="14">L  2,34 mH</tspan></text>
+<text x="212.4" y="-86.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="212.4" dy="14">E = k·ω</tspan></text>
+<text x="104.4" y="20.4" dominant-baseline="central" fill="var(--mute, #5b626c)" font-size="12" text-anchor="middle"><tspan x="104.4" dy="12">parte eléctrica</tspan></text>
+<text x="345.6" y="-93.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="345.6" dy="14">par</tspan><tspan x="345.6" dy="14">k·i</tspan></text>
+<text x="423.0" y="-93.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="423.0" dy="14">J</tspan><tspan x="423.0" dy="14">1,6 µF</tspan></text>
+<text x="502.2" y="-93.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="502.2" dy="14">fricción</tspan><tspan x="502.2" dy="14">y carga</tspan></text>
+<text x="399.6" y="20.4" dominant-baseline="central" fill="var(--mute, #5b626c)" font-size="12" text-anchor="middle"><tspan x="399.6" dy="12">parte mecánica</tspan></text>
+<circle cx="0" cy="-144" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="-6.3" y="-158.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-6.3" dy="14">a</tspan></text>
+<circle cx="0" cy="-0" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="-6.3" y="-14" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-6.3" dy="14">b</tspan></text>
+<circle cx="324" cy="-144" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="324.0" y="-164.3" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="324.0" dy="14">w (ω, rad/s)</tspan></text>
+</svg>

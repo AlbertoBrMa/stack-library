@@ -1,0 +1,24 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: un interruptor que se abre y se cierra produce una onda cuadrada en el nudo de conmutación; una bobina y un condensador la convierten en una tensión continua a la salida, con un diodo que cierra el camino de la corriente">
+  <path d="M130 135 H150 V75 H180 V135 H210 V75 H240 V135 H260" fill="none" stroke="var(--blue)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M286 105 H322 M311 94 L322 105 L311 116" fill="none" stroke="var(--mute)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M345 105 L365 100 L385 105 L405 100 L425 105 L445 100 L465 105" fill="none" stroke="var(--yel)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M362 245 H398 V262 H362 Z" fill="var(--blue-bg)" stroke="none"/>
+  <g fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M35 200 H110"/>
+    <path d="M110 200 L160 178"/>
+    <path d="M170 200 H245"/>
+    <path d="M245 200 a12.5 12.5 0 0 1 25 0 a12.5 12.5 0 0 1 25 0 a12.5 12.5 0 0 1 25 0 a12.5 12.5 0 0 1 25 0"/>
+    <path d="M345 200 H465"/>
+    <path d="M200 200 V248 M185 248 H215 M200 248 L185 274 H215 Z M200 274 V320"/>
+    <path d="M380 200 V245 M360 245 H400 M360 262 H400 M380 262 V320"/>
+    <path d="M200 320 H380"/>
+    <path d="M290 320 V336 M272 336 H308 M280 348 H300 M287 360 H293"/>
+  </g>
+  <g fill="var(--ink)">
+    <circle cx="110" cy="200" r="5"/>
+    <circle cx="170" cy="200" r="5"/>
+    <circle cx="200" cy="200" r="5"/>
+    <circle cx="380" cy="200" r="5"/>
+    <circle cx="290" cy="320" r="5"/>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 352" width="660" height="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="70,40 550,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="40" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">100 %</text>
+<polyline points="70,77.7 550,77.7" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="77.7" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">71 %</text>
+<polyline points="70,170 550,170" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="170" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0 %</text>
+<polyline points="70,262.3 550,262.3" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="262.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−71 %</text>
+<polyline points="70,300 550,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="300" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−100 %</text>
+<polyline points="70,40 70,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="70" y="318" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0°</text>
+<polyline points="190,40 190,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="190" y="318" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">90°</text>
+<polyline points="310,40 310,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="310" y="318" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">180°</text>
+<polyline points="430,40 430,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="430" y="318" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">270°</text>
+<polyline points="550,40 550,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="550" y="318" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">360°</text>
+<text x="310" y="340" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ángulo eléctrico (un paso completo cada 90°)</text>
+<polyline points="70,40 85,40 85,42.5 100,42.5 100,49.9 115,49.9 115,61.91 130,61.91 130,78.08 145,78.08 145,97.78 160,97.78 160,120.25 175,120.25 175,144.64 190,144.64 190,170 205,170 205,195.36 220,195.36 220,219.75 235,219.75 235,242.22 250,242.22 250,261.92 265,261.92 265,278.09 280,278.09 280,290.1 295,290.1 295,297.5 310,297.5 310,300 325,300 325,297.5 340,297.5 340,290.1 355,290.1 355,278.09 370,278.09 370,261.92 385,261.92 385,242.22 400,242.22 400,219.75 415,219.75 415,195.36 430,195.36 430,170 445,170 445,144.64 460,144.64 460,120.25 475,120.25 475,97.78 490,97.78 490,78.08 505,78.08 505,61.91 520,61.91 520,49.9 535,49.9 535,42.5 550,42.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,170 85,170 85,144.64 100,144.64 100,120.25 115,120.25 115,97.78 130,97.78 130,78.08 145,78.08 145,61.91 160,61.91 160,49.9 175,49.9 175,42.5 190,42.5 190,40 205,40 205,42.5 220,42.5 220,49.9 235,49.9 235,61.91 250,61.91 250,78.08 265,78.08 265,97.78 280,97.78 280,120.25 295,120.25 295,144.64 310,144.64 310,170 325,170 325,195.36 340,195.36 340,219.75 355,219.75 355,242.22 370,242.22 370,261.92 385,261.92 385,278.09 400,278.09 400,290.1 415,290.1 415,297.5 430,297.5 430,300 445,300 445,297.5 460,297.5 460,290.1 475,290.1 475,278.09 490,278.09 490,261.92 505,261.92 505,242.22 520,242.22 520,219.75 535,219.75 535,195.36 550,195.36" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560" y="40" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">fase A (coseno)</text>
+<text x="560" y="193.4" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">fase B (seno)</text>
+<text x="560" y="92" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">paso completo:</text>
+<text x="560" y="110.2" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">±71 %</text>
+</svg>

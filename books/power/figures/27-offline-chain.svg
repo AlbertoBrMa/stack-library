@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="30" width="120" height="62" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="70" y="45" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Clavija</text>
+<text x="70" y="62" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fase, neutro</text>
+<text x="70" y="78" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y tierra (clase I)</text>
+<rect x="145" y="30" width="120" height="62" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="205" y="53" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Fusible</text>
+<text x="205" y="70" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y varistor</text>
+<rect x="280" y="30" width="120" height="62" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="340" y="45" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Filtro EMI</text>
+<text x="340" y="62" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">bobina de modo</text>
+<text x="340" y="78" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">común, X e Y</text>
+<rect x="415" y="30" width="115" height="62" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="472.5" y="53" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">NTC</text>
+<text x="472.5" y="70" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pico de arranque</text>
+<rect x="545" y="30" width="125" height="62" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="607.5" y="53" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Puente</text>
+<text x="607.5" y="70" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de diodos</text>
+<rect x="545" y="126" width="125" height="66" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="607.5" y="143" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PFC (boost)</text>
+<text x="607.5" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">solo si &gt; 75 W;</text>
+<text x="607.5" y="176" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">unos 400 V</text>
+<rect x="415" y="126" width="115" height="66" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="472.5" y="151" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Condensador</text>
+<text x="472.5" y="168" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de entrada</text>
+<rect x="210" y="126" width="180" height="66" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="300" y="143" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Convertidor aislado</text>
+<text x="300" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">flyback o resonante,</text>
+<text x="300" y="176" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">con su controlador</text>
+<rect x="230" y="210" width="140" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="230" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Transformador</text>
+<text x="300" y="247" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cruza la barrera</text>
+<rect x="430" y="210" width="140" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="500" y="230" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Optoacoplador</text>
+<text x="500" y="247" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cruza la barrera</text>
+<rect x="210" y="300" width="180" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="300" y="323" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Rectificador</text>
+<text x="300" y="340" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y condensador de salida</text>
+<rect x="40" y="300" width="130" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="105" y="323" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Salida</text>
+<text x="105" y="340" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">baja tensión</text>
+<rect x="430" y="300" width="140" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="500" y="323" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Control</text>
+<text x="500" y="340" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">mide la salida</text>
+<polyline points="130,61 137,61" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="145,61 136,65.5 136,56.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="265,61 272,61" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,61 271,65.5 271,56.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="400,61 407,61" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="415,61 406,65.5 406,56.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="530,61 537,61" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="545,61 536,65.5 536,56.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="607.5,92 607.5,118" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="607.5,126 603,117 612,117" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="545,159 538,159" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="530,159 539,154.5 539,163.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="415,159 398,159" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390,159 399,154.5 399,163.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,192 300,202" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,210 295.5,201 304.5,201" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,266 300,292" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,300 295.5,291 304.5,291" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="210,331 178,331" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="170,331 179,326.5 179,335.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="390,331 422,331" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="430,331 421,335.5 421,326.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="500,300 500,274" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500,266 504.5,275 495.5,275" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="430,226.8 384.6,226.8 384.6,200" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="384.6,192 389.1,201 380.1,201" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="8,238 222,238" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="378,238 422,238" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="578,238 672,238" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="100" y="226" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">primario (red)</text>
+<text x="100" y="252" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">secundario (baja tensión)</text>
+<text x="625" y="226" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">barrera de</text>
+<text x="625" y="252" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">aislamiento</text>
+</svg>

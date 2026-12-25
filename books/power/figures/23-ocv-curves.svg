@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 382" width="650" height="382" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="70,330 520,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="330" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,8</text>
+<polyline points="70,296.67 520,296.67" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="296.67" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1,2</text>
+<polyline points="70,263.33 520,263.33" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="263.33" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1,6</text>
+<polyline points="70,230 520,230" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="230" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2,0</text>
+<polyline points="70,196.67 520,196.67" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="196.67" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2,4</text>
+<polyline points="70,163.33 520,163.33" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="163.33" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2,8</text>
+<polyline points="70,130 520,130" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="130" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">3,2</text>
+<polyline points="70,96.67 520,96.67" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="96.67" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">3,6</text>
+<polyline points="70,63.33 520,63.33" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="63.33" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">4,0</text>
+<polyline points="70,30 520,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="30" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">4,4</text>
+<polyline points="70,330 70,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="348" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0 %</text>
+<polyline points="160,330 160,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="348" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">20 %</text>
+<polyline points="250,330 250,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="348" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">40 %</text>
+<polyline points="340,330 340,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="348" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">60 %</text>
+<polyline points="430,330 430,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="430" y="348" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">80 %</text>
+<polyline points="520,330 520,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="520" y="348" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100 %</text>
+<polyline points="70,330 70,30" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="295" y="370" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">estado de carga (SoC)</text>
+<text x="20" y="12" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">OCV (V)</text>
+<polyline points="70,188.33 92.5,121.67 115,109.17 160,100.83 205,95 250,90 295,85 340,78.33 385,71.67 430,65 475,57.5 497.5,53.33 520,46.67" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="530" y="46.67" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">ion de litio</text>
+<polyline points="70,188.33 92.5,146.67 115,134.17 160,128.33 205,125 250,123.33 295,122.5 340,121.67 385,120.83 430,120 475,118.33 497.5,115.83 520,96.67" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="530" y="96.67" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">LiFePO4</text>
+<polyline points="70,313.33 92.5,300.83 115,296.67 160,294.17 205,292.5 250,291.67 295,290.83 340,290 385,289.17 430,287.5 475,285 497.5,282.5 520,278.33" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="530" y="278.33" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">NiMH</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-111.65 -204 421.39 222.8" width="421.39" height="222.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<path d="M 0.0,-0.0 L 0,-46.8 L -18,-64.8 L 0,-82.8 L 18,-64.8 L 0,-46.8 M 0,-82.8 L 0,-129.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 3.6,-55.8 L -3.6,-55.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-70.2 L 0,-77.4" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 3.6,-73.8 L -3.6,-73.8" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-129.6 L 10.8,-129.6 L 21.6,-129.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 21.6,-129.6 L 21.6,-147.6 L 21.6,-165.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 21.6,-165.6 L 57.6,-165.6 L 60.6,-174.6 L 66.6,-156.6 L 72.6,-174.6 L 78.6,-156.6 L 84.6,-174.6 L 90.6,-156.6 L 93.6,-165.6 L 129.6,-165.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 129.6,-165.6 L 129.6,-147.6 L 129.6,-129.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 21.6,-129.6 L 21.6,-111.6 L 21.6,-93.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 21.6,-93.6 L 72.36,-93.6 M 72.36,-102.6 L 72.36,-84.6 M 78.84,-102.6 L 78.84,-84.6 M 78.84,-93.6 L 129.6,-93.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 129.6,-93.6 L 129.6,-111.6 L 129.6,-129.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 129.6,-129.6 L 140.4,-129.6 L 151.2,-129.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 151.2,-129.6 L 187.2,-129.6 L 190.2,-138.6 L 196.2,-120.6 L 202.2,-138.6 L 208.2,-120.6 L 214.2,-138.6 L 220.2,-120.6 L 223.2,-129.6 L 259.2,-129.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="-32.4" y="-82.4" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-32.4" dy="14">OCV(SoC)</tspan></text>
+<text x="75.6" y="-192.2" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="75.6" dy="14">R1</tspan></text>
+<text x="75.6" y="-95" dominant-baseline="hanging" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="75.6" dy="14">C1</tspan></text>
+<text x="205.2" y="-156.2" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="205.2" dy="14">R0</tspan></text>
+<text x="133.2" y="-48.0" dominant-baseline="central" fill="var(--mute, #5b626c)" font-size="12" text-anchor="start"><tspan x="133.2" dy="12">SoC = ∫ i dt / capacidad</tspan></text>
+<text x="133.2" y="-22.8" dominant-baseline="central" fill="var(--mute, #5b626c)" font-size="12" text-anchor="start"><tspan x="133.2" dy="12">v(p, n) = OCV − i·R0 − v(R1 C1)</tspan></text>
+<circle cx="0" cy="-0" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="-6.3" y="-14.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-6.3" dy="14">n  (−)</tspan></text>
+<circle cx="0" cy="-129.6" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="0" y="-149.9" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="0" dy="14">a</tspan></text>
+<circle cx="21.6" cy="-129.6" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="129.6" cy="-129.6" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="151.2" cy="-129.6" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="151.2" y="-149.9" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="151.2" dy="14">b</tspan></text>
+<circle cx="259.2" cy="-129.6" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="265.5" y="-143.6" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="265.5" dy="14">p  (+)</tspan></text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-62.04 -164.4 606.09 199.24" width="606.09" height="199.24" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="0" cy="-63" r="18" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 237.6 -126 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 246.6 -126 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 255.6 -126 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 264.6 -126 a 4.5 4.5 0 1 1 9 0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 0.0,-0.0 L 0,-45 L 0,-45 M 0,-81 L 0,-81 L 0,-126" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 3.6,-54.0 L -3.6,-54" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-68.4 L 0,-75.6" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 3.6,-72.0 L -3.6,-72" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-126.0 L 36,-126 L 72,-126" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 72.0,-126.0 L 72,-81 L 90,-63 L 72,-45 L 54,-63 L 72,-81 M 72,-45 L 72,-0" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 72,-72.0 L 72,-63" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 72 -56 L 69.3 -63 L 74.7 -63 Z" style="stroke:var(--blue, #2b5b84);fill:var(--blue, #2b5b84);stroke-linecap:butt;stroke-linejoin:miter;" />
+<path d="M 180.0,-0.0 L 180,-45 L 162,-63 L 180,-81 L 198,-63 L 180,-45 M 180,-81 L 180,-126" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 183.6,-54.0 L 176.4,-54" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 180.0,-68.4 L 180,-75.6" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 183.6,-72.0 L 176.4,-72" style="stroke:var(--blue, #2b5b84);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 180.0,-126.0 L 190.8,-126 L 201.6,-126" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 201.6,-126.0 L 237.6,-126 M 273.6,-126 L 309.6,-126" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 309.6,-126.0 L 345.6,-126 L 348.6,-135 L 354.6,-117 L 360.6,-135 L 366.6,-117 L 372.6,-135 L 378.6,-117 L 381.6,-126 L 417.6,-126" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 417.6,-126.0 L 417.6,-97.74 M 426.6,-97.74 L 408.6,-97.74 M 426.6,-91.26 L 408.6,-91.26 M 417.6,-91.26 L 417.6,-63" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 417.6,-63.0 L 417.6,-49.5 L 426.6,-46.5 L 408.6,-40.5 L 426.6,-34.5 L 408.6,-28.5 L 426.6,-22.5 L 408.6,-16.5 L 417.6,-13.5 L 417.6,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 417.6,-126.0 L 457.2,-126 L 496.8,-126" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 496.8,-126.0 L 496.8,-81 L 505.8,-78 L 487.8,-72 L 505.8,-66 L 487.8,-60 L 505.8,-54 L 487.8,-48 L 496.8,-45 L 496.8,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 496.8,-0.0 L 248.4,-0 L 0,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 126.0,-0.0 L 126,14.4 L 117,14.4 L 135,14.4 M 119.7,18.72 L 132.3,18.72 M 124.2,23.04 L 127.8,23.04" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="-36.0" y="-87.6" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="-36.0" dy="14">Vin</tspan><tspan x="-36.0" dy="14">12 V</tspan></text>
+<text x="93.6" y="-77.0" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-size="14" text-anchor="start"><tspan x="93.6" dy="14">d·i_L</tspan></text>
+<text x="201.6" y="-77.0" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-size="14" text-anchor="start"><tspan x="201.6" dy="14">d·Vin</tspan></text>
+<text x="255.6" y="-148.1" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="255.6" dy="14">L  100 µH</tspan></text>
+<text x="363.6" y="-152.6" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="363.6" dy="14">DCR  50 mΩ</tspan></text>
+<text x="430.2" y="-115.5" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="430.2" dy="14">C</tspan><tspan x="430.2" dy="14">100 µF</tspan></text>
+<text x="430.2" y="-52.5" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="430.2" dy="14">ESR</tspan><tspan x="430.2" dy="14">50 mΩ</tspan></text>
+<text x="509.4" y="-84.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="509.4" dy="14">R</tspan><tspan x="509.4" dy="14">5 Ω</tspan></text>
+<circle cx="72" cy="-126" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="180" cy="-126" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="180.0" y="-146.3" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="180.0" dy="14">sw</tspan></text>
+<circle cx="417.6" cy="-126" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="417.6" y="-146.3" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="417.6" dy="14">out</tspan></text>
+<circle cx="72" cy="-0" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="180" cy="-0" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<circle cx="417.6" cy="-0" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+</svg>

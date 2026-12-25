@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 430" width="730" height="430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="250" y="16" width="130" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="315" y="33" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Fuente 12 V</text>
+<text x="315" y="50" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de laboratorio, 2 A</text>
+<rect x="420" y="16" width="150" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="495" y="33" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">MF-R110</text>
+<text x="495" y="50" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fusible rearmable</text>
+<rect x="600" y="16" width="120" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="660" y="33" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SMAJ15A</text>
+<text x="660" y="50" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y 470 µF a masa</text>
+<rect x="20" y="130" width="140" height="220" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="90" y="208" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ATmega328P</text>
+<text x="90" y="225" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Timer1: 20 kHz</text>
+<text x="90" y="241" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ADC: ref. 1,1 V</text>
+<text x="90" y="257" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">UART: órdenes</text>
+<text x="90" y="273" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y avisos</text>
+<rect x="250" y="145" width="130" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="315" y="162" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Drivers QA y QB</text>
+<text x="315" y="179" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lado alto, cap. 8</text>
+<rect x="250" y="215" width="130" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="315" y="232" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Puertas QC y QD</text>
+<text x="315" y="249" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100 Ω y 10 kΩ</text>
+<rect x="420" y="130" width="150" height="150" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="495" y="181" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Puente H</text>
+<text x="495" y="198" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">QA, QB: MIRF9540N</text>
+<text x="495" y="214" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">QC, QD: MIRLZ44N</text>
+<text x="495" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">SS34 en QA y QB</text>
+<rect x="610" y="175" width="110" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="665" y="197" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Motor</text>
+<text x="665" y="214" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">GM8224S026</text>
+<rect x="420" y="310" width="150" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="495" y="327" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Shunt 0,22 Ω</text>
+<text x="495" y="344" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fuentes de QC y QD</text>
+<rect x="250" y="310" width="130" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="315" y="327" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Filtro RC</text>
+<text x="315" y="344" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 kΩ y 1 µF</text>
+<rect x="20" y="380" width="140" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="392" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PC</text>
+<text x="90" y="409" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">USB-serie</text>
+<polyline points="380,41 412,41" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="420,41 411,45.5 411,36.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="570,41 592,41" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="600,41 591,45.5 591,36.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="660,66 660,100 495,100 495,122" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="495,130 490.5,121 499.5,121" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="160,170 242,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="250,170 241,174.5 241,165.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="205" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PD6, PD7</text>
+<polyline points="160,240 242,240" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="250,240 241,244.5 241,235.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="205" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PB1, PB2</text>
+<polyline points="380,170 412,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="420,170 411,174.5 411,165.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="380,240 412,240" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="420,240 411,244.5 411,235.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="570,205 610,205" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="495,280 495,302" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="495,310 490.5,301 499.5,301" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="420,335 388,335" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380,335 389,330.5 389,339.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="250,335 168,335" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,335 169,330.5 169,339.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="205" y="325" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ADC0</text>
+<polygon points="90,380 85.5,371 94.5,371" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="90,372 90,358" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90,350 94.5,359 85.5,359" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="590" y="195" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">A y B</text>
+</svg>

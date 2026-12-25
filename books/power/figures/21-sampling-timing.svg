@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="110" y="54" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">OC1A (PB1)</text>
+<text x="110" y="114" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">ISR Timer1</text>
+<text x="110" y="174" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">ADC</text>
+<text x="110" y="234" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">Bucle principal</text>
+<polyline points="120,68 120,68 120,40 159.6,40 159.6,68 210,68 210,40 249.6,40 249.6,68 300,68 300,40 339.6,40 339.6,68 390,68 390,40 429.6,40 429.6,68 480,68 480,40 519.6,40 519.6,68 570,68 570,40 609.6,40 609.6,68 660,68" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="119.5" y="104" width="19.8" height="20" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="209.5" y="104" width="19.8" height="20" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="299.5" y="104" width="19.8" height="20" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="389.5" y="104" width="19.8" height="20" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="479.5" y="104" width="19.8" height="20" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="569.5" y="104" width="19.8" height="20" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="130" y="92" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">arranca el ADC</text>
+<text x="570" y="92" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lee u, escribe OCR1A</text>
+<rect x="124.5" y="160" width="229.5" height="28" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="255" y="174" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">conversión: 13 ciclos a 500 kHz</text>
+<polyline points="147,154 147,194" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="147" y="204" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">retiene (3 µs)</text>
+<text x="354" y="204" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ISR del ADC (26 µs)</text>
+<rect x="358.5" y="220" width="108" height="28" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="412.5" y="234" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PID</text>
+<text x="412.5" y="262" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">unos 12 µs</text>
+<polyline points="120,290 660,290" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,286 120,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="304" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="210,286 210,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="210" y="304" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<polyline points="300,286 300,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="304" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">20</text>
+<polyline points="390,286 390,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="390" y="304" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">30</text>
+<polyline points="480,286 480,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="480" y="304" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">40</text>
+<polyline points="570,286 570,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="570" y="304" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">50</text>
+<polyline points="660,286 660,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="660" y="304" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">60</text>
+<text x="110" y="304" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">t (µs)</text>
+<polygon points="147,336 156,331.5 156,340.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="155,336 652,336" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="660,336 651,340.5 651,331.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="403.5" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">retardo: unos 56 µs hasta que cambia el ciclo de trabajo</text>
+<polyline points="660,34 660,284" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="660,314 660,336" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="654" y="26" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">carga OCR1A</text>
+</svg>

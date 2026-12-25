@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 475.2" width="660" height="475.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="90,30 90,425.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="90" y="441.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0°</text>
+<polyline points="180,30 180,425.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="180" y="441.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">60°</text>
+<polyline points="270,30 270,425.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="270" y="441.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">120°</text>
+<polyline points="360,30 360,425.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="360" y="441.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">180°</text>
+<polyline points="450,30 450,425.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="450" y="441.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">240°</text>
+<polyline points="540,30 540,425.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="540" y="441.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">300°</text>
+<polyline points="630,30 630,425.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="630" y="441.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">360°</text>
+<text x="135" y="20" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">A+B−</text>
+<text x="135" y="42" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">101</text>
+<text x="225" y="20" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">A+C−</text>
+<text x="225" y="42" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">100</text>
+<text x="315" y="20" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">B+C−</text>
+<text x="315" y="42" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">110</text>
+<text x="405" y="20" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">B+A−</text>
+<text x="405" y="42" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">010</text>
+<text x="495" y="20" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">C+A−</text>
+<text x="495" y="42" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">011</text>
+<text x="585" y="20" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">C+B−</text>
+<text x="585" y="42" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">001</text>
+<text x="76" y="92" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">H1</text>
+<polyline points="90,78 180,78 180,78 270,78 270,78 360,78 360,106 450,106 450,106 540,106 540,106 630,106" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="76" y="136" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">H2</text>
+<polyline points="90,150 180,150 180,150 270,150 270,122 360,122 360,122 450,122 450,122 540,122 540,150 630,150" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="76" y="180" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">H3</text>
+<polyline points="90,166 180,166 180,194 270,194 270,194 360,194 360,194 450,194 450,166 540,166 540,166 630,166" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="76" y="250.2" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">fase A</text>
+<polyline points="90,236.2 180,236.2" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="135" y="225.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">VM</text>
+<polyline points="180,236.2 270,236.2" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="225" y="225.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">VM</text>
+<polyline points="270,250.2 360,250.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="315" y="240.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">al aire</text>
+<polyline points="360,264.2 450,264.2" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="405" y="276.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">masa</text>
+<polyline points="450,264.2 540,264.2" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="495" y="276.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">masa</text>
+<polyline points="540,250.2 630,250.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="585" y="240.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">al aire</text>
+<text x="76" y="320.2" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">fase B</text>
+<polyline points="90,334.2 180,334.2" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="135" y="346.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">masa</text>
+<polyline points="180,320.2 270,320.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="225" y="310.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">al aire</text>
+<polyline points="270,306.2 360,306.2" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="315" y="295.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">VM</text>
+<polyline points="360,306.2 450,306.2" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="405" y="295.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">VM</text>
+<polyline points="450,320.2 540,320.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="495" y="310.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">al aire</text>
+<polyline points="540,334.2 630,334.2" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="585" y="346.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">masa</text>
+<text x="76" y="390.2" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">fase C</text>
+<polyline points="90,390.2 180,390.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="135" y="380.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">al aire</text>
+<polyline points="180,404.2 270,404.2" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="225" y="416.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">masa</text>
+<polyline points="270,404.2 360,404.2" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="315" y="416.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">masa</text>
+<polyline points="360,390.2 450,390.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="405" y="380.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">al aire</text>
+<polyline points="450,376.2 540,376.2" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="495" y="365.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">VM</text>
+<polyline points="540,376.2 630,376.2" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="585" y="365.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">VM</text>
+<text x="360" y="463.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ángulo eléctrico</text>
+</svg>

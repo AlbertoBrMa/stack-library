@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 382" width="620" height="382" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="60" y="14" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Placa lisa</text>
+<path d="M 60 104 H 580 V 144 H 60 Z" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="150" y="94" width="110" height="10" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="205" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">primario</text>
+<rect x="380" y="94" width="110" height="10" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="435" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">secundario</text>
+<polyline points="260,94 260,54" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="380,94 380,54" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="260,60 269,55.5 269,64.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="268,60 372,60" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380,60 371,64.5 371,55.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">aislamiento: por el aire</text>
+<polyline points="260,107 380,107" fill="none" stroke="var(--yel, #b8890b)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320" y="162" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">fuga: por la superficie</text>
+<text x="570" y="124" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">placa</text>
+<text x="60" y="210" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Con una ranura fresada: la fuga se alarga, el aire no cambia</text>
+<path d="M 60 300 H 305 V 330 H 335 V 300 H 580 V 340 H 60 Z" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="150" y="290" width="110" height="10" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="205" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">primario</text>
+<rect x="380" y="290" width="110" height="10" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="435" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">secundario</text>
+<polyline points="260,290 260,250" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="380,290 380,250" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="260,256 269,251.5 269,260.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="268,256 372,256" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380,256 371,260.5 371,251.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="243" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">aislamiento: por el aire</text>
+<polyline points="260,303 308,303 308,327 332,327 332,303 380,303" fill="none" stroke="var(--yel, #b8890b)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320" y="358" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">fuga: por la superficie</text>
+<text x="570" y="320" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">placa</text>
+<polyline points="60,188 580,188" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

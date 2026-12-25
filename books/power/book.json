@@ -1,0 +1,15 @@
+{
+  "title": "Electrónica de potencia",
+  "subtitle": "Mover energía sin quemarla: pérdidas y calor, el MOSFET de potencia y sus drivers, el puente H que mueve un motor, los convertidores que bajan y suben tensiones conmutando, cómo se controlan con un lazo analógico o con el ATmega, y las baterías, los cargadores y los motores de verdad. Con prácticas de mesa y una avería en cada una, y cada convertidor simulado con modelos que se construyen en el libro.",
+  "topic": "electrónica de potencia desde dentro (pérdidas y gestión térmica, MOSFET de potencia y drivers de puerta, puente H y motores, reguladores lineales, convertidores conmutados buck, boost y aislados, control en modo tensión, en modo corriente y digital, baterías, cargadores e interferencias), con simulación en ngspice",
+  "note": "Cuarto libro de la serie de electrónica: sigue a Circuitos, Electrónica digital y Electrónica analógica. Los circuitos se han simulado con ngspice 47 usando modelos propios del libro, ajustados a valores típicos de las hojas de datos; los valores esperados de las prácticas están calculados o simulados, no medidos. Los ejemplos de Python se han probado con CPython 3.14 y 3.15 y el firmware del ATmega328P, en el simulador simavr. Nada de este libro usa la red eléctrica de 230 V.",
+  "color": "#b91c1c",
+  "order": 14,
+  "parts": [
+    {"name": "Los cimientos de la potencia", "chapters": [1, 2, 3, 4, 5, 6]},
+    {"name": "Conmutar", "chapters": [7, 8, 9, 10, 11]},
+    {"name": "Convertidores de continua", "chapters": [12, 13, 14, 15, 16, 17]},
+    {"name": "Controlar un convertidor", "chapters": [18, 19, 20, 21, 22]},
+    {"name": "Energía en el mundo real", "chapters": [23, 24, 25, 26, 27, 28]}
+  ]
+}
