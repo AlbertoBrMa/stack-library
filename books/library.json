@@ -131,7 +131,7 @@
                 {"book": "analog"},
                 {"book": "power"},
                 {"book": "pcb"},
-                {"planned": "Señales y control", "summary": "Fourier, Laplace, muestreo, realimentación y PID."},
+                {"book": "signals"},
                 {"planned": "Fiabilidad y reparación", "summary": "Diagnóstico de aparatos reales, tolerancias, fallos típicos y normativa."}
               ]
             }

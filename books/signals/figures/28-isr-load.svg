@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,260 600,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="260" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0 %</text>
+<polyline points="80,215.77 600,215.77" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="215.77" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">25 %</text>
+<polyline points="80,171.54 600,171.54" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="171.54" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">50 %</text>
+<polyline points="80,127.31 600,127.31" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="127.31" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">75 %</text>
+<polyline points="80,83.08 600,83.08" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="83.08" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">100 %</text>
+<polyline points="80,38.85 600,38.85" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="38.85" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">125 %</text>
+<polyline points="80,260 80,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0 rad/s</text>
+<polyline points="166.67,260 166.67,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="166.67" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100 rad/s</text>
+<polyline points="253.33,260 253.33,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="253.33" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">200 rad/s</text>
+<polyline points="340,260 340,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">300 rad/s</text>
+<polyline points="426.67,260 426.67,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="426.67" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">400 rad/s</text>
+<polyline points="513.33,260 513.33,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="513.33" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">500 rad/s</text>
+<polyline points="600,260 600,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">600 rad/s</text>
+<polyline points="80,30 80,260 600,260" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">velocidad del motor</text>
+<text x="80" y="14" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">procesador ocupado por el encoder</text>
+<polyline points="80,83.08 600,83.08" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="297.79,260 297.79,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="294.33" y="44.15" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">consigna máxima</text>
+<polyline points="531.53,260 531.53,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="528.07" y="44.15" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">12 V sin carga</text>
+<polyline points="80,260 88.67,256.66 97.33,253.31 106,249.97 114.67,246.62 123.33,243.28 132,239.94 140.67,236.59 149.33,233.25 158,229.91 166.67,226.56 175.33,223.22 184,219.87 192.67,216.53 201.33,213.19 210,209.84 218.67,206.5 227.33,203.16 236,199.81 244.67,196.47 253.33,193.12 262,189.78 270.67,186.44 279.33,183.09 288,179.75 296.67,176.41 305.33,173.06 314,169.72 322.67,166.37 331.33,163.03 340,159.69 348.67,156.34 357.33,153 366,149.66 374.67,146.31 383.33,142.97 392,139.62 400.67,136.28 409.33,132.94 418,129.59 426.67,126.25 435.33,122.9 444,119.56 452.67,116.22 461.33,112.87 470,109.53 478.67,106.19 487.33,102.84 496,99.5 504.67,96.15 513.33,92.81 522,89.47 530.67,86.12 539.33,82.78 548,79.44 556.67,76.09 565.33,72.75 574,69.4 582.67,66.06 591.33,62.72 600,59.37" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,260 88.67,257.4 97.33,254.79 106,252.19 114.67,249.58 123.33,246.98 132,244.37 140.67,241.77 149.33,239.16 158,236.56 166.67,233.95 175.33,231.35 184,228.74 192.67,226.14 201.33,223.54 210,220.93 218.67,218.33 227.33,215.72 236,213.12 244.67,210.51 253.33,207.91 262,205.3 270.67,202.7 279.33,200.09 288,197.49 296.67,194.88 305.33,192.28 314,189.67 322.67,187.07 331.33,184.47 340,181.86 348.67,179.26 357.33,176.65 366,174.05 374.67,171.44 383.33,168.84 392,166.23 400.67,163.63 409.33,161.02 418,158.42 426.67,155.81 435.33,153.21 444,150.61 452.67,148 461.33,145.4 470,142.79 478.67,140.19 487.33,137.58 496,134.98 504.67,132.37 513.33,129.77 522,127.16 530.67,124.56 539.33,121.95 548,119.35 556.67,116.75 565.33,114.14 574,111.54 582.67,108.93 591.33,106.33 600,103.72" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,260 88.67,258.33 97.33,256.66 106,254.98 114.67,253.31 123.33,251.64 132,249.97 140.67,248.3 149.33,246.62 158,244.95 166.67,243.28 175.33,241.61 184,239.94 192.67,238.27 201.33,236.59 210,234.92 218.67,233.25 227.33,231.58 236,229.91 244.67,228.23 253.33,226.56 262,224.89 270.67,223.22 279.33,221.55 288,219.87 296.67,218.2 305.33,216.53 314,214.86 322.67,213.19 331.33,211.52 340,209.84 348.67,208.17 357.33,206.5 366,204.83 374.67,203.16 383.33,201.48 392,199.81 400.67,198.14 409.33,196.47 418,194.8 426.67,193.12 435.33,191.45 444,189.78 452.67,188.11 461.33,186.44 470,184.76 478.67,183.09 487.33,181.42 496,179.75 504.67,178.08 513.33,176.41 522,174.73 530.67,173.06 539.33,171.39 548,169.72 556.67,168.05 565.33,166.37 574,164.7 582.67,163.03 591.33,161.36 600,159.69" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="99.33" y="52.85" width="228.72" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="102.33" y="61.85" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">x4, cuenta de 32 bits: 95 ciclos</text>
+<rect x="99.33" y="127.15" width="228.72" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="102.33" y="136.15" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">x4, cuenta de 16 bits: 74 ciclos</text>
+<rect x="368" y="215.62" width="166.08" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="371" y="224.62" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">x2: la mitad de flancos</text>
+</svg>

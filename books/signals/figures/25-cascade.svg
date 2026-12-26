@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="680" height="390" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="14" y="8" width="130" height="46" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="79" y="23" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Perfil</text>
+<text x="79" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">trapezoidal</text>
+<rect x="10" y="80" width="660" height="298" rx="10" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="2"/>
+<text x="22" y="99" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700"></text>
+<rect x="130" y="110" width="535" height="232" rx="10" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="2"/>
+<text x="142" y="129" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700"></text>
+<rect x="262" y="136" width="398" height="166" rx="10" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="274" y="155" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700"></text>
+<text x="662" y="98" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">lazo de posición: 5 Hz</text>
+<text x="657" y="126" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">lazo de velocidad: 30 Hz</text>
+<text x="652" y="152" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">lazo de corriente: 500 Hz</text>
+<rect x="24" y="160" width="90" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="69" y="177" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">P</text>
+<text x="69" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">posición</text>
+<rect x="144" y="160" width="104" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="196" y="177" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PI</text>
+<text x="196" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">velocidad</text>
+<rect x="276" y="160" width="104" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="328" y="177" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PI</text>
+<text x="328" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">corriente + k·ω</text>
+<rect x="398" y="160" width="100" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="448" y="177" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Puente H</text>
+<text x="448" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">d·12 V</text>
+<rect x="516" y="160" width="132" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="582" y="177" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Motor</text>
+<text x="582" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">con encoder</text>
+<polyline points="114,185 136,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="144,185 135,189.5 135,180.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="248,185 268,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="276,185 267,189.5 267,180.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="380,185 390,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="398,185 389,189.5 389,180.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="498,185 508,185" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="516,185 507,189.5 507,180.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="126" y="228" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ωref</text>
+<text x="258" y="228" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">iref</text>
+<polyline points="555.6,210 556,286 328,286 328,218" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="328,210 332.5,219 323.5,219" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="440" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">i: shunt</text>
+<polyline points="615,210 615,324 196,324 196,218" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="196,210 200.5,219 191.5,219" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="400" y="314" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ω: diferencias del encoder</text>
+<polyline points="648,185 660,185 660,362 69,362 69,218" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="69,210 73.5,219 64.5,219" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="360" y="352" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">posición: cuentas del encoder</text>
+<polyline points="66,54 66,152" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="66,160 61.5,151 70.5,151" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="144,24.1 196,24 196,152" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="196,160 191.5,151 200.5,151" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="144,42.5 328,42 328,152" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="328,160 323.5,151 332.5,151" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="206" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">velocidad del perfil</text>
+<text x="338" y="64" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">(J·a + Tf)/k</text>
+</svg>

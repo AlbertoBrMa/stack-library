@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="14" y="40" width="110" height="48" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="69" y="56" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">NTC</text>
+<text x="69" y="73" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">divisor en A0</text>
+<rect x="146" y="10" width="330" height="272" rx="10" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="2"/>
+<text x="158" y="29" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">horno_paso, cada segundo</text>
+<rect x="158" y="44" width="180" height="42" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="248" y="57" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">¿Sensor?</text>
+<text x="248" y="74" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">código dentro de la tabla</text>
+<rect x="158" y="102" width="180" height="42" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="248" y="115" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">¿Temperatura?</text>
+<text x="248" y="132" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">medida y estimación &lt; 75 °C</text>
+<rect x="158" y="160" width="180" height="42" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="248" y="173" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">¿Modelo?</text>
+<text x="248" y="190" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">innovación en ±0,5 K</text>
+<rect x="158" y="222" width="180" height="42" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="248" y="235" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PI en enteros</text>
+<text x="248" y="252" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulo 24</text>
+<rect x="352" y="102" width="112" height="42" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="408" y="115" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Observador</text>
+<text x="408" y="132" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulo 26</text>
+<polyline points="124,64 150,64.76" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="158,65 148.87,69.23 149.14,60.24" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="248,86 248,94" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="248,102 243.5,93 252.5,93" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="248,144 248,152" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="248,160 243.5,151 252.5,151" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="248,202 248,214" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="248,222 243.5,213 252.5,213" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="352,123 346,123" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="338,123 347,118.5 347,127.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="408,144 408,181 346,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="338,181 347,176.5 347,185.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="408" y="204" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">un fallo: u = 0</text>
+<text x="408" y="220" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y se queda así</text>
+<rect x="510" y="40" width="156" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="588" y="54" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Timer1, OC1A</text>
+<text x="588" y="71" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">PWM a 1 Hz, tope 70 %</text>
+<rect x="510" y="118" width="156" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="588" y="132" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">IRLZ44N</text>
+<text x="588" y="149" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100 kΩ de puerta a masa</text>
+<rect x="510" y="196" width="156" height="44" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="588" y="210" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Resistencia 10 Ω</text>
+<text x="588" y="227" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">en el disipador</text>
+<rect x="510" y="274" width="156" height="44" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="588" y="288" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Bimetálico</text>
+<text x="588" y="305" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">abre a 70–80 °C</text>
+<polyline points="338,243 490,243 490,62 502,62" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="510,62 501,66.5 501,57.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="588,84 588,110" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="588,118 583.5,109 592.5,109" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="588,162 588,196" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="588,240 588,274" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="588" y="334" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">a 12 V, límite 1,3 A</text>
+<text x="588" y="352" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">corta aunque el MOSFET</text>
+<text x="588" y="368" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">esté en corto</text>
+<rect x="14" y="308" width="230" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="129" y="325" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Perro guardián</text>
+<text x="129" y="342" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2 s sin alimentar: reinicio</text>
+<polyline points="244,333 474,333 474,140 502,140" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="510,140 501,144.5 501,135.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="360" y="322" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pines en entrada: puerta a masa</text>
+</svg>

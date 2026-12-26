@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="240" y="20" width="180" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="330" y="40" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">RC de referencia</text>
+<text x="330" y="57" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 kΩ y 100 nF</text>
+<polyline points="170,48 232,48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,48 231,52.5 231,43.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="420,48 482,48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="490,48 481,52.5 481,43.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="165" y="48" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">tensión del generador</text>
+<text x="495" y="48" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tensión del condensador</text>
+<rect x="240" y="98" width="180" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="330" y="118" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Motor y puente H</text>
+<text x="330" y="135" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulo 9 de Potencia</text>
+<polyline points="170,126 232,126" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,126 231,130.5 231,121.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="420,126 482,126" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="490,126 481,130.5 481,121.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="165" y="126" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">tensión media (PWM)</text>
+<text x="495" y="126" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">velocidad</text>
+<rect x="240" y="176" width="180" height="56" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="330" y="196" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Horno de juguete</text>
+<text x="330" y="213" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">resistencia y disipador</text>
+<polyline points="170,204 232,204" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,204 231,208.5 231,199.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="420,204 482,204" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="490,204 481,208.5 481,199.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="165" y="204" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">potencia (W)</text>
+<text x="495" y="204" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">temperatura medida</text>
+<rect x="240" y="254" width="180" height="56" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="330" y="274" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Media móvil</text>
+<text x="330" y="291" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">código en el ATmega</text>
+<polyline points="170,282 232,282" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,282 231,286.5 231,277.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="420,282 482,282" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="490,282 481,286.5 481,277.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="165" y="282" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">muestras x[n] del ADC</text>
+<text x="495" y="282" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">muestras y[n]</text>
+</svg>

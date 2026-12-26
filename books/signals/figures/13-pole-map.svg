@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="13.25,190 346.75,190" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180,23.25 180,356.75" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="180" cy="190" r="115" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="324.75" y="178" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Re</text>
+<text x="186" y="29.25" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Im</text>
+<text x="299" y="202" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="231.5,184 243.5,196" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="231.5,196 243.5,184" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="277.5,184 289.5,196" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="277.5,196 289.5,184" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="93.5,184 105.5,196" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="93.5,196 105.5,184" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="257.73,123.16 269.73,135.16" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="257.73,135.16 269.73,123.16" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="294.75,184 306.75,196" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="294.75,196 306.75,184" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="257.73,244.84 269.73,256.84" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="257.73,256.84 269.73,244.84" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="237.5" y="174" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">A</text>
+<text x="283.5" y="174" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">B</text>
+<text x="99.5" y="174" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">C</text>
+<text x="275.73" y="117.16" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">D</text>
+<text x="312.75" y="174" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">E</text>
+<text x="180" y="385" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">plano z</text>
+<polyline points="380,48 660,48" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="387,48 387,24.36" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="387" cy="24.36" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="401,48 401,36.18" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="401" cy="36.18" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="415,48 415,42.09" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="415" cy="42.09" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="429,48 429,45.05" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="429" cy="45.05" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="443,48 443,46.52" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="443" cy="46.52" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="457,48 457,47.26" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="457" cy="47.26" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="471,48 471,47.63" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="471" cy="47.63" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="485,48 485,47.82" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="485" cy="47.82" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="499,48 499,47.91" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="499" cy="47.91" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="513,48 513,47.95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="513" cy="47.95" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="527,48 527,47.98" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="527" cy="47.98" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="541,48 541,47.99" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="541" cy="47.99" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="555,48 555,47.99" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="555" cy="47.99" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="569,48 569,48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="569" cy="48" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="583,48 583,48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="583" cy="48" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="597,48 597,48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="597" cy="48" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="611,48 611,48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="611" cy="48" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="625,48 625,48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="625" cy="48" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="639,48 639,48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="639" cy="48" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="653,48 653,48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="653" cy="48" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="362" y="48" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">A</text>
+<polyline points="380,122 660,122" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="387,122 387,98.36" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="387" cy="98.36" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="401,122 401,100.73" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="401" cy="100.73" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="415,122 415,102.85" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="415" cy="102.85" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="429,122 429,104.77" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="429" cy="104.77" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="443,122 443,106.49" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="443" cy="106.49" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="457,122 457,108.04" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="457" cy="108.04" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="471,122 471,109.44" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="471" cy="109.44" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="485,122 485,110.69" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="485" cy="110.69" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="499,122 499,111.83" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="499" cy="111.83" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="513,122 513,112.84" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="513" cy="112.84" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="527,122 527,113.76" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="527" cy="113.76" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="541,122 541,114.58" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="541" cy="114.58" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="555,122 555,115.32" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="555" cy="115.32" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="569,122 569,115.99" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="569" cy="115.99" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="583,122 583,116.59" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="583" cy="116.59" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="597,122 597,117.13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="597" cy="117.13" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="611,122 611,117.62" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="611" cy="117.62" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="625,122 625,118.06" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="625" cy="118.06" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="639,122 639,118.45" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="639" cy="118.45" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="653,122 653,118.81" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="653" cy="118.81" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="362" y="122" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">B</text>
+<polyline points="380,196 660,196" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="387,196 387,172.36" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="387" cy="172.36" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="401,196 401,212.55" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="401" cy="212.55" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="415,196 415,184.42" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="415" cy="184.42" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="429,196 429,204.11" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="429" cy="204.11" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="443,196 443,190.32" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="443" cy="190.32" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="457,196 457,199.97" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="457" cy="199.97" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="471,196 471,193.22" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="471" cy="193.22" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="485,196 485,197.95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="485" cy="197.95" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="499,196 499,194.64" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="499" cy="194.64" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="513,196 513,196.95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="513" cy="196.95" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="527,196 527,195.33" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="527" cy="195.33" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="541,196 541,196.47" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="541" cy="196.47" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="555,196 555,195.67" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="555" cy="195.67" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="569,196 569,196.23" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="569" cy="196.23" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="583,196 583,195.84" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="583" cy="195.84" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="597,196 597,196.11" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="597" cy="196.11" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="611,196 611,195.92" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="611" cy="195.92" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="625,196 625,196.05" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="625" cy="196.05" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="639,196 639,195.96" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="639" cy="195.96" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="653,196 653,196.03" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="653" cy="196.03" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="362" y="196" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">C</text>
+<polyline points="380,270 660,270" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="387,270 387,253.77" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="387" cy="253.77" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="401,270 401,246.36" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="401" cy="246.36" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="415,270 415,248.73" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="415" cy="248.73" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="429,270 429,258.17" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="429" cy="258.17" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="443,270 443,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="443" cy="270" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="457,270 457,279.58" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="457" cy="279.58" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="471,270 471,283.96" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="471" cy="283.96" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="485,270 485,282.56" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="485" cy="282.56" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="499,270 499,276.99" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="499" cy="276.99" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="513,270 513,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="513" cy="270" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="527,270 527,264.34" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="527" cy="264.34" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="541,270 541,261.76" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="541" cy="261.76" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="555,270 555,262.58" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="555" cy="262.58" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="569,270 569,265.87" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="569" cy="265.87" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="583,270 583,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="583" cy="270" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="597,270 597,273.34" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="597" cy="273.34" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="611,270 611,274.87" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="611" cy="274.87" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="625,270 625,274.38" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="625" cy="274.38" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="639,270 639,272.44" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="639" cy="272.44" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="653,270 653,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="653" cy="270" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="362" y="270" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">D</text>
+<polyline points="380,344 660,344" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="387,344 387,334.65" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="387" cy="334.65" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="401,344 401,334.18" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="401" cy="334.18" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="415,344 415,333.69" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="415" cy="333.69" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="429,344 429,333.17" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="429" cy="333.17" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="443,344 443,332.63" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="443" cy="332.63" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="457,344 457,332.06" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="457" cy="332.06" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="471,344 471,331.47" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="471" cy="331.47" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="485,344 485,330.84" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="485" cy="330.84" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="499,344 499,330.18" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="499" cy="330.18" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="513,344 513,329.49" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="513" cy="329.49" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="527,344 527,328.76" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="527" cy="328.76" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="541,344 541,328" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="541" cy="328" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="555,344 555,327.2" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="555" cy="327.2" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="569,344 569,326.36" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="569" cy="326.36" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="583,344 583,325.48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="583" cy="325.48" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="597,344 597,324.55" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="597" cy="324.55" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="611,344 611,323.58" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="611" cy="323.58" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="625,344 625,322.56" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="625" cy="322.56" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="639,344 639,321.49" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="639" cy="321.49" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="653,344 653,320.36" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="653" cy="320.36" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="362" y="344" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">E</text>
+<text x="520" y="392" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">respuesta al impulso, 20 muestras</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="10,70 48,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="56,70 47,74.5 47,65.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="24" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">u</text>
+<circle cx="70" cy="70" r="14" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="70" y="70" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Σ</text>
+<text x="48" y="58" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+<text x="82" y="92" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">−</text>
+<rect x="140" y="46" width="70" height="48" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="175" y="70" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">∫</text>
+<polyline points="84,70 132,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,70 131,74.5 131,65.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="112" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">x2′</text>
+<rect x="300" y="46" width="70" height="48" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="335" y="70" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">∫</text>
+<polyline points="210,70 292,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,70 291,74.5 291,65.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="255" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">x2</text>
+<polyline points="370,70 460,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">x1</text>
+<rect x="220" y="130" width="60" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="250" y="150" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">a1</text>
+<rect x="380" y="190" width="60" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="410" y="210" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">a2</text>
+<circle cx="250" cy="70" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="250,70 250,122" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="250,130 245.5,121 254.5,121" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<circle cx="410" cy="70" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="410,70 410,182" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="410,190 405.5,181 414.5,181" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="220,150 70,150" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="380,210 70,210" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,210 70,92" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="70,84 74.5,93 65.5,93" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="490" y="120" width="130" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="555" y="139" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Salida</text>
+<text x="555" y="156" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y = c1·x1 + c2·x2</text>
+<text x="555" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">+ d·u</text>
+<polyline points="460,70 555,70 555,112" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="555,120 550.5,111 559.5,111" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="250,70 250,100 520,100 520,112" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="520,120 515.5,111 524.5,111" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="555,190 555,272" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="555,280 550.5,271 559.5,271" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="570" y="270" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">y</text>
+</svg>

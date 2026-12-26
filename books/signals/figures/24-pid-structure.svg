@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 276" width="680" height="276" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="110" y="20" width="130" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="175" y="40" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">P</text>
+<text x="175" y="57" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Kp·(b·r − y)</text>
+<rect x="110" y="100" width="130" height="56" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="175" y="120" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">I</text>
+<text x="175" y="137" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">+= Kp·Ts/Ti·e</text>
+<rect x="110" y="200" width="130" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="175" y="212" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">D</text>
+<text x="175" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−Kp·Td·s sobre y</text>
+<text x="175" y="245" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">filtro Td/N</text>
+<text x="16" y="38" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">r</text>
+<polyline points="30,38 102,37.93" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="110,37.92 101,42.43 101,33.43" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="16" y="232" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">y</text>
+<polyline points="30,228 102,228" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="110,228 101,232.5 101,223.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="50,228 50,58 102,58.07" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="110,58.08 100.99,62.57 101.01,53.57" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="64" y="118" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">e</text>
+<polyline points="64,128 102,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="110,128 101,132.5 101,123.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="300" y="106" width="44" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="322" y="128" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Σ</text>
+<polyline points="240,48 322,48 322,98" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="322,106 317.5,97 326.5,97" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="240,128 292,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,128 291,132.5 291,123.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="240,228 322,228 322,158" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="322,150 326.5,159 317.5,159" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="400" y="98" width="130" height="60" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="465" y="120" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Saturación</text>
+<text x="465" y="137" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0 a 10,08 W</text>
+<polyline points="344,128 392,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="400,128 391,132.5 391,123.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="372" y="118" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">v</text>
+<polyline points="530,128 656,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="664,128 655,132.5 655,123.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="605" y="116" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">u: calefactor</text>
+<polyline points="580,128 580,180 210,180 210.07,164" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="210.1,156 214.56,165.02 205.56,164.98" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="460" y="198" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">retrocálculo: (u − v)·Ts/Tt</text>
+</svg>

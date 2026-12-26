@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 430" width="660" height="430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="116" y="50" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">x[0]</text>
+<text x="534" y="50" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">X[0]</text>
+<text x="116" y="94" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">x[4]</text>
+<text x="534" y="94" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">X[1]</text>
+<text x="116" y="138" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">x[2]</text>
+<text x="534" y="138" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">X[2]</text>
+<text x="116" y="182" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">x[6]</text>
+<text x="534" y="182" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">X[3]</text>
+<text x="116" y="226" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">x[1]</text>
+<text x="534" y="226" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">X[4]</text>
+<text x="116" y="270" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">x[5]</text>
+<text x="534" y="270" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">X[5]</text>
+<text x="116" y="314" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">x[3]</text>
+<text x="534" y="314" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">X[6]</text>
+<text x="116" y="358" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">x[7]</text>
+<text x="534" y="358" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">X[7]</text>
+<text x="195" y="398" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">etapa 1</text>
+<polyline points="130,50 260,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,50 260,94" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,94 260,50" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,94 260,94" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="135" y="100" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="137" y="110" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈⁰</text>
+<text x="254" y="109" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<polyline points="130,138 260,138" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,138 260,182" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,182 260,138" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,182 260,182" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="135" y="188" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="137" y="198" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈⁰</text>
+<text x="254" y="197" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<polyline points="130,226 260,226" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,226 260,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,270 260,226" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,270 260,270" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="135" y="276" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="137" y="286" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈⁰</text>
+<text x="254" y="285" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<polyline points="130,314 260,314" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,314 260,358" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,358 260,314" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,358 260,358" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="135" y="364" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="137" y="374" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈⁰</text>
+<text x="254" y="373" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<text x="325" y="398" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">etapa 2</text>
+<polyline points="260,50 390,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,50 390,138" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,138 390,50" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,138 390,138" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="265" y="144" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="267" y="154" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈⁰</text>
+<text x="384" y="153" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<polyline points="260,94 390,94" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,94 390,182" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,182 390,94" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,182 390,182" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="265" y="188" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="267" y="198" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈²</text>
+<text x="384" y="197" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<polyline points="260,226 390,226" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,226 390,314" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,314 390,226" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,314 390,314" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="265" y="320" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="267" y="330" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈⁰</text>
+<text x="384" y="329" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<polyline points="260,270 390,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,270 390,358" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,358 390,270" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,358 390,358" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="265" y="364" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="267" y="374" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈²</text>
+<text x="384" y="373" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<text x="455" y="398" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">etapa 3</text>
+<polyline points="390,50 520,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,50 520,226" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,226 520,50" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,226 520,226" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="395" y="232" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="397" y="242" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈⁰</text>
+<text x="514" y="241" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<polyline points="390,94 520,94" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,94 520,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,270 520,94" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,270 520,270" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="395" y="276" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="397" y="286" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈¹</text>
+<text x="514" y="285" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<polyline points="390,138 520,138" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,138 520,314" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,314 520,138" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,314 520,314" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="395" y="320" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="397" y="330" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈²</text>
+<text x="514" y="329" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<polyline points="390,182 520,182" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,182 520,358" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,358 520,182" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,358 520,358" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="395" y="364" width="30" height="20" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="397" y="374" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">W₈³</text>
+<text x="514" y="373" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<circle cx="130" cy="50" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="130" cy="94" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="130" cy="138" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="130" cy="182" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="130" cy="226" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="130" cy="270" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="130" cy="314" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="130" cy="358" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="260" cy="50" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="260" cy="94" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="260" cy="138" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="260" cy="182" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="260" cy="226" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="260" cy="270" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="260" cy="314" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="260" cy="358" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="390" cy="50" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="390" cy="94" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="390" cy="138" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="390" cy="182" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="390" cy="226" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="390" cy="270" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="390" cy="314" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="390" cy="358" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="520" cy="50" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="520" cy="94" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="520" cy="138" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="520" cy="182" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="520" cy="226" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="520" cy="270" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="520" cy="314" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="520" cy="358" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+</svg>

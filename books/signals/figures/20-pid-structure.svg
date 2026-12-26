@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="16" y="109" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">e</text>
+<polyline points="10,125 70,125" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="125" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<rect x="110" y="22" width="200" height="56" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="210" y="42" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Proporcional</text>
+<text x="210" y="59" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Kp</text>
+<polyline points="70,125 70,50 102,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="110,50 101,54.5 101,45.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="310,50 390,50 390,103" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390,111 385.5,102 394.5,102" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="110" y="97" width="200" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="210" y="117" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Integral</text>
+<text x="210" y="134" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(Kp/Ti)·∫ e dt</text>
+<polyline points="70,125 70,125 102,125" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="110,125 101,129.5 101,120.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="310,125 376,125 376,125" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="376,125 376,125 376,125" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="110" y="172" width="200" height="56" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="210" y="192" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Derivada</text>
+<text x="210" y="209" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Kp·Td·d/dt, filtro Td/N</text>
+<polyline points="70,125 70,200 102,200" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="110,200 101,204.5 101,195.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="310,200 390,200 390,147" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390,139 394.5,148 385.5,148" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<circle cx="390" cy="125" r="14" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="390" y="125" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Σ</text>
+<text x="402" y="103" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+<text x="368" y="113" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+<text x="402" y="147" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+<rect x="450" y="97" width="110" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="505" y="117" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Saturación</text>
+<text x="505" y="134" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de 0 a 10 W</text>
+<polyline points="404,125 442,125" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450,125 441,129.5 441,120.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="420" y="109" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">u</text>
+<polyline points="560,125 624,125" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="632,125 623,129.5 623,120.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="600" y="109" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">P</text>
+</svg>

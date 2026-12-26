@@ -1,0 +1,15 @@
+{
+  "title": "Señales y control",
+  "subtitle": "Lo que hay detrás de un filtro, un espectro y un PID: Fourier, Laplace y la transformada Z explicados desde cero, el muestreo y sus trampas, filtros digitales en un microcontrolador y lazos de control que se sintonizan con criterio. Con plantas reales (un horno de juguete y un motor) y cada cálculo comprobado.",
+  "topic": "señales y sistemas y control automático desde dentro (Fourier, Laplace, transformada Z, muestreo, filtros FIR e IIR en coma fija, realimentación, PID, estabilidad, sintonía y control digital en el ATmega328P)",
+  "note": "Sexto libro de la serie de electrónica: sigue a Circuitos, Electrónica digital, Electrónica analógica, Electrónica de potencia y Diseño de placas. Los cálculos se han comprobado en Python (CPython 3.14 y 3.15, solo la biblioteca estándar), los circuitos con ngspice 47, el C con GCC y Clang y el firmware del ATmega328P en simavr; los valores esperados están calculados o simulados, no medidos. Nada de este libro usa la red eléctrica de 230 V.",
+  "color": "#0f766e",
+  "order": 16,
+  "parts": [
+    {"name": "Señales", "chapters": [1, 2, 3, 4, 5, 6]},
+    {"name": "Laplace y la respuesta en frecuencia", "chapters": [7, 8, 9, 10, 11]},
+    {"name": "Del mundo continuo al discreto", "chapters": [12, 13, 14, 15, 16, 17]},
+    {"name": "Realimentación y control", "chapters": [18, 19, 20, 21, 22, 23]},
+    {"name": "Control en el mundo real", "chapters": [24, 25, 26, 27, 28]}
+  ]
+}

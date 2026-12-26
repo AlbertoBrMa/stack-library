@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,250 580,250" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="250" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0 V</text>
+<polyline points="80,206.25 580,206.25" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="206.25" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1,25 V</text>
+<polyline points="80,162.5 580,162.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="162.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2,5 V</text>
+<polyline points="80,75 580,75" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="75" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">5 V</text>
+<polyline points="80,250 80,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0 ms</text>
+<polyline points="246.67,250 246.67,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="246.67" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 ms</text>
+<polyline points="413.33,250 413.33,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="413.33" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2 ms</text>
+<polyline points="580,250 580,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="580" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">3 ms</text>
+<polyline points="80,40 80,250 580,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="286" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tiempo (PWM de 1 kHz)</text>
+<text x="80" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tensión del pin</text>
+<polyline points="80,250 80,75 121.67,75 121.67,250 246.67,250 246.67,75 288.33,75 288.33,250 413.33,250 413.33,75 455,75 455,250 580,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,206.25 580,206.25" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="80,162.5 580,162.5" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="307" y="186.75" width="138.24" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="310" y="195.75" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">media: 5·D = 1,25 V</text>
+<rect x="307" y="143" width="145.2" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="310" y="152" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">eficaz: 5·√D = 2,5 V</text>
+<rect x="132" y="50.25" width="110.4" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="135" y="59.25" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">5 V durante D·T</text>
+</svg>

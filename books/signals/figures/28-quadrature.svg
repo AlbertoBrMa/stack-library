@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="90,61.8 610,61.8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="82" y="61.8" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">A (PD2)</text>
+<polyline points="90,149.8 610,149.8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="82" y="149.8" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">B (PD3)</text>
+<polyline points="90,20 90,240 610,240" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="90" y="4" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<polyline points="90,81.6 124.67,81.6 124.67,42 159.33,42 159.33,42 194,42 194,81.6 228.67,81.6 228.67,81.6 263.33,81.6 263.33,42 298,42 298,42 332.67,42 332.67,81.6 367.33,81.6 367.33,81.6 402,81.6 402,81.6 436.67,81.6 436.67,42 471.33,42 471.33,42 506,42 506,81.6 540.67,81.6 540.67,81.6 575.33,81.6 575.33,42 610,42" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,169.6 124.67,169.6 124.67,169.6 159.33,169.6 159.33,130 194,130 194,130 228.67,130 228.67,169.6 263.33,169.6 263.33,169.6 298,169.6 298,130 332.67,130 332.67,130 367.33,130 367.33,169.6 402,169.6 402,130 436.67,130 436.67,130 471.33,130 471.33,169.6 506,169.6 506,169.6 540.67,169.6 540.67,130 575.33,130 575.33,130 610,130" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="107.33" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">00</text>
+<text x="107.33" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">0</text>
+<text x="142" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">01</text>
+<text x="142" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">1</text>
+<text x="176.67" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">11</text>
+<text x="176.67" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">2</text>
+<text x="211.33" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<text x="211.33" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">3</text>
+<text x="246" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">00</text>
+<text x="246" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">4</text>
+<text x="280.67" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">01</text>
+<text x="280.67" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">5</text>
+<text x="315.33" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">11</text>
+<text x="315.33" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">6</text>
+<text x="350" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<text x="350" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">7</text>
+<text x="384.67" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">00</text>
+<text x="384.67" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">8</text>
+<text x="419.33" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<text x="419.33" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">7</text>
+<text x="454" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">11</text>
+<text x="454" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">6</text>
+<text x="488.67" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">01</text>
+<text x="488.67" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">5</text>
+<text x="523.33" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">00</text>
+<text x="523.33" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">4</text>
+<text x="558" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<text x="558" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">3</text>
+<text x="592.67" y="198.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">11</text>
+<text x="592.67" y="229" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">2</text>
+<polyline points="402,240 402,20" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="246" y="28.8" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">adelante: A va por delante de B</text>
+<text x="506" y="28.8" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">atrás</text>
+<text x="86.53" y="198.2" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">BA</text>
+<text x="86.53" y="229" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">cuenta</text>
+</svg>
