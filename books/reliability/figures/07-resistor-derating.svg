@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,300 600,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="300" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0 %</text>
+<polyline points="80,240.91 600,240.91" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="240.91" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">25 %</text>
+<polyline points="80,181.82 600,181.82" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="181.82" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">50 %</text>
+<polyline points="80,122.73 600,122.73" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="122.73" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">75 %</text>
+<polyline points="80,63.64 600,63.64" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="63.64" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">100 %</text>
+<polyline points="80,40 80,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="80,300 80,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−55 °C</text>
+<polyline points="201.7,40 201.7,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="201.7,300 201.7,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="201.7" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0 °C</text>
+<polyline points="257.02,40 257.02,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="257.02,300 257.02,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="257.02" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">25 °C</text>
+<polyline points="356.6,40 356.6,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="356.6,300 356.6,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="356.6" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">70 °C</text>
+<polyline points="478.3,40 478.3,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="478.3,300 478.3,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="478.3" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">125 °C</text>
+<polyline points="544.68,40 544.68,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="544.68,300 544.68,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="544.68" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">155 °C</text>
+<polyline points="600,40 600,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="600,300 600,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">180 °C</text>
+<polyline points="80,40 80,300 600,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">temperatura ambiente junto a la resistencia</text>
+<text x="80" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">potencia admisible (% de la nominal)</text>
+<polyline points="80,63.64 356.6,63.64 544.68,300" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,63.64 356.6,63.64 478.3,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,181.82 356.6,181.82 478.3,300" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="93.06" y="45.18" width="256.56" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="96.06" y="54.18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">modo potencia: película hasta 155 °C</text>
+<rect x="363.02" y="106.64" width="193.92" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="366.02" y="115.64" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">modo estándar: hasta 125 °C</text>
+<rect x="93.06" y="158.64" width="263.52" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="96.06" y="167.64" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">norma espacial (ECSS, tipo RLR): 50 %</text>
+<text x="361.02" y="290.55" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">rodilla a 70 °C</text>
+</svg>

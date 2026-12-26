@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="680" height="390" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="30" y="18" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Fecha</text>
+<text x="170" y="18" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Qué empieza a aplicarse</text>
+<polyline points="130,40 130,350" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="45" r="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="30" y="45" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">20-04-2016</text>
+<text x="150" y="45" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">baja tensión 2014/35/UE y CEM 2014/30/UE</text>
+<circle cx="130" cy="75" r="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="30" y="75" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">13-06-2016</text>
+<text x="150" y="75" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">equipos radioeléctricos 2014/53/UE</text>
+<circle cx="130" cy="105" r="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="30" y="105" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">22-07-2019</text>
+<text x="150" y="105" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">RoHS: cuatro ftalatos (Directiva Delegada 2015/863)</text>
+<circle cx="130" cy="135" r="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="30" y="135" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">18-02-2024</text>
+<text x="150" y="135" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">reglamento de baterías 2023/1542: aplicación general</text>
+<circle cx="130" cy="165" r="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="30" y="165" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">13-12-2024</text>
+<text x="150" y="165" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">seguridad general de los productos 2023/988</text>
+<circle cx="130" cy="195" r="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="30" y="195" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">28-12-2024</text>
+<text x="150" y="195" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">USB tipo C en móviles y otros equipos pequeños (2022/2380)</text>
+<circle cx="130" cy="225" r="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="30" y="225" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">20-06-2025</text>
+<text x="150" y="225" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">móviles y tabletas: piezas 7 años y baterías de 800 ciclos (2023/1670)</text>
+<circle cx="130" cy="255" r="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="30" y="255" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">28-04-2026</text>
+<text x="150" y="255" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">USB tipo C en ordenadores portátiles</text>
+<circle cx="130" cy="285" r="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="30" y="285" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">31-07-2026</text>
+<text x="150" y="285" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">derecho a reparar, Directiva 2024/1799</text>
+<circle cx="130" cy="315" r="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="30" y="315" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">18-02-2027</text>
+<text x="150" y="315" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">baterías portátiles sustituibles por el usuario (art. 11 de 2023/1542)</text>
+<circle cx="130" cy="345" r="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="30" y="345" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">31-07-2027</text>
+<text x="150" y="345" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">plataforma europea de reparación (interfaz de la Comisión)</text>
+<circle cx="160" cy="370" r="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="172" y="370" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">marcado CE, sustancias, seguridad</text>
+<circle cx="420" cy="370" r="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="432" y="370" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">reparación y piezas</text>
+</svg>

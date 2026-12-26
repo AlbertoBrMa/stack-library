@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="200,34 200,268" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="200,268 200,273" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="200" y="284" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="312.5,34 312.5,268" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="312.5,268 312.5,273" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.5" y="284" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,4</text>
+<polyline points="425,34 425,268" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="425,268 425,273" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="425" y="284" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,8</text>
+<polyline points="537.5,34 537.5,268" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="537.5,268 537.5,273" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="537.5" y="284" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1,2</text>
+<polyline points="650,34 650,268" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="650,268 650,273" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650" y="284" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1,6</text>
+<polyline points="200,34 200,268 650,268" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="425" y="304" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pérdidas respecto al IRF9540N; tensiones respecto a su límite</text>
+<text x="200" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<polyline points="481.25,28 481.25,268" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="481.25" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">1: el original o el límite</text>
+<text x="190" y="47" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">IRF9540N: pérdidas</text>
+<rect x="200" y="39" width="281.25" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="487.25" y="47" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">167 mW</text>
+<text x="190" y="73" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">V_DS / 80 % del máximo</text>
+<rect x="200" y="65" width="66.8" height="16" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="272.8" y="73" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">24 %</text>
+<text x="190" y="99" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">V_GS / máximo</text>
+<rect x="200" y="91" width="196.88" height="16" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="402.88" y="99" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">70 %</text>
+<text x="190" y="125" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">IRF5305: pérdidas</text>
+<rect x="200" y="117" width="171.01" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="377.01" y="125" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">102 mW</text>
+<text x="190" y="151" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">V_DS / 80 % del máximo</text>
+<rect x="200" y="143" width="121.45" height="16" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="327.45" y="151" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">43 %</text>
+<text x="190" y="177" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">V_GS / máximo</text>
+<rect x="200" y="169" width="196.88" height="16" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="402.88" y="177" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">70 %</text>
+<text x="190" y="203" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">IRLML6402: pérdidas</text>
+<rect x="200" y="195" width="71.7" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="277.7" y="203" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">43 mW</text>
+<text x="190" y="229" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">V_DS / 80 % del máximo</text>
+<rect x="200" y="221" width="333.98" height="16" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="539.98" y="229" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">119 % ¡fuera!</text>
+<text x="190" y="255" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">V_GS / máximo</text>
+<rect x="200" y="247" width="328.12" height="16" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="534.12" y="255" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">117 % ¡fuera!</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 666" width="680" height="666" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="74" y="10" width="260" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="204" y="29" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">1. Recepción</text>
+<text x="204" y="46" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">identificación, síntoma literal,</text>
+<text x="204" y="62" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">preguntas, reproducirlo</text>
+<text x="352" y="45" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">con el medidor USB en línea</text>
+<rect x="74" y="106" width="260" height="70" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="204" y="125" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">2. Inspección</text>
+<text x="204" y="142" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la celda primero; luego conector,</text>
+<text x="204" y="158" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lengüetas, interruptor, LED</text>
+<text x="352" y="133" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">celda hinchada o dañada:</text>
+<text x="352" y="149" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">se recicla, no se carga</text>
+<rect x="74" y="202" width="260" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="204" y="221" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">3. Medidas</text>
+<text x="204" y="238" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sin alimentación primero,</text>
+<text x="204" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cada una con su valor esperado</text>
+<rect x="74" y="298" width="260" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="204" y="317" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">4. Hipótesis</text>
+<text x="204" y="334" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lista con su estado y la medida</text>
+<text x="204" y="350" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">que confirma o descarta</text>
+<rect x="74" y="394" width="260" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="204" y="413" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">5. Reparación</text>
+<text x="204" y="430" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la causa, no el síntoma;</text>
+<text x="204" y="446" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sustitución con criterio</text>
+<rect x="74" y="490" width="260" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="204" y="509" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">6. Prueba</text>
+<text x="204" y="526" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">carga completa, autonomía,</text>
+<text x="204" y="542" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">temperatura, síntoma original</text>
+<rect x="74" y="586" width="260" height="70" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="204" y="605" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">7. Informe</text>
+<text x="204" y="622" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">medidas, hipótesis, causa,</text>
+<text x="204" y="638" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">piezas y prueba final</text>
+<text x="352" y="613" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">para el usuario y para</text>
+<text x="352" y="629" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">quien lo vuelva a abrir</text>
+<polyline points="204,80 204,98" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="204,106 199.5,97 208.5,97" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="204,176 204,194" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="204,202 199.5,193 208.5,193" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="204,272 204,290" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="204,298 199.5,289 208.5,289" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="204,368 204,386" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="204,394 199.5,385 208.5,385" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="204,464 204,482" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="204,490 199.5,481 208.5,481" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="204,560 204,578" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="204,586 199.5,577 208.5,577" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="74,333 60,333 60,237 66,237" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="74,237 65,241.5 65,232.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<g transform="rotate(-90 51 285)">
+<text x="51" y="285" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">hace falta otra medida</text>
+</g>
+<polyline points="74,525 38,525 38,333 66,333" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="74,333 65,337.5 65,328.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<g transform="rotate(-90 29 429)">
+<text x="29" y="429" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">el síntoma sigue</text>
+</g>
+</svg>

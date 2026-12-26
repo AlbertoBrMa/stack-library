@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 236" width="680" height="236" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="200,34 200,184" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="200,184 200,189" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="200" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 V</text>
+<polyline points="312.5,34 312.5,184" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="312.5,184 312.5,189" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.5" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10 V</text>
+<polyline points="425,34 425,184" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="425,184 425,189" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="425" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100 V</text>
+<polyline points="537.5,34 537.5,184" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="537.5,184 537.5,189" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="537.5" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1000 V</text>
+<polyline points="650,34 650,184" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="650,184 650,189" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10000 V</text>
+<polyline points="200,34 200,184 650,184" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="425" y="220" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tensión nominal (sin límite: toda la barra)</text>
+<text x="200" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<polyline points="278.63,28 278.63,184" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="278.63" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">5 V</text>
+<polyline points="346.37,28 346.37,184" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="346.37" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">20 V</text>
+<polyline points="389.14,28 389.14,184" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="389.14" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">48 V</text>
+<polyline points="465.69,28 465.69,184" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="465.69" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">230 V</text>
+<text x="190" y="49" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">baja tensión, alterna</text>
+<rect x="391.13" y="41" width="146.37" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="543.5" y="49" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">50 a 1000 V</text>
+<text x="190" y="79" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">baja tensión, continua</text>
+<rect x="410.94" y="71" width="146.37" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="563.31" y="79" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">75 a 1500 V</text>
+<text x="190" y="109" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">CEM 2014/30/UE</text>
+<rect x="200" y="101" width="450" height="16" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="190" y="139" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">radio 2014/53/UE</text>
+<rect x="200" y="131" width="450" height="16" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="190" y="169" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">seguridad general 2023/988</text>
+<rect x="200" y="161" width="450" height="16" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+</svg>

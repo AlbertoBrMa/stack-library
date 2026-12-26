@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<path d="M 40 230 Q 320 170 600 230 L 600 256 Q 320 196 40 256 Z" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="560" y="270" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">placa</text>
+<polyline points="70,200 62.14,228.29" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="60,236 58.07,226.12 66.74,228.53" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="570,200 577.86,228.29" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="580,236 573.26,228.53 581.93,226.12" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la placa se dobla al atornillarla o al separar el panel</text>
+<path d="M 182 202 L 232 200 L 232 194 L 182 196 Z" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M 408 202 L 458 200 L 458 194 L 408 196 Z" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M 182 196 Q 196 150 200 110 L 200 192 Z" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M 458 196 Q 444 150 440 110 L 440 192 Z" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M 200 90 H 440 V 192 H 200 Z" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M 200 90 h 34 V 192 h -34 Z" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M 406 90 h 34 V 192 h -34 Z" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="234,104 382,104" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="258,117 406,117" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="234,130 382,130" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="258,143 406,143" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="234,156 382,156" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="258,169 406,169" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="234,182 382,182" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="234,192 252,170 264,152 286,126" fill="none" stroke="var(--yel, #b8890b)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="294,62 281.49,128.14" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,136 277.25,126.32 286.09,127.99" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="254" y="12" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">grieta a unos 45°: une electrodos</text>
+<text x="254" y="29" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">de polaridad opuesta, y la humedad</text>
+<text x="254" y="46" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">que entra da fugas y, al final, un corto</text>
+<text x="217" y="78" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">terminal</text>
+<text x="423" y="78" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">terminal</text>
+</svg>

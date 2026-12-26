@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-117.46 -142.4 363.16 267.24" width="363.16" height="267.24" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="0" cy="-45" r="18" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;" />
+<path d="M 0.0,-0.0 L 0,-27 L 0,-27 M 0,-63 L 0,-63 L 0,-90" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 9,-45.0 L 8.25,-46.86 L 7.5,-48.6 L 6.75,-50.09 L 6,-51.23 L 5.25,-51.95 L 4.5,-52.2 L 3.75,-51.95 L 3,-51.23 L 2.25,-50.09 L 1.5,-48.6 L 0.75,-46.86 L 0,-45 L -0.75,-43.14 L -1.5,-41.4 L -2.25,-39.91 L -3,-38.77 L -3.75,-38.05 L -4.5,-37.8 L -5.25,-38.05 L -6,-38.77 L -6.75,-39.91 L -7.5,-41.4 L -8.25,-43.14 L -9,-45" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0,-90.0 L 14.4,-90 L 28.8,-90" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 28.8,-90.0 L 55.8,-90 L 58.8,-99 L 64.8,-81 L 70.8,-99 L 76.8,-81 L 82.8,-99 L 88.8,-81 L 91.8,-90 L 118.8,-90" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 118.8,-90.0 L 140.4,-90 L 162,-90" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 118.8,-90.0 L 118.8,-63 L 127.8,-63 L 127.8,-27 L 109.8,-27 L 109.8,-63 L 118.8,-63 M 118.8,-27 L 118.8,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 118.8,-0.0 L 140.4,-0 L 162,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 118.8,-0.0 L 118.8,27 L 127.8,30 L 109.8,36 L 127.8,42 L 109.8,48 L 127.8,54 L 109.8,60 L 118.8,63 L 118.8,90" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 118.8,90.0 L 59.4,90 L 0,90" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 0.0,90 L 0,45 L 0,-0" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<path d="M 59.4,90.0 L 59.4,104.4 L 50.4,104.4 L 68.4,104.4 M 53.1,108.72 L 65.7,108.72 M 57.6,113.04 L 61.2,113.04" style="stroke:var(--ink, #1c1f24);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;" />
+<text x="-28.8" y="-62.6" dominant-baseline="hanging" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="-28.8" dy="14">generador</tspan><tspan x="-28.8" dy="14">10 V de pico</tspan><tspan x="-28.8" dy="14">100 Hz</tspan></text>
+<text x="73.8" y="-130.6" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="73.8" dy="14">Rs</tspan><tspan x="73.8" dy="14">1 kΩ</tspan></text>
+<text x="131.4" y="-59.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="131.4" dy="14">DUT</tspan></text>
+<text x="131.4" y="24.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="start"><tspan x="131.4" dy="14">Rm</tspan><tspan x="131.4" dy="14">10 Ω</tspan></text>
+<circle cx="118.8" cy="-90" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="118.8" y="-110.3" dominant-baseline="ideographic" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="middle"><tspan x="118.8" dy="14">A</tspan></text>
+<circle cx="162" cy="-90" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="168.3" y="-104.0" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-size="14" text-anchor="start"><tspan x="168.3" dy="14">canal X</tspan></text>
+<circle cx="118.8" cy="-0" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--ink, #1c1f24);stroke-width:1.5;" />
+<text x="112.5" y="-14.0" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-size="14" text-anchor="end"><tspan x="112.5" dy="14">K</tspan></text>
+<circle cx="162" cy="-0" r="2.7" style="stroke:var(--ink, #1c1f24);fill:var(--bg, #faf8f4);stroke-width:1.5;" />
+<text x="168.3" y="-21.0" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-size="14" text-anchor="start"><tspan x="168.3" dy="14">canal Y</tspan><tspan x="168.3" dy="14">10 mV/mA</tspan></text>
+</svg>

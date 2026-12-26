@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="680" height="390" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="30" y="24" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Pista cortada: máscara raspada, estañado y un hilo encima</text>
+<rect x="30" y="110" width="620" height="34" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="40" y="132" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">laminado FR-4</text>
+<rect x="60" y="102" width="230" height="8" rx="1" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="330" y="102" width="290" height="8" rx="1" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="60" y="96" width="150" height="6" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="410" y="96" width="210" height="6" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="318" y="156" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">corte</text>
+<polyline points="310,152 310,106" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="210" y="97" width="80" height="5" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="330" y="97" width="80" height="5" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<path d="M 220 97.0 C 250 70.0 370 70.0 400 97.0" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="310" cy="80" r="7" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<text x="420" y="32" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">hilo de cobre de 0,2 mm</text>
+<text x="420" y="48" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">gota de pegamento que lo sujeta</text>
+<text x="60" y="80" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">máscara</text>
+<text x="420" y="80" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">estaño sobre el cobre raspado</text>
+<text x="30" y="190" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Pad arrancado: el terminal, con un hilo hasta la vía más cercana</text>
+<rect x="30" y="320" width="620" height="34" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="40" y="342" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">laminado FR-4</text>
+<rect x="70" y="312" width="120" height="8" rx="1" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="70" y="306" width="120" height="6" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="230" y="317" width="70" height="3" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="230" y="372" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">aquí estaba el pad</text>
+<polyline points="265,362 265,322" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="250" y="276" width="150" height="28" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="325" y="290" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">componente</text>
+<rect x="310" y="304" width="60" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="380" y="316" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">gota de pegamento</text>
+<rect x="236" y="280" width="14" height="20" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="520" y="312" width="60" height="8" rx="1" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="540" y="312" width="20" height="42" rx="1" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="500" y="372" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">vía de la misma red</text>
+<path d="M 238 290.0 C 200 250.0 520 240.0 548 310.0" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="360" y="236" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">hilo esmaltado, soldado al terminal y al anillo raspado</text>
+</svg>

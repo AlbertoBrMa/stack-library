@@ -1,0 +1,15 @@
+{
+  "title": "Fiabilidad y reparación",
+  "subtitle": "Por qué fallan los aparatos y cómo encontrar la avería: la estadística del fallo, cómo mueren los componentes, diseñar con márgenes y firmware que no se cuelga, y un método de diagnóstico para reparar con criterio en lugar de cambiar piezas a ciegas. Con averías simuladas, placas con fallos sembrados y cada cálculo comprobado.",
+  "topic": "fiabilidad electrónica y reparación desde dentro (estadística del fallo y Weibull, mecanismos de fallo de los componentes, tolerancias y peor caso, derating, protecciones, firmware robusto, FMEA, método de diagnóstico, fallos típicos por familias, técnicas de reparación y normativa)",
+  "note": "Último libro de la serie de electrónica: sigue a Circuitos, Electrónica digital, Electrónica analógica, Electrónica de potencia, Diseño de placas y Señales y control. Los cálculos se han comprobado en Python (CPython 3.14 y 3.15, solo la biblioteca estándar), los circuitos con ngspice 47, el C con GCC y Clang y el firmware del ATmega328P en simavr; los valores esperados están calculados o simulados, no medidos. Solo se abren y se reparan aparatos de baja tensión (pilas, USB, la salida de un adaptador homologado): todo lo que lleva la red de 230 V se explica en teoría y no se abre.",
+  "color": "#92400e",
+  "order": 17,
+  "parts": [
+    {"name": "Por qué fallan las cosas", "chapters": [1, 2, 3, 4, 5]},
+    {"name": "Diseñar para que dure", "chapters": [6, 7, 8, 9, 10, 11]},
+    {"name": "El método de diagnóstico", "chapters": [12, 13, 14, 15, 16]},
+    {"name": "Fallos típicos por familias", "chapters": [17, 18, 19, 20, 21, 22]},
+    {"name": "Reparar, documentar y la normativa", "chapters": [23, 24, 25, 26]}
+  ]
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="110" y="24" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Clase I</text>
+<rect x="30" y="50" width="160" height="130" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="3"/>
+<rect x="50" y="70" width="120" height="90" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="75" y="95" width="70" height="40" rx="6" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="110" y="115" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">activas</text>
+<text x="110" y="82" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">aislamiento básico</text>
+<text x="110" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">carcasa metálica</text>
+<polyline points="190,160 206,160 206,210" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="206,210 206,224" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="194,224 218,224" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="198,229 214,229" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="202,234 210,234" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="110" y="255" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tierra de protección:</text>
+<text x="110" y="271" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">si el aislamiento falla, salta</text>
+<text x="110" y="287" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">el diferencial</text>
+<text x="340" y="24" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Clase II</text>
+<rect x="260" y="50" width="160" height="130" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="270" y="60" width="140" height="110" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="285" y="75" width="110" height="80" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="305" y="98" width="70" height="40" rx="6" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="340" y="118" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">activas</text>
+<text x="340" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">carcasa sin tierra</text>
+<rect x="329" y="212" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="335" y="218" width="10" height="10" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="340" y="255" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">doble aislamiento (básico +</text>
+<text x="340" y="271" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">suplementario) o reforzado</text>
+<text x="570" y="24" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Clase III</text>
+<rect x="475" y="70" width="80" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="515" y="98" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">fuente</text>
+<text x="515" y="116" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">clase II</text>
+<rect x="504" y="150" width="22" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="510" y="156" width="10" height="10" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="555,95 590,95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="555,115 590,115" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="590" y="70" width="75" height="70" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="627" y="98" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">aparato</text>
+<text x="627" y="116" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">a 5 V</text>
+<text x="570" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">muy baja tensión de seguridad</text>
+<text x="570" y="255" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la barrera de aislamiento</text>
+<text x="570" y="271" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">está en la fuente, no en</text>
+<text x="570" y="287" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">el aparato</text>
+</svg>

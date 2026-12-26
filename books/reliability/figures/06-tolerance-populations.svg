@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 444" width="640" height="444" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,120 600,120" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="120" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="80,75 600,75" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="75" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1000</text>
+<polyline points="80,30 600,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="30" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2000</text>
+<polyline points="80,30 80,120 600,120" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="156" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="80" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<rect x="80.5" y="96.69" width="12" height="23.31" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="93.5" y="97" width="12" height="23" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="106.5" y="96.92" width="12" height="23.08" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="119.5" y="98.18" width="12" height="21.82" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="132.5" y="98" width="12" height="22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="145.5" y="96.96" width="12" height="23.04" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="158.5" y="97.36" width="12" height="22.64" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="171.5" y="97.14" width="12" height="22.86" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="184.5" y="97.23" width="12" height="22.77" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="197.5" y="97.82" width="12" height="22.18" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="210.5" y="98.31" width="12" height="21.69" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="223.5" y="98.94" width="12" height="21.06" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="236.5" y="97.91" width="12" height="22.09" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="249.5" y="98.76" width="12" height="21.24" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="262.5" y="97.59" width="12" height="22.41" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="275.5" y="96.78" width="12" height="23.22" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="288.5" y="96.64" width="12" height="23.36" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="301.5" y="96.96" width="12" height="23.04" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="314.5" y="96.24" width="12" height="23.76" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="327.5" y="96.46" width="12" height="23.54" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="340.5" y="99.52" width="12" height="20.48" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="353.5" y="97.59" width="12" height="22.41" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="366.5" y="98.08" width="12" height="21.92" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="379.5" y="97.64" width="12" height="22.36" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="392.5" y="97.64" width="12" height="22.36" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="405.5" y="97.55" width="12" height="22.45" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="418.5" y="98.13" width="12" height="21.87" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="431.5" y="97.5" width="12" height="22.5" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="444.5" y="96.56" width="12" height="23.44" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="457.5" y="98.36" width="12" height="21.64" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="470.5" y="97.36" width="12" height="22.64" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="483.5" y="97.09" width="12" height="22.91" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="496.5" y="97.91" width="12" height="22.09" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="509.5" y="98.18" width="12" height="21.82" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="522.5" y="96.42" width="12" height="23.58" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="535.5" y="98.04" width="12" height="21.96" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="548.5" y="97.32" width="12" height="22.68" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="561.5" y="97.18" width="12" height="22.82" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="574.5" y="97.64" width="12" height="22.36" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="587.5" y="96.42" width="12" height="23.58" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="80" y="18" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">uniforme</text>
+<polyline points="80,252 600,252" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="252" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="80,207 600,207" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="207" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1000</text>
+<polyline points="80,162 600,162" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="162" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2000</text>
+<polyline points="80,162 80,252 600,252" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="288" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="80" y="150" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<rect x="80.5" y="251.55" width="12" height="0.45" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="93.5" y="250.74" width="12" height="1.26" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="106.5" y="249.98" width="12" height="2.02" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="119.5" y="249.25" width="12" height="2.75" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="132.5" y="248.22" width="12" height="3.78" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="145.5" y="247.55" width="12" height="4.45" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="158.5" y="245.97" width="12" height="6.03" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="171.5" y="243.13" width="12" height="8.87" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="184.5" y="240.3" width="12" height="11.7" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="197.5" y="236.03" width="12" height="15.97" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="210.5" y="232.02" width="12" height="19.98" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="223.5" y="226.31" width="12" height="25.69" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="236.5" y="223.65" width="12" height="28.35" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="249.5" y="218.34" width="12" height="33.66" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="262.5" y="214.61" width="12" height="37.39" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="275.5" y="207.9" width="12" height="44.1" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="288.5" y="203.4" width="12" height="48.6" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="301.5" y="202.77" width="12" height="49.23" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="314.5" y="200.66" width="12" height="51.34" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="327.5" y="200.34" width="12" height="51.66" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="340.5" y="195.07" width="12" height="56.93" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="353.5" y="201.28" width="12" height="50.72" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="366.5" y="202.45" width="12" height="49.55" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="379.5" y="205.51" width="12" height="46.49" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="392.5" y="207.9" width="12" height="44.1" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="405.5" y="214.02" width="12" height="37.98" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="418.5" y="217.98" width="12" height="34.02" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="431.5" y="221.22" width="12" height="30.78" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="444.5" y="230.49" width="12" height="21.51" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="457.5" y="230.94" width="12" height="21.06" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="470.5" y="236.79" width="12" height="15.21" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="483.5" y="239" width="12" height="13" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="496.5" y="243.09" width="12" height="8.91" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="509.5" y="246.06" width="12" height="5.94" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="522.5" y="246.38" width="12" height="5.62" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="535.5" y="249.3" width="12" height="2.7" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="548.5" y="249.39" width="12" height="2.61" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="561.5" y="250.51" width="12" height="1.49" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="574.5" y="250.97" width="12" height="1.03" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="587.5" y="251.28" width="12" height="0.72" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="80" y="150" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">normal, límites en ±3σ</text>
+<polyline points="80,384 600,384" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="384" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="80,339 600,339" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="339" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1000</text>
+<polyline points="80,294 600,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="294" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2000</text>
+<polyline points="80,384 80,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−5 %</text>
+<polyline points="132,384 132,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="132" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−4 %</text>
+<polyline points="184,384 184,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="184" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−3 %</text>
+<polyline points="236,384 236,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="236" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−2 %</text>
+<polyline points="288,384 288,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="288" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−1 %</text>
+<polyline points="340,384 340,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0 %</text>
+<polyline points="392,384 392,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="392" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 %</text>
+<polyline points="444,384 444,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="444" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2 %</text>
+<polyline points="496,384 496,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="496" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">3 %</text>
+<polyline points="548,384 548,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="548" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4 %</text>
+<polyline points="600,384 600,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">5 %</text>
+<polyline points="80,294 80,384 600,384" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="420" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">error respecto al nominal</text>
+<text x="80" y="282" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<rect x="288" y="294" width="104" height="90" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="340" y="305.25" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">vendidas como 1 %</text>
+<rect x="80.5" y="380.81" width="12" height="3.19" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="93.5" y="378.64" width="12" height="5.36" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="106.5" y="376.22" width="12" height="7.78" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="119.5" y="375.13" width="12" height="8.87" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="132.5" y="372.12" width="12" height="11.88" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="145.5" y="370.19" width="12" height="13.81" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="158.5" y="367.57" width="12" height="16.43" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="171.5" y="360.38" width="12" height="23.62" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="184.5" y="358.12" width="12" height="25.88" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="197.5" y="353.31" width="12" height="30.69" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="210.5" y="345.39" width="12" height="38.61" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="223.5" y="342.78" width="12" height="41.22" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="236.5" y="335.67" width="12" height="48.33" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="249.5" y="329.77" width="12" height="54.23" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="262.5" y="328.15" width="12" height="55.85" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="275.5" y="320.14" width="12" height="63.86" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="392.5" y="322.04" width="12" height="61.96" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="405.5" y="323.3" width="12" height="60.7" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="418.5" y="330.63" width="12" height="53.37" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="431.5" y="337.92" width="12" height="46.08" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="444.5" y="341.38" width="12" height="42.62" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="457.5" y="349.08" width="12" height="34.92" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="470.5" y="352.68" width="12" height="31.32" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="483.5" y="357.5" width="12" height="26.5" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="496.5" y="361.19" width="12" height="22.81" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="509.5" y="364.38" width="12" height="19.62" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="522.5" y="370" width="12" height="14" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="535.5" y="372.25" width="12" height="11.75" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="548.5" y="375" width="12" height="9" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="561.5" y="376.62" width="12" height="7.38" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="574.5" y="379.37" width="12" height="4.63" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="587.5" y="380.26" width="12" height="3.74" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="80" y="282" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">cribada: sin las del 1 %</text>
+<text x="600" y="18" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">piezas por clase de 0,25 %</text>
+</svg>

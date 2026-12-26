@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 680" width="510" height="680" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="120" y="10" width="360" height="44" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="300" y="24" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Síntoma</text>
+<text x="300" y="41" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">reprodúcelo y descríbelo con números</text>
+<rect x="120" y="76" width="360" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="90" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Hipótesis</text>
+<text x="300" y="107" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">causas que explican todo el síntoma</text>
+<rect x="120" y="142" width="360" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="156" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Elige la medida</text>
+<text x="300" y="173" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la que más discrimina por minuto</text>
+<rect x="120" y="208" width="360" height="44" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="300" y="222" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Antes de medir</text>
+<text x="300" y="239" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">qué esperas en cada hipótesis</text>
+<rect x="120" y="274" width="360" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="288" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Mide y apunta</text>
+<text x="300" y="305" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">valor, punto, instrumento, esperado</text>
+<polyline points="300,54 300,68" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,76 295.5,67 304.5,67" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,120 300,134" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,142 295.5,133 304.5,133" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,186 300,200" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,208 295.5,199 304.5,199" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,252 300,266" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,274 295.5,265 304.5,265" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polygon points="300,334 425,370 300,406 175,370" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<text x="300" y="363" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">¿Queda una sola</text>
+<text x="300" y="377" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">hipótesis?</text>
+<polyline points="300,318 300,326" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,334 295.5,325 304.5,325" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="120" y="434" width="360" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="456" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Repara</text>
+<polyline points="300,406 300,426" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,434 295.5,425 304.5,425" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="314" y="420" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">sí</text>
+<polygon points="300,500 450,540 300,580 150,540" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<text x="300" y="533" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">¿Desaparece el síntoma</text>
+<text x="300" y="547" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">y la causa lo explica todo?</text>
+<polyline points="300,478 300,492" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,500 295.5,491 304.5,491" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="120" y="608" width="360" height="44" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="300" y="622" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cierra el cuaderno</text>
+<text x="300" y="639" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">causa, reparación y prueba</text>
+<polyline points="300,580 300,600" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,608 295.5,599 304.5,599" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="314" y="594" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">sí</text>
+<polyline points="175,370 60,370 60,98 112,98" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="120,98 111,102.5 111,93.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="150,540 60,540 60,106" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="60,98 64.5,107 55.5,107" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="167" y="360" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">no</text>
+<text x="142" y="530" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">no</text>
+<text x="66" y="234" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tacha, añade</text>
+</svg>

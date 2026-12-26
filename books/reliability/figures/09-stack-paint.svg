@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 266" width="520" height="266" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="110" y="12" width="220" height="44" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="220" y="26" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">.data y .bss</text>
+<text x="220" y="43" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">variables globales</text>
+<text x="100" y="12" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0x0100</text>
+<rect x="110" y="56" width="220" height="78" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="220" y="87" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0xC5 0xC5 0xC5…</text>
+<text x="220" y="104" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pintado y nunca tocado</text>
+<text x="342" y="95" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">margen que queda: 1165 bytes</text>
+<text x="100" y="56" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">__heap_start</text>
+<rect x="110" y="134" width="220" height="58" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="220" y="155" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">pisado alguna vez</text>
+<text x="220" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pintura borrada</text>
+<text x="342" y="163" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">lo más hondo que llegó la pila</text>
+<text x="100" y="134" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">marea máxima</text>
+<rect x="110" y="192" width="220" height="50" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="220" y="209" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">pila en uso</text>
+<text x="220" y="226" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">crece hacia 0x0100</text>
+<text x="342" y="217" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">direcciones de retorno, locales</text>
+<text x="100" y="192" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SP</text>
+<text x="100" y="242" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0x08FF</text>
+</svg>

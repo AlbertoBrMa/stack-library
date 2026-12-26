@@ -132,7 +132,7 @@
                 {"book": "power"},
                 {"book": "pcb"},
                 {"book": "signals"},
-                {"planned": "Fiabilidad y reparación", "summary": "Diagnóstico de aparatos reales, tolerancias, fallos típicos y normativa."}
+                {"book": "reliability"}
               ]
             }
           ]

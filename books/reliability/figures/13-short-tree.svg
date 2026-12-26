@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 645 310" width="645" height="310" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="110" width="112" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="66" y="127" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">U2</text>
+<text x="66" y="144" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">inyección 0,5 A</text>
+<text x="66" y="98" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">0 mV</text>
+<rect x="180" y="110" width="112" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="236" y="127" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">A</text>
+<text x="236" y="144" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">unión</text>
+<text x="236" y="98" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">14,7 mV</text>
+<rect x="180" y="230" width="112" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="236" y="247" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">B</text>
+<text x="236" y="264" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">C1</text>
+<text x="236" y="294" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">14,7 mV</text>
+<rect x="350" y="110" width="112" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="406" y="127" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">C</text>
+<text x="406" y="144" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">unión</text>
+<text x="406" y="98" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">24,6 mV</text>
+<rect x="350" y="230" width="112" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="406" y="247" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">D</text>
+<text x="406" y="264" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">micro</text>
+<text x="406" y="294" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">24,6 mV</text>
+<rect x="520" y="110" width="112" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="576" y="127" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">E</text>
+<text x="576" y="144" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">MLCC en corto</text>
+<text x="576" y="98" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">34,4 mV</text>
+<polyline points="122,135 180,135" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="151" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">30 × 0,5 mm</text>
+<polyline points="236,160 236,230" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="244" y="195" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">15 × 0,3 mm</text>
+<polyline points="292,135 350,135" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="321" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">20 × 0,5 mm</text>
+<polyline points="406,160 406,230" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="414" y="195" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">10 × 0,3 mm</text>
+<polyline points="462,135 520,135" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="491" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">12 × 0,3 mm</text>
+<text x="10" y="20" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Caída respecto a U2, medida con la punta negra en U2:</text>
+<text x="10" y="44" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">solo crece hacia el corto; una rama sin corriente queda a la tensión de su</text>
+<text x="10" y="62" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">unión (B y D, en gris).</text>
+</svg>

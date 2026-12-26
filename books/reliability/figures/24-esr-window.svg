@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 266" width="680" height="266" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="190,34 190,214" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="190,214 190,219" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="190" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,001 Ω</text>
+<polyline points="282,34 282,214" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="282,214 282,219" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="282" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,01 Ω</text>
+<polyline points="374,34 374,214" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="374,214 374,219" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="374" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,1 Ω</text>
+<polyline points="466,34 466,214" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="466,214 466,219" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="466" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 Ω</text>
+<polyline points="558,34 558,214" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="558,214 558,219" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="558" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10 Ω</text>
+<polyline points="650,34 650,214" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="650,214 650,219" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100 Ω</text>
+<polyline points="190,34 190,214 650,214" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="250" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ESR del condensador de salida</text>
+<text x="190" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="180" y="49" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">hoja del LM2940</text>
+<rect x="374" y="41" width="92" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="472" y="49" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">0,1 a 1 Ω</text>
+<text x="180" y="79" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">simulación: estable</text>
+<rect x="289.28" y="71" width="204.41" height="16" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="499.69" y="79" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">unos 12 mΩ a 2 Ω</text>
+<text x="180" y="109" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">cerámico</text>
+<rect x="250.1" y="101" width="8.02" height="16" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="264.11" y="109" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">5 mΩ: oscila</text>
+<text x="180" y="139" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">polímero</text>
+<rect x="313.5" y="131" width="6.67" height="16" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="326.18" y="139" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">24 mΩ: estable, justo</text>
+<text x="180" y="169" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">electrolítico de baja Z</text>
+<rect x="420.47" y="161" width="4.71" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="431.18" y="169" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">0,34 Ω: bien</text>
+<text x="180" y="199" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">uso general, en frío</text>
+<rect x="438.31" y="191" width="71.59" height="16" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="515.9" y="199" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">hasta unos 3 Ω: oscila</text>
+</svg>

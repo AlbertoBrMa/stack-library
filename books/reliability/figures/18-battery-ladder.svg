@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 606" width="680" height="606" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="660" height="58" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="340" y="31" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Dura poco, no carga o parece muerta</text>
+<text x="340" y="48" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">primero lo peligroso o engañoso; después, las medidas</text>
+<rect x="10" y="98" width="330" height="58" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="175" y="119" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">¿Hinchada, caliente o dañada?</text>
+<text x="175" y="136" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">mirar y tocar, sin cargarla</text>
+<rect x="396" y="98" width="274" height="58" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="533" y="119" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Bornes tapados y a reciclar</text>
+<text x="533" y="136" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">no se carga ni se prueba</text>
+<polyline points="175,68 175,90" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="175,98 170.5,89 179.5,89" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="340,127 388,127" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="396,127 387,131.5 387,122.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="368" y="117" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sí</text>
+<rect x="10" y="186" width="330" height="58" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="175" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">¿0 V en los bornes del pack?</text>
+<text x="175" y="224" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la protección ha cortado</text>
+<rect x="396" y="186" width="274" height="58" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="533" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Mide cada celda</text>
+<text x="533" y="224" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">¿la recupera la precarga?</text>
+<polyline points="175,156 175,178" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="175,186 170.5,177 179.5,177" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="183" y="171" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">no</text>
+<polyline points="340,215 388,215" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="396,215 387,219.5 387,210.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="368" y="205" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sí</text>
+<rect x="10" y="274" width="330" height="58" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="175" y="295" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">¿Cae mucho con un escalón?</text>
+<text x="175" y="312" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">a cuatro hilos, en la celda</text>
+<rect x="396" y="274" width="274" height="58" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="533" y="295" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Resistencia alta</text>
+<text x="533" y="312" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">celda vieja o contacto malo</text>
+<polyline points="175,244 175,266" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="175,274 170.5,265 179.5,265" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="183" y="259" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">no</text>
+<polyline points="340,303 388,303" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="396,303 387,307.5 387,298.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="368" y="293" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sí</text>
+<rect x="10" y="362" width="330" height="58" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="175" y="383" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">¿Celdas en serie desiguales?</text>
+<text x="175" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">conector de balanceo, con carga</text>
+<rect x="396" y="362" width="274" height="58" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="533" y="383" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Celda débil</text>
+<text x="533" y="400" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">o un paralelo desconectado</text>
+<polyline points="175,332 175,354" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="175,362 170.5,353 179.5,353" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="183" y="347" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">no</text>
+<polyline points="340,391 388,391" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="396,391 387,395.5 387,386.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="368" y="381" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sí</text>
+<rect x="10" y="450" width="330" height="58" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="175" y="471" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">¿El cargador corta o no acaba?</text>
+<text x="175" y="488" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">corriente y tensión en la celda</text>
+<rect x="396" y="450" width="274" height="58" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="533" y="471" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Consumo o resistencia</text>
+<text x="533" y="488" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">entre cargador y celda</text>
+<polyline points="175,420 175,442" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="175,450 170.5,441 179.5,441" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="183" y="435" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">no</text>
+<polyline points="340,479 388,479" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="396,479 387,483.5 387,474.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="368" y="469" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sí</text>
+<rect x="10" y="538" width="330" height="58" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="175" y="559" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Batería sana: mira el consumo</text>
+<text x="175" y="576" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">del aparato, con un amperímetro</text>
+<polyline points="175,508 175,530" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="175,538 170.5,529 179.5,529" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="183" y="523" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">no</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 352" width="640" height="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="181" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">seq</text>
+<text x="243" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">consigna</text>
+<text x="305" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">kp</text>
+<text x="367" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ti</text>
+<text x="429" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">crc</text>
+<text x="10" y="66" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">1. Primera copia</text>
+<text x="138" y="50" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">A</text>
+<rect x="150" y="36" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="181" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1</text>
+<rect x="212" y="36" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="243" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">550</text>
+<rect x="274" y="36" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="305" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<rect x="336" y="36" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="367" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">120</text>
+<rect x="398" y="36" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="429" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">bien</text>
+<text x="138" y="84" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">B</text>
+<rect x="150" y="70" width="62" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="181" y="84" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">FFFF</text>
+<rect x="212" y="70" width="62" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="243" y="84" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">FFFF</text>
+<rect x="274" y="70" width="62" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="305" y="84" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">FFFF</text>
+<rect x="336" y="70" width="62" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="367" y="84" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">FFFF</text>
+<rect x="398" y="70" width="62" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="429" y="84" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">FFFF</text>
+<text x="478" y="54" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">B no cuadra:</text>
+<text x="478" y="72" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">gana A (seq 1)</text>
+<text x="10" y="174" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">2. Corte en B</text>
+<text x="138" y="158" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">A</text>
+<rect x="150" y="144" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="181" y="158" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1</text>
+<rect x="212" y="144" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="243" y="158" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">550</text>
+<rect x="274" y="144" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="305" y="158" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<rect x="336" y="144" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="367" y="158" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">120</text>
+<rect x="398" y="144" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="429" y="158" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">bien</text>
+<text x="138" y="192" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">B</text>
+<rect x="150" y="178" width="62" height="28" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="181" y="192" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<rect x="212" y="178" width="62" height="28" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="243" y="192" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">600</text>
+<rect x="274" y="178" width="62" height="28" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="305" y="192" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">02 FF</text>
+<rect x="336" y="178" width="62" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="367" y="192" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">FFFF</text>
+<rect x="398" y="178" width="62" height="28" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="429" y="192" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">FFFF</text>
+<text x="478" y="162" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">B, CRC mal:</text>
+<text x="478" y="180" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">sigue A (seq 1)</text>
+<text x="10" y="282" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">3. B reescrita</text>
+<text x="138" y="266" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">A</text>
+<rect x="150" y="252" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="181" y="266" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1</text>
+<rect x="212" y="252" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="243" y="266" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">550</text>
+<rect x="274" y="252" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="305" y="266" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<rect x="336" y="252" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="367" y="266" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">120</text>
+<rect x="398" y="252" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="429" y="266" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">bien</text>
+<text x="138" y="300" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">B</text>
+<rect x="150" y="286" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="181" y="300" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<rect x="212" y="286" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="243" y="300" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">600</text>
+<rect x="274" y="286" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="305" y="300" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<rect x="336" y="286" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="367" y="300" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">120</text>
+<rect x="398" y="286" width="62" height="28" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="429" y="300" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">bien</text>
+<text x="478" y="270" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">las dos valen:</text>
+<text x="478" y="288" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">gana B (seq 2)</text>
+<text x="150" y="338" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">azul: escrito y con CRC bien; amarillo: a medias; gris: borrado (0xFF)</text>
+</svg>

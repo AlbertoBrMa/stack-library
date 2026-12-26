@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 538" width="650" height="538" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="12" width="380" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="210" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Reset (cualquier causa)</text>
+<text x="210" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">el hardware deja todos los pines en entrada</text>
+<rect x="20" y="86" width="380" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="210" y="104" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">.init3</text>
+<text x="210" y="121" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">copiar y borrar MCUSR, apagar el watchdog, pintar la pila</text>
+<polyline points="210,64 210,78" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="210,86 205.5,77 214.5,77" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="20" y="160" width="380" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="210" y="178" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Pines seguros</text>
+<text x="210" y="195" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">PORT a 0 antes que DDR; potencia apagada</text>
+<polyline points="210,138 210,152" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="210,160 205.5,151 214.5,151" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="20" y="234" width="380" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="210" y="252" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Autotest</text>
+<text x="210" y="269" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">March C- de la RAM y CRC de la flash</text>
+<polyline points="210,212 210,226" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="210,234 205.5,225 214.5,225" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="20" y="308" width="380" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="210" y="326" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Configuración</text>
+<text x="210" y="343" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">copia A o B con CRC bien; si no, por defecto</text>
+<polyline points="210,286 210,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="210,308 205.5,299 214.5,299" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="20" y="382" width="380" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="210" y="400" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Contador de resets</text>
+<text x="210" y="417" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">¿tres resets por watchdog seguidos?</text>
+<polyline points="210,360 210,374" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="210,382 205.5,373 214.5,373" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="20" y="456" width="380" height="52" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="210" y="474" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Bucle normal</text>
+<text x="210" y="491" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sensores en rango, pila con margen, watchdog</text>
+<polyline points="210,434 210,448" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="210,456 205.5,447 214.5,447" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="460" y="311" width="170" height="120" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="545" y="339" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Modo seguro</text>
+<text x="545" y="356" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">salidas de potencia a 0</text>
+<text x="545" y="372" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">aviso por la UART</text>
+<text x="545" y="388" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">no reintenta solo</text>
+<text x="545" y="404" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">watchdog alimentado</text>
+<polyline points="400,260 436,260" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="418" y="250" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">falla</text>
+<polyline points="400,408 436,408" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="418" y="398" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sí</text>
+<polyline points="400,482 436,482" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="418" y="472" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fallo</text>
+<polyline points="436,260 436,482" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="436,371 452,371" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="460,371 451,375.5 451,366.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

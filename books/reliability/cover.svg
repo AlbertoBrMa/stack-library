@@ -1,0 +1,34 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: arriba, la curva de la bañera de la tasa de fallos, alta al principio, baja y plana en la vida útil y creciente al final por desgaste; abajo, una placa de circuito con un chip, resistencias y un condensador abultado, una lupa sobre el condensador averiado y la punta de un soldador acercándose a la placa">
+  <path d="M40 30 V170 H300" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="95" y="40" width="140" height="128" fill="var(--blue-bg)"/>
+  <path d="M48 42 C62 110 80 132 110 136 H220 C250 136 270 110 290 46" fill="none" stroke="var(--blue)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M95 40 V168 M235 40 V168" stroke="var(--mute)" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="290" cy="46" r="7" fill="var(--yel)" stroke="var(--ink)" stroke-width="2.5"/>
+  <rect x="40" y="220" width="300" height="150" rx="10" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="3.5"/>
+  <g fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
+    <path d="M70 250 H130 V290"/>
+    <path d="M190 330 H250 V300"/>
+    <path d="M70 345 H160"/>
+  </g>
+  <rect x="120" y="275" width="70" height="55" rx="5" fill="var(--ink)"/>
+  <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round">
+    <path d="M128 275 V266 M144 275 V266 M160 275 V266 M176 275 V266"/>
+    <path d="M128 330 V339 M144 330 V339 M160 330 V339 M176 330 V339"/>
+  </g>
+  <g fill="var(--bg)" stroke="var(--ink)" stroke-width="2.5">
+    <rect x="62" y="296" width="34" height="14" rx="4"/>
+    <rect x="215" y="248" width="34" height="14" rx="4"/>
+  </g>
+  <g stroke="var(--ink)" stroke-width="2.5">
+    <path d="M72 296 V310 M84 296 V310 M225 248 V262 M238 248 V262"/>
+  </g>
+  <rect x="268" y="262" width="44" height="66" rx="8" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M266 266 C276 252 304 252 314 266" fill="var(--yel)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M290 270 L284 282 L294 290 L287 304" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="290" cy="295" r="52" fill="none" stroke="var(--ink)" stroke-width="7"/>
+  <path d="M327 332 L372 378" stroke="var(--ink)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M252 306 A40 40 0 0 0 268 330" fill="none" stroke="var(--mute)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M480 150 L410 220" stroke="var(--mute)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M415 215 L372 258" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M372 258 L362 268" stroke="var(--yel)" stroke-width="4" stroke-linecap="round"/>
+</svg>

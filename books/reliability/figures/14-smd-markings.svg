@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" width="560" height="470" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="14" width="15.36" height="48" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="100.64" y="14" width="15.36" height="48" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="35.36" y="14" width="65.28" height="48" rx="0" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="68" y="38" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">103</text>
+<text x="68" y="76" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1206</text>
+<text x="140" y="38" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">3 cifras: 10 y 3 ceros</text>
+<text x="440" y="38" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">10 kΩ</text>
+<rect x="28" y="94" width="12.8" height="40" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="95.2" y="94" width="12.8" height="40" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="40.8" y="94" width="54.4" height="40" rx="0" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="68" y="114" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">4422</text>
+<text x="68" y="148" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0805</text>
+<text x="140" y="114" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">4 cifras: 442 y 2 ceros</text>
+<text x="440" y="114" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">44,2 kΩ</text>
+<rect x="20" y="174" width="15.36" height="48" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="100.64" y="174" width="15.36" height="48" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="35.36" y="174" width="65.28" height="48" rx="0" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="68" y="198" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R100</text>
+<text x="68" y="236" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1206</text>
+<text x="140" y="198" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">R = coma</text>
+<text x="440" y="198" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">0,1 Ω</text>
+<rect x="36" y="254" width="10.24" height="32" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="89.76" y="254" width="10.24" height="32" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="46.24" y="254" width="43.52" height="32" rx="0" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="68" y="270" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">29A</text>
+<text x="68" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0603</text>
+<text x="140" y="270" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">EIA-96: n.º 29 = 196, A = ×1</text>
+<text x="440" y="270" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">196 Ω</text>
+<rect x="36" y="334" width="10.24" height="32" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="89.76" y="334" width="10.24" height="32" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="46.24" y="334" width="43.52" height="32" rx="0" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="68" y="350" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="700" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">10C</text>
+<text x="68" y="380" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0603</text>
+<text x="140" y="350" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">EIA-96: n.º 10 = 124, C = ×100</text>
+<text x="440" y="350" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">12,4 kΩ</text>
+<rect x="52" y="424" width="5.12" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="78.88" y="424" width="5.12" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="57.12" y="424" width="21.76" height="16" rx="0" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="68" y="454" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0402</text>
+<rect x="100" y="424" width="40" height="20" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="120" y="458" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">MLCC</text>
+<text x="160" y="434" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">sin marca: solo se puede medir</text>
+</svg>

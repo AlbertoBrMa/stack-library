@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 676 341" width="676" height="341" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="108" y="16" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">esfuerzo</text>
+<text x="338" y="16" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">mecanismo</text>
+<text x="568" y="16" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">síntoma</text>
+<rect x="5" y="36" width="206" height="34" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="108" y="53" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">temperatura, rizado</text>
+<rect x="235" y="36" width="206" height="34" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="338" y="53" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">secado del electrolito</text>
+<rect x="465" y="36" width="206" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="568" y="53" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">ESR alta, más rizado</text>
+<polyline points="211,53 227,53" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="235,53 226,57.5 226,48.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="441,53 457,53" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="465,53 456,57.5 456,48.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="5" y="79" width="206" height="34" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="108" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">flexión de la placa</text>
+<rect x="235" y="79" width="206" height="34" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="338" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">grieta en el cerámico</text>
+<rect x="465" y="79" width="206" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="568" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">corto o fuga en la alimentación</text>
+<polyline points="211,96 227,96" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="235,96 226,100.5 226,91.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="441,96 457,96" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="465,96 456,100.5 456,91.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="5" y="122" width="206" height="34" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="108" y="139" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">ciclos térmicos, vibración</text>
+<rect x="235" y="122" width="206" height="34" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="338" y="139" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">fatiga de la soldadura</text>
+<rect x="465" y="122" width="206" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="568" y="139" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">intermitente con calor o al tocar</text>
+<polyline points="211,139 227,139" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="235,139 226,143.5 226,134.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="441,139 457,139" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="465,139 456,143.5 456,134.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="5" y="165" width="206" height="34" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="108" y="182" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">densidad de corriente</text>
+<rect x="235" y="165" width="206" height="34" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="338" y="182" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">electromigración</text>
+<rect x="465" y="165" width="206" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="568" y="182" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">abierto dentro del chip</text>
+<polyline points="211,182 227,182" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="235,182 226,186.5 226,177.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="441,182 457,182" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="465,182 456,186.5 456,177.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="5" y="208" width="206" height="34" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="108" y="225" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">descarga electrostática</text>
+<rect x="235" y="208" width="206" height="34" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="338" y="225" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">daño del óxido o la unión</text>
+<rect x="465" y="208" width="206" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="568" y="225" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">fuga; falla semanas después</text>
+<polyline points="211,225 227,225" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="235,225 226,229.5 226,220.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="441,225 457,225" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="465,225 456,229.5 456,220.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="5" y="251" width="206" height="34" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="108" y="268" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">maniobras con carga</text>
+<rect x="235" y="251" width="206" height="34" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="338" y="268" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">erosión de los contactos</text>
+<rect x="465" y="251" width="206" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="568" y="268" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">no cierra, se pega o calienta</text>
+<polyline points="211,268 227,268" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="235,268 226,272.5 226,263.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="441,268 457,268" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="465,268 456,272.5 456,263.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="5" y="294" width="206" height="34" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="108" y="311" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">humedad, micromovimientos</text>
+<rect x="235" y="294" width="206" height="34" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="338" y="311" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">corrosión</text>
+<rect x="465" y="294" width="206" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="568" y="311" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">intermitente al tocar el conector</text>
+<polyline points="211,311 227,311" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="235,311 226,315.5 226,306.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="441,311 457,311" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="465,311 456,315.5 456,306.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

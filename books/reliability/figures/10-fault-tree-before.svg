@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 450" width="680" height="450" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="215" y="25.5" width="250" height="29" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="340" y="40" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Disipador por encima de 90 °C</text>
+<rect x="304.6" y="57.5" width="70.8" height="16" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="340" y="65.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">P = 0,077</text>
+<path d="M 322 127 Q 322 103 340 97 Q 358 103 358 127 Q 340 118 322 127 Z" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="340" y="117" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">O</text>
+<polyline points="340,74.5 340,97" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100" cy="230" r="24" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="100" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">E1</text>
+<text x="100" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">MOSFET</text>
+<text x="100" y="281" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">en corto</text>
+<text x="100" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">2,5·10⁻⁴</text>
+<rect x="255" y="199" width="170" height="46" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="340" y="213.5" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Lectura</text>
+<text x="340" y="230.5" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">falsamente fría</text>
+<rect x="319" y="248" width="42" height="16" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="340" y="256" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0,030</text>
+<circle cx="580" cy="230" r="24" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="580" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">E4</text>
+<text x="580" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Firmware colgado</text>
+<text x="580" y="281" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">con la salida al 100 %</text>
+<text x="580" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">0,049</text>
+<polyline points="340,127 340,166.5 100,166.5 100,206" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="340,127 340,163 340,163 340,199" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="340,127 340,166.5 580,166.5 580,206" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 322 315 Q 322 291 340 285 Q 358 291 358 315 Q 340 306 322 315 Z" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="340" y="305" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="700">O</text>
+<polyline points="340,265 340,285" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250" cy="370" r="24" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="250" y="370" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">E2</text>
+<text x="250" y="406" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">NTC despegado</text>
+<text x="250" y="421" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">0,025</text>
+<circle cx="430" cy="370" r="24" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="430" y="370" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">E3</text>
+<text x="430" y="406" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">NTC abierto</text>
+<text x="430" y="421" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">0,005</text>
+<polyline points="340,315 340,330.5 250,330.5 250,346" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="340,315 340,330.5 430,330.5 430,346" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
