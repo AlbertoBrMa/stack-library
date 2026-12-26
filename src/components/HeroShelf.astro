@@ -3,6 +3,7 @@
 // pocos tumbados en una pila (el más largo abajo, como se apilan de verdad).
 import type { Book } from "../lib/books";
 import { bookUrl } from "../lib/paths";
+import { heroRowUnits } from "../lib/hero-row";
 import { spineGeometry } from "../lib/spines";
 import "../styles/bookcase.css";
 import "../styles/hero-shelf.css";
@@ -30,10 +31,16 @@ const lyingStyle = (book: Book): string => {
   const geometry = spineGeometry(book.id, book.pages);
   return `--wn: ${String(geometry.width)}; --hf: ${String(geometry.heightFactor)}`;
 };
+const geometryOf = (book: Book) => spineGeometry(book.id, book.pages);
+const rowUnits = heroRowUnits({
+  upright: upright.map(geometryOf),
+  leaning: leaning && geometryOf(leaning),
+  lying: lying.map(geometryOf),
+});
 ---
 
 <nav class="hero-shelf" aria-label="Libros publicados">
-  <div class="hero-row">
+  <div class="hero-row" style={`--row-units: ${String(rowUnits)}`}>
     <span class="bookend hero-bookend" aria-hidden="true"></span>
     {
       upright.map((book) => (

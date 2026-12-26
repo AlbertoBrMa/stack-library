@@ -1,6 +1,6 @@
 /*
  * Balda de pared del héroe. Todas las medidas escalan con el ancho de su caja (--u sale de unidades
- * de contenedor), así la fila cabe entera sin recortar los lomos; nunca crece por encima del tamaño
+ * de contenedor y del ancho de la fila en unidades), así la fila cabe entera sin recortar los lomos; nunca crece por encima del tamaño
  * de la estantería de abajo.
  */
 .hero-shelf {
@@ -9,7 +9,8 @@
 }
 
 .hero-row {
-  --u: min(1px, 0.14cqi);
+  /* --row-units lo calcula HeroShelf.astro (src/lib/hero-row.ts) con los libros que haya. */
+  --u: min(1px, calc(100cqi / var(--row-units, 714)));
   --book-h: 262;
   --title-size: 11.5;
   --wscale: 0.84;
