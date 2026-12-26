@@ -65,6 +65,7 @@ Todo lo comparte `style.py`:
 | Tablas y relaciones de una base de datos | `er.er_diagram` | `books/sqlalchemy-pydantic/figures/src/17-many-to-many.py` |
 | Mapa de memoria | `memmap.memory_map` | — |
 | Secuencia de mensajes (cliente/servidor, TCP) | `sequence.sequence` | — |
+| Gráfica con ejes (lineales o logarítmicos), espectro | `plot_axes.Plot` (`frame`, `curve`, `function`, `stems`) y `plot_axes.ticks`/`decades` | `books/pcb/figures/src/10-capacitor-impedance.py` |
 
 Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
 
