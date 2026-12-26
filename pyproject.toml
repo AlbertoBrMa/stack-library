@@ -35,7 +35,14 @@ max-nested-blocks = 4
 strict = true
 mypy_path = "tools"
 python_version = "3.13"
-exclude = ["^\\.venv(-[^/]+)?/", "^dist/", "^node_modules/"]
+# Todos los diseños de KiCad se llaman build.py: mypy no admite dos módulos con el mismo nombre en
+# una pasada, así que se comprueban de uno en uno en tools/tests/test_check_designs_kicad.py.
+exclude = ["^\\.venv(-[^/]+)?/", "^dist/", "^node_modules/", "^books/[^/]+/designs/"]
+
+# pcbnew (el módulo de Python de KiCad) no trae tipos y solo existe en el Python del sistema.
+[[tool.mypy.overrides]]
+module = ["pcbnew"]
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tools/tests"]
