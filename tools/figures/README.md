@@ -65,7 +65,9 @@ Todo lo comparte `style.py`:
 | Tablas y relaciones de una base de datos | `er.er_diagram` | `books/sqlalchemy-pydantic/figures/src/17-many-to-many.py` |
 | Mapa de memoria | `memmap.memory_map` | — |
 | Secuencia de mensajes (cliente/servidor, TCP) | `sequence.sequence` | — |
-| Gráfica con ejes (lineales o logarítmicos), espectro | `plot_axes.Plot` (`frame`, `curve`, `function`, `stems`) y `plot_axes.ticks`/`decades` | `books/pcb/figures/src/10-capacitor-impedance.py` |
+| Gráfica con ejes (lineales o logarítmicos), espectro | `plot_axes.Plot` (`frame`, `curve`, `function`, `stems`) y `plot_axes.ticks`/`decades`/`db` | `books/pcb/figures/src/10-capacitor-impedance.py` |
+| Bode, Nyquist, polos y ceros en los planos s y z | `sig_laplace`, `sig_discrete` (las marcas y los ejes de los dos planos, en `sig_marks`) | `books/signals/figures/src/08-pole-modes.py`, `books/signals/figures/src/13-pole-map.py` |
+| Respuesta de la planta térmica con su PID | `sig_plants.thermal_run`/`thermal_loop`, `sig_plants.Pid` | `books/signals/figures/src/20-windup.py`, `books/signals/figures/src/24-windup.py` |
 
 Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
 

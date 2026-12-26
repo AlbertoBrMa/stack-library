@@ -13,6 +13,8 @@ from figures.style import INK, MUTE, SMALL_SIZE, STROKE, THIN
 from figures.svg import Canvas, Point, TextStyle
 
 TICK = 5
+DB_FLOOR = -200.0   # dB: lo que vale un cero exacto, muy por debajo de cualquier eje
+DB_FLOOR_MAGNITUDE = 10 ** (DB_FLOOR / 20)
 AXIS_TEXT = TextStyle(size=SMALL_SIZE, color=MUTE)
 
 type Tick = tuple[float, str]
@@ -42,8 +44,15 @@ def decades(lo: float, hi: float, unit: str = "") -> list[Tick]:
 
 def logspace(start: float, stop: float, count: int) -> list[float]:
     """`count` valores en escala logarítmica de `start` a `stop`, los dos incluidos."""
+    if count == 1:
+        return [start]
     a, b = math.log10(start), math.log10(stop)
     return [10 ** (a + (b - a) * k / (count - 1)) for k in range(count)]
+
+
+def db(value: complex) -> float:
+    """Módulo en decibelios, con el suelo `DB_FLOOR` para los ceros exactos."""
+    return 20 * math.log10(max(abs(value), DB_FLOOR_MAGNITUDE))
 
 
 def _fraction(value: float, span: tuple[float, float], log: bool) -> float:
@@ -174,4 +183,4 @@ class Plot:
         c.text(px, py, text, TextStyle(anchor=anchor, size=SMALL_SIZE, color=color))
 
 
-__all__ = ["LogScaleError", "Plot", "Tick", "decades", "decimal", "logspace", "ticks"]
+__all__ = ["LogScaleError", "Plot", "Tick", "db", "decades", "decimal", "logspace", "ticks"]

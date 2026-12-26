@@ -2,7 +2,7 @@ import math
 import xml.etree.ElementTree as ET
 
 import pytest
-from figures.plot_axes import LogScaleError, Plot, decades, decimal, logspace, ticks
+from figures.plot_axes import DB_FLOOR, LogScaleError, Plot, db, decades, decimal, logspace, ticks
 from figures.svg import Canvas
 
 SVG = "{http://www.w3.org/2000/svg}"
@@ -42,6 +42,16 @@ def test_decades_label_with_decimal_comma() -> None:
 def test_logspace_includes_both_ends() -> None:
     values = logspace(1e3, 1e6, 4)
     assert [round(math.log10(v)) for v in values] == [3, 4, 5, 6]
+
+
+def test_logspace_with_one_value_returns_the_start() -> None:
+    assert logspace(10, 1000, 1) == [10]
+
+
+def test_db_has_a_floor_for_exact_zeros() -> None:
+    assert db(10) == pytest.approx(20)
+    assert db(1j) == pytest.approx(0)
+    assert db(0) == DB_FLOOR
 
 
 def test_linear_plot_maps_corners() -> None:
