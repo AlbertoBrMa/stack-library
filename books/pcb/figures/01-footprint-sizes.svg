@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 490" width="460" height="490" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="65" width="388.8" height="120" rx="0" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-dasharray="5 4"/>
+<circle cx="62" cy="125" r="32" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="62" cy="125" r="16" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<circle cx="366.8" cy="125" r="32" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="366.8" cy="125" r="16" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<text x="20" y="51" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">axial 0207, 7,62 mm: 9,72 × 3,00 mm, 29,2 mm²</text>
+<rect x="20" y="217" width="134.4" height="76" rx="0" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="30.2" y="227" width="41" height="56" rx="3" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="103.2" y="227" width="41" height="56" rx="3" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<text x="20" y="203" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">0805 (2012): 3,36 × 1,90 mm, 6,4 mm²</text>
+<rect x="20" y="320.8" width="118.4" height="58.4" rx="0" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="30.2" y="331" width="32" height="38" rx="3" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="96.2" y="331" width="32" height="38" rx="3" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<text x="20" y="306.8" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">0603 (1608): 2,96 × 1,46 mm, 4,3 mm²</text>
+<rect x="20" y="421.2" width="74.4" height="37.6" rx="0" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="26" y="427.2" width="21.6" height="25.6" rx="3" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="66.8" y="427.2" width="21.6" height="25.6" rx="3" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<text x="20" y="407.2" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">0402 (1005): 1,86 × 0,94 mm, 1,7 mm²</text>
+<polyline points="230,450 430,450" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,441 230,450" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="270,444 270,450" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="310,444 310,450" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="350,444 350,450" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,444 390,450" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430,441 430,450" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="464" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">5 mm</text>
+<text x="20" y="20" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Patio (línea discontinua) y almohadillas, a escala</text>
+</svg>

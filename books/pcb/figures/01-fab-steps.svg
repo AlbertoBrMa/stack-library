@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" width="640" height="470" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="140" y="18" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Paso de fabricación</text>
+<text x="300" y="18" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Regla de diseño que nace de él</text>
+<rect x="20" y="40" width="240" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="140" y="55" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Panel de FR-4 con cobre</text>
+<rect x="20" y="82" width="240" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="140" y="97" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Taladrado</text>
+<polyline points="140,70 140,74" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,82 135.5,73 144.5,73" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="260,97 290,97" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="97" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">taladro mínimo</text>
+<rect x="20" y="124" width="240" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="140" y="139" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Metalizado de los agujeros</text>
+<polyline points="140,112 140,116" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,124 135.5,115 144.5,115" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="260,139 290,139" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="139" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">relación de aspecto, anillo mínimo</text>
+<rect x="20" y="166" width="240" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="140" y="181" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Imagen de las pistas</text>
+<polyline points="140,154 140,158" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,166 135.5,157 144.5,157" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="260,181 290,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="181" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">ancho y separación mínimos</text>
+<rect x="20" y="208" width="240" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="140" y="223" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Grabado del cobre</text>
+<polyline points="140,196 140,200" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,208 135.5,199 144.5,199" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="260,223 290,223" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="223" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">ancho y separación mínimos</text>
+<rect x="20" y="250" width="240" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="140" y="265" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Máscara de soldadura</text>
+<polyline points="140,238 140,242" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,250 135.5,241 144.5,241" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="260,265 290,265" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="265" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">margen de la máscara, puente mínimo</text>
+<rect x="20" y="292" width="240" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="140" y="307" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Acabado de las almohadillas</text>
+<polyline points="140,280 140,284" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,292 135.5,283 144.5,283" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="260,307 290,307" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="307" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">el que elijas: HASL, ENIG, OSP…</text>
+<rect x="20" y="334" width="240" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="140" y="349" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Serigrafía</text>
+<polyline points="140,322 140,326" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,334 135.5,325 144.5,325" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="260,349 290,349" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="349" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">alto y grosor mínimos del texto</text>
+<rect x="20" y="376" width="240" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="140" y="391" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Contorno (fresado o en V)</text>
+<polyline points="140,364 140,368" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,376 135.5,367 144.5,367" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="260,391 290,391" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="391" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">separación del cobre al borde</text>
+<rect x="20" y="418" width="240" height="30" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="140" y="433" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Prueba eléctrica</text>
+<polyline points="140,406 140,410" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,418 135.5,409 144.5,409" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="260,433 290,433" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="433" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">lista de redes</text>
+</svg>

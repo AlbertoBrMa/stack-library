@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" width="640" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="620" height="330" rx="10" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="2"/>
+<text x="22" y="29" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">Hoja raíz: placa con ATmega328P</text>
+<rect x="25" y="70" width="165" height="110" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="107.5" y="101" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Alimentación</text>
+<text x="107.5" y="118" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">power.kicad_sch</text>
+<text x="107.5" y="134" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">USB-C, 5 V,</text>
+<text x="107.5" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">desacoplo general</text>
+<rect x="240" y="70" width="165" height="110" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="322.5" y="101" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Microcontrolador</text>
+<text x="322.5" y="118" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">mcu.kicad_sch</text>
+<text x="322.5" y="134" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ATmega328P, cristal,</text>
+<text x="322.5" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">reset, ISP</text>
+<rect x="475" y="70" width="140" height="110" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="545" y="101" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">USB-serie</text>
+<text x="545" y="118" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">usb_serial</text>
+<text x="545" y="134" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">.kicad_sch</text>
+<text x="545" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">CH340C</text>
+<rect x="240" y="240" width="165" height="76" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="322.5" y="262" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Sensor</text>
+<text x="322.5" y="279" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sensor.kicad_sch</text>
+<text x="322.5" y="295" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">NTC y su filtro</text>
+<polyline points="190,125 232,125" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,125 231,129.5 231,120.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="215" y="112" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">VBUS</text>
+<polygon points="405,103 414,98.5 414,107.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="413,103 467,103" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="475,103 466,107.5 466,98.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="440" y="82" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">TXD/RXD</text>
+<polyline points="475,152.5 413,152.5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="405,152.5 414,148 414,157" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="440" y="141" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">DTR</text>
+<polyline points="322.5,240 322.5,188" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="322.5,180 327,189 318,189" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="370" y="210" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">NTC_OUT</text>
+<text x="115" y="236" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Las flechas azules son pines</text>
+<text x="115" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de hoja, con una etiqueta</text>
+<text x="115" y="272" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">jerárquica dentro de cada hija.</text>
+<text x="115" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">+5V y GND no necesitan cable:</text>
+<text x="115" y="318" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sus símbolos son globales.</text>
+</svg>

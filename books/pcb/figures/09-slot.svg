@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="14" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Con una ranura en el plano bajo la pista</text>
+<rect x="60" y="30" width="520" height="170" rx="8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<polyline points="80,80 560,80" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="90" y="64" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">SCK (cara de arriba)</text>
+<rect x="314" y="44" width="12" height="130" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<polyline points="550,92 340,92 340,184 300,184 300,92 98,92" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90,92 99,87.5 99,96.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="350" y="150" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">la vuelta rodea la ranura</text>
+<rect x="190" y="120" width="70" height="34" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="225" y="137" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ADC</text>
+<polyline points="260,137 300,137" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="300" cy="137" r="3" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<text x="225" y="168" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">su masa, en el rodeo</text>
+<text x="20" y="224" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">La ranura cerrada bajo la pista</text>
+<rect x="60" y="240" width="520" height="170" rx="8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<polyline points="80,290 560,290" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="90" y="274" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">SCK (cara de arriba)</text>
+<rect x="314" y="310" width="12" height="74" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<polyline points="550,302 98,302" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90,302 99,297.5 99,306.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="350" y="320" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">la vuelta sigue recta bajo la pista</text>
+<rect x="180" y="330" width="70" height="34" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="215" y="347" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ADC</text>
+</svg>

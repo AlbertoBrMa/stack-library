@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="12" y="18" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">En la huella (LED_D5.0mm.kicad_mod)</text>
+<rect x="84" y="60" width="72" height="72" rx="2" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<circle cx="221.6" cy="96" r="36" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="120" cy="96" r="18" fill="var(--blue-bg, #e8f0f7)" stroke="none" stroke-width="1.5"/>
+<circle cx="221.6" cy="96" r="18" fill="var(--blue-bg, #e8f0f7)" stroke="none" stroke-width="1.5"/>
+<text x="120" y="46" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1</text>
+<text x="221.6" y="46" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<polyline points="120,96 256,96" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="264,96 255,100.5 255,91.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="120,96 120,168" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="120,176 115.5,167 124.5,167" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="270" y="96" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">x</text>
+<text x="128" y="172" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">y</text>
+<text x="76" y="96" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">(0, 0)</text>
+<text x="288" y="78" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pad 1: (at 0 0)</text>
+<text x="288" y="102" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pad 2: (at 2.54 0)</text>
+<polyline points="12,200 628,200" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="12" y="222" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">En la placa (led-demo.kicad_pcb): (at 124 108.73 180)</text>
+<rect x="294" y="264" width="72" height="72" rx="2" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<circle cx="228.4" cy="300" r="36" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="330" cy="300" r="18" fill="var(--blue-bg, #e8f0f7)" stroke="none" stroke-width="1.5"/>
+<circle cx="228.4" cy="300" r="18" fill="var(--blue-bg, #e8f0f7)" stroke="none" stroke-width="1.5"/>
+<text x="330" y="250" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1</text>
+<text x="228.4" y="250" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<circle cx="330" cy="300" r="4" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="370" y="250" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">origen de la huella: (124, 108,73)</text>
+<text x="188.4" y="250" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pad 2: (121,46, 108,73)</text>
+<path d="M 390.0 300.0 A 60 60 0 0 1 270.0 300.0" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="276,322 272.3,309.66" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="270,302 276.9,309.33 268.28,311.91" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="330" y="378" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">giro de 180°: (2,54, 0) pasa a (−2,54, 0)</text>
+</svg>

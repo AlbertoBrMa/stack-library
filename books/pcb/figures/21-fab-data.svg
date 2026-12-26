@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="150" height="340" rx="10" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="2"/>
+<text x="22" y="29" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">KiCad</text>
+<rect x="24" y="54" width="122" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="85" y="76" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Placa</text>
+<text x="85" y="93" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">.kicad_pcb</text>
+<rect x="24" y="270" width="122" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="85" y="292" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Esquema</text>
+<text x="85" y="309" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">.kicad_sch</text>
+<rect x="220" y="20" width="220" height="150" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="330" y="47" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Placa desnuda</text>
+<text x="330" y="64" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Gerber de cobre</text>
+<text x="330" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Gerber de máscara</text>
+<text x="330" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Gerber de serigrafía</text>
+<text x="330" y="112" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Gerber del contorno</text>
+<text x="330" y="128" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">taladros (Excellon)</text>
+<text x="330" y="144" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fichero de trabajo (.gbrjob)</text>
+<rect x="220" y="250" width="220" height="110" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="330" y="281" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Montaje</text>
+<text x="330" y="298" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Gerber de pasta (plantilla)</text>
+<text x="330" y="314" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">posiciones (.csv)</text>
+<text x="330" y="330" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lista de materiales (BOM)</text>
+<rect x="500" y="65" width="148" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="574" y="87" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Fabricante</text>
+<text x="574" y="104" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de placas</text>
+<rect x="500" y="275" width="148" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="574" y="297" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Montador</text>
+<text x="574" y="314" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pone los componentes</text>
+<polyline points="146,78 212,78" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,78 211,82.5 211,73.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="146,99 195,99 195,283 212,283" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,283 211,287.5 211,278.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="146,300 212,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,300 211,304.5 211,295.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="206" y="205" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">kicad-cli pcb export gerbers | drill | pos</text>
+<text x="330" y="378" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">kicad-cli sch export bom</text>
+<polyline points="440,95 492,95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500,95 491,99.5 491,90.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="440,305 492,305" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500,305 491,309.5 491,300.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="574,125 574,267" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="574,275 569.5,266 578.5,266" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="566" y="200" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">placas desnudas</text>
+</svg>

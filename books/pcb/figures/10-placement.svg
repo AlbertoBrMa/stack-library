@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="14" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Mal: lejos, colgado de un ramal, vías al final de pistas</text>
+<polygon points="180,80 360,80 360,110 180,170 130,170 130,100" fill="var(--blue-bg, #e8f0f7)" stroke="none" stroke-linejoin="round"/>
+<rect x="380" y="50" width="150" height="130" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="455" y="115" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">chip</text>
+<rect x="360" y="75" width="20" height="10" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="392" y="80" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">VCC</text>
+<rect x="360" y="105" width="20" height="10" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="392" y="110" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">GND</text>
+<polyline points="60,80 360,80" fill="none" stroke="var(--yel, #b8890b)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="66" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">alimentación</text>
+<polyline points="180,80 180,112" fill="none" stroke="var(--yel, #b8890b)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="168" y="112" width="24" height="14" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="170" y="126" width="20" height="16" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="168" y="142" width="24" height="14" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="210" y="134" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">100 nF</text>
+<polyline points="180,156 180,170 130,170" fill="none" stroke="var(--yel, #b8890b)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="170" r="7" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="130" cy="170" r="3" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<text x="130" y="188" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">masa</text>
+<polyline points="360,110 300,110 300,160" fill="none" stroke="var(--yel, #b8890b)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="300" cy="160" r="7" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="300" cy="160" r="3" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<text x="300" y="178" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">masa</text>
+<text x="240" y="205" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">lazo de montaje grande</text>
+<polyline points="20,216 620,216" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="20" y="234" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Bien: pegado a VCC y GND, vías en las almohadillas</text>
+<polygon points="320,292 360,292 360,338 320,338" fill="var(--blue-bg, #e8f0f7)" stroke="none" stroke-linejoin="round"/>
+<rect x="380" y="270" width="150" height="130" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="455" y="335" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">chip</text>
+<rect x="360" y="295" width="20" height="10" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="392" y="300" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">VCC</text>
+<rect x="360" y="325" width="20" height="10" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="392" y="330" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">GND</text>
+<polyline points="60,300 318,300" fill="none" stroke="var(--yel, #b8890b)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="286" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">alimentación</text>
+<rect x="318" y="293" width="14" height="14" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="318" y="323" width="14" height="14" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="320" y="307" width="10" height="16" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="332,300 360,300" fill="none" stroke="var(--yel, #b8890b)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="332,330 360,330" fill="none" stroke="var(--yel, #b8890b)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="306" cy="330" r="7" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="306" cy="330" r="3" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<text x="306" y="348" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">masa</text>
+<text x="250" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">100 nF</text>
+<text x="200" y="380" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">la corriente pasa por el condensador camino del chip;</text>
+<text x="200" y="396" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">lazo de montaje mínimo</text>
+</svg>

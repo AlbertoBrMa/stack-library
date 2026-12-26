@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="40" y="60" width="560" height="10" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="40" y="70" width="560" height="24" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="40" y="94" width="560" height="7" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="40" y="101" width="560" height="90" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="40" y="191" width="560" height="7" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="40" y="198" width="560" height="24" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="40" y="222" width="560" height="10" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="32" y="65" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">L1</text>
+<text x="32" y="97.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">L2</text>
+<text x="32" y="194.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">L3</text>
+<text x="32" y="227" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">L4</text>
+<rect x="90" y="191" width="60" height="7" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel-bg, #fcf5dc)" stroke-width="0"/>
+<rect x="102" y="60" width="5" height="172" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="133" y="60" width="5" height="172" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="107" y="60" width="26" height="172" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="120" y="30" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">pasante</text>
+<rect x="242" y="60" width="5" height="41" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="273" y="60" width="5" height="41" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="247" y="60" width="26" height="41" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="260" y="30" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">ciega (L1–L2)</text>
+<rect x="382" y="94" width="5" height="104" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="413" y="94" width="5" height="104" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="387" y="94" width="26" height="104" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="400" y="30" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">enterrada (L2–L3)</text>
+<polygon points="510,60 540,60 532,101 518,101" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<polygon points="516,60 534,60 528,94 522,94" fill="var(--bg, #faf8f4)" stroke="none" stroke-linejoin="round"/>
+<text x="525" y="30" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">microvía (láser)</text>
+<polyline points="107,246 133,246" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="260" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">taladro</text>
+<polyline points="150,195 190,231" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="196" y="239" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">antipad: L3 no toca la vía</text>
+<polyline points="100,82 70,272" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="284" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">barril de cobre, unas 20 µm de pared</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" width="640" height="600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="20" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Dos tramos de pista: dos cápsulas</text>
+<polyline points="80,80 300,80" fill="none" stroke="var(--yel-bg, #fcf5dc)" stroke-width="44" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,80 300,80" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="80" cy="80" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="80" y="70" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">A</text>
+<circle cx="300" cy="80" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="300" y="70" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">B</text>
+<polyline points="360,150 560,150" fill="none" stroke="var(--blue-bg, #e8f0f7)" stroke-width="44" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,150 560,150" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="360" cy="150" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="360" y="140" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">A</text>
+<circle cx="560" cy="150" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="560" y="140" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">B</text>
+<polyline points="300,80 360,150" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="314.3,96.7 323.58,100.6 316.74,106.46" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="319.51,102.77 340.49,127.23" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="345.7,133.3 336.42,129.4 343.26,123.54" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="345" y="100" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">separación = d(segmentos) - r₁ - r₂</text>
+<polyline points="80,80 80,102" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88" y="120" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">r = ancho/2</text>
+<text x="20" y="220" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Una pista frente a un pad rectangular</text>
+<rect x="400" y="250" width="90" height="120" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="445" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">pad</text>
+<polyline points="90,340 330,340" fill="none" stroke="var(--blue-bg, #e8f0f7)" stroke-width="44" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,340 330,340" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="90" cy="340" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="90" y="330" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">A</text>
+<circle cx="330" cy="340" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="330" y="330" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">B</text>
+<polygon points="352,340 361,335.5 361,344.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="360,340 392,340" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="400,340 391,344.5 391,335.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="200" y="392" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">d(segmento, rectángulo) - r; cero si un extremo cae dentro</text>
+<text x="20" y="430" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Un pad pasante en corte: el anillo</text>
+<rect x="150" y="478" width="140" height="64" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="350" y="478" width="90" height="64" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="160" y="510" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">FR-4</text>
+<rect x="240" y="470" width="50" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="350" y="470" width="50" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="240" y="542" width="50" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="350" y="542" width="50" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="287" y="470" width="3" height="80" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="350" y="470" width="3" height="80" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<polygon points="240,456 249,451.5 249,460.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="248,456 392,456" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="400,456 391,460.5 391,451.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="444" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">diámetro del pad d</text>
+<polygon points="290,566 299,561.5 299,570.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="298,566 342,566" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="350,566 341,570.5 341,561.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="580" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">taladro t</text>
+<polygon points="240,566 249,561.5 249,570.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<polyline points="248,566 282,566" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="290,566 281,570.5 281,561.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="265" y="580" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">anillo</text>
+<text x="470" y="476" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">anillo = (d - t)/2</text>
+<text x="470" y="496" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">lo que queda de cobre</text>
+<text x="470" y="514" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">si la broca cae centrada</text>
+</svg>

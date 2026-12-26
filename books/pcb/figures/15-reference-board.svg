@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" width="660" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="40" width="120" height="110" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="70" y="71" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">USB-C</text>
+<text x="70" y="88" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">CC1, CC2: 5,1 kΩ</text>
+<text x="70" y="104" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">a masa</text>
+<text x="70" y="120" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">VBUS: 5 V</text>
+<rect x="190" y="40" width="150" height="110" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="265" y="71" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">CH340C</text>
+<text x="265" y="88" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">UD+ (5), UD− (6)</text>
+<text x="265" y="104" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">V3 (4): 100 nF</text>
+<text x="265" y="120" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">VCC (16): 100 nF</text>
+<rect x="400" y="150" width="170" height="150" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="485" y="193" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ATmega328P-AU</text>
+<text x="485" y="210" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">TQFP-32, 5 V</text>
+<text x="485" y="226" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">VCC 4, 6: 100 nF cada uno</text>
+<text x="485" y="242" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">AVCC 18: filtro LC</text>
+<text x="485" y="258" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">AREF 20: 100 nF</text>
+<rect x="190" y="250" width="150" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="265" y="269" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cristal 16 MHz</text>
+<text x="265" y="286" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">XTAL1 (7), XTAL2 (8)</text>
+<text x="265" y="302" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">C1 = C2 = 15 pF</text>
+<rect x="440" y="340" width="130" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="505" y="356" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ISP 2×3</text>
+<text x="505" y="373" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">MISO 16, SCK 17,</text>
+<text x="505" y="389" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">MOSI 15, RESET 29</text>
+<rect x="590" y="160" width="64" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="622" y="176" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">LED</text>
+<text x="622" y="193" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">PB5 (17)</text>
+<text x="622" y="209" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 kΩ</text>
+<rect x="400" y="40" width="170" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="485" y="59" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">RESET (29)</text>
+<text x="485" y="76" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10 kΩ a VCC, 1N4148</text>
+<text x="485" y="92" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100 nF desde DTR#</text>
+<polygon points="130,73 139,68.5 139,77.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="138,73 182,73" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190,73 181,77.5 181,68.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="160" y="62" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">D+/D−</text>
+<polyline points="340,73 392,74.73" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="400,75 390.86,79.2 391.15,70.2" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="370" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">DTR# (13)</text>
+<polyline points="295,150 295,175 392,175" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="400,175 391,179.5 391,170.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="330" y="190" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">TXD (2) → RXD PD0 (30)</text>
+<polyline points="400,215 250,215 250,158" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="250,150 254.5,159 245.5,159" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="330" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">RXD (3) ← TXD PD1 (31)</text>
+<polyline points="485,110 485,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="485,150 480.5,141 489.5,141" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="340,285 400,285" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="570,210 590,198.4" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="485,300 489.61,308.94 480.61,309.06" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="485.1,308 485.4,332" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="485.5,340 480.89,331.06 489.89,330.94" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="70,150 70,370 400,370" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="230" y="384" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">5 V de VBUS a CH340C, ATmega, AVCC (filtrado) e ISP</text>
+</svg>

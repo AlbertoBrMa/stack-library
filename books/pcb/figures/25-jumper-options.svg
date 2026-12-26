@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" width="640" height="600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="18" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Resistencia de 0 Ω (0603 u 0805)</text>
+<text x="330" y="52" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">se monta con la máquina, como las demás</text>
+<text x="330" y="72" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">abrir: desoldarla; &lt; 50 mΩ cerrada</text>
+<text x="330" y="92" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">admite 1 o 2 A según el tamaño</text>
+<polyline points="40,80 140,80" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="200,80 300,80" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="132" y="66" width="20" height="28" rx="2" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="188" y="66" width="20" height="28" rx="2" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="146" y="71" width="48" height="18" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="170" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">0</text>
+<polyline points="20,150 620,150" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="20" y="168" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Puente de soldadura (dos medias almohadillas)</text>
+<text x="330" y="202" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">sin componente: se cierra con una gota de estaño</text>
+<text x="330" y="222" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">o viene cerrado con una pista fina que se corta</text>
+<text x="330" y="242" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">pensado para cambiarlo una vez, no cada día</text>
+<polyline points="40,230 140,230" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="200,230 300,230" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="132" y="216" width="34" height="28" rx="6" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="174" y="216" width="34" height="28" rx="6" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="170" y="260" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">abierto</text>
+<polyline points="20,300 620,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="20" y="318" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Tira de dos pines con puente (JP1 de la báscula)</text>
+<text x="330" y="352" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">se abre y se cierra con los dedos</text>
+<text x="330" y="372" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cerrado: inyecta una señal de prueba</text>
+<text x="330" y="392" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">o, abierto, deja meter un amperímetro</text>
+<polyline points="40,380 138,380" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="202,380 300,380" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150" cy="380" r="13" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="150" cy="380" r="4" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<circle cx="190" cy="380" r="13" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="190" cy="380" r="4" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<rect x="136" y="360" width="68" height="40" rx="4" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="170" y="350" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">puente extraíble</text>
+<polyline points="20,450 620,450" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="20" y="468" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Medir corriente: abrir el tramo y meter el amperímetro</text>
+<text x="330" y="502" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">el amperímetro tiene su propia caída de tensión</text>
+<text x="330" y="522" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">la placa funciona con menos tensión mientras mides</text>
+<text x="330" y="542" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">vuelve a cerrar el tramo antes de calibrar</text>
+<polyline points="40,530 140,530" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="200,530 300,530" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150" cy="530" r="13" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="190" cy="530" r="13" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<polyline points="150,530 150,496 154,496" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190,530 190,496 186,496" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="170" cy="496" r="16" fill="var(--bg, #faf8f4)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="170" y="496" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">A</text>
+</svg>

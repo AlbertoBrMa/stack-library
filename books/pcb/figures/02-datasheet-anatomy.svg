@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" width="640" height="410" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="145" y="18" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Sección de la hoja</text>
+<text x="310" y="18" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Pregunta que responde</text>
+<rect x="20" y="44" width="250" height="32" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="145" y="60" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Características y descripción</text>
+<polyline points="270,60 294,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="302,60 293,64.5 293,55.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="60" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">qué hace (márketing: léelo con cuidado)</text>
+<rect x="20" y="84" width="250" height="32" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="145" y="100" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Patillas y funciones</text>
+<polyline points="270,100 294,100" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="302,100 293,104.5 293,95.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="100" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">qué va a cada patilla</text>
+<rect x="20" y="124" width="250" height="32" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="145" y="140" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Máximos absolutos y ESD</text>
+<polyline points="270,140 294,140" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="302,140 293,144.5 293,135.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="140" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">qué lo rompe</text>
+<rect x="20" y="164" width="250" height="32" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="145" y="180" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Condiciones recomendadas</text>
+<polyline points="270,180 294,180" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="302,180 293,184.5 293,175.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="180" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">dónde funciona</text>
+<rect x="20" y="204" width="250" height="32" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="145" y="220" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Información térmica</text>
+<polyline points="270,220 294,220" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="302,220 293,224.5 293,215.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="220" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cuánto se calienta</text>
+<rect x="20" y="244" width="250" height="32" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="145" y="260" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Características eléctricas</text>
+<polyline points="270,260 294,260" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="302,260 293,264.5 293,255.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="260" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">qué garantiza, y en qué condiciones</text>
+<rect x="20" y="284" width="250" height="32" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="145" y="300" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Curvas típicas</text>
+<polyline points="270,300 294,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="302,300 293,304.5 293,295.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="300" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cómo es un chip normal (sin garantía)</text>
+<rect x="20" y="324" width="250" height="32" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="145" y="340" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Aplicación, alimentación, layout</text>
+<polyline points="270,340 294,340" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="302,340 293,344.5 293,335.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="340" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cómo lo usaría el fabricante</text>
+<rect x="20" y="364" width="250" height="32" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="145" y="380" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Encapsulado, huella, pedidos</text>
+<polyline points="270,380 294,380" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="302,380 293,384.5 293,375.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="380" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cotas, huella de ejemplo, referencias</text>
+</svg>

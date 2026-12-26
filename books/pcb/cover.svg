@@ -1,0 +1,61 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: a la izquierda, un esquema pequeño con una resistencia y un condensador; una flecha lleva a la derecha, a una placa de circuito impreso vista desde arriba, con un chip de patillas en el centro, pistas que salen de sus patillas hacia pads y vías, un conector en el borde y el plano de masa en la cara de abajo">
+  <g fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 120 H52 L58 108 L68 132 L78 108 L88 132 L94 120 H118"/>
+    <path d="M118 120 V160 M102 160 H134 M102 172 H134 M118 172 V212"/>
+    <path d="M30 212 H118 M74 212 V226 M60 226 H88 M66 236 H82"/>
+  </g>
+  <g fill="var(--ink)">
+    <circle cx="118" cy="120" r="4.5"/>
+  </g>
+  <path d="M150 170 H186 M175 159 L186 170 L175 181" fill="none" stroke="var(--mute)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="205" y="45" width="270" height="310" rx="16" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="4"/>
+  <g fill="var(--bg)">
+    <circle cx="228" cy="68" r="7"/>
+    <circle cx="452" cy="68" r="7"/>
+    <circle cx="228" cy="332" r="7"/>
+    <circle cx="452" cy="332" r="7"/>
+  </g>
+  <g fill="none" stroke="var(--yel)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 160 H262 V110 H240"/>
+    <path d="M300 180 H250 V200"/>
+    <path d="M300 220 H270 L250 240 V280"/>
+    <path d="M380 160 H420 V110"/>
+    <path d="M380 200 H440"/>
+    <path d="M380 220 H400 L420 240 V290"/>
+    <path d="M320 140 V95 H360"/>
+    <path d="M360 240 V300 H300 V320"/>
+  </g>
+  <rect x="300" y="140" width="80" height="100" rx="5" fill="var(--ink)"/>
+  <g fill="var(--yel)">
+    <rect x="288" y="153" width="12" height="7" rx="1.5"/>
+    <rect x="288" y="173" width="12" height="7" rx="1.5"/>
+    <rect x="288" y="193" width="12" height="7" rx="1.5"/>
+    <rect x="288" y="213" width="12" height="7" rx="1.5"/>
+    <rect x="380" y="153" width="12" height="7" rx="1.5"/>
+    <rect x="380" y="173" width="12" height="7" rx="1.5"/>
+    <rect x="380" y="193" width="12" height="7" rx="1.5"/>
+    <rect x="380" y="213" width="12" height="7" rx="1.5"/>
+    <rect x="226" y="100" width="20" height="20" rx="3"/>
+    <rect x="410" y="96" width="20" height="20" rx="3"/>
+    <rect x="240" y="196" width="20" height="14" rx="3"/>
+  </g>
+  <g fill="var(--yel)" stroke="var(--bg)" stroke-width="3">
+    <circle cx="250" cy="280" r="8"/>
+    <circle cx="440" cy="200" r="8"/>
+    <circle cx="420" cy="290" r="8"/>
+    <circle cx="360" cy="95" r="8"/>
+  </g>
+  <g fill="var(--bg)">
+    <circle cx="250" cy="280" r="3"/>
+    <circle cx="440" cy="200" r="3"/>
+    <circle cx="420" cy="290" r="3"/>
+    <circle cx="360" cy="95" r="3"/>
+  </g>
+  <g fill="var(--yel)">
+    <rect x="282" y="316" width="16" height="22" rx="2"/>
+    <rect x="306" y="316" width="16" height="22" rx="2"/>
+    <rect x="330" y="316" width="16" height="22" rx="2"/>
+    <rect x="354" y="316" width="16" height="22" rx="2"/>
+  </g>
+  <circle cx="312" cy="152" r="4" fill="var(--mute)"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="64" y="48" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Ejemplo de TI (DCY0004A)</text>
+<rect x="279" y="70" width="258" height="34" rx="4" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="408" y="79" width="90" height="16" rx="0" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<polyline points="279,115 279,125" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="408,115 408,125" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="279,120 408,120" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="343.5" y="134" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">talón 1,075</text>
+<polyline points="498,115 498,125" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="537,115 537,125" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="498,120 537,120" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="517.5" y="134" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">puntera 0,325</text>
+<text x="64" y="168" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">KiCad SOT-223-3_TabPin2</text>
+<rect x="318" y="190" width="240" height="34" rx="4" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="408" y="199" width="90" height="16" rx="0" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<polyline points="318,235 318,245" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="408,235 408,245" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="318,240 408,240" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="363" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">talón 0,750</text>
+<polyline points="498,235 498,245" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="558,235 558,245" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="498,240 558,240" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="528" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">puntera 0,500</text>
+<polyline points="60,296 612,296" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,292 60,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="312" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0 mm</text>
+<polyline points="180,292 180,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="180" y="312" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 mm</text>
+<polyline points="300,292 300,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="312" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2 mm</text>
+<polyline points="420,292 420,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="312" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">3 mm</text>
+<polyline points="540,292 540,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="540" y="312" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4 mm</text>
+<polyline points="60,30 60,296" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="66" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">centro del encapsulado</text>
+<polyline points="282,60 282,150" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="282,182 282,296" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="278" y="280" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">borde del cuerpo (máx.)</text>
+<rect x="420" y="18" width="14" height="10" rx="0" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<text x="440" y="23" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">pie de la patilla, peor caso</text>
+</svg>

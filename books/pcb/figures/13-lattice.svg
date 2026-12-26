@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 432" width="640" height="432" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="170,60 170,392" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470,60 470,392" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170" y="26" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">emisor</text>
+<text x="170" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Rs = 15 Ω, Γ = −0,54</text>
+<text x="470" y="26" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">receptor</text>
+<text x="470" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">abierto, Γ = +1</text>
+<polyline points="600,70 600,374" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="600,382 595.5,373 604.5,373" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="608" y="226" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">t</text>
+<polyline points="170,70 462.12,120.63" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="470,122 460.36,124.9 461.9,116.03" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="286" y="87" width="68" height="18" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="320" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">+2,54 V</text>
+<text x="482" y="122" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">5,08 V</text>
+<text x="540" y="122" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">a 1 td</text>
+<polyline points="470,122 177.88,172.63" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="170,174 178.1,168.03 179.64,176.9" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="286" y="139" width="68" height="18" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="320" y="148" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">+2,54 V</text>
+<polyline points="170,174 462.12,224.63" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="470,226 460.36,228.9 461.9,220.03" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<rect x="286" y="191" width="68" height="18" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="320" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">−1,37 V</text>
+<text x="482" y="226" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">2,34 V</text>
+<text x="540" y="226" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">a 3 td</text>
+<polyline points="470,226 177.88,276.63" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="170,278 178.1,272.03 179.64,280.9" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<rect x="286" y="243" width="68" height="18" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="320" y="252" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">−1,37 V</text>
+<polyline points="170,278 462.12,328.63" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="470,330 460.36,332.9 461.9,324.03" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="286" y="295" width="68" height="18" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="320" y="304" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">+0,74 V</text>
+<text x="482" y="330" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">3,82 V</text>
+<text x="540" y="330" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">a 5 td</text>
+<polyline points="470,330 177.88,380.63" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="170,382 178.1,376.03 179.64,384.9" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="286" y="347" width="68" height="18" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="320" y="356" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">+0,74 V</text>
+<text x="510" y="412" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tensión en el receptor</text>
+<text x="158" y="412" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cada rebote en el emisor cambia de signo</text>
+</svg>

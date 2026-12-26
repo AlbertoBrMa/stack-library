@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" width="700" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="22" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Los dos extremos funden a la vez</text>
+<rect x="20" y="218" width="300" height="20" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="50" y="210" width="70" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="220" y="210" width="70" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<polygon points="90,204 250,204 250,164 90,164" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="90,204 104,204 104,164 90,164" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="250,204 236,204 236,164 250,164" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="90,180 90,210 62,210" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<polyline points="80,196 63.16,204.42" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="56,208 62.04,199.95 66.06,208" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polygon points="250,180 250,210 278,210" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<polyline points="260,196 276.84,204.42" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="284,208 273.94,208 277.96,199.95" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="170" y="260" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">fuerzas iguales: el chip se autocentra</text>
+<text x="380" y="22" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Un extremo funde antes: lápida</text>
+<rect x="370" y="218" width="300" height="20" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="400" y="210" width="70" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="570" y="210" width="70" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<polygon points="440,204 542.85,81.43 512.2,55.72 409.36,178.29" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="440,204 449,193.28 418.36,167.56 409.36,178.29" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="542.85,81.43 533.85,92.16 503.21,66.45 512.2,55.72" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="440,204 424.68,191.14 406,210" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<polyline points="424.68,191.14 404.79,207.98" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="398.68,213.14 402.64,203.9 408.46,210.77" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="404" y="166" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">menisco fundido</text>
+<rect x="575" y="204" width="50" height="6" rx="0" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="0"/>
+<text x="600" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pasta aún sólida: solo pega</text>
+<polyline points="556.85,111.43 562.65,91.13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="564.85,83.43 566.7,93.32 558.05,90.85" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="572.85" y="101.43" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">se levanta</text>
+<text x="20" y="300" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">El peso crece con el cubo del tamaño y la tensión superficial con el cuadrado:</text>
+<text x="20" y="318" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">cuanto más pequeño el chip, más manda el desequilibrio entre los dos meniscos.</text>
+</svg>

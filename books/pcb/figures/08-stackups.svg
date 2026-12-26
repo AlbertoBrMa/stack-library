@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="20" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Dos capas (1,6 mm)</text>
+<rect x="170" y="40" width="260" height="12" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="160" y="46" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">F (arriba)</text>
+<text x="440" y="46" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cobre 35 µm</text>
+<rect x="170" y="52" width="260" height="90" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="160" y="97" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">FR-4</text>
+<text x="440" y="97" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">1,53 mm, εr = 4,5</text>
+<rect x="170" y="142" width="260" height="12" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="160" y="148" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B (abajo)</text>
+<text x="440" y="148" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cobre 35 µm</text>
+<text x="20" y="186" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cuatro capas, apilado de referencia (1,6 mm)</text>
+<rect x="170" y="206" width="260" height="12" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="160" y="212" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">L1 señal</text>
+<text x="440" y="212" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cobre 35 µm</text>
+<rect x="170" y="218" width="260" height="26" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="160" y="231" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">prepreg</text>
+<text x="440" y="231" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">0,20 mm, εr = 4,4</text>
+<rect x="170" y="244" width="260" height="7.2" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="160" y="247.6" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">L2 masa</text>
+<text x="440" y="247.6" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">plano, 17,5 µm</text>
+<rect x="170" y="251.2" width="260" height="100" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="160" y="301.2" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">núcleo</text>
+<text x="440" y="301.2" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">≈ 1,1 mm</text>
+<rect x="170" y="351.2" width="260" height="7.2" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="160" y="354.8" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">L3 alimentación</text>
+<text x="440" y="354.8" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">plano, 17,5 µm</text>
+<rect x="170" y="358.4" width="260" height="26" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="160" y="371.4" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">prepreg</text>
+<text x="440" y="371.4" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">0,20 mm, εr = 4,4</text>
+<rect x="170" y="384.4" width="260" height="12" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="160" y="390.4" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">L4 señal</text>
+<text x="440" y="390.4" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cobre 35 µm</text>
+<text x="300" y="231" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">L1 tiene la masa a 0,20 mm</text>
+<text x="300" y="371.4" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">L4 tiene la alimentación a 0,20 mm</text>
+<text x="300" y="301.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">gruesos no a escala</text>
+</svg>

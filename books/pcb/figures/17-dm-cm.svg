@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="700" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="30" y="40" width="200" height="120" rx="8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="30" y="26" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Modo diferencial</text>
+<rect x="60" y="80" width="60" height="40" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">U1</text>
+<polyline points="120,90 230,90" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,110 230,110" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,90 600,90" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,110 600,110" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="606" y="90" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">señal</text>
+<text x="606" y="110" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">retorno</text>
+<polyline points="300,80 362,80" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,80 361,84.5 361,75.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="370,120 308,120" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,120 309,115.5 309,124.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="440,80 502,80" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="510,80 501,84.5 501,75.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="510,120 448,120" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="440,120 449,115.5 449,124.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="415" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ida y vuelta iguales y opuestas: los campos se cancelan</text>
+<text x="415" y="168" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">solo radia el área pequeña entre los dos hilos</text>
+<rect x="30" y="250" width="200" height="120" rx="8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="30" y="236" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Modo común</text>
+<rect x="60" y="290" width="60" height="40" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">U1</text>
+<polyline points="120,300 230,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,320 230,320" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,300 600,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,320 600,320" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="606" y="300" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">señal</text>
+<text x="606" y="320" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">retorno</text>
+<polyline points="300,290 362,290" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,290 361,294.5 361,285.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,330 362,330" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,330 361,334.5 361,325.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<polyline points="440,290 502,290" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="510,290 501,294.5 501,285.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<polyline points="440,330 502,330" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="510,330 501,334.5 501,325.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<path d="M 580 344 Q 420 410 150 374" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="150,374 162,372 158,382" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="400" y="396" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">vuelve por el aire (capacidad parásita con el entorno)</text>
+<circle cx="212" cy="340" r="10" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="212" y="340" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">~</text>
+<text x="198" y="358" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ruido de masa</text>
+<text x="415" y="270" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">los dos hilos en el mismo sentido: el cable es una antena</text>
+</svg>

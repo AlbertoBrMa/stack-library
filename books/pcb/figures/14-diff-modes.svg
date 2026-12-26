@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" width="640" height="220" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="160" y="20" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Modo diferencial (impar)</text>
+<rect x="20" y="118" width="280" height="40" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="none" stroke-width="1.5"/>
+<rect x="20" y="158" width="280" height="8" rx="1" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<rect x="98" y="110" width="44" height="8" rx="1" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="120" cy="76" r="13" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="120" y="76" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">⋅</text>
+<text x="120" y="46" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">+V/2</text>
+<rect x="178" y="110" width="44" height="8" rx="1" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="200" cy="76" r="13" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="200" y="76" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-weight="600">×</text>
+<text x="200" y="46" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">−V/2</text>
+<text x="160" y="186" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">las corrientes van en sentidos opuestos</text>
+<text x="480" y="20" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Modo común (par)</text>
+<rect x="340" y="118" width="280" height="40" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="158" width="280" height="8" rx="1" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<rect x="418" y="110" width="44" height="8" rx="1" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="440" cy="76" r="13" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="440" y="76" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">⋅</text>
+<text x="440" y="46" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">+V/2</text>
+<rect x="498" y="110" width="44" height="8" rx="1" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="520" cy="76" r="13" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="520" y="76" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">⋅</text>
+<text x="520" y="46" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">+V/2</text>
+<text x="480" y="186" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">las dos van en el mismo sentido</text>
+<polyline points="320,30 320,190" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+</svg>

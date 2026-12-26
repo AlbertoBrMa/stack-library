@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="20" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Vista en planta</text>
+<rect x="90" y="70" width="46" height="46" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="113" y="93" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">1</text>
+<rect x="136" y="70" width="46" height="46" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="159" y="93" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">2</text>
+<rect x="182" y="70" width="46" height="46" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="205" y="93" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">3</text>
+<rect x="228" y="70" width="46" height="46" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="251" y="93" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">4</text>
+<rect x="274" y="70" width="46" height="46" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="297" y="93" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">5</text>
+<rect x="320" y="70" width="46" height="46" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="343" y="93" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">6</text>
+<rect x="366" y="70" width="46" height="46" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="389" y="93" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">7</text>
+<rect x="412" y="70" width="46" height="46" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="435" y="93" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">8</text>
+<rect x="458" y="70" width="46" height="46" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="481" y="93" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">…</text>
+<rect x="504" y="70" width="46" height="46" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="527" y="93" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">n</text>
+<polyline points="30,93 78,93" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="86,93 77,97.5 77,88.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="40" y="79" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">I</text>
+<polygon points="90,56 99,51.5 99,60.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="98,56 542,56" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="550,56 541,60.5 541,51.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">L</text>
+<polygon points="564,70 568.5,79 559.5,79" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="564,78 564,108" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="564,116 559.5,107 568.5,107" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="574" y="93" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">w</text>
+<text x="90" y="138" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">cada cuadrado vale ρ/t, unos 0,49 mΩ con 35 µm</text>
+<text x="90" y="156" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">la pista entera: R = n × ρ/t, con n = L/w</text>
+<text x="20" y="190" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Corte (grueso exagerado)</text>
+<rect x="150" y="240" width="120" height="16" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="90" y="256" width="300" height="44" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="240" y="280" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">FR-4</text>
+<polygon points="150,228 159,223.5 159,232.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="158,228 262,228" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="270,228 261,232.5 261,223.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="210" y="216" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">w</text>
+<polyline points="270,240 300,240" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="270,256 300,256" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="306" y="248" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">t = 35 µm</text>
+</svg>

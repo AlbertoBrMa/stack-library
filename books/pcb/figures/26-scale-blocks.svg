@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="470" height="290" rx="10" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="22" y="29" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">placa de la báscula (60 × 40 mm)</text>
+<rect x="24" y="70" width="76" height="64" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="62" y="86" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">J2</text>
+<text x="62" y="103" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">célula</text>
+<text x="62" y="119" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1000 Ω</text>
+<rect x="140" y="70" width="96" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="188" y="86" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">A1 y A2</text>
+<text x="188" y="103" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">U1, G1 = 95</text>
+<text x="188" y="119" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">RG = R4 1k</text>
+<rect x="276" y="70" width="96" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="324" y="86" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">A3</text>
+<text x="324" y="103" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">U2, G2 = 8,2</text>
+<text x="324" y="119" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">polo de 8,8 Hz</text>
+<rect x="400" y="70" width="66" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="433" y="94" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">R13 C13</text>
+<text x="433" y="111" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10k, 1 µF</text>
+<rect x="516" y="62" width="112" height="80" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="572" y="78" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ATmega328P</text>
+<text x="572" y="95" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">placa del</text>
+<text x="572" y="111" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulo 16</text>
+<text x="572" y="127" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">J4.7 = ADC0</text>
+<polyline points="100,102 132,102" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="140,102 131,106.5 131,97.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="236,102 268,102" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="276,102 267,106.5 267,97.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="372,102 392,102" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="400,102 391,106.5 391,97.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="466,102 508,102" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="516,102 507,106.5 507,97.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="493" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">J1</text>
+<rect x="24" y="190" width="96" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="72" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">RV1 y R3</text>
+<text x="72" y="224" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ajuste de cero</text>
+<rect x="140" y="190" width="96" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="188" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">JP1 y R14</text>
+<text x="188" y="224" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">derivación 1 MΩ</text>
+<rect x="276" y="190" width="96" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="324" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">A4 y divisor</text>
+<text x="324" y="224" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">REF = 0,495 V</text>
+<polyline points="72,190 72,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="72,134 76.5,143 67.5,143" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="168.8,190 168.8,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="168.8,134 173.3,143 164.3,143" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="324,190 324,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="324,134 328.5,143 319.5,143" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="120" y="156" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">TP2 OUTP · TP3 OUTN</text>
+<text x="188" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">TP4 O1 · TP5 O2</text>
+<text x="324" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">TP7 O3</text>
+<text x="433" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">TP8 ADC</text>
+<text x="324" y="256" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">TP6 REF</text>
+<text x="100" y="282" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">TP1 AVCC · TP9 GND</text>
+<text x="320" y="330" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cable de 4 hilos: J1.1 → J4.1 (+5 V), J1.3 → J4.7 (ADC0),</text>
+<text x="320" y="350" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">J1.2 → J4.10 (GND) y J1.4 → J3.11 (GND, solo para C13)</text>
+</svg>

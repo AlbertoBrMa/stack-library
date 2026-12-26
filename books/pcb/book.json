@@ -1,0 +1,15 @@
+{
+  "title": "Diseño de placas",
+  "subtitle": "Del esquema a la placa que funciona a la primera: leer hojas de datos, KiCad por dentro, huellas, el cobre como un componente más, masas y desacoplo, señales rápidas, interferencias, calor, fabricación, soldadura SMD y el primer encendido. Con los circuitos de los libros anteriores convertidos en placas reales y cada cálculo comprobado.",
+  "topic": "diseño de placas de circuito impreso desde dentro (hojas de datos, KiCad y sus ficheros, huellas, pistas y vías, masas y retornos, desacoplo, integridad de señal, compatibilidad electromagnética, térmica, fabricación con Gerber, montaje SMD y puesta en marcha)",
+  "note": "Quinto libro de la serie de electrónica: sigue a Circuitos, Electrónica digital, Electrónica analógica y Electrónica de potencia. Los cálculos se han comprobado en Python (CPython 3.14 y 3.15), los parásitos y las líneas de transmisión con ngspice 47 y los diseños con las comprobaciones de KiCad; los valores esperados están calculados o simulados, no medidos. Fabricar las placas es opcional. Nada de este libro usa la red eléctrica de 230 V.",
+  "color": "#166534",
+  "order": 15,
+  "parts": [
+    {"name": "Del esquema a la placa", "chapters": [1, 2, 3, 4, 5, 6]},
+    {"name": "El cobre como componente", "chapters": [7, 8, 9, 10, 11]},
+    {"name": "Señales rápidas", "chapters": [12, 13, 14, 15, 16]},
+    {"name": "Interferencias y entorno", "chapters": [17, 18, 19, 20]},
+    {"name": "Fabricar, montar y probar", "chapters": [21, 22, 23, 24, 25, 26]}
+  ]
+}

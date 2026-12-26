@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="110" y="96" width="490" height="50" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="none" stroke-width="1.5"/>
+<text x="594" y="121" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--yel, #b8890b)">dieléctrico</text>
+<rect x="110" y="88" width="490" height="8" rx="1" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<rect x="110" y="146" width="490" height="10" rx="1" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<text x="116" y="76" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">pista</text>
+<text x="116" y="172" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">plano de masa</text>
+<rect x="20" y="96" width="64" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="52" y="121" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">driver</text>
+<polyline points="84,110 110,110 110,92" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="84,134 100,134 100,150" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="112" y="98" width="288" height="46" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="none" stroke-width="1.5"/>
+<text x="140" y="108" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">+</text>
+<text x="140" y="136" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">−</text>
+<text x="180" y="108" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">+</text>
+<text x="180" y="136" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">−</text>
+<text x="220" y="108" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">+</text>
+<text x="220" y="136" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">−</text>
+<text x="260" y="108" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">+</text>
+<text x="260" y="136" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">−</text>
+<text x="300" y="108" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">+</text>
+<text x="300" y="136" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">−</text>
+<text x="340" y="108" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">+</text>
+<text x="340" y="136" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">−</text>
+<text x="380" y="108" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">+</text>
+<text x="380" y="136" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">−</text>
+<text x="255" y="121" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">tensión V entre pista y plano</text>
+<polyline points="400,60 400,184" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="400" y="48" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">frente de onda</text>
+<polyline points="408,66 482,66" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="490,66 481,70.5 481,61.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="496" y="66" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">v = c/√εeff</text>
+<text x="500" y="139" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">aún sin tensión</text>
+<polyline points="220,70 322,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="330,70 321,74.5 321,65.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="275" y="58" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">I = V/Z0</text>
+<polyline points="330,180 228,180" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,180 229,175.5 229,184.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="275" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">retorno, justo debajo</text>
+<text x="320" y="238" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la corriente solo circula donde ya ha pasado el frente</text>
+</svg>

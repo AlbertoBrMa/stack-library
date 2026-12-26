@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" width="680" height="230" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="85" y="22" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cruce sin punto</text>
+<text x="85" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">no conectados</text>
+<text x="85" y="190" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(así lo lee KiCad)</text>
+<text x="255" y="22" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cruce con punto</text>
+<text x="255" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">conectados, pero el</text>
+<text x="255" y="190" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">punto se pierde en</text>
+<text x="255" y="208" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">una mala copia</text>
+<text x="425" y="22" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Dos uniones en T</text>
+<text x="425" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">conectados: una T</text>
+<text x="425" y="190" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">solo se puede leer</text>
+<text x="425" y="208" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de una forma</text>
+<text x="595" y="22" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Etiquetas</text>
+<text x="595" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">mismo nombre,</text>
+<text x="595" y="190" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">misma red, sin un</text>
+<text x="595" y="208" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cable que las una</text>
+<polyline points="39,98 131,98" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="85,52 85,144" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="209,98 301,98" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="255,52 255,144" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="255" cy="98" r="4.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="379,98 471,98" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="411,52 411,98" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="439,98 439,144" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="411" cy="98" r="4.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="439" cy="98" r="4.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="550,70 590,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="597" y="70" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SDA</text>
+<polyline points="550,126 590,126" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="597" y="126" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">SDA</text>
+</svg>

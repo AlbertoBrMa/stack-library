@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" width="640" height="410" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="14" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Mal: la masa del ADC se toma en el conector</text>
+<polyline points="40,90 220,90" fill="none" stroke="var(--yel, #b8890b)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,90 520,90" fill="none" stroke="var(--yel, #b8890b)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="400,40 400,90" fill="none" stroke="var(--yel, #b8890b)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="72" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">del motor (1 A)</text>
+<text x="408" y="44" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">de otra carga (0,5 A)</text>
+<rect x="210" y="74" width="22" height="32" rx="2" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="288" y="74" width="22" height="32" rx="2" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="228" y="80" width="64" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="260" y="116" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Rshunt</text>
+<rect x="520" y="68" width="70" height="44" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="555" y="90" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">masa</text>
+<text x="555" y="126" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">conector</text>
+<rect x="150" y="152" width="60" height="36" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="180" y="170" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ADC</text>
+<polyline points="221,106 221,162 210,162" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="555,112 555,178 210,178" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="312,99 312,103 518,103 518,99" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="415" y="116" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tramo compartido (9,8 mΩ)</text>
+<text x="20" y="224" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Bien: conexión Kelvin desde las almohadillas</text>
+<polyline points="40,300 220,300" fill="none" stroke="var(--yel, #b8890b)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,300 520,300" fill="none" stroke="var(--yel, #b8890b)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="400,250 400,300" fill="none" stroke="var(--yel, #b8890b)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="282" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">del motor (1 A)</text>
+<text x="408" y="254" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">de otra carga (0,5 A)</text>
+<rect x="210" y="284" width="22" height="32" rx="2" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="288" y="284" width="22" height="32" rx="2" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="228" y="290" width="64" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="260" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Rshunt</text>
+<rect x="520" y="278" width="70" height="44" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="555" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">masa</text>
+<text x="555" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">conector</text>
+<rect x="150" y="362" width="60" height="36" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="180" y="380" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ADC</text>
+<polyline points="225,314 225,372 210,372" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="294,314 294,388 210,388" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="310" y="404" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">por estas dos pistas no pasa la corriente del motor</text>
+<polyline points="20,204 620,204" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+</svg>

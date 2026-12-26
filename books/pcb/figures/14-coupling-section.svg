@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="60" y="158" width="520" height="56" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="none" stroke-width="1.5"/>
+<rect x="60" y="214" width="520" height="10" rx="1" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<text x="70" y="240" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">plano de masa (L2)</text>
+<text x="575" y="184" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--yel, #b8890b)">prepreg</text>
+<rect x="195" y="150" width="70" height="8" rx="1" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="230" y="32" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">agresora</text>
+<rect x="375" y="150" width="70" height="8" rx="1" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="410" y="32" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">víctima</text>
+<polyline points="265,154 315,154" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="325,154 375,154" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315,144 315,164" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="325,144 325,164" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320" y="132" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">Cm</text>
+<polyline points="230,158 230,181" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,191 230,214" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220,181 240,181" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220,191 240,191" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="246" y="186" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">C</text>
+<polyline points="410,158 410,181" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="410,191 410,214" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="400,181 420,181" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="400,191 420,191" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="426" y="186" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">C</text>
+<path d="M 196 154 A 34 34 0 0 1 264 154" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 168 154 A 62 62 0 0 1 292 154" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 134 154 A 96 96 0 0 1 326 154" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round"/>
+<text x="460" y="94" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">campo de la agresora;</text>
+<text x="460" y="110" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">Lm: parte del flujo</text>
+<text x="460" y="126" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">rodea a la víctima</text>
+<text x="320" y="286" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">dV/dt de la agresora empuja corriente por Cm; dI/dt induce tensión por Lm</text>
+</svg>

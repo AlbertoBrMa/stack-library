@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="30" y="170" width="600" height="70" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<rect x="88" y="162" width="44" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="88" y="240" width="44" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="99" y="170" width="22" height="70" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="103" y="162" width="14" height="86" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<rect x="132" y="240" width="78" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="108" y="95" width="4" height="163" rx="0" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="0"/>
+<rect x="62" y="55" width="96" height="40" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="110" y="75" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">componente</text>
+<polygon points="88,162 108,150 108,162" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polygon points="132,162 112,150 112,162" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polygon points="88,248 108,260 108,248" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polygon points="132,248 112,260 112,248" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<rect x="103" y="162" width="5" height="86" rx="0" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="0"/>
+<rect x="112" y="162" width="5" height="86" rx="0" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="0"/>
+<rect x="250" y="162" width="80" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="318" y="162" width="24" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="318" y="240" width="24" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="322" y="170" width="16" height="70" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="326" y="162" width="8" height="86" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<rect x="330" y="240" width="80" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="456" y="162" width="28" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="546" y="162" width="28" height="8" rx="0" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="470" y="144" width="90" height="18" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polygon points="456,162 470,162 470,146" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polygon points="574,162 560,162 560,146" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<rect x="30" y="165" width="58" height="5" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="132" y="165" width="118" height="5" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="250" y="157" width="92" height="5" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="342" y="165" width="114" height="5" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="484" y="165" width="62" height="5" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="574" y="165" width="56" height="5" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="30" y="240" width="58" height="5" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="132" y="248" width="78" height="5" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="210" y="240" width="108" height="5" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="318" y="248" width="92" height="5" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="410" y="240" width="220" height="5" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="392" y="152" width="30" height="13" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<text x="407" y="158.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">R1</text>
+<text x="480" y="205" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">FR-4, 1,6 mm (sin escala)</text>
+<polyline points="250,166 225,125" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="225" y="118" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">cobre, 35 µm</text>
+<polyline points="300,159.5 300,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="92" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">máscara (verde en la placa)</text>
+<polyline points="407,152 440,70" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="62" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">serigrafía</text>
+<polyline points="330,248 330,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="295" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">vía tapada por la máscara</text>
+<polyline points="121,205 165,290" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="165" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">barril de cobre y soldadura</text>
+<text x="110" y="335" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">agujero pasante (THT)</text>
+<text x="515" y="335" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">montaje superficial (SMD)</text>
+<text x="500" y="110" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">componente</text>
+<polyline points="500,118 500,144" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="570,166 600,134" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="625" y="112" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">almohadilla</text>
+<text x="625" y="126" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">con acabado</text>
+</svg>

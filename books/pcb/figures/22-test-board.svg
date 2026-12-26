@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 438" width="640" height="438" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="34" width="600" height="360" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<polyline points="140,250 464,250 464,274" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="394.88,130 394.88,262" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="48.8,130 212,130" fill="none" stroke="var(--yel, #b8890b)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="394.88,130 500,130" fill="none" stroke="var(--yel, #b8890b)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="500,130 500,178" fill="none" stroke="var(--yel, #b8890b)" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="212,130 212,322 539.6,322 539.6,274" fill="none" stroke="var(--yel, #b8890b)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="48.8,190.96 140,250" fill="none" stroke="var(--yel, #b8890b)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="464,274 500,274" fill="none" stroke="var(--yel, #b8890b)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="28.4" y="109.6" width="40.8" height="40.8" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<circle cx="48.8" cy="130" r="12" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<circle cx="48.8" cy="190.96" r="20.4" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="48.8" cy="190.96" r="12" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<circle cx="212" cy="130" r="19.2" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="212" cy="130" r="9.6" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<circle cx="394.88" cy="130" r="19.2" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="394.88" cy="130" r="9.6" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<rect x="492.8" y="160" width="14.4" height="36" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="512" y="160" width="14.4" height="36" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="490.4" y="262.6" width="19.2" height="22.8" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<rect x="530" y="262.6" width="19.2" height="22.8" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<circle cx="140" cy="250" r="9.6" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="140" cy="250" r="4.8" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<circle cx="464" cy="274" r="6" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="464" cy="274" r="3" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<text x="48.8" y="91.6" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">J1-1</text>
+<text x="48.8" y="230.8" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">J1-2</text>
+<text x="548" y="144.4" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">U1-2</text>
+<text x="212" y="96.4" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">R1-1</text>
+<text x="394.88" y="96.4" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">R1-2</text>
+<text x="476" y="211.6" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">U1-1</text>
+<text x="500" y="247.6" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">C1-1</text>
+<text x="562.4" y="295.6" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">C1-2</text>
+<circle cx="24.8" cy="160.48" r="9" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="24.8,160.48 101.6,67.6" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="101.6" cy="67.6" r="9" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="101.6" y="67.6" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="600">1</text>
+<text x="24" y="410" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">1: borde: 0,35 mm</text>
+<circle cx="500" cy="154" r="9" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="500,154 555.2,96.4" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="555.2" cy="96.4" r="9" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="555.2" y="96.4" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="600">2</text>
+<text x="224" y="410" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">2: pista de 0,2 mm</text>
+<circle cx="509.6" cy="178" r="9" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="509.6,178 586.4,178" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="586.4" cy="178" r="9" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="586.4" y="178" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="600">3</text>
+<text x="424" y="410" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">3: 0,2 mm entre pads</text>
+<circle cx="464" cy="274" r="9" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="464,274 404,298" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="404" cy="298" r="9" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="404" y="298" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="600">4</text>
+<text x="24" y="428" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">4: vía: anillo y taladro</text>
+<circle cx="394.88" cy="250" r="9" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="394.88,250 327.2,216.4" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="327.2" cy="216.4" r="9" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="327.2" y="216.4" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="600">5</text>
+<text x="224" y="428" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">5: cortocircuito en B.Cu</text>
+<circle cx="519.2" cy="196" r="9" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="519.2,196 586.4,230.8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="586.4" cy="230.8" r="9" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="586.4" y="230.8" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)" font-weight="600">6</text>
+<text x="424" y="428" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">6: U1-2 sin conectar</text>
+<text x="20" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">cara superior (F.Cu)</text>
+<text x="190" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">cara inferior (B.Cu)</text>
+<text x="360" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">vías en gris</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" width="640" height="390" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="30" y="50" width="580" height="300" rx="8" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue-bg, #e8f0f7)" stroke-width="0"/>
+<rect x="30" y="50" width="580" height="300" rx="8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="30" y="36" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Un solo plano de masa, dos zonas</text>
+<polyline points="300,56 300,344" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="165" y="68" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">zona analógica</text>
+<text x="455" y="68" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">zona digital</text>
+<text x="320" y="368" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">el plano no está cortado: la frontera solo es una regla de colocación</text>
+<rect x="36" y="150" width="40" height="90" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="56" y="195" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">J2</text>
+<text x="56" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">célula</text>
+<rect x="90" y="100" width="60" height="44" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="120" y="122" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">U3</text>
+<rect x="90" y="250" width="60" height="44" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="120" y="272" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">U4</text>
+<rect x="180" y="100" width="44" height="30" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="202" y="115" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">RV1</text>
+<rect x="180" y="250" width="70" height="30" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="215" y="265" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">R11/R12</text>
+<rect x="190" y="150" width="60" height="30" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="220" y="165" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">R13 C13</text>
+<circle cx="286" cy="200" r="7" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<polyline points="76,195 286,200" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="202,130 286,200" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="215,250 286,200" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250,180 286,200" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="282" y="314" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">GND 21: masas del puente, trimmer,</text>
+<text x="282" y="330" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">divisor y C13, juntas</text>
+<rect x="294" y="160" width="80" height="80" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="334" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">U1</text>
+<text x="334" y="148" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ATmega328P</text>
+<rect x="540" y="170" width="64" height="60" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="572" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">J1</text>
+<text x="572" y="244" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">USB-C</text>
+<rect x="440" y="100" width="70" height="44" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="475" y="122" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">U2</text>
+<rect x="400" y="260" width="40" height="24" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="420" y="272" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Y1</text>
+<rect x="470" y="280" width="36" height="24" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="488" y="292" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">D1</text>
+<polyline points="510,122 540,190" fill="none" stroke="var(--mute, #5b626c)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="440,122 374,170" fill="none" stroke="var(--mute, #5b626c)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="400,272 374,230" fill="none" stroke="var(--mute, #5b626c)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470,292 374,236" fill="none" stroke="var(--mute, #5b626c)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="530,214 470,230 397.76,248.06" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="390,250 397.64,243.45 399.82,252.18" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="450,150 500,180 523.34,195.56" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="530,200 520.02,198.75 525.01,191.26" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="470" y="330" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">los retornos digitales se quedan aquí</text>
+</svg>

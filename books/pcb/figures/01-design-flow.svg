@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="40" width="180" height="70" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="110" y="59" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Esquema</text>
+<text x="110" y="76" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">.kicad_sch</text>
+<text x="110" y="92" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ERC</text>
+<rect x="230" y="40" width="180" height="70" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="320" y="67" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Huellas</text>
+<text x="320" y="84" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">una por símbolo</text>
+<rect x="440" y="40" width="180" height="70" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="530" y="59" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Placa</text>
+<text x="530" y="76" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">.kicad_pcb: colocar,</text>
+<text x="530" y="92" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">rutar, planos; DRC</text>
+<rect x="440" y="190" width="180" height="70" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="530" y="209" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Fabricación</text>
+<text x="530" y="226" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Gerber, taladros,</text>
+<text x="530" y="242" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">BOM y posiciones</text>
+<rect x="230" y="190" width="180" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="320" y="209" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Fabricante</text>
+<text x="320" y="226" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">placa desnuda</text>
+<text x="320" y="242" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y prueba eléctrica</text>
+<rect x="20" y="190" width="180" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="110" y="209" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Montaje y prueba</text>
+<text x="110" y="226" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">soldar, encender,</text>
+<text x="110" y="242" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">medir</text>
+<polyline points="200,75 222,75" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="230,75 221,79.5 221,70.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="410,75 432,75" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="440,75 431,79.5 431,70.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="593,110 593,182" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="593,190 588.5,181 597.5,181" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="440,225 418,225" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="410,225 419,220.5 419,229.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="230,225 208,225" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="200,225 209,220.5 209,229.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="530,40 530,24 110,24 110,32" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="110,40 105.5,31 114.5,31" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="15" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lo que falla en la placa se arregla a menudo en el esquema</text>
+<text x="110" y="123" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulos 3 y 4</text>
+<text x="320" y="123" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulo 5</text>
+<text x="530" y="123" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulos 7 a 20</text>
+<text x="530" y="273" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulo 21</text>
+<text x="320" y="273" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulo 21</text>
+<text x="110" y="273" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulos 23 y 24</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="14" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">En continua: por el camino de menor resistencia</text>
+<rect x="60" y="30" width="520" height="170" rx="8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="580" y="14" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">plano de masa en la cara de abajo</text>
+<rect x="250" y="90" width="140" height="50" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="320" y="115" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">conector</text>
+<polyline points="170,160 170,60 470,60 470,160" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="170" cy="160" r="6" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<text x="170" y="178" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">A</text>
+<circle cx="470" cy="160" r="6" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<text x="470" y="178" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">B</text>
+<polygon points="170,146 470,146 470,170 170,170" fill="var(--blue-bg, #e8f0f7)" stroke="none" stroke-linejoin="round"/>
+<polyline points="462,158 186,158" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="178,158 187,153.5 187,162.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="186" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">vuelta casi en línea recta</text>
+<text x="320" y="76" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lazo grande: toda el área de la U</text>
+<text x="20" y="234" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">En alta frecuencia: justo debajo de la pista</text>
+<rect x="60" y="250" width="520" height="170" rx="8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="580" y="234" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">plano de masa en la cara de abajo</text>
+<rect x="250" y="310" width="140" height="50" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="320" y="335" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">conector</text>
+<polyline points="170,380 170,280 470,280 470,380" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="170" cy="380" r="6" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<text x="170" y="398" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">A</text>
+<circle cx="470" cy="380" r="6" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<text x="470" y="398" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">B</text>
+<polyline points="482,380 482,268 158,268 158,372" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="158,380 153.5,371 162.5,371" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="260" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">vuelta bajo la pista: lazo mínimo</text>
+</svg>

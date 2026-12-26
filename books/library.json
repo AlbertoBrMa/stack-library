@@ -130,7 +130,7 @@
                 {"book": "digital"},
                 {"book": "analog"},
                 {"book": "power"},
-                {"planned": "Diseño de placas", "summary": "KiCad, hojas de datos, masas, ruido, interferencias, fabricación y soldadura SMD."},
+                {"book": "pcb"},
                 {"planned": "Señales y control", "summary": "Fourier, Laplace, muestreo, realimentación y PID."},
                 {"planned": "Fiabilidad y reparación", "summary": "Diagnóstico de aparatos reales, tolerancias, fallos típicos y normativa."}
               ]

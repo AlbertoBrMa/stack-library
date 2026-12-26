@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="400" y="30" width="200" height="270" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="530" y="165" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ATmega328P</text>
+<text x="530" y="185" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(patillas 3 a 8)</text>
+<rect x="370" y="54" width="30" height="12" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="408" y="60" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">3 GND</text>
+<rect x="370" y="94" width="30" height="12" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="408" y="100" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">4 VCC</text>
+<rect x="370" y="134" width="30" height="12" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="408" y="140" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">5 GND</text>
+<rect x="370" y="174" width="30" height="12" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="408" y="180" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">6 VCC</text>
+<rect x="370" y="214" width="30" height="12" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="408" y="220" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">7 XTAL1</text>
+<rect x="370" y="254" width="30" height="12" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="408" y="260" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">8 XTAL2</text>
+<polyline points="370,60 340,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370,100 340,100" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="310" y="56" width="30" height="48" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="325" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">100n</text>
+<circle cx="290" cy="60" r="7" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="290" cy="60" r="3" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<polyline points="310,60 297,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370,140 340,140" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370,180 340,180" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="310" y="136" width="30" height="48" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="325" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">100n</text>
+<circle cx="290" cy="140" r="7" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="290" cy="140" r="3" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<polyline points="310,140 297,140" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="280" y="38" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">vía a masa (L2) en la almohadilla</text>
+<polyline points="370,220 280,220" fill="none" stroke="var(--yel, #b8890b)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370,260 280,260" fill="none" stroke="var(--yel, #b8890b)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="230" y="210" width="50" height="60" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="255" y="240" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Y1</text>
+<polyline points="230,220 180,220" fill="none" stroke="var(--yel, #b8890b)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="150" y="212" width="30" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="165" y="220" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">C1</text>
+<polyline points="150,220 130,220 130,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,260 180,260" fill="none" stroke="var(--yel, #b8890b)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="150" y="252" width="30" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="165" y="260" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">C2</text>
+<polyline points="150,260 130,260 130,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,300 200,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200" cy="300" r="7" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="200" cy="300" r="3" fill="var(--bg, #faf8f4)" stroke="none" stroke-width="1.5"/>
+<rect x="110" y="194" width="270" height="124" rx="8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="245" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">isla del oscilador: sin otras pistas dentro ni debajo</text>
+<text x="245" y="354" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">masa de C1 y C2: una vía al plano, cerca de la de la patilla 5</text>
+</svg>
