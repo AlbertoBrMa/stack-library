@@ -29,7 +29,7 @@ Dormir es parar relojes. El ATmega328P tiene seis modos (sección 10.1, tabla 10
 | *Power-save* | como *power-down*, salvo el Timer2 asíncrono | lo mismo y el Timer2 |
 | *Standby* / *Extended standby* | como *power-down* / *power-save*, con el oscilador en marcha | lo mismo; despierta en 6 ciclos |
 
-En *power-down* solo queda vivo lo asíncrono, y por eso el *watchdog* (con su propio oscilador de 128 kHz) es el despertador natural. Al despertar, el oscilador tarda en arrancar: con la configuración de los *fuses* de un Arduino Uno (cristal *full swing*, `lfuse = 0xFF`), 16K ciclos, 1 ms a 16 MHz (tabla 9-6). Con avr-libc: `set_sleep_mode(SLEEP_MODE_PWR_DOWN)` y `sleep_mode()`, que pone `SE`, ejecuta `sleep` y lo quita al despertar.
+En *power-down* solo queda vivo lo asíncrono, y por eso el *watchdog* (con su propio oscilador de 128 kHz) es el despertador natural. Al despertar, el oscilador tarda en arrancar: con la configuración de los *fuses* de un Arduino Uno (oscilador de cristal de bajo consumo, `lfuse = 0xFF`), 16K ciclos, 1 ms a 16 MHz (tabla 9-4). Con avr-libc: `set_sleep_mode(SLEEP_MODE_PWR_DOWN)` y `sleep_mode()`, que pone `SE`, ejecuta `sleep` y lo quita al despertar.
 
 ## Apagar lo que no se usa
 

@@ -50,7 +50,7 @@ Las dos corrientes miden cosas distintas y cada fabricante las define a su maner
 
 | Bobina | DCR | Corriente nominal | Saturación | Tamaño |
 |---|---|---|---|---|
-| Würth Elektronik 7447709101 (WE-PD, 1210) | 100 mΩ típ., 110 mΩ máx. | 2,5 A (ΔT = 40 K) | 3,1 A (−10 % de L) | 12 × 12 × 8 mm |
+| Würth Elektronik 7447709101 (WE-PD, 1210) | 100 mΩ típ., 110 mΩ máx. | 2,5 A (ΔT = 40 K) | 3,1 A (−10 % de L) | 12 × 12 × 10 mm |
 | Coilcraft MSS1278-104 | 135 mΩ típ., 150 mΩ máx. | 1,5 A (ΔT = 20 °C); 2,2 A (ΔT = 40 °C) | 2,88 A (−10 % de L) | 12,3 × 12,3 × 8 mm |
 | Bourns SRR1260-101M | 180 mΩ máx. | 1,7 A (ΔT = 40 °C típ.) | 1,7 A típ. (−25 % de L) | 12,5 × 12,5 × 6 mm |
 
