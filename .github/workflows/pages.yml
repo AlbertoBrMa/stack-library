@@ -62,22 +62,34 @@ jobs:
         with:
           path: dist
 
-  # Los libros de electrónica: los circuitos se simulan con ngspice y los ejemplos del ATmega328P
-  # se compilan con avr-gcc y se simulan con simavr. Ubuntu trae un avr-gcc 7, sin C17, y un
-  # ngspice 42, sin funciones que usan los capítulos: se usa Arch Linux, con las versiones del autor.
+  # Los libros de electrónica: los circuitos se simulan con ngspice, los ejemplos del ATmega328P
+  # se compilan con avr-gcc y se simulan con simavr, y los diseños de KiCad se generan y pasan ERC y
+  # DRC. Ubuntu trae un avr-gcc 7, sin C17, un ngspice 42, sin funciones que usan los capítulos, y
+  # no trae KiCad 10: se usa Arch Linux, con las versiones del autor.
   electronics:
     runs-on: ubuntu-latest
     container: archlinux:base
     steps:
-      - run: pacman -Syu --noconfirm --needed avr-gcc avr-libc gcc make git python libelf pkgconf which ngspice
+      - run: pacman -Syu --noconfirm --needed avr-gcc avr-libc gcc make git python libelf pkgconf which ngspice kicad kicad-library
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Compilar simavr
         run: |
           git clone https://github.com/buserror/simavr.git /opt/simavr
           git -C /opt/simavr checkout 56ceb63de7a9529f24eddd3f5114c6a38fb3a1ae
           make -C /opt/simavr build-simavr RELEASE=1
-      - run: python tools/check_examples_spice.py ngspice books/circuits/chapters/*.md books/digital/chapters/*.md books/analog/chapters/*.md books/power/chapters/*.md
-      - run: python tools/check_examples_avr.py /opt/simavr books/digital/chapters/*.md books/analog/chapters/*.md books/power/chapters/*.md
+      - run: python tools/check_examples_spice.py ngspice books/circuits/chapters/*.md books/digital/chapters/*.md books/analog/chapters/*.md books/power/chapters/*.md books/pcb/chapters/*.md
+      - run: python tools/check_examples_avr.py /opt/simavr books/digital/chapters/*.md books/analog/chapters/*.md books/power/chapters/*.md books/pcb/chapters/*.md
+      # El paquete kicad instala el módulo pcbnew para el python de Arch; si no, el comprobador busca
+      # otro python3.X que lo tenga.
+      # Bloqueante: cada diseño se genera y pasa ERC, DRC con paridad y la exportación a fabricación.
+      - run: python tools/check_designs_kicad.py books/pcb
+      # Informativo: lo versionado es byte a byte lo que genera el KiCad del autor; un parche de
+      # KiCad en Arch puede cambiar el formato o el relleno de zonas sin que el diseño cambie.
+      - name: Comprobar que los diseños versionados están al día
+        continue-on-error: true
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git diff --exit-code --stat -- books/pcb/designs
 
   deploy:
     needs: [build, electronics]
