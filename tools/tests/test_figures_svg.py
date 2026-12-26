@@ -44,3 +44,19 @@ def test_canvas_renders_valid_svg_with_page_colours() -> None:
 @pytest.mark.parametrize(("text", "mono"), [("abc", False), ("abc", True)])
 def test_text_width_grows_with_length(text: str, mono: bool) -> None:
     assert text_width(text * 2, mono=mono) == 2 * text_width(text, mono=mono)
+
+
+def test_text_without_rotation_is_a_bare_text_element() -> None:
+    c = Canvas(100, 100)
+    c.text(10, 20, "a")
+    assert len(c.parts) == 1
+    assert c.parts[0].startswith("<text ")
+
+
+def test_rotated_text_is_wrapped_in_a_group_turning_around_its_anchor() -> None:
+    c = Canvas(100, 100)
+    c.text(10.5, 20, "a", rotate=-90)
+    groups = list(parse(c.render()).iter(f"{SVG}g"))
+    assert len(groups) == 1
+    assert groups[0].get("transform") == "rotate(-90 10.5 20)"
+    assert [t.text for t in groups[0].iter(f"{SVG}text")] == ["a"]

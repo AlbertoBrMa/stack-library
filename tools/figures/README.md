@@ -69,6 +69,16 @@ Todo lo comparte `style.py`:
 | Bode, Nyquist, polos y ceros en los planos s y z | `sig_laplace`, `sig_discrete` (las marcas y los ejes de los dos planos, en `sig_marks`) | `books/signals/figures/src/08-pole-modes.py`, `books/signals/figures/src/13-pole-map.py` |
 | Respuesta de la planta térmica con su PID | `sig_plants.thermal_run`/`thermal_loop`, `sig_plants.Pid` | `books/signals/figures/src/20-windup.py`, `books/signals/figures/src/24-windup.py` |
 
+### Módulos de *Fiabilidad y reparación*
+
+- `rel_stats`: papel de Weibull (`WeibullPaper` con `frame`, `point`, `hollow`, `line`), `weibull_y`, `weibull_cdf`, `weibull_hazard`, `percent_label`; `bars` (histograma entre bordes dados; también lo usa `rel_design.histogram`) y `steps` (curva en escalera); datos y ajustes: `censored_sample`, `johnson_ranks`, `weibull_mle` (lanza `NoFailuresError`/`NonPositiveTimeError`), `rank_regression`.
+- `rel_design`: `bin_counts` y `histogram` (clases iguales), y piezas de árbol de fallos: `gate` (AND/OR), `event`, `basic_event`, `connect`.
+- `rel_diag`: `decision` (rombo de un diagrama de flujo), `marked_board` con `Mark` y `Window` (placa de KiCad con puntos de medida y leyenda), firmas V-I de trazador de curvas: elementos `resistor`, `diode`, `open_circuit`, `parallel`, y `solve_dut`, `static_signature`, `capacitor_signature`; `caption` para títulos de viñeta.
+- `rel_families`: `diagnosis_ladder` con `Rung` (escalera de preguntas y conclusiones), `ladder_height`, `box_height`.
+- `rel_repair`: `procedure` con `Step` y `Loop` (pasos con notas y flechas de vuelta), `range_bars` con `Span` (intervalos sobre un eje lineal o logarítmico) y sus `*_height`.
+- `rel_cell`: el modelo de celda del capítulo 23 de *Electrónica de potencia*: `SOC`, `OCV`, `ocv(química, soc)` y `Cell` (`step(corriente, dt)` devuelve la tensión en bornes). Un test compara la tabla con la del capítulo.
+- `fit`: `check_fits(textos, ancho, tamaño)` (lanza `TextTooWideError`), `box_height(líneas, pad_y)` para cajas de `BlockDiagram` y `PAD_X`.
+
 Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
 
 ### schemdraw

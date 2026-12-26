@@ -123,8 +123,15 @@ class Canvas:
             f' stroke-width="{num(STROKE)}"/>'
         )
 
-    def text(self, x: float, y: float, content: str, style: TextStyle | None = None) -> None:
-        """Texto centrado en vertical en `y`."""
+    def text(
+        self, x: float, y: float, content: str, style: TextStyle | None = None, *,
+        rotate: float = 0,
+    ) -> None:
+        """Texto centrado en vertical en `y`; `rotate` lo gira esos grados alrededor de (x, y).
+
+        El ángulo es el de SVG: positivo en el sentido de las agujas del reloj (-90 se lee de
+        abajo arriba).
+        """
         s = style or TextStyle()
         attrs = [
             f'x="{num(x)}"', f'y="{num(y)}"', f'font-size="{num(s.size)}"',
@@ -136,7 +143,12 @@ class Canvas:
             attrs.append(f"font-family={quoteattr(MONO)}")
         if s.italic:
             attrs.append('font-style="italic"')
-        self.parts.append(f"<text {' '.join(attrs)}>{escape(content)}</text>")
+        element = f"<text {' '.join(attrs)}>{escape(content)}</text>"
+        if rotate:
+            turn = f'<g transform="rotate({num(rotate)} {num(x)} {num(y)})">'
+            self.parts += [turn, element, "</g>"]
+        else:
+            self.parts.append(element)
 
     def render(self) -> str:
         head = (
