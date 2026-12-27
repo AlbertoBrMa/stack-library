@@ -79,6 +79,15 @@ Todo lo comparte `style.py`:
 - `rel_cell`: el modelo de celda del capítulo 23 de *Electrónica de potencia*: `SOC`, `OCV`, `ocv(química, soc)` y `Cell` (`step(corriente, dt)` devuelve la tensión en bornes). Un test compara la tabla con la del capítulo.
 - `fit`: `check_fits(textos, ancho, tamaño)` (lanza `TextTooWideError`), `box_height(líneas, pad_y)` para cajas de `BlockDiagram` y `PAD_X`.
 
+### Módulos de *Estructuras de datos y algoritmos*
+
+- `dsa`: `array_row` (fila de casillas con índices, tonos por posición y punteros con nombre), árboles con `Node` (un hijo `None` conserva el lado), `tree_layout`, `tree_size` y `draw_tree`, y grafos con `Edge` (peso, sentido, `bend`) y `draw_graph`; `node_circle` para un nodo suelto, `label` para rótulos, y los estilos y constantes comunes (`HEADER_STYLE`, `HIGHLIGHT`, `FAINT`, `Cell`).
+- `dsa_linear`: listas enlazadas simples y dobles, con centinela o sin él (`linked_list`, `list_node`), tablas hash con encadenamiento (`chained_table`) y `part_label`.
+- `dsa_sort`: pasos sucesivos de un array (`array_steps` con `Step`, `steps_height`) y llaves sobre un tramo (`span`).
+- `dsa_trees`: árboles multicamino con varias claves por nodo, para 2-3-4 y B+tree (`KeyNode`, `multiway_layout`, `multiway_size`, `draw_multiway`), `subtree` (triángulo de un subárbol) y `view_title`.
+- `dsa_graphs`: cuadrículas con rótulos para laberintos y A* (`cell_grid`, `cell_center`).
+- `dsa_tech`: tablas de programación dinámica (`dp_table`), el grafo de edición de Myers (`edit_graph`, `myers_levels`, `frontier`, `myers_path`) y `skip_list`.
+
 Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
 
 ### schemdraw
