@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 246" width="268" height="246" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="127.66,41.14 81.84,80.86" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="59.95,106.39 39.05,139.61" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="78.05,106.39 98.95,139.61" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="101.43,169.68 88.57,200.32" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="114.57,169.68 127.43,200.32" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="153.34,41.14 199.16,80.86" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="205.43,107.68 192.57,138.32" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="218.57,107.68 231.43,138.32" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="140.5" cy="30" r="17" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="140.5" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">−</text>
+<circle cx="69" cy="92" r="17" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="69" y="92" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">+</text>
+<circle cx="30" cy="154" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="30" y="154" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">3</text>
+<circle cx="108" cy="154" r="17" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="108" y="154" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">×</text>
+<circle cx="82" cy="216" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="82" y="216" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">4</text>
+<circle cx="134" cy="216" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="134" y="216" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">x</text>
+<circle cx="212" cy="92" r="17" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="212" y="92" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">/</text>
+<circle cx="186" cy="154" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="186" y="154" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">10</text>
+<circle cx="238" cy="154" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="238" y="154" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+</svg>

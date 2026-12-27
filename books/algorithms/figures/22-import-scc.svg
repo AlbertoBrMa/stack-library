@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 540" width="620" height="540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="310" y="45" width="300" height="300" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="602" y="333" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">componente fuertemente conexa</text>
+<polyline points="89.01,165.45 154.88,109.71" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160.99,104.55 157.03,113.79 151.21,106.92" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="89.01,214.55 154.88,270.29" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160.99,275.45 151.21,273.08 157.03,266.21" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="227.77,84.2 324.28,94.92" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="332.23,95.8 322.79,99.28 323.78,90.34" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="214.73,108.85 340.06,255.07" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="345.27,261.15 336,257.24 342.83,251.39" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="370,138 356,195 368.09,244.23" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,252 363.48,244.33 372.22,242.19" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="408,100 460,114 504.28,102.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="512,100 504.48,106.69 502.14,97.99" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="332.06,292.11 235.93,297.45" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="227.94,297.89 236.68,292.9 237.18,301.89" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="370,252 384,195 371.91,145.77" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,138 376.52,145.67 367.78,147.81" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="512,100 460,86 415.72,97.92" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="408,100 415.52,93.31 417.86,102.01" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<circle cx="60" cy="190" r="38" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="60" y="190" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">app</text>
+<circle cx="190" cy="80" r="38" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="190" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">rutas</text>
+<circle cx="190" cy="300" r="38" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="190" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">config</text>
+<circle cx="370" cy="100" r="38" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="370" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">servicios</text>
+<circle cx="550" cy="100" r="38" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="550" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">notificar</text>
+<circle cx="370" cy="290" r="38" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="370" y="290" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">modelos</text>
+<polyline points="10,380 610,380" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="10" y="397" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">grafo de componentes (un DAG)</text>
+<polyline points="90,490 152,490" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,490 151,494.5 151,485.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="220,490 302,490" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="310,490 301,494.5 301,485.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="370,490 492,490" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500,490 491,494.5 491,485.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="90,490 295,420 492.43,487.41" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500,490 490.03,491.35 492.94,482.83" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<circle cx="60" cy="490" r="30" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="60" y="490" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">app</text>
+<circle cx="190" cy="490" r="30" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="190" y="490" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">rutas</text>
+<circle cx="340" cy="490" r="30" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="340" y="490" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">nudo</text>
+<circle cx="530" cy="490" r="30" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="530" y="490" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">config</text>
+</svg>

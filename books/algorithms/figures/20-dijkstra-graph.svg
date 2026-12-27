@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" width="520" height="320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="63.27,119.38 130.48,65.62" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="136.73,60.62 132.51,69.76 126.89,62.73" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="93.28" y="81" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="100" y="90" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1</text>
+<polyline points="63.27,140.62 130.48,194.38" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="136.73,199.38 126.89,197.27 132.51,190.24" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="93.28" y="161" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="100" y="170" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">4</text>
+<polyline points="67,130 190,164 305.29,132.13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="313,130 305.52,136.74 303.13,128.06" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="183.28" y="155" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="190" y="164" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">9</text>
+<polyline points="150,67 150,185" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,193 145.5,184 154.5,184" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="143.28" y="121" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="150" y="130" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<polyline points="165.53,56.9 307.15,119.85" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="314.47,123.1 304.41,123.55 308.07,115.33" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="233.28" y="81" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="240" y="90" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">6</text>
+<polyline points="165.53,203.1 307.15,140.15" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="314.47,136.9 308.07,144.67 304.41,136.45" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="233.28" y="161" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="240" y="170" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">3</text>
+<polyline points="166.13,215.38 306.28,262.09" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="313.87,264.62 303.91,266.05 306.76,257.51" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="233.28" y="231" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="240" y="240" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">5</text>
+<polyline points="345.21,137.6 447.64,188.82" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="454.79,192.4 444.73,192.4 448.76,184.35" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="393.28" y="156" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="400" y="165" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<polyline points="345.21,262.4 447.64,211.18" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="454.79,207.6 448.76,215.65 444.73,207.6" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="393.28" y="226" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="400" y="235" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1</text>
+<circle cx="50" cy="130" r="17" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="50" y="130" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">S</text>
+<circle cx="150" cy="50" r="17" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="150" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">A</text>
+<circle cx="150" cy="210" r="17" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="150" y="210" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">B</text>
+<circle cx="330" cy="130" r="17" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="330" y="130" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">C</text>
+<circle cx="330" cy="270" r="17" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="330" y="270" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">D</text>
+<circle cx="470" cy="200" r="17" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="470" y="200" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">T</text>
+<text x="50" y="98" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">d=0</text>
+<text x="150" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">d=1</text>
+<text x="120" y="232" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">d=3</text>
+<text x="330" y="98" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">d=6</text>
+<text x="292" y="294" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">d=8</text>
+<text x="470" y="168" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">d=8</text>
+<text x="510" y="20" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">gruesas: árbol de caminos mínimos</text>
+</svg>

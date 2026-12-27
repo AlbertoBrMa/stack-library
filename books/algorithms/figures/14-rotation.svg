@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 470" width="460" height="470" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="230" y="12" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">antes: y arriba, x a su izquierda</text>
+<polyline points="217.98,56.02 182.02,91.98" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="157.98,116.02 130,144" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="182.02,116.02 210,144" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="244.76,52.43 300,84" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="130,144 108,190 152,190" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<text x="130" y="174.36" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">A</text>
+<polygon points="210,144 188,190 232,190" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<text x="210" y="174.36" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">B</text>
+<polygon points="300,84 278,130 322,130" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<text x="300" y="114.36" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">C</text>
+<circle cx="230" cy="44" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="230" y="44" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">y</text>
+<circle cx="170" cy="104" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="170" y="104" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">x</text>
+<polyline points="200,200 200,224" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="200,232 195.5,223 204.5,223" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="260,232 260,208" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="260,200 264.5,209 255.5,209" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="190" y="216" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">a la derecha sobre y</text>
+<text x="270" y="216" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">a la izquierda sobre x</text>
+<polyline points="242.02,282.02 277.98,317.98" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="215.24,278.43 160,310" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="277.98,342.02 250,370" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="302.02,342.02 330,370" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,310 138,356 182,356" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<text x="160" y="340.36" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">A</text>
+<polygon points="250,370 228,416 272,416" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<text x="250" y="400.36" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">B</text>
+<polygon points="330,370 308,416 352,416" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<text x="330" y="400.36" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">C</text>
+<circle cx="230" cy="270" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="230" y="270" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">x</text>
+<circle cx="290" cy="330" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="290" y="330" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">y</text>
+<text x="230" y="456" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">recorrido en orden, en los dos: A, x, B, y, C</text>
+</svg>

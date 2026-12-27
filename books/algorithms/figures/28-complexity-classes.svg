@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 400" width="650" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="345" y="110" width="295" height="165" rx="20" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<ellipse cx="250" cy="190" rx="235" ry="150" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<ellipse cx="150" cy="190" rx="105" ry="90" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="345" y="110" width="145" height="165" rx="20" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="150" y="128" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">P</text>
+<text x="150" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ordenar</text>
+<text x="150" y="177" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">caminos mínimos</text>
+<text x="150" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">LCS</text>
+<text x="150" y="211" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">árbol de expansión</text>
+<text x="95" y="64" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">NP</text>
+<text x="417" y="130" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-weight="600">NP-completos</text>
+<text x="417" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">SAT, 3-SAT</text>
+<text x="417" y="177" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">coloreado</text>
+<text x="417" y="194" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">mochila</text>
+<text x="417" y="211" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(decisión)</text>
+<text x="417" y="228" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">viajante (decisión)</text>
+<text x="565" y="130" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">NP-difíciles</text>
+<text x="565" y="165" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">viajante</text>
+<text x="565" y="182" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(optimización)</text>
+<text x="565" y="199" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="565" y="216" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">parada</text>
+<text x="565" y="233" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(sin algoritmo)</text>
+<text x="320" y="380" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">si P = NP, P, NP y los NP-completos coincidirían</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 400" width="580" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="230" y="28" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">web</text>
+<rect x="230" y="40" width="44" height="34" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="252" y="57" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1.0</text>
+<rect x="274" y="40" width="44" height="34" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="296" y="57" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2.0</text>
+<rect x="318" y="40" width="44" height="34" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="340" y="57" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2.1</text>
+<text x="20" y="178" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">http</text>
+<rect x="20" y="190" width="44" height="34" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="42" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1.0</text>
+<rect x="64" y="190" width="44" height="34" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="86" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2.0</text>
+<rect x="108" y="190" width="44" height="34" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="130" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2.5</text>
+<rect x="152" y="190" width="44" height="34" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="174" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">3.0</text>
+<text x="250" y="178" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">plantillas</text>
+<rect x="250" y="190" width="44" height="34" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="272" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1.0</text>
+<rect x="294" y="190" width="44" height="34" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="316" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1.1</text>
+<rect x="338" y="190" width="44" height="34" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="360" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1.2</text>
+<text x="470" y="178" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">json</text>
+<rect x="470" y="190" width="44" height="34" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="492" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1.0</text>
+<rect x="514" y="190" width="44" height="34" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="536" y="207" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1.1</text>
+<text x="42" y="328" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">tls</text>
+<rect x="42" y="340" width="44" height="34" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="64" y="357" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1.0</text>
+<rect x="86" y="340" width="44" height="34" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="108" y="357" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1.2</text>
+<rect x="130" y="340" width="44" height="34" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="152" y="357" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2.0</text>
+<text x="272" y="328" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">marcas</text>
+<rect x="272" y="340" width="44" height="34" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="294" y="357" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1.0</text>
+<rect x="316" y="340" width="44" height="34" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="338" y="357" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2.0</text>
+<polyline points="340,74 137.33,162.79" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="130,166 136.44,158.27 140.05,166.51" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="239" y="111" width="66.8" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="242" y="120" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">&gt;=2.0,&lt;3</text>
+<polyline points="340,74 358.3,158.18" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,166 353.69,158.16 362.49,156.25" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="354" y="111" width="44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="357" y="120" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">&gt;=1.1</text>
+<polyline points="340,74 528.76,162.6" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="536,166 525.94,166.25 529.76,158.1" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="442" y="111" width="28.8" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="445" y="120" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">&gt;=1</text>
+<polyline points="130,224 150.14,308.22" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="152,316 145.53,308.29 154.28,306.2" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="145" y="261" width="44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="148" y="270" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">&gt;=1.2</text>
+<polyline points="360,224 339.86,308.22" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="338,316 335.72,306.2 344.47,308.29" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="353" y="261" width="28.8" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="356" y="270" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">&gt;=2</text>
+</svg>

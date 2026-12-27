@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="110,30 110,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="110,294 110,299" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="110" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="172.5,30 172.5,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="172.5,294 172.5,299" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="172.5" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2</text>
+<polyline points="235,30 235,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="235,294 235,299" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="235" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4</text>
+<polyline points="297.5,30 297.5,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="297.5,294 297.5,299" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="297.5" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">6</text>
+<polyline points="360,30 360,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="360,294 360,299" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">8</text>
+<polyline points="422.5,30 422.5,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="422.5,294 422.5,299" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="422.5" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<polyline points="485,30 485,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="485,294 485,299" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="485" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">12</text>
+<polyline points="547.5,30 547.5,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="547.5,294 547.5,299" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="547.5" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">14</text>
+<polyline points="610,30 610,294" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="610,294 610,299" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="610" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">16</text>
+<polyline points="110,30 110,294 610,294" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="330" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">hora</text>
+<text x="110" y="14" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<polyline points="235,30 235,294" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="328.75,30 328.75,294" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="453.75,30 453.75,294" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="610,30 610,294" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="141.25" y="34" width="93.75" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="100" y="42" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">(1, 4)</text>
+<rect x="203.75" y="58" width="62.5" height="16" rx="3" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="100" y="66" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">(3, 5)</text>
+<rect x="110" y="82" width="187.5" height="16" rx="3" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="100" y="90" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">(0, 6)</text>
+<rect x="266.25" y="106" width="62.5" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="100" y="114" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">(5, 7)</text>
+<rect x="203.75" y="130" width="187.5" height="16" rx="3" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="100" y="138" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">(3, 9)</text>
+<rect x="266.25" y="154" width="125" height="16" rx="3" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="100" y="162" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">(5, 9)</text>
+<rect x="297.5" y="178" width="125" height="16" rx="3" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="100" y="186" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">(6, 10)</text>
+<rect x="360" y="202" width="93.75" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="100" y="210" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">(8, 11)</text>
+<rect x="360" y="226" width="125" height="16" rx="3" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="100" y="234" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">(8, 12)</text>
+<rect x="172.5" y="250" width="375" height="16" rx="3" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1"/>
+<text x="100" y="258" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">(2, 14)</text>
+<rect x="485" y="274" width="125" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="100" y="282" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">(12, 16)</text>
+<text x="610" y="350" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">azul: elegidas (ordenadas por hora de fin)</text>
+</svg>

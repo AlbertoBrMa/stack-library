@@ -1,0 +1,16 @@
+{
+  "title": "Estructuras de datos y algoritmos",
+  "subtitle": "Por qué un algoritmo mejor gana a una máquina más rápida: el coste asintótico y el real, arrays, listas, tablas hash, búsqueda y ordenación, árboles equilibrados, montículos, B-trees y tries, grafos y caminos mínimos, voraces y programación dinámica, estructuras probabilísticas y los problemas que no se pueden resolver rápido. Con ejemplos en Python y en C que se ejecutan y se comprueban contando operaciones, ejercicios y cuatro proyectos: una caché LRU, un autocompletado, un resolutor de dependencias y un diff como el de git.",
+  "topic": "estructuras de datos y algoritmos por dentro (coste, arrays, tablas hash, ordenación, árboles, grafos y programación dinámica), con ejemplos en Python y C",
+  "note": "Los ejemplos de Python se han probado con CPython 3.14 y 3.15, y los de C con GCC y Clang. Los costes se comprueban contando operaciones; los tiempos son medidas reales de la máquina del autor (AMD Ryzen 7 7800X3D, Linux) y sirven para comparar, no como cifras absolutas.",
+  "color": "#be185d",
+  "order": 18,
+  "parts": [
+    {"name": "Pensar en algoritmos", "chapters": [1, 2, 3, 4]},
+    {"name": "Estructuras lineales", "chapters": [5, 6, 7, 8]},
+    {"name": "Buscar y ordenar", "chapters": [9, 10, 11, 12]},
+    {"name": "Árboles", "chapters": [13, 14, 15, 16, 17, 18]},
+    {"name": "Grafos", "chapters": [19, 20, 21, 22, 23]},
+    {"name": "Técnicas y límites", "chapters": [24, 25, 26, 27, 28]}
+  ]
+}

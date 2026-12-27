@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="110,287.25 550,287.25" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="102" y="287.25" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">100</text>
+<polyline points="110,229.76 550,229.76" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="102" y="229.76" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1 000</text>
+<polyline points="110,172.28 550,172.28" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="102" y="172.28" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">10 000</text>
+<polyline points="110,114.79 550,114.79" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="102" y="114.79" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">100 000</text>
+<polyline points="110,57.3 550,57.3" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="102" y="57.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1 000 000</text>
+<polyline points="136.6,40 136.6,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="136.6,300 136.6,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="136.6" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">16</text>
+<polyline points="264.76,40 264.76,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="264.76,300 264.76,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="264.76" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">64</text>
+<polyline points="392.92,40 392.92,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="392.92,300 392.92,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="392.92" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">256</text>
+<polyline points="521.09,40 521.09,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="521.09,300 521.09,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="521.09" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1024</text>
+<polyline points="110,40 110,300 550,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cifras de cada factor (n)</text>
+<text x="110" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">productos de una cifra</text>
+<polyline points="110,278.14 550,40.5" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="136.6,279.39 264.76,224.8 392.92,169.7 521.09,114.93" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="136.6" cy="279.39" r="4" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="136.6" cy="263.78" r="4" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="264.76" cy="224.8" r="4" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="264.76" cy="194.56" r="4" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="392.92" cy="169.7" r="4" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="392.92" cy="125.34" r="4" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="521.09" cy="114.93" r="4" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="521.09" cy="56.12" r="4" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<rect x="126.25" y="48.3" width="82.56" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="129.25" y="57.3" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">colegio: n²</text>
+<rect x="126.25" y="74.51" width="145.2" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="129.25" y="83.51" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">Karatsuba: ≈ n^1,585</text>
+<text x="521.09" y="136.79" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">99 430</text>
+<text x="509.15" y="50.55" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">1 048 576</text>
+</svg>

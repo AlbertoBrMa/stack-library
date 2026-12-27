@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="20" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">memoria</text>
+<rect x="20" y="34" width="260" height="58" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="150" y="55" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">memtable</text>
+<text x="150" y="72" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ordenada; recibe las escrituras</text>
+<text x="360" y="20" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">disco</text>
+<rect x="360" y="34" width="260" height="58" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="490" y="55" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">log de solo añadir</text>
+<text x="490" y="72" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">copia de cada escritura</text>
+<polyline points="150,8 150,26" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,34 145.5,25 154.5,25" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="158" y="8" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">escrituras</text>
+<polyline points="280,63 352,63" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,63 351,67.5 351,58.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="20" y="136" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">en disco, nivel 0: SSTables recién volcadas, rangos que se solapan</text>
+<rect x="20" y="150" width="86" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="63" y="169" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">SSTable</text>
+<rect x="118" y="150" width="86" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="161" y="169" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">SSTable</text>
+<rect x="216" y="150" width="86" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="259" y="169" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">SSTable</text>
+<polyline points="150,92 150,118" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,126 145.5,117 154.5,117" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="158" y="109" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">volcar</text>
+<text x="20" y="236" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 1: rangos disjuntos</text>
+<rect x="20" y="250" width="120" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="80" y="269" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SSTable</text>
+<rect x="148" y="250" width="120" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="208" y="269" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SSTable</text>
+<rect x="276" y="250" width="120" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="336" y="269" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SSTable</text>
+<rect x="404" y="250" width="120" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="464" y="269" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SSTable</text>
+<polyline points="150,188 150,218" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,226 145.5,217 154.5,217" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="158" y="207" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">compactar</text>
+<text x="20" y="336" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 2: unas 10 veces mayor</text>
+<rect x="20" y="350" width="92" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="66" y="369" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SSTable</text>
+<rect x="120" y="350" width="92" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="166" y="369" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SSTable</text>
+<rect x="220" y="350" width="92" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="266" y="369" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SSTable</text>
+<rect x="320" y="350" width="92" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="366" y="369" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SSTable</text>
+<rect x="420" y="350" width="92" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="466" y="369" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SSTable</text>
+<rect x="520" y="350" width="92" height="38" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="566" y="369" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SSTable</text>
+<polyline points="150,288 150,318" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,326 145.5,317 154.5,317" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="158" y="307" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">compactar</text>
+<text x="620" y="410" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">una lectura mira la memtable y luego los niveles, de arriba abajo</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280" width="500" height="280" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="250" y="14" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sugerir("co", 2): orden en que se sacan los nodos del montículo</text>
+<polyline points="214.37,56.7 105.63,103.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="154" y="76" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">l · 4.º</text>
+<polyline points="90,127 90,153" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="96" y="136" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">a · 5.º</text>
+<polyline points="90,187 90,213" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="96" y="196" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">s · sin abrir</text>
+<polyline points="230,67 230,93" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="236" y="76" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">m · 2.º</text>
+<polyline points="230,127 230,153" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="236" y="136" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">o · 3.º</text>
+<polyline points="245.63,56.7 354.37,103.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="306" y="76" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">n · sin abrir</text>
+<circle cx="230" cy="50" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="230" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">9</text>
+<text x="250" y="35" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">1.º</text>
+<circle cx="90" cy="110" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="110" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">6</text>
+<circle cx="90" cy="170" r="17" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="90" y="170" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">6</text>
+<circle cx="90" cy="230" r="17" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="90" y="230" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">6</text>
+<circle cx="230" cy="110" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="230" y="110" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">9</text>
+<circle cx="230" cy="170" r="17" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="230" y="170" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">9</text>
+<circle cx="370" cy="110" r="17" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="370" y="110" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1</text>
+<text x="250" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">resultado: como (9) y cola (6); colas y con no se abren</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 370" width="520" height="370" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="227.44,54.83 132.56,117.17" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="174" y="82" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1.º: pide d==1.0</text>
+<polyline points="110,159 110,197" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="110,251 110,289" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="272.56,54.83 367.44,117.17" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="326" y="82" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">2.º: pide d&gt;=1</text>
+<polyline points="390,159 390,197" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,251 390,289" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250" cy="40" r="27" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="250" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">inicio</text>
+<circle cx="110" cy="132" r="27" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="110" y="132" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">a 2.0</text>
+<circle cx="110" cy="224" r="27" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="110" y="224" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">c 1.0</text>
+<text x="140" y="199" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">pide d&gt;=2</text>
+<circle cx="110" cy="316" r="27" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="110" y="316" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">d ✗</text>
+<text x="140" y="291" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">==1.0 y &gt;=2</text>
+<circle cx="390" cy="132" r="27" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="390" y="132" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">a 1.0</text>
+<circle cx="390" cy="224" r="27" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="390" y="224" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">c 1.0</text>
+<text x="420" y="199" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">pide d&gt;=2</text>
+<circle cx="390" cy="316" r="27" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="390" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">d 2.0</text>
+<text x="420" y="291" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">solución</text>
+<text x="110" y="350" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">falla: vuelta atrás hasta a</text>
+</svg>

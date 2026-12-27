@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 442" width="600" height="442" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="10" y="18" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">T(n) = 2T(n/2) + n²</text>
+<rect x="70" y="34" width="240" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="40" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 0</text>
+<rect x="70" y="50" width="120" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="56" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 1</text>
+<rect x="70" y="66" width="60" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="72" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 2</text>
+<rect x="70" y="82" width="30" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="88" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 3</text>
+<rect x="70" y="98" width="15" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="104" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 4</text>
+<rect x="70" y="114" width="7.5" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="120" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 5</text>
+<text x="324" y="82" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">r = 1/2</text>
+<text x="324" y="100" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">domina la raíz, Θ(n²)</text>
+<text x="10" y="162" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">T(n) = 2T(n/2) + n</text>
+<rect x="70" y="178" width="240" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="184" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 0</text>
+<rect x="70" y="194" width="240" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="200" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 1</text>
+<rect x="70" y="210" width="240" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="216" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 2</text>
+<rect x="70" y="226" width="240" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="232" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 3</text>
+<rect x="70" y="242" width="240" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="248" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 4</text>
+<rect x="70" y="258" width="240" height="12" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="62" y="264" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 5</text>
+<text x="324" y="226" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">r = 1</text>
+<text x="324" y="244" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">todos los niveles igual, Θ(n log n)</text>
+<text x="10" y="306" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">T(n) = 4T(n/2) + n</text>
+<rect x="70" y="322" width="7.5" height="12" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="62" y="328" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 0</text>
+<rect x="70" y="338" width="15" height="12" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="62" y="344" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 1</text>
+<rect x="70" y="354" width="30" height="12" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="62" y="360" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 2</text>
+<rect x="70" y="370" width="60" height="12" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="62" y="376" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 3</text>
+<rect x="70" y="386" width="120" height="12" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="62" y="392" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 4</text>
+<rect x="70" y="402" width="240" height="12" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<text x="62" y="408" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 5</text>
+<text x="324" y="370" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">r = 2</text>
+<text x="324" y="388" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">dominan las hojas, Θ(n²)</text>
+</svg>

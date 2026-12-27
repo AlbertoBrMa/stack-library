@@ -15,7 +15,7 @@
                 {"book": "computer"},
                 {"book": "os"},
                 {"book": "networks"},
-                {"planned": "Estructuras de datos y algoritmos", "summary": "Complejidad, árboles, grafos, hashing y ordenación."}
+                {"book": "algorithms"}
               ]
             }
           ]

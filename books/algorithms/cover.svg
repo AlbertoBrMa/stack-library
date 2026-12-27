@@ -1,0 +1,78 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: un árbol binario de búsqueda con el camino hasta el 6 destacado, un array ordenado con los punteros lo, mid y hi de una búsqueda binaria, y un grafo con pesos en el que se destaca el camino mínimo">
+  <g stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round">
+    <path d="M110 58 L60 118 M60 118 L35 178 M60 118 L85 178 M160 118 L135 178 M160 118 L185 178"/>
+  </g>
+  <g stroke="var(--yel)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M110 58 L160 118 L135 178"/>
+  </g>
+  <g stroke="var(--ink)" stroke-width="2.5">
+    <circle cx="110" cy="58" r="19" fill="var(--blue-bg)"/>
+    <circle cx="60" cy="118" r="19" fill="var(--bg)"/>
+    <circle cx="160" cy="118" r="19" fill="var(--blue-bg)"/>
+    <circle cx="35" cy="178" r="19" fill="var(--bg)"/>
+    <circle cx="85" cy="178" r="19" fill="var(--bg)"/>
+    <circle cx="135" cy="178" r="19" fill="var(--yel-bg)" stroke="var(--yel)" stroke-width="4"/>
+    <circle cx="185" cy="178" r="19" fill="var(--bg)"/>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="17" font-weight="700" text-anchor="middle" fill="var(--ink)">
+    <text x="110" y="64">4</text>
+    <text x="60" y="124">2</text>
+    <text x="160" y="124">7</text>
+    <text x="35" y="184">1</text>
+    <text x="85" y="184">3</text>
+    <text x="135" y="184">6</text>
+    <text x="185" y="184">9</text>
+  </g>
+  <g stroke="var(--ink)" stroke-width="2.5" fill="var(--bg)">
+    <rect x="250" y="100" width="34" height="38"/>
+    <rect x="284" y="100" width="34" height="38"/>
+    <rect x="318" y="100" width="34" height="38"/>
+    <rect x="352" y="100" width="34" height="38" fill="var(--yel-bg)"/>
+    <rect x="386" y="100" width="34" height="38"/>
+    <rect x="420" y="100" width="34" height="38"/>
+    <rect x="454" y="100" width="34" height="38" fill="var(--blue-bg)"/>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="17" font-weight="700" text-anchor="middle" fill="var(--ink)">
+    <text x="267" y="125">1</text>
+    <text x="301" y="125">3</text>
+    <text x="335" y="125">4</text>
+    <text x="369" y="125">6</text>
+    <text x="403" y="125">7</text>
+    <text x="437" y="125">8</text>
+    <text x="471" y="125">9</text>
+  </g>
+  <g stroke="var(--blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M267 52 V92 M259 82 L267 92 L275 82"/>
+    <path d="M369 52 V92 M361 82 L369 92 L377 82"/>
+    <path d="M471 52 V92 M463 82 L471 92 L479 82"/>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="16" font-weight="700" text-anchor="middle" fill="var(--blue)">
+    <text x="267" y="42">lo</text>
+    <text x="369" y="42">mid</text>
+    <text x="471" y="42">hi</text>
+  </g>
+  <g stroke="var(--mute)" stroke-width="2.5" stroke-linecap="round">
+    <path d="M70 300 L180 250 M180 250 L300 245 M300 245 L430 300 M70 300 L190 355 M190 355 L310 350 M310 350 L430 300 M180 250 L190 355 M300 245 L310 350"/>
+  </g>
+  <g stroke="var(--yel)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M70 300 L180 250 L190 355 L310 350 L430 300"/>
+  </g>
+  <g stroke="var(--ink)" stroke-width="2.5" fill="var(--bg)">
+    <circle cx="70" cy="300" r="17" fill="var(--blue-bg)"/>
+    <circle cx="180" cy="250" r="15"/>
+    <circle cx="300" cy="245" r="15"/>
+    <circle cx="190" cy="355" r="15"/>
+    <circle cx="310" cy="350" r="15"/>
+    <circle cx="430" cy="300" r="17" fill="var(--blue-bg)"/>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="15" font-weight="700" text-anchor="middle" fill="var(--mute)">
+    <text x="118" y="262">2</text>
+    <text x="240" y="236">7</text>
+    <text x="378" y="258">6</text>
+    <text x="120" y="345">9</text>
+    <text x="250" y="374">1</text>
+    <text x="382" y="342">2</text>
+    <text x="200" y="306">3</text>
+    <text x="320" y="300">4</text>
+  </g>
+</svg>

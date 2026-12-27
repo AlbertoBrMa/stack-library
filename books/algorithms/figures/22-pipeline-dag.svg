@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" width="600" height="460" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="70" y="445" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 0</text>
+<text x="230" y="445" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 1</text>
+<text x="390" y="445" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 2</text>
+<text x="540" y="445" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel 3</text>
+<polyline points="98.83,131.98 194.38,72.26" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="201.17,68.02 195.92,76.61 191.15,68.97" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="104,150 188,150" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="196,150 187,154.5 187,145.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="98.83,168.02 194.38,227.74" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="201.17,231.98 191.15,231.03 195.92,223.39" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="100.41,314.79 192.43,268.78" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="199.59,265.21 193.55,273.26 189.53,265.21" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="103.74,334.22 188.32,344.79" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="196.26,345.78 186.77,349.13 187.89,340.2" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="258.83,68.02 354.38,127.74" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="361.17,131.98 351.15,131.03 355.92,123.39" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="264,150 348,150" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="356,150 347,154.5 347,145.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="258.83,231.98 354.38,172.26" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="361.17,168.02 355.92,176.61 351.15,168.97" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="418.29,168.86 505.05,226.7" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="511.71,231.14 501.73,229.89 506.72,222.4" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="262.36,339.56 500.03,262.89" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="507.64,260.44 500.46,267.48 497.7,258.92" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<circle cx="70" cy="150" r="34" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="70" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">instalar</text>
+<circle cx="70" cy="330" r="34" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="70" y="330" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">bd</text>
+<circle cx="230" cy="50" r="34" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="230" y="50" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">lint</text>
+<circle cx="230" cy="150" r="34" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="230" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">tipos</text>
+<circle cx="230" cy="250" r="34" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="230" y="250" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">tests</text>
+<circle cx="230" cy="350" r="34" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="230" y="350" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">migrar</text>
+<circle cx="390" cy="150" r="34" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="390" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">imagen</text>
+<circle cx="540" cy="250" r="34" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="540" y="250" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">desplegar</text>
+<text x="70" y="195" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2 min</text>
+<text x="70" y="375" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 min</text>
+<text x="230" y="95" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 min</text>
+<text x="230" y="195" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">3 min</text>
+<text x="230" y="295" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">6 min</text>
+<text x="230" y="395" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2 min</text>
+<text x="390" y="195" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4 min</text>
+<text x="540" y="295" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 min</text>
+</svg>

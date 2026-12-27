@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 490" width="620" height="490" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="245.29" y="46.8" width="149.43" height="369.6" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue-bg, #e8f0f7)" stroke-width="0"/>
+<polyline points="320,35.6 320,427.6" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="320" y="24.4" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">x = 5</text>
+<text x="320" y="432.4" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">franja de anchura 2d</text>
+<polyline points="208,304.4 191.2,377.2" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="209.6" y="330.8" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">d</text>
+<polyline points="398.4,97.2 443.2,158.8" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="430.8" y="118" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">d</text>
+<polyline points="297.6,242.8 342.4,265.2" fill="none" stroke="var(--yel, #b8890b)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="352.4" y="281.2" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)" font-weight="600">&lt; d</text>
+<circle cx="96" cy="366" r="5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="163.2" cy="203.6" r="5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="118.4" cy="114" r="5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="208" cy="304.4" r="5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="264" cy="158.8" r="5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="224.8" cy="80.4" r="5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="191.2" cy="377.2" r="5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="297.6" cy="242.8" r="5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="392.8" cy="371.6" r="5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="465.6" cy="270.8" r="5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="510.4" cy="114" r="5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="398.4" cy="97.2" r="5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="544" cy="326.8" r="5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="443.2" cy="158.8" r="5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<circle cx="342.4" cy="265.2" r="5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+</svg>
