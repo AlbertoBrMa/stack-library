@@ -100,6 +100,24 @@ Todo lo comparte `style.py`:
 - `mach_drives`: `torque` y `torque_curve` (delegan en `InductionMotor`), `vector`, `axes_pair`, `hexagon` y `svpwm_duties`.
 - `mach_foc`: `adder` (el `summer_body` de `sig_control` con «+» y dos signos), `axis`, `space_vector` y el PMSM de referencia (`Pmsm`, `PmsmState` inmutable y `pmsm_step`, que devuelve el estado nuevo).
 
+### Módulos de *Sistemas eléctricos de potencia*
+
+Los `grid_*` solo dibujan; los cálculos que necesitan las figuras están en los `grid_model*`, que son la única fuente de los datos de las redes del libro (si cambia un dato en un capítulo, se cambia aquí y se regeneran las figuras).
+
+- `grid_oneline`: símbolos de esquema unifilar, todos en vertical salvo el transformador, que también va en horizontal: `bus`, `generator`, `transformer` (y `transformer_length`), `breaker`, `load`, `grid` (red exterior), `inverter`, `feeder`, `terminal` (rótulo arriba, abajo o a la derecha), `ground` y `fault_mark`.
+- `grid_lines`: elementos de circuito por fase: `series`, `shunt` y `pi_section` (con `PiLabels`).
+- `grid_basics`: la red de referencia dibujada con sus zonas de tensión (`reference_network`) y patrones de matrices dispersas (`matrix_pattern`, `pattern_from_edges`).
+- `grid_flow`: la red de referencia con flujos, líneas abiertas y resaltados (`reference_network`), `grouped_bars` y `legend`.
+- `grid_faults`: redes de secuencia (`sequence_network`), `impedance`, `voltage_source` y `wire`.
+- `grid_protection`: `relay` y `tc_plot` (curvas tiempo-corriente en escala logarítmica).
+- `grid_stability`: `traces`, `marker`, `sample` y `shade_between` (lanza `EmptySpanError`).
+- `grid_renewables`: el alimentador de media tensión (`reference_feeder`, con `pv_extra` y `capacitor_extra`), `capacitor_bank` y `shade`.
+- `grid_model`: frecuencias (50 Hz y los 60 Hz del caso de 9 nudos), bases, la línea de 220 kV (`abcd`, `LINE_ZC`, `line_pu`), el transformador elevador y la topología de la red de referencia (`REF_LINES`, `REF_UNITS`, `REF_LOADS`, `line_label`).
+- `grid_model_flow`: el flujo de cargas del capítulo 11 (`ybus`, `solve`, `newton`, `pv_curve`).
+- `grid_model_feeder`: el alimentador de 20 kV (`feeder_flow`, que devuelve `FeederFlow`).
+- `grid_model_nine`: la red de 9 nudos de Anderson y Fouad (`kron`, `nine_bus_swing`, `nine_bus_stable`).
+- `grid_model_relays`: curvas IEC 60255-151 (`IecCurve`, `iec_time`) y los relés R0, R1 y R2 del alimentador (`Relay`).
+
 Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
 
 ### schemdraw
