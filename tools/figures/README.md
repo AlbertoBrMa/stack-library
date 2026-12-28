@@ -118,6 +118,19 @@ Los `grid_*` solo dibujan; los cálculos que necesitan las figuras están en los
 - `grid_model_nine`: la red de 9 nudos de Anderson y Fouad (`kron`, `nine_bus_swing`, `nine_bus_stable`).
 - `grid_model_relays`: curvas IEC 60255-151 (`IecCurve`, `iec_time`) y los relés R0, R1 y R2 del alimentador (`Relay`).
 
+### Módulos de *Instalaciones eléctricas y protecciones*
+
+Como en *Sistemas*, los `inst_*` solo dibujan y los `inst_model_*` son la única fuente de los datos del libro (la red de BT, la vivienda, el local, la tierra, el CT). Los unifilares reutilizan `grid_oneline` (rótulos, `bus`, `transformer`, `ground`) y las gráficas tiempo-corriente, `grid_protection.tc_plot`.
+
+- `inst_symbols`: aparamenta de BT en vertical, que entra por `(x, y)` y devuelve la salida: `switch`, `breaker`, `rcd`, `fuse`, `meter`, `surge_protector`, `ct_ring`, `open_contact`, `junction` y `bond` (puente de tierra discontinuo).
+- `inst_loads`: receptores y aparamenta de motores (`motor`, `contactor`, `thermal_relay`, `drive`, `capacitor`, `reactor`, `current_transformer`).
+- `inst_cables`: cortes de cables (`insulated_core`, `sheathed_cable`, `core_centres`) y barras de márgenes (`margin_bars`, `limit_line`).
+- `inst_earth`: esquemas TT, TN e IT (`earthing_scheme`), terreno, electrodos y elevación de potencial (`soil`, `electrode`, `rise`, `zone`, `span`).
+- `inst_protection`: bandas de disparo (`band`, `breaker_edges`), puntos de fusibles (`fuse_points`) y cadenas de protecciones (`chain`).
+- `inst_renewables`: paneles, batería, punto de recarga, sensor de corriente y la cabecera de la vivienda (`service_entrance`, que devuelve `Entrance`, y `house_panel`).
+- `inst_plot`: rellenos de gráfica con opacidad (`fill_area`, `level_band`).
+- Modelos: `inst_model_common` (400/230 V, `U0_SC` = 400/√3 de IEC 60909, factores c), `inst_model_supply` (CT, red de BT y bucle hasta la CPM), `inst_model_house` (circuitos de la vivienda: `HOUSE_CIRCUITS` con las secciones de la ITC-BT-25 y `DESIGNED_CIRCUITS` con C7 a 4 mm²), `inst_model_cables` y `inst_model_cable_heat` (cables, Iz, caída, cortocircuito adiabático), `inst_model_faults` (cortocircuitos de la vivienda y del local), `inst_model_earth` y `inst_model_electrodes` (cuerpo, diferenciales, tierras), `inst_model_protection` (curvas B/C/D, gG, varistores), `inst_model_neutral` (neutro cortado), `inst_model_loads` (motor y LED), `inst_model_renewables`, `inst_model_ev` (control piloto y gestión dinámica) y `inst_model_substation` (CT de cliente).
+
 Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
 
 ### schemdraw

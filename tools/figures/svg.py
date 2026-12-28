@@ -92,9 +92,14 @@ class Canvas:
             f' stroke-width="{num(width)}" stroke-linejoin="round" stroke-linecap="round"{dash}/>'
         )
 
-    def polygon(self, points: Sequence[Point], *, fill: str, stroke: str = "none") -> None:
+    def polygon(
+        self, points: Sequence[Point], *, fill: str, stroke: str = "none",
+        opacity: float | None = None,
+    ) -> None:
+        """Polígono cerrado; con `opacity`, el relleno es translúcido (deja ver lo de debajo)."""
+        alpha = "" if opacity is None else f' fill-opacity="{num(opacity)}"'
         self.parts.append(
-            f'<polygon points="{points_attr(points)}" fill="{fill}" stroke="{stroke}"'
+            f'<polygon points="{points_attr(points)}" fill="{fill}"{alpha} stroke="{stroke}"'
             ' stroke-linejoin="round"/>'
         )
 
@@ -121,6 +126,14 @@ class Canvas:
         self.parts.append(
             f'<circle cx="{num(cx)}" cy="{num(cy)}" r="{num(r)}" fill="{fill}" stroke="{stroke}"'
             f' stroke-width="{num(STROKE)}"/>'
+        )
+
+    def ellipse(
+        self, cx: float, cy: float, rx: float, ry: float, *, fill: str, stroke: str = "none",
+    ) -> None:
+        self.parts.append(
+            f'<ellipse cx="{num(cx)}" cy="{num(cy)}" rx="{num(rx)}" ry="{num(ry)}" fill="{fill}"'
+            f' stroke="{stroke}" stroke-width="{num(STROKE)}"/>'
         )
 
     def text(

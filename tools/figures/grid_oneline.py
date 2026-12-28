@@ -42,20 +42,24 @@ FAULT_HEAD: Final = ((0.0, 0.0), (1.5, -6.0), (5.5, -3.5))
 LABEL: Final = TextStyle(size=SMALL_SIZE, anchor="start", color=INK)
 ACCENT_LABEL: Final = TextStyle(size=SMALL_SIZE, anchor="start", color=BLUE)
 CENTERED: Final = TextStyle(size=SMALL_SIZE, color=INK)
+NOTE: Final = TextStyle(size=SMALL_SIZE, anchor="start", color=MUTE)
+MUTED_CENTERED: Final = TextStyle(size=SMALL_SIZE, color=MUTE)
 
 type LabelSide = Literal["above", "below", "right"]
 
 
-def _label(c: Canvas, x: float, y: float, text: str, *, accent: bool = False) -> None:
+def side_label(c: Canvas, x: float, y: float, text: str, *, accent: bool = False) -> None:
     if text:
         c.text(x, y, text, ACCENT_LABEL if accent else LABEL)
 
 
-def _sine(c: Canvas, cx: float, cy: float, half: float, amp: float) -> None:
+def sine(
+    c: Canvas, cx: float, cy: float, half: float, amp: float, *, steps: int = SINE_STEPS,
+) -> None:
     """Un periodo de senoide de 2·half de ancho y amplitud amp, centrado en (cx, cy)."""
     c.line([
-        (cx - half + 2 * half * k / SINE_STEPS, cy - amp * math.sin(2 * math.pi * k / SINE_STEPS))
-        for k in range(SINE_STEPS + 1)
+        (cx - half + 2 * half * k / steps, cy - amp * math.sin(2 * math.pi * k / steps))
+        for k in range(steps + 1)
     ])
 
 
@@ -64,15 +68,15 @@ def bus(
 ) -> None:
     """Barra horizontal de x1 a x2 con su rótulo a la izquierda, encima."""
     c.line([(x1, y), (x2, y)], color=BLUE if accent else INK, width=BUS_WIDTH)
-    _label(c, x1, y - 2 * LABEL_GAP, label, accent=accent)
+    side_label(c, x1, y - 2 * LABEL_GAP, label, accent=accent)
 
 
 def generator(c: Canvas, x: float, y: float, label: str = "") -> Point:
     """Generador síncrono: círculo con «~», colgado de (x, y); devuelve el punto de arriba."""
     cy = y + GEN_RADIUS
     c.circle(x, cy, GEN_RADIUS, fill="none", stroke=INK)
-    _sine(c, x, cy, GEN_RADIUS * SINE_HALF_WIDTH, GEN_RADIUS * SINE_AMPLITUDE)
-    _label(c, x + GEN_RADIUS + LABEL_GAP, cy, label)
+    sine(c, x, cy, GEN_RADIUS * SINE_HALF_WIDTH, GEN_RADIUS * SINE_AMPLITUDE)
+    side_label(c, x + GEN_RADIUS + LABEL_GAP, cy, label)
     return (x, y)
 
 
@@ -101,7 +105,7 @@ def transformer(
     top = y + radius
     c.circle(x, top, radius, fill="none", stroke=INK)
     c.circle(x, top + gap, radius, fill="none", stroke=INK)
-    _label(c, x + radius + LABEL_GAP, top + gap / 2, label)
+    side_label(c, x + radius + LABEL_GAP, top + gap / 2, label)
     return (x, y + transformer_length(radius))
 
 
@@ -115,7 +119,7 @@ def breaker(c: Canvas, x: float, y: float, *, closed: bool = True) -> Point:
 def load(c: Canvas, x: float, y: float, label: str = "") -> None:
     """Carga: flecha hacia abajo desde (x, y)."""
     c.arrow([(x, y), (x, y + LOAD_LENGTH)])
-    _label(c, x + LABEL_GAP, y + LOAD_LENGTH / 2, label)
+    side_label(c, x + LABEL_GAP, y + LOAD_LENGTH / 2, label)
 
 
 def grid(c: Canvas, x: float, y: float, label: str = "") -> Point:
@@ -127,7 +131,7 @@ def grid(c: Canvas, x: float, y: float, label: str = "") -> Point:
         d = side * k / (GRID_HATCH + 1)
         c.line([(left, top + d), (left + d, top)], color=MUTE, width=THIN)
         c.line([(left + d, top + side), (left + side, top + d)], color=MUTE, width=THIN)
-    _label(c, x + side / 2 + LABEL_GAP, y - side / 2, label)
+    side_label(c, x + side / 2 + LABEL_GAP, y - side / 2, label)
     return (x, y)
 
 
@@ -143,8 +147,8 @@ def inverter(c: Canvas, x: float, y: float, label: str = "") -> Point:
     mark = side * INVERTER_MARK
     for dy in (0.0, mark * INVERTER_DC_GAP):
         c.line([(left + mark / 2, y + mark + dy), (left + 3 * mark / 2, y + mark + dy)])
-    _sine(c, left + side - 1.5 * mark, y + side - mark, mark / 2, mark / 3)
-    _label(c, x + side / 2 + LABEL_GAP, y + side / 2, label)
+    sine(c, left + side - 1.5 * mark, y + side - mark, mark / 2, mark / 3)
+    side_label(c, x + side / 2 + LABEL_GAP, y + side / 2, label)
     return (x, y)
 
 
@@ -152,7 +156,7 @@ def feeder(c: Canvas, start: Point, end: Point, label: str = "") -> None:
     """Línea o cable entre dos puntos, con su rótulo junto al punto medio."""
     c.line([start, end])
     mx, my = (start[0] + end[0]) / 2, (start[1] + end[1]) / 2
-    _label(c, mx + LABEL_GAP, my, label)
+    side_label(c, mx + LABEL_GAP, my, label)
 
 
 def terminal(
@@ -192,7 +196,8 @@ def fault_mark(c: Canvas, x: float, y: float, label: str = "", *, color: str = B
 __all__ = [
     "ACCENT_LABEL", "BREAKER_SIDE", "BUS_WIDTH", "CENTERED", "FAULT_BOLT", "FAULT_SIZE",
     "GEN_RADIUS", "GROUND_STEP", "GROUND_WIDTHS", "INVERTER_SIDE", "LABEL", "LABEL_GAP",
-    "LOAD_LENGTH", "TERMINAL_RADIUS", "TRAFO_OVERLAP", "TRAFO_RADIUS", "LabelSide", "breaker",
-    "bus", "fault_mark", "feeder", "generator", "grid", "ground", "inverter", "load", "terminal",
-    "transformer", "transformer_length"
+    "LOAD_LENGTH", "MUTED_CENTERED", "NOTE", "SINE_STEPS", "TERMINAL_RADIUS", "TRAFO_OVERLAP",
+    "TRAFO_RADIUS", "LabelSide", "breaker", "bus", "fault_mark", "feeder", "generator", "grid",
+    "ground", "inverter", "load", "side_label", "sine", "terminal", "transformer",
+    "transformer_length"
 ]
