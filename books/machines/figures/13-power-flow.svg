@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 230" width="660" height="230" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="30" width="130" height="56" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="75" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">entrada</text>
+<text x="75" y="67" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4586 W</text>
+<rect x="180" y="30" width="130" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="245" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">entrehierro</text>
+<text x="245" y="67" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4347 W</text>
+<rect x="350" y="30" width="130" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="415" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">mecánica interna</text>
+<text x="415" y="67" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4194 W</text>
+<rect x="520" y="30" width="130" height="56" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="585" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">útil, en el eje</text>
+<text x="585" y="67" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4134 W</text>
+<polyline points="140,58 172,58" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,58 171,62.5 171,53.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="95" y="146" width="130" height="56" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="160" y="166" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">cobre estátor</text>
+<text x="160" y="183" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">239 W</text>
+<polyline points="160,58 160,138" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,146 155.5,137 164.5,137" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="310,58 342,58" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="350,58 341,62.5 341,53.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="265" y="146" width="130" height="56" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="330" y="166" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">cobre rotor</text>
+<text x="330" y="183" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">152 W  (s·Pag)</text>
+<polyline points="330,58 330,138" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="330,146 325.5,137 334.5,137" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="480,58 512,58" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="520,58 511,62.5 511,53.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="435" y="146" width="130" height="56" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="500" y="166" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">mecánicas</text>
+<text x="500" y="183" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">60 W</text>
+<polyline points="500,58 500,138" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500,146 495.5,137 504.5,137" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

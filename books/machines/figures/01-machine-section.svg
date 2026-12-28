@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="200" cy="200" r="170" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="200" cy="200" r="100" fill="var(--bg, #faf8f4)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="200" cy="200" r="92" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="200" cy="200" r="22" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polygon points="302,208 334,208 334,192 302,192" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="264.39,222.43 283.71,227.61 286.3,217.95 266.98,212.77" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="284.33,257.93 312.05,273.93 320.05,260.07 292.33,244.07" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="244.55,251.62 258.69,265.76 265.76,258.69 251.62,244.55" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="244.07,292.33 260.07,320.05 273.93,312.05 257.93,284.33" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="212.77,266.98 217.95,286.3 227.61,283.71 222.43,264.39" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="192,302 192,334 208,334 208,302" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="177.57,264.39 172.39,283.71 182.05,286.3 187.23,266.98" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="142.07,284.33 126.07,312.05 139.93,320.05 155.93,292.33" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="148.38,244.55 134.24,258.69 141.31,265.76 155.45,251.62" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="107.67,244.07 79.95,260.07 87.95,273.93 115.67,257.93" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="133.02,212.77 113.7,217.95 116.29,227.61 135.61,222.43" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="98,192 66,192 66,208 98,208" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="135.61,177.57 116.29,172.39 113.7,182.05 133.02,187.23" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="115.67,142.07 87.95,126.07 79.95,139.93 107.67,155.93" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="155.45,148.38 141.31,134.24 134.24,141.31 148.38,155.45" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="155.93,107.67 139.93,79.95 126.07,87.95 142.07,115.67" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="187.23,133.02 182.05,113.7 172.39,116.29 177.57,135.61" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="208,98 208,66 192,66 192,98" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="222.43,135.61 227.61,116.29 217.95,113.7 212.77,133.02" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="257.93,115.67 273.93,87.95 260.07,79.95 244.07,107.67" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="251.62,155.45 265.76,141.31 258.69,134.24 244.55,148.38" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="292.33,155.93 320.05,139.93 312.05,126.07 284.33,142.07" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="266.98,187.23 286.3,182.05 283.71,172.39 264.39,177.57" fill="var(--mute, #5b626c)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polyline points="330,125 392,60" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="330" cy="125" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="400" y="60" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">estátor: chapas de hierro apiladas</text>
+<polyline points="318,160 392,120" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="318" cy="160" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="400" y="120" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ranuras con el devanado del estátor</text>
+<polyline points="296,208 392,180" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="296" cy="208" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="400" y="180" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">entrehierro: una ranura de aire fina</text>
+<polyline points="260,250 392,240" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="260" cy="250" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="400" y="240" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">rotor: más chapas, con su devanado</text>
+<polyline points="214,214 392,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="214" cy="214" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="400" y="300" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">eje</text>
+<text x="400" y="350" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">corte perpendicular al eje; no a escala</text>
+</svg>

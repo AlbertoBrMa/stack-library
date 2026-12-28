@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 370" width="660" height="370" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="170" y="70" width="400" height="220" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="214" y="114" width="134" height="132" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="392" y="114" width="134" height="132" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="192" y="54" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">ΦA</text>
+<rect x="153" y="120" width="78" height="120" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<polyline points="155,127.06 229,127.06" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,134.12 229,134.12" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,141.18 229,141.18" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,148.24 229,148.24" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,155.29 229,155.29" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,162.35 229,162.35" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,169.41 229,169.41" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,176.47 229,176.47" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,183.53 229,183.53" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,190.59 229,190.59" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,197.65 229,197.65" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,204.71 229,204.71" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,211.76 229,211.76" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,218.82 229,218.82" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,225.88 229,225.88" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,232.94 229,232.94" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="192" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<rect x="166" y="120" width="52" height="120" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="168,127.06 216,127.06" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,134.12 216,134.12" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,141.18 216,141.18" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,148.24 216,148.24" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,155.29 216,155.29" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,162.35 216,162.35" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,169.41 216,169.41" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,176.47 216,176.47" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,183.53 216,183.53" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,190.59 216,190.59" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,197.65 216,197.65" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,204.71 216,204.71" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,211.76 216,211.76" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,218.82 216,218.82" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,225.88 216,225.88" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,232.94 216,232.94" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="192" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<text x="192" y="308" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">fase A</text>
+<text x="370" y="54" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">ΦB</text>
+<rect x="331" y="120" width="78" height="120" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<polyline points="333,127.06 407,127.06" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,134.12 407,134.12" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,141.18 407,141.18" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,148.24 407,148.24" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,155.29 407,155.29" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,162.35 407,162.35" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,169.41 407,169.41" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,176.47 407,176.47" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,183.53 407,183.53" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,190.59 407,190.59" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,197.65 407,197.65" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,204.71 407,204.71" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,211.76 407,211.76" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,218.82 407,218.82" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,225.88 407,225.88" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,232.94 407,232.94" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="370" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<rect x="344" y="120" width="52" height="120" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="346,127.06 394,127.06" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,134.12 394,134.12" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,141.18 394,141.18" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,148.24 394,148.24" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,155.29 394,155.29" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,162.35 394,162.35" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,169.41 394,169.41" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,176.47 394,176.47" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,183.53 394,183.53" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,190.59 394,190.59" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,197.65 394,197.65" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,204.71 394,204.71" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,211.76 394,211.76" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,218.82 394,218.82" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,225.88 394,225.88" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346,232.94 394,232.94" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="370" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<text x="370" y="308" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">fase B</text>
+<text x="548" y="54" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">ΦC</text>
+<rect x="509" y="120" width="78" height="120" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<polyline points="511,127.06 585,127.06" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,134.12 585,134.12" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,141.18 585,141.18" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,148.24 585,148.24" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,155.29 585,155.29" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,162.35 585,162.35" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,169.41 585,169.41" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,176.47 585,176.47" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,183.53 585,183.53" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,190.59 585,190.59" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,197.65 585,197.65" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,204.71 585,204.71" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,211.76 585,211.76" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,218.82 585,218.82" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,225.88 585,225.88" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,232.94 585,232.94" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="548" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<rect x="522" y="120" width="52" height="120" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="524,127.06 572,127.06" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,134.12 572,134.12" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,141.18 572,141.18" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,148.24 572,148.24" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,155.29 572,155.29" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,162.35 572,162.35" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,169.41 572,169.41" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,176.47 572,176.47" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,183.53 572,183.53" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,190.59 572,190.59" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,197.65 572,197.65" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,204.71 572,204.71" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,211.76 572,211.76" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,218.82 572,218.82" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,225.88 572,225.88" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,232.94 572,232.94" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="548" y="254" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<text x="548" y="308" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">fase C</text>
+<text x="370" y="334" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ΦA + ΦB + ΦC = 0: el flujo de cada columna vuelve por las otras dos</text>
+<rect x="10" y="120" width="16" height="16" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="32" y="128" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">baja</text>
+<rect x="10" y="150" width="16" height="16" rx="3" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="32" y="158" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">alta</text>
+</svg>

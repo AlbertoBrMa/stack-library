@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" width="640" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="180" cy="170" r="10" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="180" cy="170" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="196" y="186" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">I</text>
+<circle cx="180" cy="170" r="90" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="270,196 270,152" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="270,144 274.5,153 265.5,153" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="262.02,124.75 230.91,93.63" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="225.25,87.98 234.8,91.16 228.44,97.52" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="206,80 162,80" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="154,80 163,75.5 163,84.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="134.75,87.98 103.63,119.09" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="97.98,124.75 101.16,115.2 107.52,121.56" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="90,144 90,188" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90,196 85.5,187 94.5,187" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="97.98,215.25 129.09,246.37" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="134.75,252.02 125.2,248.84 131.56,242.48" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="154,260 198,260" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="206,260 197,264.5 197,255.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="225.25,252.02 256.37,220.91" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="262.02,215.25 258.84,224.8 252.48,218.44" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="180" y="288" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">círculo de radio r: H·2πr = I</text>
+<polyline points="330,40 570,40 570,280 330,280 330,40" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="400" cy="190" r="10" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="400" cy="190" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="416" y="206" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">I</text>
+<polyline points="450,40 418.59,29.53" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="411,27 420.96,25.58 418.12,34.12" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="570,160 564.85,130.8" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="563.46,122.92 569.45,131 560.59,132.56" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="450,280 498.2,253.22" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="505.19,249.34 499.51,257.64 495.14,249.78" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="330,160 299.53,231.1" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="296.38,238.45 295.79,228.4 304.06,231.95" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="450" y="308" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">cuadrado: la suma de H·dl también da I</text>
+<text x="320" y="340" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">flechas negras: H en cada punto (crece al acercarse al cable)</text>
+</svg>

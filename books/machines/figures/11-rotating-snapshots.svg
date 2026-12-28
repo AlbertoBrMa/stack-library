@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 810" width="440" height="810" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="75" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">ωt = 0°</text>
+<text x="20" y="101" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ia = +1</text>
+<text x="20" y="119" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ib = −0,5</text>
+<text x="20" y="137" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ic = −0,5</text>
+<text x="20" y="155" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">suma = 1,5</text>
+<path d="M 202.00 135.00 a 78.00 78.00 0 1 0 156.00 0 a 78.00 78.00 0 1 0 -156.00 0" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="280,135 389.2,135" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="405.2" y="135" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">eje a</text>
+<polyline points="280,135 225.4,40.43" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="217.4" y="26.57" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">eje b</text>
+<polyline points="280,135 225.4,229.57" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="217.4" y="243.43" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">eje c</text>
+<polyline points="280,135 324,135" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="332,135 323,139.5 323,130.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,135 289,150.59" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="293,157.52 284.6,151.97 292.4,147.47" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,135 289,119.41" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="293,112.48 292.4,122.53 284.6,118.03" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,135 350,135" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="358,135 349,139.5 349,130.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="374" y="135" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">1,5</text>
+<text x="20" y="345" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">ωt = 60°</text>
+<text x="20" y="371" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ia = +0,5</text>
+<text x="20" y="389" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ib = +0,5</text>
+<text x="20" y="407" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ic = −1</text>
+<text x="20" y="425" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">suma = 1,5</text>
+<path d="M 202.00 405.00 a 78.00 78.00 0 1 0 156.00 0 a 78.00 78.00 0 1 0 -156.00 0" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="280,405 389.2,405" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="405.2" y="405" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">eje a</text>
+<polyline points="280,405 225.4,310.43" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="217.4" y="296.57" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">eje b</text>
+<polyline points="280,405 225.4,499.57" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="217.4" y="513.43" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">eje c</text>
+<polyline points="280,405 298,405" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="306,405 297,409.5 297,400.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,405 271,389.41" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="267,382.48 275.4,388.03 267.6,392.53" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,405 302,366.89" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="306,359.97 305.4,370.01 297.6,365.51" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,405 315,344.38" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="319,337.45 318.4,347.49 310.6,342.99" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="327" y="323.59" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">1,5</text>
+<text x="20" y="615" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">ωt = 120°</text>
+<text x="20" y="641" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ia = −0,5</text>
+<text x="20" y="659" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ib = +1</text>
+<text x="20" y="677" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ic = −0,5</text>
+<text x="20" y="695" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">suma = 1,5</text>
+<path d="M 202.00 675.00 a 78.00 78.00 0 1 0 156.00 0 a 78.00 78.00 0 1 0 -156.00 0" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="280,675 389.2,675" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="405.2" y="675" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">eje a</text>
+<polyline points="280,675 225.4,580.43" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="217.4" y="566.57" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">eje b</text>
+<polyline points="280,675 225.4,769.57" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="217.4" y="783.43" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">eje c</text>
+<polyline points="280,675 262,675" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="254,675 263,670.5 263,679.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,675 258,636.89" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="254,629.97 262.4,635.51 254.6,640.01" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,675 289,659.41" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="293,652.48 292.4,662.53 284.6,658.03" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,675 245,614.38" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="241,607.45 249.4,612.99 241.6,617.49" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="233" y="593.59" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">1,5</text>
+</svg>

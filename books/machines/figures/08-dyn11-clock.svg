@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="660" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="170" cy="150" r="110" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<polyline points="170,48 170,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="221,61.67 225,54.74" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="258.33,99 265.26,95" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="272,150 280,150" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="258.33,201 265.26,205" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="221,238.33 225,245.26" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="170,252 170,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="119,238.33 115,245.26" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="81.67,201 74.74,205" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="68,150 60,150" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="81.67,99 74.74,95" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="119,61.67 115,54.74" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170" y="26" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">12</text>
+<text x="108" y="42.61" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">11</text>
+<text x="232" y="42.61" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<text x="170" y="294" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">alta, en triángulo</text>
+<circle cx="490" cy="150" r="110" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<polyline points="490,48 490,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="541,61.67 545,54.74" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="578.33,99 585.26,95" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="592,150 600,150" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="578.33,201 585.26,205" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="541,238.33 545,245.26" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="490,252 490,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="439,238.33 435,245.26" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="401.67,201 394.74,205" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="388,150 380,150" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="401.67,99 394.74,95" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="439,61.67 435,54.74" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="490" y="26" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">12</text>
+<text x="428" y="42.61" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">11</text>
+<text x="552" y="42.61" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<text x="490" y="294" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">baja, en estrella</text>
+<polyline points="170,150 170,85.4" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="170,77.4 174.5,86.4 165.5,86.4" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="176" y="67.01" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">VA</text>
+<polyline points="170,150 225.95,182.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="232.87,186.3 222.83,185.7 227.33,177.9" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="243.27" y="192.3" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">VB</text>
+<polyline points="170,150 114.05,182.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="107.13,186.3 112.67,177.9 117.17,185.7" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="96.73" y="192.3" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">VC</text>
+<polyline points="170,150 139.51,97.2" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="135.51,90.27 143.91,95.81 136.12,100.31" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="125.12" y="84.27" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--yel, #b8890b)">VAB</text>
+<polyline points="490,150 457.7,94.05" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="453.7,87.13 462.1,92.67 454.3,97.17" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="443.31" y="81.13" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">Va</text>
+<polyline points="490,150 554.6,150" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="562.6,150 553.6,154.5 553.6,145.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="574.6" y="150" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">Vb</text>
+<polyline points="490,150 457.7,205.95" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="453.7,212.87 454.3,202.83 462.1,207.33" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="447.7" y="223.27" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">Vc</text>
+<polyline points="490,150 490,85.4" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="490,77.4 494.5,86.4 485.5,86.4" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="490" y="65.4" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="474.34" y="87.56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">30°</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="118" y="14" width="360" height="196" rx="10" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="2"/>
+<text x="130" y="33" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700"></text>
+<text x="470" y="30" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">cada 100 µs</text>
+<text x="14" y="52" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ωm*</text>
+<rect x="14" y="62" width="86" height="48" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="57" y="78" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PI</text>
+<text x="57" y="95" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">velocidad</text>
+<text x="57" y="128" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cada 1 ms</text>
+<rect x="170" y="120" width="96" height="48" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="218" y="136" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PI d</text>
+<text x="218" y="153" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">id* = 0</text>
+<rect x="170" y="48" width="96" height="48" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="218" y="64" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PI q</text>
+<text x="218" y="81" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">iq*</text>
+<polyline points="100,86 162.16,73.57" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="170,72 162.06,78.18 160.29,69.35" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="140" y="76" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">iq*</text>
+<rect x="290" y="148" width="90" height="52" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="335" y="166" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">desacoplo</text>
+<text x="335" y="183" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ωe·L·i, ωe·λm</text>
+<rect x="390" y="60" width="80" height="90" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="430" y="89" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Park⁻¹</text>
+<text x="430" y="106" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">vd, vq →</text>
+<text x="430" y="122" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">vα, vβ</text>
+<polyline points="266,72 382,72" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390,72 381,76.5 381,67.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="266,144 382.01,138.39" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390,138 381.23,142.93 380.79,133.94" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="380,174 410,166 410,158" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="410,150 414.5,159 405.5,159" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<rect x="500" y="60" width="80" height="90" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="540" y="89" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SVPWM</text>
+<text x="540" y="106" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">inversor</text>
+<text x="540" y="122" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(cap. 21)</text>
+<polyline points="470,105 492,105" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500,105 491,109.5 491,100.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="500" y="230" width="160" height="60" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="580" y="252" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PMSM</text>
+<text x="580" y="269" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">7 pares + encoder</text>
+<polyline points="540,150 540,222" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="540,230 535.5,221 544.5,221" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="290" y="240" width="110" height="48" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="345" y="256" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Clarke</text>
+<text x="345" y="273" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y Park</text>
+<polyline points="500,264 408,264" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="400,264 409,259.5 409,268.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="450" y="256" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">ia, ib</text>
+<polyline points="290,264 218,264" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="218,264 218,176" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="218,168 222.5,177 213.5,177" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<circle cx="218" cy="190" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="218,190 150,190 150,106" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,106 218,106 218,104" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="218,96 222.5,105 213.5,105" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="226" y="226" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">id, iq</text>
+<polyline points="596,290 596,360 57,360" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="57,360 57,118" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="57,110 61.5,119 52.5,119" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="300" y="350" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ωm: diferencias del encoder</text>
+<polyline points="540,290 540,326 430,326" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430,326 430,158" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="430,150 434.5,159 425.5,159" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<circle cx="430" cy="326" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="430,326 345,326 345,296" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="345,288 349.5,297 340.5,297" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="438" y="316" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">θe = 7·θm − desfase</text>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "title": "Máquinas eléctricas y accionamientos",
+  "subtitle": "Cómo la electricidad se convierte en movimiento y el movimiento en electricidad: circuitos magnéticos, el transformador, el campo giratorio, los motores de inducción y síncronos, los imanes permanentes y los inversores que los gobiernan con control vectorial. Con prácticas de mesa a baja tensión, una avería en cada una y cada máquina simulada y calculada.",
+  "topic": "máquinas eléctricas y accionamientos desde dentro (circuitos magnéticos, conversión electromecánica, sistemas trifásicos, transformadores, campo giratorio, máquinas de continua, de inducción, síncronas, de imanes permanentes y de reluctancia, inversores trifásicos, control V/f y control vectorial FOC)",
+  "note": "Primer libro de la serie de ingeniería eléctrica: sigue a Circuitos, Electrónica de potencia y Señales y control y los cita. Los cálculos se han comprobado en Python (CPython 3.14 y 3.15, solo la biblioteca estándar), los circuitos con ngspice 47, los lazos de control en C con GCC y Clang y el firmware del ATmega328P en simavr; los valores esperados están calculados o simulados, no medidos. Las prácticas de mesa no pasan de 24 V: las máquinas industriales de 400 V se estudian solo con cálculo y simulación, y nada de este libro usa la red de 230 V.",
+  "color": "#1e3a8a",
+  "order": 19,
+  "parts": [
+    {"name": "Magnetismo y energía", "chapters": [1, 2, 3, 4, 5]},
+    {"name": "El transformador", "chapters": [6, 7, 8, 9, 10]},
+    {"name": "Principios de las máquinas rotativas", "chapters": [11, 12]},
+    {"name": "La máquina de inducción", "chapters": [13, 14, 15, 16]},
+    {"name": "La máquina síncrona", "chapters": [17, 18, 19, 20]},
+    {"name": "Accionamientos", "chapters": [21, 22, 23, 24, 25, 26, 27, 28]}
+  ]
+}

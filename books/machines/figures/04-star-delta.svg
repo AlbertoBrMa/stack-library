@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 325" width="660" height="325" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="30" y="24" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Estrella</text>
+<polyline points="230,90 230,107" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,153 230,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="221,107 221,153 239,153 239,107" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<text x="230" y="130" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z</text>
+<polyline points="160.72,210 175.44,201.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="215.28,178.5 230,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="179.94,209.29 219.78,186.29 210.78,170.71 170.94,193.71" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<text x="195.36" y="190" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z</text>
+<polyline points="299.28,210 284.56,201.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="244.72,178.5 230,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="289.06,193.71 249.22,170.71 240.22,186.29 280.06,209.29" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<text x="264.64" y="190" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z</text>
+<polyline points="40,60 230,60 230,90" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="40,210 160.72,210" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="40,250 299.28,250 299.28,210" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="60" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">a</text>
+<text x="32" y="210" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">b</text>
+<text x="32" y="250" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">c</text>
+<circle cx="230" cy="170" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="240" y="158" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">N′</text>
+<polyline points="230,170 230,290 40,290" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="290" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">N</text>
+<text x="40" y="312" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">neutro (puede no estar)</text>
+<text x="360" y="24" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Triángulo</text>
+<polyline points="370,70 420,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="362" y="70" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">a</text>
+<polyline points="370,110 420,110" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="362" y="110" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">b</text>
+<polyline points="370,150 420,150" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="362" y="150" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">c</text>
+<polyline points="420,70 440,70 440,40 540,40 540,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="420,110 430,110 430,280 460,280 460,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="420,150 425,150 425,300 640,300 640,250 620,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="540,60 508.93,133.8" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="491.07,176.2 460,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500.63,130.31 482.78,172.71 499.37,179.69 517.22,137.29" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<text x="500" y="155" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z</text>
+<polyline points="460,250 517,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="563,250 620,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="517,259 563,259 563,241 517,241" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<text x="540" y="250" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z</text>
+<polyline points="620,250 588.93,176.2" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="571.07,133.8 540,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="597.22,172.71 579.37,130.31 562.78,137.29 580.63,179.69" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<text x="580" y="155" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z</text>
+<circle cx="540" cy="60" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="460" cy="250" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="620" cy="250" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="40" width="130" height="170" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="85" y="62" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ATmega328P</text>
+<text x="85" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">16 MHz</text>
+<rect x="220" y="40" width="120" height="170" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="280" y="62" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">DRV8313</text>
+<text x="280" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">12 V</text>
+<text x="146" y="108" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PB1</text>
+<text x="224" y="108" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">IN1</text>
+<polyline points="150,108 220,108" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="146" y="128" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PB2</text>
+<text x="224" y="128" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">IN2</text>
+<polyline points="150,128 220,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="146" y="148" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PB3</text>
+<text x="224" y="148" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">IN3</text>
+<polyline points="150,148 220,148" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="146" y="168" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PD5-7</text>
+<text x="224" y="168" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">EN1-3</text>
+<polyline points="150,168 220,168" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="146" y="188" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">PD4</text>
+<text x="224" y="188" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">nSLEEP</text>
+<polyline points="150,188 220,188" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="336" y="108" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">OUT1</text>
+<polyline points="340,108 360,108" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="336" y="128" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">OUT2</text>
+<polyline points="340,128 360,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="336" y="148" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">OUT3</text>
+<polyline points="340,148 360,148" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,108 360,148" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,128 382,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390,128 381,132.5 381,123.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="280" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">OUT1, OUT2, OUT3 a las bobinas</text>
+<polygon points="564,194 636,194 636,206 564,206" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-linejoin="round"/>
+<polygon points="570,185 630,185 630,215 570,215" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<polyline points="580,185 580,215" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="590,185 590,215" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="600,185 600,215" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="610,185 610,215" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="620,185 620,215" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="644" y="200" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">a · OUT1</text>
+<polygon points="447.8,138.91 411.8,76.56 422.2,70.56 458.2,132.91" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-linejoin="round"/>
+<polygon points="437.01,138.22 407.01,86.26 432.99,71.26 462.99,123.22" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<polyline points="432.01,129.56 457.99,114.56" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="427.01,120.9 452.99,105.9" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="422.01,112.24 447.99,97.24" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="417.01,103.58 442.99,88.58" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="412.01,94.92 437.99,79.92" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="413" y="54.63" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">b · OUT2</text>
+<polygon points="458.2,267.09 422.2,329.44 411.8,323.44 447.8,261.09" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-linejoin="round"/>
+<polygon points="462.99,276.78 432.99,328.74 407.01,313.74 437.01,261.78" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<polyline points="457.99,285.44 432.01,270.44" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="452.99,294.1 427.01,279.1" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="447.99,302.76 422.01,287.76" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="442.99,311.42 417.01,296.42" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="437.99,320.08 412.01,305.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="413" y="345.37" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">c · OUT3</text>
+<circle cx="490" cy="200" r="30" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polygon points="466,200 490,196 490,204" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polygon points="514,200 490,196 490,204" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="490" y="244" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">brújula</text>
+<text x="20" y="280" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Finales de las tres bobinas unidos</text>
+<text x="20" y="298" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">en el punto de estrella N.</text>
+<text x="20" y="330" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">Núcleos: tornillos M8; extremos a</text>
+<text x="20" y="348" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">40 mm del centro, ejes a 120°.</text>
+</svg>

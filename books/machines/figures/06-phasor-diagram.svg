@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="50,160 610,160" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="50,160 372,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380,160 371,164.5 371,155.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="392" y="160" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<polyline points="50,160 162.4,244.3" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="168.8,249.1 158.9,247.3 164.3,240.1" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="174.8" y="259.49" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">I2'</text>
+<polyline points="380,160 394.72,171.04" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="401.12,175.84 391.22,174.04 396.62,166.84" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="407.12" y="186.23" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Rcc·I2'</text>
+<polyline points="401.12,175.84 473.54,79.28" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="478.34,72.88 476.54,82.78 469.34,77.38" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="485.54" y="63.28" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<polyline points="50,160 470.5,74.47" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="478.34,72.88 470.42,79.08 468.62,70.26" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="478.34" y="60.88" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">V1</text>
+<text x="215" y="179.8" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">V2'</text>
+<text x="462.83" y="124.36" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">jXcc·I2'</text>
+<polyline points="110,160 109.91,163.22 109.66,166.42 109.23,169.61 108.62,172.77 107.86,175.9 106.92,178.97 105.82,182 104.56,184.96 103.15,187.85 101.58,190.66 99.86,193.38 98,196" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120.2" y="183.4" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">φ</text>
+<text x="420" y="272" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">caídas diez veces mayores que las reales</text>
+</svg>

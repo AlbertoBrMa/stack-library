@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" width="600" height="460" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="460,230 380,91.44 220,91.44 140,230 220,368.56 380,368.56 460,230" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="300" cy="230" r="138.56" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<polyline points="90,230 520,230" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,430 300,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="526" y="244" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">α</text>
+<text x="306" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">β</text>
+<polyline points="300,230 492,230" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="500,230 491,234.5 491,225.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,230 466.28,134" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="473.21,130 467.66,138.4 463.16,130.6" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,230 452,230" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="460,230 451,234.5 451,225.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="468" y="220" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)"></text>
+<text x="400" y="264" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">8 V (vértice)</text>
+<polyline points="300,230 413.07,164.72" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="420,160.72 414.46,169.12 409.96,161.32" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="302" y="156.72" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">6,93 V (lado)</text>
+<polyline points="300,230 352,230" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,230 351,234.5 351,225.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="368" y="220" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<text x="308" y="246" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">3 V: pasa</text>
+<text x="460" y="216" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">10 V pedidos</text>
+<text x="477.21" y="126" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">10 V pedidos</text>
+<text x="140" y="430" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">círculo inscrito: 12/√3 = 6,93 V</text>
+<text x="140" y="448" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">hexágono: 2/3 · 12 = 8 V en los vértices</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="70,310 600,310" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="310" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">70  %</text>
+<polyline points="70,256 600,256" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="256" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">75  %</text>
+<polyline points="70,202 600,202" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="202" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">80  %</text>
+<polyline points="70,148 600,148" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="148" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">85  %</text>
+<polyline points="70,94 600,94" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="94" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">90  %</text>
+<polyline points="70,40 600,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="40" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">95  %</text>
+<polyline points="126.79,310 126.79,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="126.79" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">25  %</text>
+<polyline points="221.43,310 221.43,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="221.43" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">50  %</text>
+<polyline points="316.07,310 316.07,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="316.07" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">75  %</text>
+<polyline points="410.71,310 410.71,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="410.71" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100  %</text>
+<polyline points="505.36,310 505.36,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="505.36" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">125  %</text>
+<polyline points="600,310 600,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">150  %</text>
+<polyline points="70,40 70,310 600,310" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="335" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">potencia en el eje (porcentaje de 4 kW)</text>
+<text x="70" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">rendimiento</text>
+<polyline points="52.26,310 58.66,268.72 65.03,227.69 71.38,197.86 77.7,175.3 84.01,157.73 90.29,143.73 96.55,132.37 102.78,123.02 108.99,115.23 115.18,108.68 121.35,103.14 127.49,98.41 133.61,94.37 139.7,90.89 145.78,87.89 151.82,85.31 157.85,83.07 163.85,81.15 169.83,79.49 175.78,78.07 181.71,76.85 187.62,75.81 193.5,74.94 199.36,74.21 205.2,73.62 211.01,73.14 216.8,72.77 222.56,72.49 228.3,72.3 234.01,72.19 239.7,72.16 245.37,72.19 251.01,72.28 256.63,72.43 262.22,72.63 267.79,72.88 273.34,73.18 278.86,73.51 284.35,73.89 289.82,74.3 295.27,74.74 300.69,75.21 306.09,75.72 311.46,76.25 316.81,76.8 322.14,77.38 327.44,77.98 332.71,78.6 337.96,79.24 343.19,79.9 348.39,80.58 353.56,81.27 358.71,81.98 363.84,82.71 368.94,83.44 374.02,84.19 379.07,84.96 384.1,85.73 389.11,86.52 394.08,87.31 399.04,88.12 403.97,88.94 408.87,89.76 413.75,90.59 418.61,91.43 423.44,92.28 428.24,93.14 433.03,94 437.78,94.87 442.51,95.74 447.22,96.63 451.9,97.51 456.56,98.41 461.2,99.3 465.8,100.21 470.39,101.11 474.95,102.02 479.48,102.94 483.99,103.86" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="52.21,310 58.6,310 64.96,310 71.29,310 77.61,310 83.9,287 90.17,264.23 96.41,245.13 102.64,228.9 108.84,214.99 115.01,202.95 121.17,192.47 127.3,183.28 133.4,175.18 139.49,168.01 145.55,161.63 151.58,155.94 157.6,150.85 163.59,146.28 169.55,142.17 175.5,138.47 181.42,135.13 187.31,132.12 193.18,129.39 199.03,126.93 204.85,124.7 210.65,122.69 216.43,120.87 222.18,119.22 227.91,117.74 233.61,116.41 239.29,115.21 244.94,114.14 250.57,113.18 256.18,112.33 261.76,111.58 267.32,110.91 272.85,110.34 278.36,109.84 283.85,109.42 289.31,109.07 294.74,108.78 300.16,108.55 305.54,108.38 310.91,108.26 316.24,108.19 321.56,108.17 326.85,108.19 332.11,108.25 337.35,108.36 342.56,108.5 347.75,108.67 352.92,108.88 358.06,109.12 363.18,109.39 368.27,109.69 373.34,110.01 378.38,110.36 383.4,110.74 388.39,111.14 393.36,111.56 398.3,112 403.22,112.46 408.12,112.94 412.99,113.43 417.83,113.95 422.65,114.48 427.45,115.03 432.22,115.59 436.97,116.17 441.69,116.76 446.39,117.36 451.06,117.98 455.71,118.6 460.33,119.24 464.93,119.89 469.51,120.56 474.06,121.23 478.58,121.91 483.09,122.6" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="380.43,130.72 441,130.72" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="501.57" y="130.72" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">IE2 86,6 %</text>
+<polyline points="380.43,109.12 441,109.12" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="501.57" y="109.12" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">IE3 88,6 %</text>
+<polyline points="380.43,82.12 441,82.12" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="501.57" y="82.12" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">IE4 91,1 %</text>
+<circle cx="410.71" cy="113.22" r="4" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<rect x="147.71" y="49.36" width="124.32" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="150.71" y="58.36" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">modelo sin hierro</text>
+<rect x="147.71" y="198.4" width="214.8" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="150.71" y="207.4" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">con 98 W de hierro (hipótesis)</text>
+<rect x="231" y="136.84" width="96.48" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="234" y="145.84" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">88,2 % a 4 kW</text>
+</svg>

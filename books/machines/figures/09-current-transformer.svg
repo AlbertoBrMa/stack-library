@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<path d="M 115.0 130.0 A 75.0 75.0 0 1 0 265.0 130.0 A 75.0 75.0 0 1 0 115.0 130.0" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="39" stroke-linejoin="round"/>
+<path d="M 115.0 130.0 A 75.0 75.0 0 1 0 265.0 130.0 A 75.0 75.0 0 1 0 115.0 130.0" fill="none" stroke="var(--blue-bg, #e8f0f7)" stroke-width="36" stroke-linejoin="round"/>
+<polyline points="227.48,92.52 258.59,61.41" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232.88,98.85 268.47,72.98" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="237.22,105.94 276.43,85.96" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="240.41,113.62 282.25,100.03" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="242.35,121.71 285.81,114.83" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="243,130 287,130" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="242.35,138.29 285.81,145.17" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="240.41,146.38 282.25,159.97" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="237.22,154.06 276.43,174.04" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232.88,161.15 268.47,187.02" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="227.48,167.48 258.59,198.59" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="190" cy="130" r="16" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="190" cy="130" r="4" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="190" y="260" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">conductor de la línea: primario de 1 espira, I1</text>
+<text x="315" y="60" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">secundario, N2 espiras</text>
+<polyline points="287,110 440,110 440,70 560,70 560,100" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="287,150 440,150 440,190 560,190 560,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="540" y="100" width="40" height="60" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="590" y="130" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Zb</text>
+<text x="500" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">I2 = I1 / N2 →</text>
+<text x="500" y="210" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">amperímetro o relé</text>
+<rect x="330" y="240" width="300" height="34" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="480" y="257" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">nunca con el secundario abierto</text>
+</svg>

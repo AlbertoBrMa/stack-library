@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 260" width="620" height="260" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="22" y="50" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">a</text>
+<text x="22" y="120" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">b</text>
+<text x="22" y="190" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">c</text>
+<polyline points="30,50 142,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="178,50 440,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="30,120 242,120" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="278,120 440,120" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="30,190 440,190" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="160" cy="50" r="18" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="160" y="50" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">W1</text>
+<polyline points="160,68 160,190" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="160" cy="190" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="260" cy="120" r="18" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="260" y="120" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">W2</text>
+<polyline points="260,138 260,190" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="260" cy="190" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<rect x="440" y="30" width="150" height="180" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="515" y="110" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">carga trifásica</text>
+<text x="515" y="132" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">estrella o triángulo</text>
+<text x="515" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">equilibrada o no</text>
+<text x="30" y="235" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cada vatímetro: corriente de su línea y tensión de su línea respecto a c</text>
+<text x="340" y="12" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">P = W1 + W2</text>
+</svg>

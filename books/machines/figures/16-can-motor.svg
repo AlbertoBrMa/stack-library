@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="200" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Vista desde arriba</text>
+<circle cx="200" cy="215" r="142" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="200" cy="215" r="137" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<polygon points="268,209 340,209 340,221 268,221" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-linejoin="round"/>
+<polygon points="274,200 334,200 334,230 274,230" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<polyline points="284,200 284,230" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="294,200 294,230" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="304,200 304,230" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="314,200 314,230" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="324,200 324,230" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312" y="193" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">a</text>
+<polygon points="160.8,159.11 124.8,96.76 135.2,90.76 171.2,153.11" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-linejoin="round"/>
+<polygon points="150.01,158.41 120.01,106.45 145.99,91.45 175.99,143.41" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<polyline points="145.01,149.75 170.99,134.75" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="140.01,141.09 165.99,126.09" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="135.01,132.43 160.99,117.43" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130.01,123.77 155.99,108.77" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="125.01,115.11 150.99,100.11" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="124.95" y="129.01" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">b</text>
+<polygon points="171.2,276.89 135.2,339.24 124.8,333.24 160.8,270.89" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-linejoin="round"/>
+<polygon points="175.99,286.59 145.99,338.55 120.01,323.55 150.01,271.59" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<polyline points="170.99,295.25 145.01,280.25" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="165.99,303.91 140.01,288.91" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="160.99,312.57 135.01,297.57" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155.99,321.23 130.01,306.23" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150.99,329.89 125.01,314.89" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="163.05" y="322.99" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">c</text>
+<circle cx="200" cy="215" r="66" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="200" cy="215" r="60" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="200" cy="215" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="228,154.84 236,162.84" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="237" y="125.45" width="22" height="16" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="263" y="117.45" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">sensor</text>
+<text x="200" y="235" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">núcleo</text>
+<text x="295" y="343" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">aro de fleje</text>
+<text x="600" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Corte</text>
+<polyline points="470,380 730,380" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="596" y="240" width="8" height="140" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="540" y="250" width="120" height="30" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="540,256 660,256" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="540,262 660,262" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="540,268 660,268" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="540,274 660,274" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="600,240 600,203" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="534,292 534,205 580,200 600,203 620,200 666,205 666,292" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="534,208 534,228" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="504" y="208" width="22" height="20" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="526" y="252" width="6" height="26" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="466" y="250" width="60" height="30" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polygon points="526,250 466,250 466,280 526,280" fill="none" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<rect x="668" y="252" width="6" height="26" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="674" y="250" width="60" height="30" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polygon points="674,250 734,250 734,280 674,280" fill="none" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<text x="500" y="218" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">sensor</text>
+<text x="674" y="190" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">lata invertida</text>
+<text x="610" y="222" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">aguja</text>
+<text x="676" y="300" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">bobina con</text>
+<text x="676" y="316" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">tornillo M8</text>
+<text x="590" y="300" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">arandelas (núcleo)</text>
+<text x="610" y="350" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">varilla roscada</text>
+<text x="528" y="240" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--yel, #b8890b)">cinta</text>
+</svg>

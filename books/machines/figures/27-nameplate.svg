@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 330" width="620" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="600" height="310" rx="10" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="2"/>
+<circle cx="24" cy="24" r="5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="24" cy="306" r="5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="586" cy="24" r="5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="586" cy="306" r="5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<polyline points="30,70 590,70" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="50" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">3~ Mot.</text>
+<text x="330" y="50" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">IEC 60034-1</text>
+<polyline points="30,110 590,110" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="90" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">400 V Y</text>
+<text x="150" y="90" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">7,46 A</text>
+<text x="260" y="90" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">230 V Δ</text>
+<text x="380" y="90" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">12,9 A</text>
+<text x="490" y="90" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">50 Hz</text>
+<polyline points="30,150 590,150" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="130" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">4,0 kW</text>
+<text x="150" y="130" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1449 min⁻¹</text>
+<text x="330" y="130" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">cos φ 0,88</text>
+<polyline points="30,190 590,190" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="170" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">η 100 %: 88,2</text>
+<text x="210" y="170" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">75 %: 88,7</text>
+<text x="350" y="170" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">50 %: 87,6</text>
+<text x="500" y="170" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">IE2</text>
+<polyline points="30,230 590,230" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="210" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">S1</text>
+<text x="100" y="210" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">IP55</text>
+<text x="190" y="210" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">IC 411</text>
+<text x="300" y="210" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Th.Cl. 155 (F)</text>
+<text x="470" y="210" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">ΔT B</text>
+<text x="30" y="250" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">año 2026</text>
+<rect x="170" y="262" width="420" height="46" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="182" y="277" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Motor de referencia del libro: valores del modelo</text>
+<text x="182" y="295" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">con 98 W de hierro (hipótesis), no un catálogo</text>
+</svg>

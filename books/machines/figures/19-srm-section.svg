@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="180" cy="172" r="150" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="180" cy="172" r="117" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polygon points="198.25,103.9 210.67,57.54 149.33,57.54 161.75,103.9" fill="var(--blue-bg, #e8f0f7)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="130.15,122.15 96.21,88.21 65.54,141.33 111.9,153.75" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="111.9,190.25 65.54,202.67 96.21,255.79 130.15,221.85" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="161.75,240.1 149.33,286.46 210.67,286.46 198.25,240.1" fill="var(--blue-bg, #e8f0f7)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="229.85,221.85 263.79,255.79 294.46,202.67 248.1,190.25" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="248.1,153.75 294.46,141.33 263.79,88.21 229.85,122.15" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<circle cx="180" cy="172" r="60" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polygon points="192.4,128.74 198.81,106.39 161.19,106.39 167.6,128.74" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="136.74,159.6 114.39,153.19 114.39,190.81 136.74,184.4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="167.6,215.26 161.19,237.61 198.81,237.61 192.4,215.26" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<polygon points="223.26,184.4 245.61,190.81 245.61,153.19 223.26,159.6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<circle cx="180" cy="172" r="12" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<text x="180" y="38.5" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">A</text>
+<text x="64.39" y="105.25" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">B</text>
+<text x="64.39" y="238.75" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">C</text>
+<text x="180" y="305.5" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">A</text>
+<text x="295.61" y="238.75" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">B</text>
+<text x="295.61" y="105.25" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">C</text>
+<text x="180" y="345" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">estátor: 6 polos (3 fases); rotor: 4 polos</text>
+</svg>

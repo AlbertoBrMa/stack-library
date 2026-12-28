@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="60" y="30" width="300" height="180" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue-bg, #e8f0f7)" stroke-width="1.5"/>
+<circle cx="75" cy="45" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="45" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="75" cy="75" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="75" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="75" cy="105" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="105" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="75" cy="135" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="135" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="75" cy="165" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="165" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="75" cy="195" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="195" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="45" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="45" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="75" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="75" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="105" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="105" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="135" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="135" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="165" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="165" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="195" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="195" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="45" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="45" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="75" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="75" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="105" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="105" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="135" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="135" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="165" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="165" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="195" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="195" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="45" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="45" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="75" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="75" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="105" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="105" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="135" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="135" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="165" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="165" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="195" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="195" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="45" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="45" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="75" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="75" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="105" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="105" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="135" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="135" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="165" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="165" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="195" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="195" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="45" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="45" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="75" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="75" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="105" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="105" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="135" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="135" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="165" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="165" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="195" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="195" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="45" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="45" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="75" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="75" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="105" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="105" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="135" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="135" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="165" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="165" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="195" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="195" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="45" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="45" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="75" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="75" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="105" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="105" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="135" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="135" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="165" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="165" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="195" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="195" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="45" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="45" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="75" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="75" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="105" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="105" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="135" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="135" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="165" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="165" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="195" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="195" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="45" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="45" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="75" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="75" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="105" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="105" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="135" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="135" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="165" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="165" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="195" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="195" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<polyline points="210,10 210,230" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="225,170 225,88" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="225,80 229.5,89 220.5,89" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="232" y="87" width="16.5" height="22" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="236" y="98" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">I</text>
+<polyline points="210,120 292,120" fill="none" stroke="var(--yel, #b8890b)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,120 291,124.5 291,115.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<rect x="266" y="139" width="84.5" height="22" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="270" y="150" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">F = B·I·l</text>
+<text x="380" y="60" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">B sale del papel</text>
+<text x="380" y="84" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">l: longitud dentro del campo</text>
+<text x="380" y="104" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">la fuerza es perpendicular</text>
+<text x="380" y="122" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">al cable y al campo</text>
+<rect x="60" y="290" width="300" height="200" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue-bg, #e8f0f7)" stroke-width="1.5"/>
+<circle cx="75" cy="305" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="305" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="75" cy="335" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="335" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="75" cy="365" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="365" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="75" cy="395" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="395" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="75" cy="425" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="425" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="75" cy="455" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="75" cy="455" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="305" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="305" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="335" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="335" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="365" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="365" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="395" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="395" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="425" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="425" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="105" cy="455" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="105" cy="455" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="305" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="305" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="335" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="335" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="365" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="365" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="395" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="395" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="425" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="425" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="135" cy="455" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="135" cy="455" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="305" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="305" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="335" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="335" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="365" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="365" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="395" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="395" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="425" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="425" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="165" cy="455" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="165" cy="455" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="305" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="305" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="335" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="335" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="365" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="365" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="395" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="395" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="425" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="425" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="195" cy="455" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="195" cy="455" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="305" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="305" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="335" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="335" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="365" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="365" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="395" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="395" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="425" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="425" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="225" cy="455" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="225" cy="455" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="305" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="305" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="335" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="335" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="365" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="365" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="395" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="395" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="425" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="425" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="255" cy="455" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="255" cy="455" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="305" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="305" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="335" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="335" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="365" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="365" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="395" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="395" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="425" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="425" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="285" cy="455" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285" cy="455" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="305" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="305" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="335" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="335" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="365" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="365" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="395" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="395" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="425" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="425" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="315" cy="455" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="315" cy="455" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="305" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="305" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="335" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="335" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="365" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="365" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="395" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="395" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="425" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="425" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="345" cy="455" r="5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="345" cy="455" r="1.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<polyline points="40,300 380,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="40,480 380,480" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="40,300 40,360" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="360" width="16" height="60" rx="2" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="40,420 40,480" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20" y="390" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">R</text>
+<polyline points="250,292 250,488" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="262,370 322,370" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="330,370 321,374.5 321,365.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="296" y="384" width="16.5" height="22" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="300" y="395" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">v</text>
+<polyline points="240,340 240,412" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,420 235.5,411 244.5,411" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="217.5" y="369" width="16.5" height="22" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="230" y="380" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">i</text>
+<polyline points="250,450 188,450" fill="none" stroke="var(--yel, #b8890b)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,450 189,445.5 189,454.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<rect x="111.5" y="439" width="67.5" height="22" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="175" y="450" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--yel, #b8890b)">F frena</text>
+<text x="400" y="340" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">e = B·l·v</text>
+<text x="400" y="364" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">la barra empujada genera tensión;</text>
+<text x="400" y="382" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">su corriente crea una fuerza</text>
+<text x="400" y="400" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">que se opone al movimiento (Lenz)</text>
+</svg>

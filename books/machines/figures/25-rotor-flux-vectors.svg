@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 450" width="620" height="450" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="130,230 542,230" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="550,230 541,234.5 541,225.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="564" y="230" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">d</text>
+<polyline points="130,230 130,28" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="130,20 134.5,29 125.5,29" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="130" y="6" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">q</text>
+<polyline points="206.38,42.28 206.38,230" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="206.38,42.28 130,42.28" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="130,230 416.5,230" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="424.5,230 415.5,234.5 415.5,225.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="314.5" y="216" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">ψr = 0,961 V·s</text>
+<polyline points="130,230 198.38,230" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="206.38,230 197.38,234.5 197.38,225.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="214.38" y="220" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)"></text>
+<polyline points="130,230 130,50.28" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="130,42.28 134.5,51.28 125.5,51.28" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="138" y="32.28" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)"></text>
+<polyline points="130,230 203.36,49.69" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="206.38,42.28 207.16,52.31 198.82,48.92" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="214.38" y="32.28" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">is = 10,67 A</text>
+<polyline points="130,230 130,404.4" fill="none" stroke="var(--mute, #5b626c)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="130,412.4 125.5,403.4 134.5,403.4" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="140" y="406.4" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">ir' = 9,60 A</text>
+<text x="200.38" y="248" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">isd = 4,02 A (magnetiza)</text>
+<text x="12" y="64.28" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">isq = 9,88 A</text>
+<text x="12" y="80.28" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">(da par)</text>
+<path d="M 176.0 230.0 A 46 46 0 0 0 147.3 187.4" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round"/>
+<text x="214" y="208" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">67,9°</text>
+<text x="330" y="300" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">ejes d y q: ωe = 314 rad/s</text>
+<text x="330" y="320" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">rotor: p·ωm = 303 rad/s</text>
+<text x="330" y="340" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">deslizamiento: ωsl = 11,0 rad/s</text>
+<text x="330" y="360" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">ir' compensa la isq del estátor</text>
+</svg>

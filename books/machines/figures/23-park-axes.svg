@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600" height="480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="219.5,270 522,270" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="530,270 521,274.5 521,265.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="542" y="270" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">α</text>
+<polyline points="300,350.5 300,48" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,40 304.5,49 295.5,49" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="300" y="28" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">β</text>
+<polyline points="234.06,316.17 481.85,142.67" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="488.4,138.08 483.61,146.93 478.45,139.55" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="498.23" y="131.19" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-style="italic">d</text>
+<polyline points="346.17,335.94 172.67,88.15" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="168.08,81.6 176.93,86.39 169.55,91.55" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="161.19" y="71.77" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-style="italic">q</text>
+<polyline points="300,270 201.34,129.11" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="196.76,122.55 205.6,127.34 198.23,132.51" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="186.76" y="136.55" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">i = 2 A</text>
+<polyline points="196.76,122.55 196.76,270" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="196.76,122.55 300,122.55" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="196.76" y="286" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">iα = −1,15 A</text>
+<text x="308" y="110.55" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">iβ = 1,64 A</text>
+<polyline points="370,270 369.91,266.44 369.64,262.89 369.19,259.35 368.55,255.84 367.74,252.37 366.76,248.95 365.6,245.58 364.28,242.27 362.78,239.04 361.12,235.89 359.31,232.82 361.76,236.52" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="357.34,229.85 366.06,234.86 358.56,239.84" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="382.02" y="244.14" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-style="italic">θ</text>
+<text x="20" y="445" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">d y q giran con el rotor a ω; sobre ellos, id = 0 e iq = 2 A, constantes</text>
+</svg>

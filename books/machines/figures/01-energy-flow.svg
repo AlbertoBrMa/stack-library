@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="40" width="170" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="95" y="67" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Energía eléctrica</text>
+<text x="95" y="84" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4586 W desde la red</text>
+<rect x="245" y="40" width="170" height="70" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="330" y="59" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Campo magnético</text>
+<text x="330" y="76" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">en el entrehierro</text>
+<text x="330" y="92" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4347 W lo cruzan</text>
+<rect x="480" y="40" width="170" height="70" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="565" y="67" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Energía mecánica</text>
+<text x="565" y="84" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4134 W en el eje</text>
+<polyline points="180,75 237,75" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="245,75 236,79.5 236,70.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="415,75 472,75" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="480,75 471,79.5 471,70.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="10" y="200" width="170" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="95" y="222" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Cobre del estátor</text>
+<text x="95" y="239" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">239 W</text>
+<rect x="245" y="200" width="170" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="330" y="222" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Cobre del rotor</text>
+<text x="330" y="239" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">152 W</text>
+<rect x="480" y="200" width="170" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="565" y="222" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">Rozamiento y aire</text>
+<text x="565" y="239" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">60 W</text>
+<polyline points="95,110 95,192" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="95,200 90.5,191 99.5,191" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="330,110 330,192" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="330,200 325.5,191 334.5,191" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="565,110 565,192" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="565,200 560.5,191 569.5,191" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="212" y="150" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pérdidas: se convierten en calor</text>
+<text x="330" y="285" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">rendimiento: 4134 / 4586 = 90,2 %</text>
+</svg>
