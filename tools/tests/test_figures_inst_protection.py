@@ -70,6 +70,12 @@ def test_toy_limiter_reproduces_chapter_15() -> None:
     assert let_through(prospective) == pytest.approx(178135, rel=0.01)
 
 
+def test_extinguished_arc_leaves_a_quiet_current_with_a_coarse_step() -> None:
+    for step in (1e-6, 5e-6):
+        tail = [abs(i) for t, i in fault_current(Fault(), ArcBreaker(), step=step) if t > 0.006]
+        assert max(tail) < 1.0
+
+
 def test_surges_and_varistor_of_chapter_18() -> None:
     assert surge_8_20(3 * 3.9e-6, 5000) == pytest.approx(5000)
     assert surge_8_20(0, 5000) == 0.0

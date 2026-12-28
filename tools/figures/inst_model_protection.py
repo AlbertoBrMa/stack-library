@@ -154,8 +154,14 @@ class ArcBreaker:
     u_arc: float = 500.0
 
     def voltage(self, t: float, i: float) -> float:
-        rise = min(1.0, max(0.0, (t - self.t_open) / self.ramp))
-        return self.u_arc * rise * math.tanh(i)
+        return self.u_arc * self._rise(t) * math.tanh(i)
+
+    def slope(self, t: float, i: float) -> float:
+        """d(voltage)/di en V/A: lo usa el paso semiimplícito de `fault_current`."""
+        return self.u_arc * self._rise(t) * (1.0 - math.tanh(i) ** 2)
+
+    def _rise(self, t: float) -> float:
+        return min(1.0, max(0.0, (t - self.t_open) / self.ramp))
 
 
 @dataclass(frozen=True)
@@ -178,10 +184,13 @@ def fault_current(fault: Fault, breaker: ArcBreaker | None, *, end: float = 0.01
     r, ind = fault.rl
     w, amplitude = 2 * math.pi * F_HZ, U_PHASE * math.sqrt(2)
     i, out = 0.0, [(0.0, 0.0)]
+    # El arco es rígido cerca de i = 0 (u_arc/L·step >> 2): con Euler explícito la corriente
+    # oscilaría de forma caótica y el dibujo dependería de la libm. Se linealiza el arco y se
+    # trata de forma implícita, que es estable con cualquier paso.
     for k in range(1, round(end / step) + 1):
         t = k * step
-        arc = breaker.voltage(t, i) if breaker else 0.0
-        i += step * (amplitude * math.cos(w * t) - r * i - arc) / ind
+        arc, g = (breaker.voltage(t, i), breaker.slope(t, i)) if breaker else (0.0, 0.0)
+        i += step * (amplitude * math.cos(w * t) - r * i - arc) / (ind + step * g)
         out.append((t, i))
     return out
 
