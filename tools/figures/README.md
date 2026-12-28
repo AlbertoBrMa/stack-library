@@ -88,6 +88,18 @@ Todo lo comparte `style.py`:
 - `dsa_graphs`: cuadrículas con rótulos para laberintos y A* (`cell_grid`, `cell_center`).
 - `dsa_tech`: tablas de programación dinámica (`dp_table`), el grafo de edición de Myers (`edit_graph`, `myers_levels`, `frontier`, `myers_path`) y `skip_list`.
 
+### Módulos de *Máquinas eléctricas y accionamientos*
+
+- `geometry`: `direction` (vector unitario de un ángulo), `polar` (punto a una distancia y un ángulo, con el ángulo matemático y el eje y del SVG hacia abajo) y `rotated` (punto de unos ejes girados: a lo largo y de través).
+- `arrows`: `labelled_arrow` (flecha con el rótulo donde se le diga; no dibuja las de menos de 1 px) y `axis_arrow` (eje o vector desde un centro con un ángulo, con `back` y sin punta si hace falta), con su aspecto en `Look` y `Anchor`.
+- `phasor`: diagramas fasoriales con `Phasor` (fasores encadenados con `tail`; rótulo junto a la punta, con `label_angle`, o desplazado del punto medio, con `label_at`), `PhasorFrame`, `to_px`, `draw_phasors`, `angle_arc` y `reference_axis`.
+- `mach_magnetic`: núcleo en U con armadura (`UCore`, `draw_core`), bobina en corte (`coil`), `flux_path`, `gap_mark`, `force_arrow`, `turn_lines` (rayas de espiras en coordenadas de la bobina), los tonos `CORE` y `COIL`, y el modelo `Electromagnet` de los capítulos 3 y 5. Un test lo compara con los números de los capítulos.
+- `mach_transformer`: núcleo de dos o tres columnas (`core`, que devuelve los centros; lanza `CoreLegsError`) y `winding`.
+- `mach_induction`: el motor de inducción de referencia (`InductionMotor`, única fuente del modelo, con `at_frequency` para tensión y frecuencia variables; lanza `SlipError` con s = 0), `vector_diagram` con `Arrow` y `tip`, `radial_coil` y `slip_ticks`.
+- `mach_sync`: corte de una máquina de reluctancia conmutada (`salient_section` con `Section`).
+- `mach_drives`: `torque` y `torque_curve` (delegan en `InductionMotor`), `vector`, `axes_pair`, `hexagon` y `svpwm_duties`.
+- `mach_foc`: `adder` (el `summer_body` de `sig_control` con «+» y dos signos), `axis`, `space_vector` y el PMSM de referencia (`Pmsm`, `PmsmState` inmutable y `pmsm_step`, que devuelve el estado nuevo).
+
 Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
 
 ### schemdraw

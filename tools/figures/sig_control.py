@@ -1,6 +1,7 @@
 """Lazos de control en bloques, para las figuras.
 
-`summer` dibuja el círculo de un sumador con el signo de cada entrada. `feedback_loop` dibuja el
+`summer` dibuja el círculo de un sumador con el signo de cada entrada (`summer_body`, solo el
+círculo y su símbolo, para quien pone los signos a su manera). `feedback_loop` dibuja el
 lazo completo de los capítulos de control: consigna, sumador, controlador, planta, una
 perturbación que se suma a la salida de la planta (opcional) y el sensor en la rama de vuelta.
 La planta térmica simulada y su PID están en `sig_plants`.
@@ -11,9 +12,10 @@ from dataclasses import dataclass, field
 
 from figures.blocks import BlockDiagram, Box
 from figures.style import BG, FONT_SIZE, INK, PLAIN, Tone
-from figures.svg import Point
+from figures.svg import Canvas, Point, TextStyle
 
 SUMMER_RADIUS = 14
+SIGMA = "\N{GREEK CAPITAL LETTER SIGMA}"
 BOX_H = 58
 ROW_Y = 96
 SIDE = {"left": (-1, 0), "right": (1, 0), "top": (0, -1), "bottom": (0, 1)}
@@ -28,10 +30,16 @@ class Stage:
     tone: Tone = PLAIN
 
 
+def summer_body(c: Canvas, center: Point, symbol: str = SIGMA) -> None:
+    """Círculo del sumador con su símbolo en el centro (Σ, o + en otros libros), sin los signos."""
+    x, y = center
+    c.circle(x, y, SUMMER_RADIUS, fill=BG, stroke=INK)
+    c.text(x, y, symbol, TextStyle(size=FONT_SIZE, color=INK))
+
+
 def summer(d: BlockDiagram, x: float, y: float, signs: dict[str, str]) -> None:
     """Sumador centrado en (x, y); `signs` da el signo de la entrada de cada lado."""
-    d.canvas.circle(x, y, SUMMER_RADIUS, fill=BG, stroke=INK)
-    d.label(x, y, "\N{GREEK CAPITAL LETTER SIGMA}", size=FONT_SIZE, color=INK)
+    summer_body(d.canvas, (x, y))
     for side, sign in signs.items():
         dx, dy = SIDE[side]
         # El signo va junto a la entrada, desplazado hacia la esquina para no tapar la flecha.
@@ -107,4 +115,13 @@ def feedback_loop(
     return d.svg()
 
 
-__all__ = ["LoopLabels", "Stage", "feedback_loop", "summer", "summer_point"]
+__all__ = [
+    "SIGMA",
+    "SUMMER_RADIUS",
+    "LoopLabels",
+    "Stage",
+    "feedback_loop",
+    "summer",
+    "summer_body",
+    "summer_point",
+]

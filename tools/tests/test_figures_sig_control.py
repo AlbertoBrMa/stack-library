@@ -6,8 +6,10 @@ from figures.sig_control import (
     Stage,
     feedback_loop,
     summer,
+    summer_body,
     summer_point,
 )
+from figures.svg import Canvas
 
 SVG = "{http://www.w3.org/2000/svg}"
 
@@ -24,6 +26,13 @@ def test_summer_draws_sigma_and_signs() -> None:
     assert "\N{GREEK CAPITAL LETTER SIGMA}" in found
     assert "+" in found
     assert "\N{MINUS SIGN}" in found
+
+
+def test_summer_body_draws_the_circle_and_the_given_symbol_only() -> None:
+    c = Canvas(100, 100)
+    summer_body(c, (50, 50), "+")
+    assert texts(c.render()) == ["+"]
+    assert c.render().count("<circle") == 1
 
 
 def test_summer_point_is_on_the_circle_edge() -> None:
