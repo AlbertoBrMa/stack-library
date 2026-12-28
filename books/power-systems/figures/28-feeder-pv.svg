@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" width="640" height="540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="285" y="10" width="30" height="30" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="285,17.5 292.5,10" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="292.5,40 315,17.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="285,25 300,10" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,40 315,25" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="285,32.5 307.5,10" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="307.5,40 315,32.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="323" y="25" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">red de 132 kV</text>
+<polyline points="300,40 300,52" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="300" cy="65" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="300" cy="79.3" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="321" y="72.15" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">132/20 kV, 40 MVA</text>
+<polyline points="300,92.3 300,116.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,116.3 340,116.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="252" y="116.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B0</text>
+<text x="352" y="130.3" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tomas en 132 kV: ±10 × 1 %; R1 a la salida</text>
+<polyline points="300,116.3 300,174.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,174.3 340,174.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="252" y="174.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B1</text>
+<polyline points="328,174.3 328,196.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="328,204.3 323.5,195.3 332.5,195.3" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,174.3 300,232.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,232.3 340,232.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="252" y="232.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B2</text>
+<polyline points="328,232.3 328,254.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="328,262.3 323.5,253.3 332.5,253.3" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,232.3 300,290.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,290.3 340,290.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="252" y="290.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B3</text>
+<polyline points="328,290.3 328,312.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="328,320.3 323.5,311.3 332.5,311.3" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="272,290.3 272,298.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="257" y="298.3" width="30" height="30" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="257,328.3 287,298.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260.75,305.8 268.25,305.8" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260.75,308.8 268.25,308.8" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="272,320.8 272.47,319.84 272.94,319.03 273.41,318.49 273.88,318.3 274.34,318.49 274.81,319.03 275.28,319.84 275.75,320.8 276.22,321.76 276.69,322.57 277.16,323.11 277.62,323.3 278.09,323.11 278.56,322.57 279.03,321.76 279.5,320.8" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="252" y="313.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">FV en B3 (etapa 4)</text>
+<text x="352" y="304.3" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">R2 a la salida hacia B4</text>
+<polyline points="300,290.3 300,348.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,348.3 340,348.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="252" y="348.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B4</text>
+<polyline points="328,348.3 328,370.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="328,378.3 323.5,369.3 332.5,369.3" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,348.3 300,406.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,406.3 340,406.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="252" y="406.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B5</text>
+<polyline points="328,406.3 328,428.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="328,436.3 323.5,427.3 332.5,427.3" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,406.3 300,464.3" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,464.3 340,464.3" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="252" y="464.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B6</text>
+<polyline points="328,464.3 328,486.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="328,494.3 323.5,485.3 332.5,485.3" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="272,464.3 272,472.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="257" y="472.3" width="30" height="30" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="257,502.3 287,472.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260.75,479.8 268.25,479.8" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260.75,482.8 268.25,482.8" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="272,494.8 272.47,493.84 272.94,493.03 273.41,492.49 273.88,492.3 274.34,492.49 274.81,493.03 275.28,493.84 275.75,494.8 276.22,495.76 276.69,496.57 277.16,497.11 277.62,497.3 278.09,497.11 278.56,496.57 279.03,495.76 279.5,494.8" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="252" y="487.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">FV en B6: P y Q = −0,3·P</text>
+<text x="352" y="478.3" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">punto de conexión: ΔV ≤ 3 % y U ≤ 1,07</text>
+</svg>

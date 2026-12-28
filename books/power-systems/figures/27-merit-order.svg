@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,320 600,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="320" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="80,232.5 600,232.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="232.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<polyline points="80,145 600,145" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="145" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">20</text>
+<polyline points="80,101.25 600,101.25" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="101.25" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">25</text>
+<polyline points="80,57.5 600,57.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="57.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">30</text>
+<polyline points="80,320 80,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="166.67,320 166.67,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="166.67" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">200</text>
+<polyline points="253.33,320 253.33,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="253.33" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">400</text>
+<polyline points="340,320 340,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">600</text>
+<polyline points="426.67,320 426.67,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="426.67" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">800</text>
+<polyline points="513.33,320 513.33,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="513.33" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1000</text>
+<polyline points="600,320 600,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1200</text>
+<polyline points="80,40 80,320 600,320" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="356" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">potencia acumulada de las ofertas (MW)</text>
+<text x="80" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">precio de la oferta (€/MWh)</text>
+<polyline points="80,320 101.67,320 101.67,320 145,320 145,320 188.33,320 188.33,126.62 192.67,126.62 192.67,124.88 197,124.88 197,123.12 201.33,123.12 201.33,121.38 205.67,121.38 205.67,119.63 210,119.63 210,117.87 214.33,117.87 214.33,116.12 218.67,116.12 218.67,114.38 223,114.38 223,112.8 227.33,112.8 227.33,112.62 231.67,112.62 231.67,111.4 236,111.4 236,110.88 240.33,110.88 240.33,110 244.67,110 244.67,109.12 249,109.12 249,108.6 253.33,108.6 253.33,107.38 257.67,107.38 257.67,107.2 262,107.2 262,105.8 266.33,105.8 266.33,105.62 270.67,105.62 270.67,104.4 275,104.4 275,103.88 279.33,103.88 279.33,103 283.67,103 283.67,102.13 288,102.13 288,101.6 292.33,101.6 292.33,100.37 296.67,100.37 296.67,100.2 301,100.2 301,98.8 305.33,98.8 305.33,98.62 309.67,98.62 309.67,98.45 314,98.45 314,97.4 318.33,97.4 318.33,96.88 322.67,96.88 322.67,96.35 327,96.35 327,96 331.33,96 331.33,95.12 335.67,95.12 335.67,94.6 340,94.6 340,94.25 344.33,94.25 344.33,93.38 348.67,93.38 348.67,93.2 353,93.2 353,92.15 357.33,92.15 357.33,91.8 361.67,91.8 361.67,91.62 366,91.62 366,90.4 370.33,90.4 370.33,90.05 374.67,90.05 374.67,89.88 379,89.88 379,89 383.33,89 383.33,88.12 387.67,88.12 387.67,87.95 392,87.95 392,87.6 396.33,87.6 396.33,86.38 400.67,86.38 400.67,86.2 405,86.2 405,85.85 409.33,85.85 409.33,84.8 413.67,84.8 413.67,84.63 418,84.63 418,83.75 422.33,83.75 422.33,83.4 426.67,83.4 426.67,82.87" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="426.67,83.4 426.67,82.87 431,82.87 431,82 435.33,82 435.33,81.65 439.67,81.65 439.67,81.12 444,81.12 444,80.6 448.33,80.6 448.33,79.55 452.67,79.55 452.67,79.38 457,79.38 457,79.2 461.33,79.2 461.33,77.8 465.67,77.8 465.67,77.62 470,77.62 470,77.45 474.33,77.45 474.33,76.4 478.67,76.4 478.67,75.88 483,75.88 483,75.35 487.33,75.35 487.33,75 491.67,75 491.67,74.12 496,74.12 496,73.6 500.33,73.6 500.33,73.25 504.67,73.25 504.67,72.38 509,72.38 509,72.2 513.33,72.2 513.33,71.15 517.67,71.15 517.67,70.8 522,70.8 522,70.62 526.33,70.62 526.33,69.4 530.67,69.4 530.67,69.05 535,69.05 535,68.87 539.33,68.87 539.33,68 543.67,68 543.67,67.13 548,67.13 548,66.95 552.33,66.95 552.33,66.6 556.67,66.6 556.67,65.37 561,65.37 561,65.2 565.33,65.2 565.33,64.85 569.67,64.85 569.67,63.62 574,63.62 574,62.75 578.33,62.75 578.33,61.88 582.67,61.88 582.67,60.65 587,60.65 587,60.12 591.33,60.12 591.33,58.55 595.67,58.55 595.67,58.38 600,58.38" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="426.67,320 426.67,40" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,83.4 426.67,83.4" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="426.67" cy="83.4" r="4" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<rect x="90.67" y="280.38" width="242.64" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="93.67" y="289.38" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">mínimos técnicos: 250 MW a 0 €/MWh</text>
+<rect x="212" y="179.75" width="291.36" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="215" y="188.75" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">ofertas casadas: cobran todas 27,04 €/MWh</text>
+<rect x="433" y="241" width="110.4" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="436" y="250" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">demanda: 800 MW</text>
+<rect x="307.33" y="52" width="200.88" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="310.33" y="61" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">precio marginal: 27,04 €/MWh</text>
+<rect x="225" y="127.25" width="152.16" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="228" y="136.25" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">λ del despacho: 27,08</text>
+</svg>

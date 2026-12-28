@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 350" width="560" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="190" cy="175" r="15.21" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="220.42" cy="175" r="15.21" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="205.21" cy="148.66" r="15.21" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="174.79" cy="148.66" r="15.21" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="159.58" cy="175" r="15.21" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="174.79" cy="201.34" r="15.21" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="205.21" cy="201.34" r="15.21" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="250.84" cy="175" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="242.69" cy="144.58" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="220.42" cy="122.31" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="190" cy="114.16" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="159.58" cy="122.31" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="137.31" cy="144.58" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="129.16" cy="175" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="137.31" cy="205.42" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="159.58" cy="227.69" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="190" cy="235.84" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="220.42" cy="227.69" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="242.69" cy="205.42" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="279.87" cy="159.15" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="269.03" cy="129.37" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="248.66" cy="105.09" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="221.21" cy="89.24" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="190" cy="83.74" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="158.79" cy="89.24" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="131.34" cy="105.09" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="110.97" cy="129.37" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="100.13" cy="159.15" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="100.13" cy="190.85" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="110.97" cy="220.63" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="131.34" cy="244.91" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="158.79" cy="260.76" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="190" cy="266.26" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="221.21" cy="260.76" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="248.66" cy="244.91" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="269.03" cy="220.63" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="279.87" cy="190.85" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="311.68" cy="175" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="307.53" cy="143.51" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="295.38" cy="114.16" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="276.04" cy="88.96" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="250.84" cy="69.62" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="221.49" cy="57.47" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="190" cy="53.32" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="158.51" cy="57.47" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="129.16" cy="69.62" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="103.96" cy="88.96" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="84.62" cy="114.16" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="72.47" cy="143.51" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="68.32" cy="175" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="72.47" cy="206.49" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="84.62" cy="235.84" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="103.96" cy="261.04" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="129.16" cy="280.38" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="158.51" cy="292.53" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="190" cy="296.68" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="221.49" cy="292.53" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="250.84" cy="280.38" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="276.04" cy="261.04" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="295.38" cy="235.84" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="307.53" cy="206.49" r="15.21" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="190" cy="175" r="136.89" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="300.88,175 300.46,184.66 299.2,194.25 297.1,203.7 294.19,212.92 290.49,221.86 286.02,230.44 280.83,238.6 274.94,246.27 268.4,253.4 261.27,259.94 253.6,265.83 245.44,271.02 236.86,275.49 227.92,279.19 218.7,282.1 209.25,284.2 199.66,285.46 190,285.88 180.34,285.46 170.75,284.2 161.3,282.1 152.08,279.19 143.14,275.49 134.56,271.02 126.4,265.83 118.73,259.94 111.6,253.4 105.06,246.27 99.17,238.6 93.98,230.44 89.51,221.86 85.81,212.92 82.9,203.7 80.8,194.25 79.54,184.66 79.12,175 79.54,165.34 80.8,155.75 82.9,146.3 85.81,137.08 89.51,128.14 93.98,119.56 99.17,111.4 105.06,103.73 111.6,96.6 118.73,90.06 126.4,84.17 134.56,78.98 143.14,74.51 152.08,70.81 161.3,67.9 170.75,65.8 180.34,64.54 190,64.12 199.66,64.54 209.25,65.8 218.7,67.9 227.92,70.81 236.86,74.51 245.44,78.98 253.6,84.17 261.27,90.06 268.4,96.6 274.94,103.73 280.83,111.4 286.02,119.56 290.49,128.14 294.19,137.08 297.1,146.3 299.2,155.75 300.46,165.34 300.88,175" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="190,175 310.13,109.37" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="356.89" y="70" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">7 hilos de acero (gris): el alma</text>
+<text x="356.89" y="96" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">54 hilos de aluminio (azul):</text>
+<text x="356.89" y="122" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">12 + 18 + 24, de 3,38 mm</text>
+<text x="356.89" y="174" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">radio exterior: 15,21 mm</text>
+<text x="356.89" y="200" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">RMG (discontinua): 12,32 mm</text>
+<text x="356.89" y="226" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">= 0,81 veces el radio</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 225" width="640" height="225" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="70,70 200,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,70 70,98" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,132 70,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="64" y="98" width="12" height="34" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="58" y="115" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">KG·X''d</text>
+<polyline points="59,160 81,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="63,164 77,164" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="67,168 73,168" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="30" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">generador</text>
+<text x="70" y="46" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(sin fuente)</text>
+<rect x="200" y="40" width="200" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="62" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">líneas y transformadores</text>
+<text x="300" y="82" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(transformadores: KT·ZT)</text>
+<text x="250" y="140" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cargas</text>
+<polyline points="229.12,146 270.88,134" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="140" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capacidades</text>
+<polyline points="311.72,146 388.28,134" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="400,70 470,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470,48 470,92" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="36" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">k</text>
+<polyline points="470,70 530,70" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="478,58 514,58" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="522,58 513,62.5 513,53.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="500" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">Ik''</text>
+<polyline points="537.7,82 531.4,89.7 536.3,89.7 530,96" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="530,96 531.5,90 535.5,92.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="530,70 530,100" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="530" cy="114" r="14" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="530" y="107.7" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">+</text>
+<text x="530" y="120.3" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−</text>
+<text x="552" y="114" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">c·Un/√3</text>
+<polyline points="530,128 530,138" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="519,138 541,138" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="523,142 537,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="527,146 533,146" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20" y="190" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Una sola fuente, en el punto de falta: c = 1,10 (máximo) o 1,00 (mínimo).</text>
+<text x="20" y="210" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Las cargas y las capacidades de las líneas (en directa e inversa) se desprecian.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 235" width="660" height="235" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="82.5" y="18" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">directa</text>
+<polyline points="82.5,105 90.14,148.33" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="91.53,156.21 85.54,148.13 94.4,146.57" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="93.61" y="168.03" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">a</text>
+<polyline points="82.5,105 41.15,89.95" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="33.64,87.21 43.63,86.06 40.55,94.52" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="22.36" y="83.11" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--yel, #b8890b)">b</text>
+<polyline points="82.5,105 116.21,76.72" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="122.33,71.58 118.33,80.81 112.55,73.91" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="131.53" y="63.86" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">c</text>
+<circle cx="82.5" cy="105" r="2.5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<text x="247.5" y="18" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">inversa</text>
+<polyline points="247.5,105 255.14,148.33" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="256.53,156.21 250.54,148.13 259.4,146.57" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="258.61" y="168.03" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">a</text>
+<polyline points="247.5,105 281.21,76.72" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="287.33,71.58 283.33,80.81 277.55,73.91" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="296.53" y="63.86" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">b</text>
+<polyline points="247.5,105 206.15,89.95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="198.64,87.21 208.63,86.06 205.55,94.52" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="187.36" y="83.11" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">c</text>
+<circle cx="247.5" cy="105" r="2.5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<text x="412.5" y="18" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">homopolar</text>
+<polyline points="412.5,105 420.14,148.33" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="421.53,156.21 415.54,148.13 424.4,146.57" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="423.61" y="168.03" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">a = b = c</text>
+<circle cx="412.5" cy="105" r="2.5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<text x="577.5" y="18" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">suma</text>
+<polyline points="577.5,105 587.85,163.69" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="589.24,171.57 583.24,163.49 592.11,161.93" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="591.32" y="183.39" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">a</text>
+<circle cx="577.5" cy="105" r="2.5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<text x="577.5" y="198" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">b = c = 0</text>
+<text x="330" y="224" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 kA por terna (a: azul, b: amarillo, c: negro); la suma, a otra escala</text>
+</svg>

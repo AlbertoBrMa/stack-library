@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 350" width="560" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="22" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">π nominal</text>
+<circle cx="90" cy="70" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Vs</text>
+<circle cx="470" cy="70" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="470" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Vr</text>
+<polyline points="94,70 120,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="440,70 466,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,70 245,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315,70 440,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="245" y="59" width="70" height="22" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="280" y="49" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z = z·l</text>
+<polyline points="120,70 120,93" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,137 120,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="110" y="93" width="20" height="44" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="109,160 131,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="113,164 127,164" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="117,168 123,168" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="138" y="115" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Y/2</text>
+<polyline points="440,70 440,93" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="440,137 440,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="430" y="93" width="20" height="44" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="429,160 451,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="433,164 447,164" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="437,168 443,168" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="422" y="115" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">Y/2</text>
+<text x="20" y="192" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">π equivalente (línea larga)</text>
+<circle cx="90" cy="240" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="224" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Vs</text>
+<circle cx="470" cy="240" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="470" y="224" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Vr</text>
+<polyline points="94,240 120,240" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="440,240 466,240" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,240 245,240" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315,240 440,240" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="245" y="229" width="70" height="22" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="280" y="219" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z' = Zc·senh(γl)</text>
+<polyline points="120,240 120,263" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,307 120,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="110" y="263" width="20" height="44" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="109,330 131,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="113,334 127,334" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="117,338 123,338" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="138" y="285" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Y'/2</text>
+<polyline points="440,240 440,263" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="440,307 440,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="430" y="263" width="20" height="44" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="429,330 451,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="433,334 447,334" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="437,338 443,338" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="422" y="285" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">Y'/2</text>
+<text x="540" y="192" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">Y'/2 = tanh(γl/2) / Zc</text>
+</svg>

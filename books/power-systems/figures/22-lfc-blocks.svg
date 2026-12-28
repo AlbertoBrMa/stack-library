@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 270" width="660" height="270" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="90" cy="90" r="14" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="90" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Σ</text>
+<text x="68" y="78" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+<text x="102" y="68" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">−</text>
+<polyline points="90,22 90,68" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90,76 85.5,67 94.5,67" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="98" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ΔPcarga</text>
+<rect x="170" y="60" width="190" height="60" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="265" y="82" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">sistema</text>
+<text x="265" y="99" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 / (2H·s + D)</text>
+<polyline points="104,90 162,90" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="170,90 161,94.5 161,85.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="360,90 642,90" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="650,90 641,94.5 641,85.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="640" y="74" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">Δf</text>
+<circle cx="560" cy="90" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<rect x="470" y="174" width="110" height="52" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="525" y="192" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">estatismo</text>
+<text x="525" y="209" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−1/R</text>
+<polyline points="560,90 560,166" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="560,174 555.5,165 564.5,165" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<circle cx="400" cy="200" r="14" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="400" y="200" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Σ</text>
+<text x="422" y="188" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+<text x="412" y="178" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+<polyline points="470,200 422,200" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="414,200 423,195.5 423,204.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="400,140 400,178" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="400,186 395.5,177 404.5,177" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="408" y="136" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ΔPref (secundaria)</text>
+<rect x="150" y="164" width="210" height="72" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="255" y="184" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">regulador y turbina</text>
+<text x="255" y="201" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(1 + F·Trh·s) /</text>
+<text x="255" y="217" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(1 + Tg·s)(1 + Tch·s)(1 + Trh·s)</text>
+<polyline points="386,200 368,200" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,200 369,195.5 369,204.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="150,200 90,200 90,112" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90,104 94.5,113 85.5,113" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="82" y="160" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">ΔPm</text>
+<text x="68" y="112" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+</svg>

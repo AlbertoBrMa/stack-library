@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="420" y="10" width="170" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="505" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">flujo de cargas</text>
+<text x="505" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pandapower o el capítulo 12</text>
+<rect x="20" y="110" width="170" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="105" y="126" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">leer</text>
+<text x="105" y="143" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">texto → diccionario</text>
+<text x="105" y="159" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de la red (p.u.)</text>
+<rect x="220" y="110" width="170" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="305" y="126" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">admitancias</text>
+<text x="305" y="143" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Ybus de 9 × 9</text>
+<text x="305" y="159" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">con líneas fuera</text>
+<rect x="420" y="110" width="170" height="64" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="505" y="126" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">maquinas</text>
+<text x="505" y="143" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">E' y Pm de cada</text>
+<text x="505" y="159" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">generador</text>
+<rect x="420" y="230" width="170" height="64" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="505" y="246" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">reducir</text>
+<text x="505" y="263" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">3 matrices de 3 × 3:</text>
+<text x="505" y="279" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">antes, durante, después</text>
+<rect x="220" y="230" width="170" height="64" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="305" y="246" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">simular</text>
+<text x="305" y="263" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">RK4 con el paso</text>
+<text x="305" y="279" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">partido en el despeje</text>
+<rect x="20" y="230" width="170" height="64" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="105" y="246" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">tiempo_critico</text>
+<text x="105" y="263" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">bisección sobre</text>
+<text x="105" y="279" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">«¿estable?»</text>
+<polyline points="190,142 212,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,142 211,146.5 211,137.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="390,142 412,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="420,142 411,146.5 411,137.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="505,174 505,222" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="505,230 500.5,221 509.5,221" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="420,262 398,262" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390,262 399,257.5 399,266.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="220,262 198,262" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190,262 199,257.5 199,266.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="505,66 505,102" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="505,110 500.5,101 509.5,101" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="590,38 612,38 612,262 598,262" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="590,262 599,257.5 599,266.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="606" y="202" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">V</text>
+</svg>

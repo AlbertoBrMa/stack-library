@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 524 368" width="524" height="368" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="122" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">θ</text>
+<text x="122" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N1</text>
+<text x="146" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">θ</text>
+<text x="146" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N2</text>
+<text x="170" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">θ</text>
+<text x="170" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N3</text>
+<text x="194" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">θ</text>
+<text x="194" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N4</text>
+<text x="218" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">θ</text>
+<text x="218" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N5</text>
+<text x="242" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">θ</text>
+<text x="242" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">G3</text>
+<text x="266" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">V</text>
+<text x="266" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N1</text>
+<text x="290" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">V</text>
+<text x="290" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N2</text>
+<text x="314" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">V</text>
+<text x="314" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N3</text>
+<text x="338" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">V</text>
+<text x="338" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N4</text>
+<text x="362" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">V</text>
+<text x="362" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N5</text>
+<text x="100" y="82" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ΔP N1</text>
+<rect x="112" y="72" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="136" y="72" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="160" y="72" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="184" y="72" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="208" y="72" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="232" y="72" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="256" y="72" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="280" y="72" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="304" y="72" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="328" y="72" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="352" y="72" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<text x="100" y="106" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ΔP N2</text>
+<rect x="112" y="96" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="136" y="96" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="160" y="96" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="184" y="96" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="208" y="96" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="232" y="96" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="256" y="96" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="280" y="96" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="304" y="96" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="328" y="96" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="352" y="96" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<text x="100" y="130" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ΔP N3</text>
+<rect x="112" y="120" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="136" y="120" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="160" y="120" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="184" y="120" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="208" y="120" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="232" y="120" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="256" y="120" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="280" y="120" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="304" y="120" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="328" y="120" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="352" y="120" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<text x="100" y="154" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ΔP N4</text>
+<rect x="112" y="144" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="136" y="144" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="160" y="144" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="184" y="144" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="208" y="144" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="232" y="144" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="256" y="144" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="280" y="144" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="304" y="144" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="328" y="144" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="352" y="144" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<text x="100" y="178" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ΔP N5</text>
+<rect x="112" y="168" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="136" y="168" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="160" y="168" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="184" y="168" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="208" y="168" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="232" y="168" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="256" y="168" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="280" y="168" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="304" y="168" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="328" y="168" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="352" y="168" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<text x="100" y="202" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ΔP G3</text>
+<rect x="112" y="192" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="136" y="192" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="160" y="192" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="184" y="192" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="208" y="192" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="232" y="192" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="256" y="192" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="280" y="192" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="304" y="192" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="328" y="192" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="352" y="192" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<text x="100" y="226" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ΔQ N1</text>
+<rect x="112" y="216" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="136" y="216" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="160" y="216" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="184" y="216" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="208" y="216" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="232" y="216" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="256" y="216" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="280" y="216" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="304" y="216" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="328" y="216" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="352" y="216" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<text x="100" y="250" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ΔQ N2</text>
+<rect x="112" y="240" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="136" y="240" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="160" y="240" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="184" y="240" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="208" y="240" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="232" y="240" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="256" y="240" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="280" y="240" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="304" y="240" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="328" y="240" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="352" y="240" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<text x="100" y="274" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ΔQ N3</text>
+<rect x="112" y="264" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="136" y="264" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="160" y="264" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="184" y="264" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="208" y="264" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="232" y="264" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="256" y="264" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="280" y="264" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="304" y="264" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="328" y="264" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="352" y="264" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<text x="100" y="298" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ΔQ N4</text>
+<rect x="112" y="288" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="136" y="288" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="160" y="288" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="184" y="288" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="208" y="288" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="232" y="288" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="256" y="288" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="280" y="288" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="304" y="288" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="328" y="288" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="352" y="288" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<text x="100" y="322" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ΔQ N5</text>
+<rect x="112" y="312" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="136" y="312" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="160" y="312" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="184" y="312" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="208" y="312" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="232" y="312" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="256" y="312" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="280" y="312" width="20" height="20" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<rect x="304" y="312" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="328" y="312" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<rect x="352" y="312" width="20" height="20" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0.6"/>
+<polyline points="254,66 254,338" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="106,214 378,214" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="388" y="133" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">H = ∂P/∂θ (izq.)</text>
+<text x="388" y="151" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">N = ∂P/∂V (dcha.)</text>
+<text x="388" y="265" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">M = ∂Q/∂θ (izq.)</text>
+<text x="388" y="283" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">L = ∂Q/∂V (dcha.)</text>
+<rect x="110" y="345" width="14" height="14" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<text x="130" y="352" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">distinta de cero</text>
+<rect x="250" y="345" width="14" height="14" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="0.6"/>
+<text x="270" y="352" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">cero</text>
+</svg>

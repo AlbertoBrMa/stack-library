@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200" width="680" height="200" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="34" cy="80" r="16" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="25.2,80 26.3,78.47 27.4,77.17 28.5,76.3 29.6,76 30.7,76.3 31.8,77.17 32.9,78.47 34,80 35.1,81.53 36.2,82.83 37.3,83.7 38.4,84 39.5,83.7 40.6,82.83 41.7,81.53 42.8,80" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">20 kV</text>
+<circle cx="93.4" cy="80" r="12" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="106.6" cy="80" r="12" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="100" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">20/400</text>
+<circle cx="243.4" cy="80" r="12" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="256.6" cy="80" r="12" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="250" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">400/132</text>
+<circle cx="383.4" cy="80" r="12" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="396.6" cy="80" r="12" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="390" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">132/20</text>
+<circle cx="523.4" cy="80" r="12" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="536.6" cy="80" r="12" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="530" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">20/0,4</text>
+<polyline points="50,80 81.4,80" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="118.6,80 231.4,80" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="268.6,80 371.4,80" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="408.6,80 511.4,80" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="548.6,80 580,80" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,48 150,112" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="36" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">400 kV</text>
+<polyline points="300,48 300,112" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="36" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">132 kV</text>
+<polyline points="440,48 440,112" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="36" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">20 kV</text>
+<polyline points="580,48 580,112" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="580" y="36" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="600">400 V</text>
+<polyline points="470,80 470,86" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470,86 470,108" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="470,116 465.5,107 474.5,107" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="478" y="101" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">industria</text>
+<polyline points="580,100 600,100 600,106" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="580,100 640,100 640,106" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="600,106 600,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="600,136 595.5,127 604.5,127" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="640,106 640,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="640,136 635.5,127 644.5,127" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="622" y="152" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">viviendas</text>
+<text x="60" y="180" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">generación</text>
+<text x="200" y="180" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">transporte</text>
+<text x="345" y="180" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">distribución AT</text>
+<text x="485" y="180" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">media tensión</text>
+<text x="630" y="180" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">baja tensión</text>
+</svg>

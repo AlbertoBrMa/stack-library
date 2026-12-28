@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="22" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">En ohmios</text>
+<polyline points="40,64 40,116" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="50" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">220 kV</text>
+<polyline points="40,90 145.2,90" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="161.2" cy="90" r="16" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="178.8" cy="90" r="16" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="170" y="62" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">ideal 220/20 kV</text>
+<polyline points="194.8,90 270,90" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="270" y="74" width="230" height="32" rx="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="385" y="90" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Zcc = 0,0024 + j0,0960 Ω</text>
+<polyline points="500,90 580,90" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="580,64 580,116" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="580" y="50" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">20 kV</text>
+<text x="270" y="124" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">vista desde 220 kV sería 121 veces mayor: 0,29 + j11,6 Ω</text>
+<text x="20" y="172" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Por unidad (Sb = 100 MVA, Ub = 220 y 20 kV)</text>
+<polyline points="40,224 40,276" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="210" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N1</text>
+<polyline points="40,250 200,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="200" y="234" width="240" height="32" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="320" y="250" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">z = 0,0006 + j0,0240 p.u.</text>
+<polyline points="440,250 580,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="580,224 580,276" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="580" y="210" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">G1</text>
+<text x="200" y="284" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">la misma desde los dos lados: el ideal es 1:1</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 385" width="660" height="385" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="130,160 130,182 80,308 80,330" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="122.99,199.66 122.13,189.64 130.49,192.95" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="69.68" y="228" width="70.64" height="34" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="105" y="237.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">190,5 MW</text>
+<text x="105" y="252.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">al límite</text>
+<polyline points="210,160 210,182 440,182 440,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,330 120,308 285,308 285,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="465,160 465,182 325,308 325,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="520,160 520,182 560,308 560,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="355,330 355,308 515,308 515,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="170" cy="28" r="16" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="161.2,28 162.3,26.47 163.4,25.17 164.5,24.3 165.6,24 166.7,24.3 167.8,25.17 168.9,26.47 170,28 171.1,29.53 172.2,30.83 173.3,31.7 174.4,32 175.5,31.7 176.6,30.83 177.7,29.53 178.8,28" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="194" y="28" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">G1</text>
+<polyline points="170,44 170,54" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="170" cy="67" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="170" cy="81.3" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="191" y="74.15" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">T1</text>
+<polyline points="170,94.3 170,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="480" cy="28" r="16" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="471.2,28 472.3,26.47 473.4,25.17 474.5,24.3 475.6,24 476.7,24.3 477.8,25.17 478.9,26.47 480,28 481.1,29.53 482.2,30.83 483.3,31.7 484.4,32 485.5,31.7 486.6,30.83 487.7,29.53 488.8,28" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="504" y="28" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">G3</text>
+<polyline points="480,44 480,54" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="480" cy="67" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="480" cy="81.3" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="501" y="74.15" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">T3</text>
+<polyline points="480,94.3 480,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="148,333 148,355" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="148,363 143.5,354 152.5,354" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="156" y="348" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C2</text>
+<polyline points="378,333 378,355" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="378,363 373.5,354 382.5,354" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="386" y="348" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C4</text>
+<polyline points="608,333 608,355" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="608,363 603.5,354 612.5,354" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="616" y="348" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C5</text>
+<polyline points="110,160 230,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="110" y="116" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">N1</text>
+<text x="110" y="131" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">49,82 €/MWh</text>
+<text x="110" y="146" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">G1: 245,5 MW</text>
+<polyline points="420,160 540,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="116" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">N3</text>
+<text x="420" y="131" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">50,45 €/MWh</text>
+<text x="420" y="146" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">G3: 204,5 MW</text>
+<polyline points="40,330 160,330" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="346" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">N2</text>
+<text x="40" y="361" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">51,06 €/MWh</text>
+<polyline points="270,330 390,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="346" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">N4</text>
+<text x="270" y="361" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">50,67 €/MWh</text>
+<polyline points="500,330 620,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="346" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">N5</text>
+<text x="500" y="361" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">50,60 €/MWh</text>
+</svg>

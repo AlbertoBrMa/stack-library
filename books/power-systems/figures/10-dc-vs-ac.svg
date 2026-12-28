@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="70,280 570,280" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="280" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="70,234 570,234" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="234" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">50</text>
+<polyline points="70,188 570,188" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="188" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">100</text>
+<polyline points="70,142 570,142" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="142" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">150</text>
+<polyline points="70,96 570,96" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="96" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">200</text>
+<polyline points="70,50 570,50" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="50" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">250</text>
+<polyline points="70,50 70,280 570,280" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="70" y="34" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">potencia activa (MW)</text>
+<rect x="82.5" y="82.94" width="29.17" height="197.06" rx="1" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="111.67" y="86.34" width="29.17" height="193.66" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<text x="111.67" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">L12</text>
+<rect x="165.83" y="194.44" width="29.17" height="85.56" rx="1" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="195" y="197.66" width="29.17" height="82.34" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<text x="195" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">L13</text>
+<rect x="249.17" y="270.43" width="29.17" height="9.57" rx="1" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="278.33" y="270.34" width="29.17" height="9.66" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<text x="278.33" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">L24</text>
+<rect x="332.5" y="140.99" width="29.17" height="139.01" rx="1" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="361.67" y="142.28" width="29.17" height="137.72" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<text x="361.67" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">L34</text>
+<rect x="415.83" y="196.56" width="29.17" height="83.44" rx="1" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="445" y="197.29" width="29.17" height="82.71" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<text x="445" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">L35</text>
+<rect x="499.17" y="270.71" width="29.17" height="9.29" rx="1" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<rect x="528.33" y="270.71" width="29.17" height="9.29" rx="1" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<text x="528.33" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">L45</text>
+<rect x="300" y="14" width="12" height="12" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="0"/>
+<text x="318" y="20" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">alterna</text>
+<rect x="390.72" y="14" width="12" height="12" rx="2" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<text x="408.72" y="20" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">continua</text>
+</svg>

@@ -145,7 +145,7 @@
             {
               "books": [
                 {"book": "machines"},
-                {"planned": "Sistemas eléctricos de potencia", "summary": "Líneas, flujo de cargas, cortocircuitos, estabilidad y renovables en la red, calculados y simulados."},
+                {"book": "power-systems"},
                 {"planned": "Instalaciones eléctricas y protecciones", "summary": "Previsión de cargas, esquemas de tierra, secciones, selectividad y el REBT, con proyectos sobre papel."}
               ]
             }

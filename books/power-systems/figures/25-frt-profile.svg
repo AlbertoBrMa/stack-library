@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="90,316.82 590,316.82" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="82" y="316.82" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,05</text>
+<polyline points="90,198.18 590,198.18" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="82" y="198.18" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,50</text>
+<polyline points="90,145.45 590,145.45" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="82" y="145.45" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,70</text>
+<polyline points="90,105.91 590,105.91" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="82" y="105.91" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,85</text>
+<polyline points="90,66.36 590,66.36" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="82" y="66.36" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1,00</text>
+<polyline points="135.45,330 135.45,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="135.45" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,0  s</text>
+<polyline points="180.91,330 180.91,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="180.91" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,2  s</text>
+<polyline points="249.09,330 249.09,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="249.09" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,5  s</text>
+<polyline points="362.73,330 362.73,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="362.73" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1,0  s</text>
+<polyline points="476.36,330 476.36,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="476.36" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1,5  s</text>
+<polyline points="590,330 590,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2,0  s</text>
+<polyline points="90,40 90,330 590,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="366" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tiempo desde el inicio de la falta</text>
+<text x="90" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tensión en el punto de conexión (p.u.)</text>
+<polyline points="90,66.36 135.45,66.36 135.45,198.18 192.27,198.18 192.27,66.36 590,66.36" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="135.45,316.82 169.55,316.82 169.55,145.45 249.09,145.45 476.36,105.91 590,105.91" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,66.36 135.45,66.36 135.45,316.82 180.91,316.82 476.36,105.91 590,105.91" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="201.09" y="173.36" width="117.36" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="204.09" y="182.36" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">hueco de ejemplo</text>
+<rect x="255.64" y="152.27" width="207.84" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="258.64" y="161.27" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">módulos síncronos (figura 13)</text>
+<rect x="319.27" y="241.91" width="277.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="322.27" y="250.91" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">módulos de parque eléctrico (figura 14)</text>
+<text x="408.18" y="290.45" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">por debajo: puede desconectarse</text>
+</svg>

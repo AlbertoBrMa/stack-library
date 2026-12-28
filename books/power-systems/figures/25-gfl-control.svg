@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 650" width="680" height="650" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="30" y="14" width="250" height="76" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="155" y="28" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Consignas de corriente</text>
+<text x="155" y="45" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">id* = P*/vd,  ir* = Q*/vd</text>
+<text x="155" y="61" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">(en un hueco, ir* = K·ΔU)</text>
+<text x="155" y="77" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">límite |i| ≤ Imáx</text>
+<rect x="30" y="120" width="250" height="64" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="155" y="144" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Dos PI (ejes d y q)</text>
+<text x="155" y="161" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Kp = L·ωc/ω0,  Ki = R·ωc</text>
+<rect x="30" y="220" width="250" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="155" y="236" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Desacoplo</text>
+<text x="155" y="253" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">+ vd y vq medidas</text>
+<text x="155" y="269" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">− L·iq en d,  + L·id en q</text>
+<rect x="30" y="320" width="250" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="155" y="344" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Park inversa</text>
+<text x="155" y="361" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ángulo del PLL + ω·Ts/2</text>
+<rect x="30" y="420" width="250" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="155" y="444" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Modulación y semipuentes</text>
+<text x="155" y="461" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la tensión pedida, promediada</text>
+<rect x="30" y="510" width="250" height="56" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="155" y="530" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Filtro L y transformador</text>
+<text x="155" y="547" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">R + jX</text>
+<polyline points="155,90 155,112" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="155,120 150.5,111 159.5,111" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="155,184 155,212" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="155,220 150.5,211 159.5,211" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="155,284 155,312" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="155,320 150.5,311 159.5,311" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="155,384 155,412" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="155,420 150.5,411 159.5,411" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="155,484 155,502" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="155,510 150.5,501 159.5,501" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="155,566 155,610" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="604" width="620" height="12" rx="3" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="30" y="632" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">punto de conexión: hacia la red</text>
+<rect x="390" y="120" width="220" height="64" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="500" y="136" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Clarke y Park</text>
+<text x="500" y="153" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">con el ángulo del PLL:</text>
+<text x="500" y="169" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">vd, vq, id, iq</text>
+<rect x="390" y="320" width="220" height="64" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="500" y="336" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">PLL</text>
+<text x="500" y="353" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lleva vq a cero con un PI;</text>
+<text x="500" y="369" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">da el ángulo y la frecuencia</text>
+<polyline points="630,610 630,152" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="630,152 618,152" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="610,152 619,147.5 619,156.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="630,352 618,352" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="610,352 619,347.5 619,356.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="624" y="470" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">va, vb, vc, ia, ib, ic</text>
+<polyline points="390,139.2 288,139.2" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,139.2 289,134.7 289,143.7" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="335" y="129.2" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">id, iq</text>
+<polyline points="390,164.8 350,164.8 350,252" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="350,252 288,252" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,252 289,247.5 289,256.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="356" y="238" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">vd, vq</text>
+<polyline points="390,352 288,352" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,352 289,347.5 289,356.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="335" y="342" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">ángulo</text>
+<polyline points="500,320 500,192" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500,184 504.5,193 495.5,193" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="508" y="250" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">ángulo</text>
+</svg>

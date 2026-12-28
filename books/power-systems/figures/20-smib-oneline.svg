@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 470" width="520" height="470" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="195" y="44" width="30" height="30" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="195,51.5 202.5,44" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="202.5,74 225,51.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="195,59 210,44" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="210,74 225,59" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="195,66.5 217.5,44" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="217.5,74 225,66.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="233" y="59" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">nudo infinito: 1,0 p.u., 0°</text>
+<polyline points="210,74 210,100" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,100 350,100" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="84" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">B</text>
+<rect x="115" y="114" width="10" height="10" rx="1" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="120,100 120,114" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,124 120,276" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="128" y="150" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">L1: 0,50 p.u.</text>
+<rect x="115" y="276" width="10" height="10" rx="1" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="120,286 120,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="295" y="114" width="10" height="10" rx="1" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="300,100 300,114" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,124 300,276" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="308" y="150" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">L2: 0,50 p.u.</text>
+<rect x="295" y="276" width="10" height="10" rx="1" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="300,286 300,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="307.7,186 301.4,193.7 306.3,193.7 300,200" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,200 301.5,194 305.5,196.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="311.7" y="186" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">falta trifásica a mitad de L2</text>
+<polyline points="70,300 350,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="284" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">A</text>
+<polyline points="210,300 210,320" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="210" cy="333" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="210" cy="347.3" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="231" y="340.15" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">T: 0,15 p.u.</text>
+<polyline points="210,360.3 210,380.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="210" cy="396.3" r="16" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="201.2,396.3 202.3,394.77 203.4,393.47 204.5,392.6 205.6,392.3 206.7,392.6 207.8,393.47 208.9,394.77 210,396.3 211.1,397.83 212.2,399.13 213.3,400 214.4,400.3 215.5,400 216.6,399.13 217.7,397.83 218.8,396.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="234" y="396.3" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">G: X'd = 0,30 p.u., H = 4 s</text>
+<text x="70" y="455" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">E' constante detrás de X'd (modelo clásico); P = 0,8 p.u.</text>
+</svg>

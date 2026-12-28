@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" width="660" height="250" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="30,70 30,150" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250,70 250,150" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">nudo 1</text>
+<text x="30" y="168" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">V1∠δ1</text>
+<text x="250" y="54" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">nudo 2</text>
+<text x="250" y="168" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">V2∠δ2</text>
+<polyline points="30,110 110,110" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="170,110 250,110" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="110" y="98" width="60" height="24" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="140" y="110" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">jX</text>
+<polyline points="44,88 92,88" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100,88 91,92.5 91,83.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="72" y="74" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">S12 = P12 + jQ12</text>
+<polyline points="340,200 640,200" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="340,200 562,200" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="570,200 561,204.5 561,195.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="570" y="212" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">V2</text>
+<polyline points="340,200 548.61,124.07" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="556.13,121.34 549.21,128.64 546.13,120.18" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="545.74" y="115.34" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">V1</text>
+<polyline points="570,200 557.52,129.21" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="556.13,121.34 562.12,129.42 553.26,130.98" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="591.06" y="160.67" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">jX·I</text>
+<polyline points="340,200 410.79,187.52" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="418.66,186.13 410.58,192.12 409.02,183.26" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="379.33" y="207.06" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">I</text>
+<polyline points="450,200 449.81,193.6 449.26,187.23 448.33,180.9 447.03,174.63 445.38,168.45 443.37,162.38" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="462.12" y="178.47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">δ</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="496" y="40" width="104" height="270" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue-bg, #e8f0f7)" stroke-width="0"/>
+<polyline points="80,310 600,310" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="310" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">6,00</text>
+<polyline points="80,242.5 600,242.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="242.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">6,25</text>
+<polyline points="80,175 600,175" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="175" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">6,50</text>
+<polyline points="80,107.5 600,107.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="107.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">6,75</text>
+<polyline points="80,40 600,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="40" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">7,00</text>
+<polyline points="80,310 80,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−1,6</text>
+<polyline points="184,310 184,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="184" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−1,2</text>
+<polyline points="288,310 288,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="288" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−0,8</text>
+<polyline points="392,310 392,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="392" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−0,4</text>
+<polyline points="496,310 496,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="496" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,0</text>
+<polyline points="600,310 600,315" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="326" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,4</text>
+<polyline points="80,40 80,310 600,310" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">parte real (1/s)</text>
+<text x="80" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">parte imaginaria (rad/s)</text>
+<polyline points="496,310 496,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="509" y="53.5" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">inestable</text>
+<polyline points="417.9,310 404.89,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="410.2" y="296.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">ζ = 5 %</text>
+<polyline points="459.34,118.3 483.78,130.72 508.48,123.97 525.9,94.81" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="459.34" cy="118.3" r="4.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="459.34" y="99.4" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">KA = 0</text>
+<circle cx="483.78" cy="130.72" r="4.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="483.78" y="152.32" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">KA = 50</text>
+<circle cx="508.48" cy="123.97" r="4.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="516.28" y="140.17" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">KA = 100</text>
+<circle cx="525.9" cy="94.81" r="4.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="533.7" y="81.31" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">KA = 200</text>
+<circle cx="134.86" cy="149.89" r="5" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<rect x="142.06" y="167.89" width="117.36" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="145.06" y="176.89" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">KA = 200 con PSS</text>
+</svg>

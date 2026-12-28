@@ -1,0 +1,16 @@
+{
+  "title": "Sistemas eléctricos de potencia",
+  "subtitle": "Cómo funciona la red que lleva la energía desde las centrales hasta los enchufes: líneas y transformadores, el flujo de cargas, los cortocircuitos y las protecciones que los despejan, la estabilidad y el control de la frecuencia, y lo que cambia cuando la generación llega a través de inversores. Cada método programado a la vista y contrastado con pandapower.",
+  "topic": "sistemas eléctricos de potencia desde dentro (sistema por unidad, matrices de la red, parámetros y modelos de líneas, flujo de cargas Newton-Raphson, control de tensión, cortocircuitos y componentes simétricas, IEC 60909, protecciones, estabilidad transitoria, control de frecuencia, inversores conectados a red, calidad de suministro y despacho económico)",
+  "note": "Segundo libro de la serie de ingeniería eléctrica: sigue a Circuitos, Electrónica de potencia, Señales y control y Máquinas eléctricas y accionamientos y los cita. Los métodos se han programado con la biblioteca estándar de Python y contrastado con pandapower 3.5 (CPython 3.14 y 3.15), los transitorios con ngspice 47, los algoritmos en C con GCC y Clang y el relé digital del ATmega328P en simavr. Todo está calculado o simulado: este libro no tiene prácticas de mesa y nada de él usa la red de 230 V.",
+  "color": "#475569",
+  "order": 20,
+  "parts": [
+    {"name": "La red y sus herramientas", "chapters": [1, 2, 3, 4]},
+    {"name": "Los componentes", "chapters": [5, 6, 7]},
+    {"name": "Flujo de cargas", "chapters": [8, 9, 10, 11, 12]},
+    {"name": "Faltas y protecciones", "chapters": [13, 14, 15, 16, 17, 18, 19]},
+    {"name": "Estabilidad y control", "chapters": [20, 21, 22, 23, 24]},
+    {"name": "La red con renovables", "chapters": [25, 26, 27, 28]}
+  ]
+}

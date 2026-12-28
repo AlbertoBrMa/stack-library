@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,320 600,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="320" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">20</text>
+<polyline points="80,269.09 600,269.09" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="269.09" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">22</text>
+<polyline points="80,218.18 600,218.18" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="218.18" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">24</text>
+<polyline points="80,167.27 600,167.27" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="167.27" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">26</text>
+<polyline points="80,116.36 600,116.36" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="116.36" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">28</text>
+<polyline points="80,65.45 600,65.45" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="65.45" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">30</text>
+<polyline points="80,320 80,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="180,320 180,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="180" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100</text>
+<polyline points="280,320 280,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="280" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">200</text>
+<polyline points="380,320 380,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">300</text>
+<polyline points="480,320 480,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="480" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">400</text>
+<polyline points="580,320 580,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="580" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">500</text>
+<polyline points="80,40 80,320 600,320" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="356" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">potencia del generador (MW)</text>
+<text x="80" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">coste incremental (€/MWh)</text>
+<polyline points="180,269.09 580,65.45" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="580" cy="65.45" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="172" y="269.09" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">G1</text>
+<polyline points="180,228.36 530,85.82" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="530" cy="85.82" r="3.5" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<text x="172" y="228.36" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--yel, #b8890b)">G2</text>
+<polyline points="130,187.64 330,65.45" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="330" cy="65.45" r="3.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="122" y="187.64" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">G3</text>
+<polyline points="80,139.76 600,139.76" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="80,79.45 600,79.45" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="434.05" cy="139.76" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="397.56" cy="139.76" r="3.5" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<circle cx="208.37" cy="139.76" r="3.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<rect x="372" y="244.82" width="186.96" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="375" y="253.82" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">azul: λ = 27,08 con 800 MW</text>
+<rect x="372" y="280.45" width="193.92" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="375" y="289.45" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">gris: λ = 29,45 con 1150 MW</text>
+</svg>

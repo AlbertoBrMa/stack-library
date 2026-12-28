@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="160" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lado 1</text>
+<text x="370" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lado 2</text>
+<text x="16" y="50" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">YNyn</text>
+<circle cx="160" cy="50" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="370" cy="50" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="152" y="50" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">P</text>
+<text x="378" y="50" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Q</text>
+<polyline points="164,50 248,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="282,50 366,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="248" y="44" width="34" height="12" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="265" y="34" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z0</text>
+<text x="400" y="50" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">pasa de un lado a otro</text>
+<text x="16" y="128" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">YNd</text>
+<circle cx="160" cy="128" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="370" cy="128" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="152" y="128" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">P</text>
+<text x="378" y="128" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Q</text>
+<polyline points="164,128 200,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="200,128 200,133" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="200,167 200,172" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="194" y="133" width="12" height="34" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="214" y="150" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z0</text>
+<polyline points="189,172 211,172" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="193,176 207,176" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="197,180 203,180" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="128" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">camino a tierra desde la estrella</text>
+<text x="16" y="206" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Dyn</text>
+<circle cx="160" cy="206" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="370" cy="206" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="152" y="206" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">P</text>
+<text x="378" y="206" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Q</text>
+<polyline points="366,206 330,206" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330,206 330,211" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330,245 330,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="324" y="211" width="12" height="34" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="344" y="228" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z0</text>
+<polyline points="319,250 341,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="323,254 337,254" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="327,258 333,258" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="206" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">camino a tierra desde la estrella</text>
+<text x="16" y="284" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">YNy</text>
+<circle cx="160" cy="284" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="370" cy="284" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="152" y="284" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">P</text>
+<text x="378" y="284" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Q</text>
+<polyline points="164,284 200,284" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="200,284 200,289" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="200,323 200,328" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="194" y="289" width="12" height="34" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="214" y="306" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Zm0, muy grande</text>
+<polyline points="189,328 211,328" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="193,332 207,332" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="197,336 203,336" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="284" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">solo la magnetizante homopolar</text>
+<text x="16" y="362" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Yy, Yd, Dy, Dd</text>
+<circle cx="160" cy="362" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="370" cy="362" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="152" y="362" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">P</text>
+<text x="378" y="362" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Q</text>
+<text x="400" y="362" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">sin camino homopolar</text>
+<text x="16" y="430" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Con impedancia de neutro Zn en una estrella: 3·Zn en serie con Z0.</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 130" width="620" height="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="80" cy="60" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="80" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">1: V1 = 1∠0 (referencia)</text>
+<circle cx="440" cy="60" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="440" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">2: V2 = ? (PQ)</text>
+<polyline points="84,60 225,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="295,60 436,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="225" y="49" width="70" height="22" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="260" y="39" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z = R + jX</text>
+<text x="260" y="90" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,00744 + j0,04959 p.u. (L12 sin capacidad)</text>
+<polyline points="440,64 440,86" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="440,94 435.5,85 444.5,85" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="448" y="79" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">S = P + jQ</text>
+<text x="448" y="100" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">2,0 + j0,8 p.u. (C2)</text>
+</svg>

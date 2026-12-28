@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 370" width="660" height="370" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="10" y="24" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Red de prefalta (flujo de cargas)</text>
+<rect x="120" y="70" width="100" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="170" y="88" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">líneas y</text>
+<text x="170" y="104" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">transformadores</text>
+<circle cx="44" cy="95" r="16" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="35.2,95 36.3,93.47 37.4,92.17 38.5,91.3 39.6,91 40.7,91.3 41.8,92.17 42.9,93.47 44,95 45.1,96.53 46.2,97.83 47.3,98.7 48.4,99 49.5,98.7 50.6,97.83 51.7,96.53 52.8,95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="22" y="95" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">E''</text>
+<polyline points="44,111 44,125" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="33,125 55,125" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="37,129 51,129" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,133 47,133" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,95 73,95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="107,95 120,95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="73" y="89" width="34" height="12" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="79" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">X''d</text>
+<polyline points="260,77 260,113" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="260" y="67" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">k</text>
+<polyline points="220,95 260,95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="95" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Vk</text>
+<text x="10" y="172" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">sin falta: corriente de carga</text>
+<text x="325" y="95" font-size="22" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+<text x="345" y="24" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Red de falta (fuentes apagadas)</text>
+<rect x="455" y="70" width="100" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="505" y="88" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">líneas y</text>
+<text x="505" y="104" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">transformadores</text>
+<polyline points="395,95 455,95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="395,95 395,103" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="395,137 395,145" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="389" y="103" width="12" height="34" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="409" y="120" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">X''d</text>
+<polyline points="384,145 406,145" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="388,149 402,149" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="392,153 398,153" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="585,77 585,113" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="585" y="67" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">k</text>
+<polyline points="555,95 585,95 615,95" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="615" cy="109" r="14" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="615" y="102.7" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">+</text>
+<text x="615" y="115.3" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−</text>
+<text x="637" y="109" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">−Vk</text>
+<polyline points="615,123 615,129" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="604,129 626,129" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="608,133 622,133" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="612,137 618,137" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="345" y="172" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">única fuente: −Vk en el punto de falta</text>
+<polyline points="10,200 650,200" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="10" y="230" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">La red de falta vista desde k: Ik = Vk / Zkk</text>
+<circle cx="70" cy="294" r="14" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="70" y="287.7" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">+</text>
+<text x="70" y="300.3" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−</text>
+<text x="92" y="294" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">Vk</text>
+<polyline points="70,260 70,280" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,308 70,316" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="59,316 81,316" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="63,320 77,320" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="67,324 73,324" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,260 138,260" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="172,260 240,260" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="138" y="254" width="34" height="12" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="155" y="244" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Zkk</text>
+<polyline points="240,260 300,260" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="248,260 277,260" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="285,260 276,264.5 276,255.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="266" y="274" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">Ik</text>
+<polyline points="300,260 300,316" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="307.7,276 301.4,283.7 306.3,283.7 300,290" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,290 301.5,284 305.5,286.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="311.7" y="276" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">falta</text>
+<polyline points="289,316 311,316" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="293,320 307,320" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="297,324 303,324" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="10" y="355" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">La red durante la falta es la suma de las dos de arriba.</text>
+</svg>

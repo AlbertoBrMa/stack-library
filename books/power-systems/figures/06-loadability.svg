@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 370" width="620" height="370" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,300 520,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="300" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">50</text>
+<polyline points="80,258.87 520,258.87" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="258.87" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">100</text>
+<polyline points="80,217.75 520,217.75" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="217.75" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">200</text>
+<polyline points="80,163.38 520,163.38" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="163.38" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">500</text>
+<polyline points="80,122.25 520,122.25" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="122.25" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1000</text>
+<polyline points="80,81.13 520,81.13" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="81.13" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2000</text>
+<polyline points="80,40 80,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="80,300 80,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0 km</text>
+<polyline points="153.33,40 153.33,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="153.33,300 153.33,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="153.33" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100 km</text>
+<polyline points="226.67,40 226.67,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="226.67,300 226.67,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="226.67" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">200 km</text>
+<polyline points="300,40 300,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="300,300 300,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">300 km</text>
+<polyline points="373.33,40 373.33,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="373.33,300 373.33,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="373.33" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">400 km</text>
+<polyline points="446.67,40 446.67,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="446.67,300 446.67,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="446.67" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">500 km</text>
+<polyline points="520,40 520,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="520,300 520,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="520" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">600 km</text>
+<polyline points="80,40 80,300 520,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">longitud de la línea</text>
+<text x="80" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">potencia máxima (MW o MVA)</text>
+<polyline points="94.67,179.5 520,179.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="94.67,113.96 102,137.76 109.33,154.47 116.67,167.3 124,177.67 131.33,186.26 138.67,193.49 146,199.72 153.33,205.22 160.67,209.97 168,214.29 175.33,218.04 182.67,221.42 190,224.66 197.33,227.39 204.67,229.88 212,232.11 219.33,234.03 226.67,235.61 234,237.65 241.33,238.91 248.67,240.19 256,241.51 263.33,242.85 270.67,243.76 278,244.69 285.33,245.63 292.67,246.59 300,247.07 307.33,248.06 314.67,248.55 322,249.05 329.33,249.56 336.67,250.07 344,250.58 351.33,250.58 358.67,251.1 366,251.62 373.33,251.62 380.67,252.15 388,252.15 395.33,252.68 402.67,252.68 410,253.22 417.33,253.22 424.67,253.22 432,253.76 439.33,253.76 446.67,253.76 454,253.76 461.33,253.76 468.67,254.31 476,254.31 483.33,254.31 490.67,254.31 498,254.31 505.33,254.31 512.67,254.31 520,254.86" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="94.67,57.23 102,81.28 109.33,98.35 116.67,111.58 124,122.38 131.33,131.51 138.67,139.42 146,146.39 153.33,152.62 160.67,158.25 168,163.39 175.33,168.11 182.67,172.47 190,176.54 197.33,180.33 204.67,183.89 212,187.24 219.33,190.41 226.67,193.41 234,196.26 241.33,198.97 248.67,201.56 256,204.03 263.33,206.4 270.67,208.67 278,210.85 285.33,212.94 292.67,214.96 300,216.9 307.33,218.78 314.67,220.59 322,222.35 329.33,224.04 336.67,225.68 344,227.28 351.33,228.82 358.67,230.32 366,231.77 373.33,233.18 380.67,234.56 388,235.89 395.33,237.19 402.67,238.46 410,239.69 417.33,240.89 424.67,242.06 432,243.2 439.33,244.32 446.67,245.4 454,246.46 461.33,247.5 468.67,248.51 476,249.49 483.33,250.46 490.67,251.4 498,252.32 505.33,253.22 512.67,254.1 520,254.96" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,243.9 520,243.9" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="375.33" y="156.8" width="117.36" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="378.33" y="165.8" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">térmico: 381 MVA</text>
+<rect x="104" y="271.04" width="173.04" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="107" y="280.04" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">caída de tensión del 5 %</text>
+<rect x="133.33" y="89.2" width="152.16" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="136.33" y="98.2" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">estabilidad (δ = 30°)</text>
+<rect x="96.67" y="243.15" width="96.48" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="99.67" y="252.15" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">SIL: 128,7 MW</text>
+</svg>

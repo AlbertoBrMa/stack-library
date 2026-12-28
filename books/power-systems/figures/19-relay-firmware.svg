@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="12" y="14" width="616" height="246" rx="10" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="2"/>
+<text x="24" y="33" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">interrupción del Timer1: cada 1 ms (16 000 ciclos)</text>
+<rect x="28" y="62" width="132" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="94" y="80" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">muestra x</text>
+<text x="94" y="97" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ADC o tabla del seno</text>
+<rect x="183" y="62" width="132" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="249" y="80" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ventana</text>
+<text x="249" y="97" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">circular, 20 muestras</text>
+<rect x="338" y="62" width="132" height="52" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="404" y="80" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">DFT de un ciclo</text>
+<text x="404" y="97" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">re, im: Q15 → Q4</text>
+<rect x="493" y="62" width="132" height="52" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="559" y="80" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">raíz entera</text>
+<text x="559" y="97" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">I eficaz en Q4</text>
+<rect x="28" y="160" width="132" height="52" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="94" y="178" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">disparo</text>
+<text x="94" y="195" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">PB0 a 1; evento</text>
+<rect x="183" y="160" width="132" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="249" y="178" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">integrador</text>
+<text x="249" y="195" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">dispara a TMS·100·2²⁰</text>
+<rect x="338" y="160" width="132" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="404" y="178" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">M = I/Is en Q8</text>
+<text x="404" y="195" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tabla e interpolación</text>
+<rect x="493" y="160" width="132" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="559" y="178" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">¿I ≥ I50?</text>
+<text x="559" y="195" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">instantáneo (50)</text>
+<polyline points="160,88 175,88" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="183,88 174,92.5 174,83.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="315,88 330,88" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="338,88 329,92.5 329,83.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="470,88 485,88" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="493,88 484,92.5 484,83.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="559,114 559,152" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="559,160 554.5,151 563.5,151" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="493,186 478,186" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="470,186 479,181.5 479,190.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="338,186 323,186" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="315,186 324,181.5 324,190.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="183,186 168,186" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,186 169,181.5 169,190.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="481.5" y="152" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">no</text>
+<text x="171.5" y="152" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">51</text>
+<polyline points="559,212 559,234 94,234 94,220" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="94,212 98.5,221 89.5,221" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="326.5" y="225" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sí: disparo instantáneo</text>
+<rect x="28" y="300" width="287" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="171.5" y="318" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">bucle principal</text>
+<text x="171.5" y="335" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">recoge evento y muestra (volatile)</text>
+<rect x="338" y="300" width="287" height="52" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="481.5" y="318" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">UART, 9600 baudios</text>
+<text x="481.5" y="335" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">«3031 A: arranque 3 ms, 51 a 458 ms»</text>
+<polyline points="67.6,212 67.6,292" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="67.6,300 63.1,291 72.1,291" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="315,326 330,326" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="338,326 329,330.5 329,321.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

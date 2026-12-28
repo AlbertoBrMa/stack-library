@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="20" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Transporte: R/X = 0,15</text>
+<polyline points="40,160 560,160" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="40,160 362,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,160 361,164.5 361,155.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="205" y="174" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">V2</text>
+<polyline points="370,160 373.88,160" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="381.88,160 372.88,164.5 372.88,155.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="389.94" y="172" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">R·I</text>
+<polyline points="381.88,160 381.88,88.8" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="381.88,80.8 386.38,89.8 377.38,89.8" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="411.88" y="120.4" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">jX·I</text>
+<polyline points="40,160 374.09,82.61" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="381.88,80.8 374.13,87.22 372.1,78.45" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="375.88" y="70.41" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">V1</text>
+<text x="330" y="50" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">|V1| − |V2| = 0,063 p.u. (I en fase con V2)</text>
+<text x="20" y="210" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Media tensión: R/X ≈ 0,9</text>
+<polyline points="40,350 560,350" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="40,350 362,350" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="370,350 361,354.5 361,345.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="205" y="364" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">V2</text>
+<polyline points="370,350 435.92,350" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="443.92,350 434.92,354.5 434.92,345.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="420.96" y="362" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">R·I</text>
+<polyline points="443.92,350 443.92,278.8" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="443.92,270.8 448.42,279.8 439.42,279.8" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="473.92" y="310.4" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">jX·I</text>
+<polyline points="40,350 436.07,272.34" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="443.92,270.8 435.95,276.95 434.22,268.12" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="437.92" y="260.41" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">V1</text>
+<text x="330" y="240" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">|V1| − |V2| = 0,247 p.u. (I en fase con V2)</text>
+</svg>

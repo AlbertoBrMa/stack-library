@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 640" width="560" height="640" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="205" y="40" width="30" height="30" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="205,47.5 212.5,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="212.5,70 235,47.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="205,55 220,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220,70 235,55" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="205,62.5 227.5,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="227.5,70 235,62.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="243" y="55" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">red de 132 kV, Scc 2000 a 3000 MVA</text>
+<polyline points="220,70 220,85" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="220" cy="98" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="220" cy="112.3" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="241" y="105.15" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">132/20 kV, 40 MVA, Dyn11, Xn 25,4 Ω</text>
+<polyline points="220,125.3 220,140" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="215" y="140" width="10" height="10" rx="1" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="220,150 220,200" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="220" cy="175" r="7" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="213,175 187,175" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="95" y="164" width="92" height="22" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="141" y="175" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R0 51 51N</text>
+<polyline points="170,200 270,200" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="162" y="200" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B0</text>
+<polyline points="220,200 220,215" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="215" y="215" width="10" height="10" rx="1" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="220,225 220,290" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="220" cy="255" r="7" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="213,255 187,255" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="71" y="244" width="116" height="22" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="129" y="255" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R1 50 51 51N</text>
+<polyline points="180,290 260,290" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="172" y="290" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B1</text>
+<polyline points="245,290 245,312" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="245,320 240.5,311 249.5,311" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="220,290 220,345" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180,345 260,345" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="172" y="345" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B2</text>
+<polyline points="245,345 245,367" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="245,375 240.5,366 249.5,366" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="220,345 220,400" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180,400 260,400" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="172" y="400" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B3</text>
+<polyline points="245,400 245,422" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="245,430 240.5,421 249.5,421" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="215" y="408" width="10" height="10" rx="1" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="220,400 220,408" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220,418 220,455" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="220" cy="434" r="7" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="213,434 187,434" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="71" y="423" width="116" height="22" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="129" y="434" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R2 51 51N 79</text>
+<polyline points="180,455 260,455" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="172" y="455" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B4</text>
+<polyline points="245,455 245,477" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="245,485 240.5,476 249.5,476" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="220,455 220,510" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180,510 260,510" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="172" y="510" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B5</text>
+<polyline points="245,510 245,532" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="245,540 240.5,531 249.5,531" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="220,510 220,565" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180,565 260,565" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="172" y="565" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B6</text>
+<polyline points="245,565 245,587" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="245,595 240.5,586 249.5,586" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="300" y="200" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Ik'' máx. 9,65 kA</text>
+<text x="300" y="290" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Ik'' máx. 5,75 kA</text>
+<text x="300" y="345" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Ik'' máx. 3,99 kA</text>
+<text x="300" y="400" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Ik'' máx. 3,03 kA</text>
+<text x="300" y="455" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Ik'' máx. 2,44 kA</text>
+<text x="300" y="510" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Ik'' máx. 2,04 kA</text>
+<text x="300" y="565" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Ik'' máx. 1,75 kA</text>
+<text x="300" y="605" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tramos de 2 km; 0,4 MW en cada nudo</text>
+</svg>

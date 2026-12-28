@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,42 80,78" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="30" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">N1</text>
+<polyline points="80,78 80,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="332,42 332,78" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="332" y="30" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">N2</text>
+<polyline points="332,78 332,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="542,42 542,78" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="542" y="30" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">N4</text>
+<polyline points="542,78 542,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="80,60 542,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="206" y="48" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">L12, 60 km</text>
+<text x="437" y="48" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">L24, 50 km</text>
+<circle cx="105.2" cy="60" r="7" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="105.2,67 105.2,93" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="87.2" y="93" width="36" height="22" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="105.2" y="104" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">21</text>
+<polyline points="80,306.92 605,306.92" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="306.92" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,0</text>
+<polyline points="80,254.62 605,254.62" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="254.62" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,4</text>
+<polyline points="80,176.15 605,176.15" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="176.15" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1,0</text>
+<polyline points="80,320 80,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="281.6,320 281.6,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="281.6" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">48</text>
+<polyline points="332,320 332,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="332" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">60</text>
+<polyline points="382.4,320 382.4,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="382.4" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">72</text>
+<polyline points="542,320 542,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="542" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">110</text>
+<polyline points="584,320 584,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="584" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">120</text>
+<polyline points="80,150 80,320 605,320" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="342.5" y="356" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">distancia desde N1 (km)</text>
+<text x="88" y="136" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tiempo de disparo (s)</text>
+<polyline points="80,306.92 281.6,306.92 281.6,254.62 382.4,254.62 382.4,176.15 584,176.15" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="332,306.92 500,306.92" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="115.6" y="282.23" width="138.24" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="118.6" y="291.23" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">zona 1: 80 % de L12</text>
+<rect x="250" y="229.92" width="96.48" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="253" y="238.92" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">zona 2: 120 %</text>
+<rect x="392.8" y="151.46" width="186.96" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="395.8" y="160.46" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">zona 3: L12 + 120 % de L24</text>
+<rect x="392.8" y="282.23" width="159.12" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="395.8" y="291.23" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">zona 1 del relé de L24</text>
+</svg>

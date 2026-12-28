@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="600" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<circle cx="60" cy="60" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="60" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">i (alta)</text>
+<circle cx="540" cy="60" r="4" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="540" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">k (baja)</text>
+<polyline points="64,60 150,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450,60 536,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,60 265,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="335,60 450,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="265" y="49" width="70" height="22" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="300" y="39" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">y/t</text>
+<polyline points="150,60 150,93" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,137 150,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="140" y="93" width="20" height="44" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="139,170 161,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="143,174 157,174" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="147,178 153,178" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="168" y="115" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">y·(1 − t)/t²</text>
+<polyline points="450,60 450,93" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450,137 450,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="440" y="93" width="20" height="44" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="439,170 461,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="443,174 457,174" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="447,178 453,178" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="432" y="115" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">y·(t − 1)/t</text>
+<text x="162" y="162" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">capacitiva si t &gt; 1</text>
+<text x="430" y="162" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">inductiva si t &gt; 1</text>
+<text x="60" y="230" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Bloque que aporta a la matriz de admitancias:</text>
+<text x="60" y="262" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">fila i:</text>
+<text x="140" y="262" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">y/t²</text>
+<text x="240" y="262" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">−y/t</text>
+<text x="60" y="288" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">fila k:</text>
+<text x="140" y="288" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">−y/t</text>
+<text x="240" y="288" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">y</text>
+<polyline points="130,248 126,248 126,302 130,302" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290,248 294,248 294,302 290,302" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
