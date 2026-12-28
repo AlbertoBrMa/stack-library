@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="90,20 90,28" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="85.5" y="28" width="9" height="22" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="90,28 90,58" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102.5" y="39" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">CPM: gG 100 A</text>
+<polyline points="90,58 90,68" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,68 90,76" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="74" y="76" width="32" height="32" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="92" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">kWh</text>
+<polyline points="90,108 90,116" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="114" y="92" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">contador</text>
+<polyline points="90,116 90,162" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="98" y="139" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">derivación individual RZ1-K 4×25 + 16, 20 m</text>
+<polyline points="90,162 90,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,190 81,173" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,190 90,198" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.5,166.5 93.5,173.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.5,173.5 93.5,166.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="98" y="180" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">IGA C63 4P</text>
+<polyline points="90,198 90,212" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,212 720,212" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="720" y="196" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">cuadro general (oficina)</text>
+<polyline points="140,212 140,228" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="125" y="228" width="30" height="22" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="140" y="239" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">T2</text>
+<polyline points="140,250 140,266" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="129,266 151,266" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="133,270 147,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="137,274 143,274" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="290" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">protector</text>
+<polyline points="250,212 250,220" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250,240 241,223" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250,240 250,248" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="258" y="230" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">S 300 mA</text>
+<ellipse cx="250" cy="244" rx="9" ry="4" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="290" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">A1, A2, A3: C10 y 30 mA</text>
+<text x="290" y="283" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">cada uno (un tercio de la sala)</text>
+<text x="290" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">A4, A5, A6: C10, un 30 mA</text>
+<polyline points="440,212 440,220" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="440,240 431,223" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="440,240 440,248" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="448" y="230" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">S 300 mA</text>
+<ellipse cx="440" cy="244" rx="9" ry="4" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="480" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">T1–T4, R1–R3: C16</text>
+<text x="480" y="283" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">W1: C10</text>
+<text x="480" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">30 mA por grupos</text>
+<polyline points="610,212 610,220" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="610,240 601,223" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="610,240 610,248" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="606.5,216.5 613.5,223.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="606.5,223.5 613.5,216.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="618" y="230" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C50 4P</text>
+<polyline points="610,248 610,258" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="610,258 610,266" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="610,286 601,269" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="610,286 610,294" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="618" y="276" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">S 300 mA</text>
+<ellipse cx="610" cy="290" rx="9" ry="4" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="610,298 610,338" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="618" y="318" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">RZ1-K 5G10, 25 m</text>
+<polyline points="470,338 720,338" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="322" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">CS1 (almacén)</text>
+<polyline points="500,338 500,346" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="500,366 491,349" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="500,366 500,374" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="496.5,342.5 503.5,349.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="496.5,349.5 503.5,342.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="508" y="356" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C32</text>
+<polyline points="500,374 500,404" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="500,404 500,412" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="500" cy="429" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="500" y="424" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">M</text>
+<text x="500" y="436" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">3~</text>
+<text x="500" y="456" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">C1 15 kW</text>
+<polyline points="580,338 580,346" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="580,366 571,349" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="580,366 580,374" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="576.5,342.5 583.5,349.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="576.5,349.5 583.5,342.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="588" y="356" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C10</text>
+<polyline points="580,374 580,404" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="580,404 580,412" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="580" cy="429" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="580" y="424" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">M</text>
+<text x="580" y="436" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">3~</text>
+<text x="580" y="456" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">R4 3 kW</text>
+<polyline points="660,338 660,346" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="660,366 651,349" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="660,366 660,374" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="656.5,342.5 663.5,349.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="656.5,349.5 663.5,342.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="668" y="356" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">guardamotor</text>
+<polyline points="660,374 660,404" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="660,404 660,412" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="660" cy="429" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="660" y="424" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">M</text>
+<text x="660" y="436" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">3~</text>
+<text x="660" y="456" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">M1 4 kW</text>
+</svg>

@@ -146,7 +146,7 @@
               "books": [
                 {"book": "machines"},
                 {"book": "power-systems"},
-                {"planned": "Instalaciones eléctricas y protecciones", "summary": "Previsión de cargas, esquemas de tierra, secciones, selectividad y el REBT, con proyectos sobre papel."}
+                {"book": "installations"}
               ]
             }
           ]

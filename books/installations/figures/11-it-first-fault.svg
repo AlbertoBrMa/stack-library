@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="30" y="40" width="90" height="150" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="75" y="107" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">secundario</text>
+<text x="75" y="123" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">del trafo</text>
+<polyline points="120,60 600,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="126" y="52" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">L1</text>
+<polyline points="120,80 600,80" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="126" y="72" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">L2</text>
+<polyline points="120,100 600,100" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="126" y="92" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">L3</text>
+<polyline points="120,125 600,125" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="126" y="117" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">N</text>
+<circle cx="150" cy="125" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="150,125 150,145" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="138" y="145" width="24" height="30" rx="1" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="150" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Z</text>
+<polyline points="150,175 150,280" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="144" y="280" width="12" height="30" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="160" y="295" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">RB</text>
+<polyline points="150,310 150,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="139,330 161,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="143,334 157,334" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="147,338 153,338" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="450" y="185" width="130" height="75" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="515" y="246" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">masa</text>
+<polyline points="490,60 490,197" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="490" cy="60" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="530,125 530,197" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="530" cy="125" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<rect x="480" y="197" width="60" height="18" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="510" y="206" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">carga</text>
+<polyline points="515,260 515,280" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="509" y="280" width="12" height="30" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="525" y="295" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">RA</text>
+<polyline points="515,310 515,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="504,330 526,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="508,334 522,334" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="512,338 518,338" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="30,344 600,344" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="315" y="358" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">terreno</text>
+<polyline points="300,60 300,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="300" cy="60" r="2.5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<polyline points="293,260 307,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="293,266 307,266" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,266 300,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="334,80 334,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="334" cy="80" r="2.5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<polyline points="327,260 341,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="327,266 341,266" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="334,266 334,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="368,100 368,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="368" cy="100" r="2.5" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<polyline points="361,260 375,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="361,266 375,266" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="368,266 368,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="288" y="263" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">capacidades</text>
+<text x="288" y="279" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">a tierra</text>
+<polyline points="484,66 484,221 458,221 458,254 501,254 501,336 342,336 342,94" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="342,86 346.5,95 337.5,95" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="461.7,207 455.4,214.7 460.3,214.7 454,221" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="454,221 455.5,215 459.5,217.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="444" y="215" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">defecto</text>
+</svg>

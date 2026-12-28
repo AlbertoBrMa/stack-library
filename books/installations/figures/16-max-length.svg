@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="60,70 570.15,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,70 60,375.9" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,375.9 570.15,70" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="60" cy="70" r="5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="46" y="70" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">O</text>
+<text x="315.08" y="40" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">circuito principal de 2,5 mm²: L = 53,7 m</text>
+<text x="68" y="397.9" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">L' = 32,2 m (1,5 mm² desde O)</text>
+<polyline points="155,70 155,318.94" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="155" y="58" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10 m</text>
+<text x="161" y="200.47" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">26,2 m</text>
+<polyline points="250,70 250,261.97" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="58" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">20 m</text>
+<text x="256" y="171.99" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">20,2 m</text>
+<polyline points="345,70 345,205.01" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="345" y="58" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">30 m</text>
+<text x="351" y="143.5" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">14,2 m</text>
+<polyline points="440,70 440,148.04" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="58" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">40 m</text>
+<text x="446" y="115.02" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">8,2 m</text>
+<polyline points="535,70 535,91.08" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="535" y="58" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">50 m</text>
+<text x="529" y="86.54" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">2,2 m</text>
+</svg>

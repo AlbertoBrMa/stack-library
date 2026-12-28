@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 640" width="580" height="640" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="75" y="10" width="30" height="30" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="75,17.5 82.5,10" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82.5,40 105,17.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="75,25 90,10" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,40 105,25" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="75,32.5 97.5,10" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="97.5,40 105,32.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="113" y="25" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">red de BT</text>
+<polyline points="90,40 90,48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="85.5" y="48" width="9" height="22" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="90,48 90,78" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102.5" y="59" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">CPM: fusibles 63 A</text>
+<polyline points="90,78 90,86" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="74" y="86" width="32" height="32" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="102" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">kWh</text>
+<polyline points="90,118 90,126" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="114" y="102" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">contador bidireccional</text>
+<polyline points="90,126 90,162" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="98" y="151.2" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">DI</text>
+<circle cx="90" cy="136.8" r="7" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="79" y="136.8" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">sonda</text>
+<polyline points="90,162 90,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,190 81,173" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,190 90,198" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.5,166.5 93.5,173.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="86.5,173.5 93.5,166.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="98" y="180" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">IGA 40 A</text>
+<polyline points="90,198 90,212" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="40,212 390,212" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,212 70,220" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,240 61,223" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,240 70,248" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="78" y="230" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ID1 40 A 30 mA</text>
+<ellipse cx="70" cy="244" rx="9" ry="4" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="70,252 70,272" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="286" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">C1 a C5</text>
+<polyline points="210,212 210,220" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="210,240 201,223" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="210,240 210,248" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="218" y="230" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ID2 40 A 30 mA</text>
+<ellipse cx="210" cy="244" rx="9" ry="4" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="210,252 210,272" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="210" y="286" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">C6 a C10</text>
+<text x="220" y="198" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cuadro general de mando y protección</text>
+<polyline points="360,212 360,220" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,240 351,223" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,240 360,248" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="356.5,216.5 363.5,223.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="356.5,223.5 363.5,216.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="368" y="230" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">25 A</text>
+<polyline points="360,248 360,256" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,276 351,259" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,276 360,284" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="368" y="266" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">30 mA tipo A</text>
+<ellipse cx="360" cy="280" rx="9" ry="4" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="360,288 360,348" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="368" y="318" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">6 mm², 15 m</text>
+<rect x="345" y="348" width="30" height="30" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="345,378 375,348" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="348.75,355.5 356.25,355.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="348.75,358.5 356.25,358.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,370.5 360.47,369.54 360.94,368.73 361.41,368.19 361.88,368 362.34,368.19 362.81,368.73 363.28,369.54 363.75,370.5 364.22,371.46 364.69,372.27 365.16,372.81 365.62,373 366.09,372.81 366.56,372.27 367.03,371.46 367.5,370.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="383" y="363" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">inversor híbrido 5 kW</text>
+<polyline points="360,378 360,400" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,400 430,400" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="368" y="391" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">bus de continua</text>
+<polyline points="300,406 300,414" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="295.5" y="414" width="9" height="22" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="300,414 300,444" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.5" y="425" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">protección CC</text>
+<polyline points="300,400 300,406" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,444 300,454" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,454 300,462" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="278" y="462" width="44" height="26" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="289,462 289,488" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,462 300,488" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="311,462 311,488" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="278,475 322,475" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="266" y="476" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">paneles 5 kWp</text>
+<polyline points="300,488 300,546" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="430,406 430,414" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="425.5" y="414" width="9" height="22" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="430,414 430,444" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="442.5" y="425" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">protección CC</text>
+<polyline points="430,400 430,406" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430,444 430,454" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430,454 430,462" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="417,462 443,462" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="424,469 436,469" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="417,476 443,476" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="424,483 436,483" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="446" y="460" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">+</text>
+<text x="454" y="478" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">batería 10 kWh</text>
+<polyline points="430,490 430,546" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="300,546 430,546" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="360,546 360,570" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="349,570 371,570" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="353,574 367,574" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="357,578 363,578" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="378" y="574" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tierra de 10 Ω (masas)</text>
+</svg>

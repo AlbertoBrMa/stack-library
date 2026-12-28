@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 580" width="640" height="580" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="40" y="30" width="470" height="185" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="48" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">centro de seccionamiento (lo maniobra la distribuidora)</text>
+<text x="90" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">desde B2</text>
+<polyline points="90,60 90,68" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,88 81,71" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,88 90,96" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,96 90,110" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="230" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">hacia B4</text>
+<polyline points="230,60 230,68" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,88 221,71" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,88 230,96" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,96 230,110" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="110" y="86" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">celdas de línea</text>
+<polyline points="60,110 400,110" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="260" y="124" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">20 kV</text>
+<polyline points="370,110 370,118" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370,138 361,121" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370,138 370,146" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="378" y="128" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">celda de cliente</text>
+<polyline points="370,146 370,154" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="365.5" y="154" width="9" height="22" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="370,154 370,184" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="382.5" y="165" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">fusibles</text>
+<polyline points="370,184 370,265" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="378" y="224.5" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">cable de 20 kV (del cliente)</text>
+<text x="358" y="255" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">centro del cliente</text>
+<polyline points="370,265 370,273" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370,293 361,276" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370,293 370,301" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="378" y="283" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">interruptor-seccionador</text>
+<polyline points="370,301 370,309" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="365.5" y="309" width="9" height="22" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="370,309 370,339" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="382.5" y="320" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">fusibles limitadores 40 A</text>
+<text x="390" y="343" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">celda de protección</text>
+<circle cx="370" cy="366" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="370" cy="380.3" r="13" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="391" y="373.15" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">630 kVA, 20/0,42 kV, Dyn11</text>
+<polyline points="370,393.3 370,409.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="270,409.3 470,409.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="260" y="409.3" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">cuadro de BT, 400 V</text>
+<polyline points="300,409.3 300,417.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="295.5" y="417.3" width="9" height="22" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="300,417.3 300,447.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,447.3 300,469.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,477.3 295.5,468.3 304.5,468.3" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="440,409.3 440,417.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="435.5" y="417.3" width="9" height="22" rx="1" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="440,417.3 440,447.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="440,447.3 440,469.3" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="440,477.3 435.5,468.3 444.5,468.3" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="240" y="494.3" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">salidas a la instalación del cliente</text>
+<polyline points="382,390.3 530,390.3 530,525" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="519,525 541,525" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="523,529 537,529" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="527,533 533,533" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="480" y="551" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tierra de servicio (neutro)</text>
+<polyline points="340,300 120,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="340,363.3 120,363.3" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="120,300 120,525" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="109,525 131,525" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="113,529 127,529" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="117,533 123,533" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="551" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tierra de protección (masas)</text>
+<text x="128" y="287" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">celdas</text>
+<text x="128" y="350.3" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cuba del transformador</text>
+</svg>

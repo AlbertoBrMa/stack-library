@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" width="800" height="250" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="40,180 302,180" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="310,180 301,184.5 301,175.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="175" y="196" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">P = 36 kW</text>
+<polyline points="310,180 310,64.25" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="310,56.25 314.5,65.25 305.5,65.25" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="322" y="56.25" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">Q = 16,5 kvar</text>
+<polyline points="40,180 302.73,59.58" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="310,56.25 303.69,64.09 299.94,55.91" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="145" y="104.12" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">S = 39,6 kVA</text>
+<polyline points="110,180 109.9,176.24 109.6,172.49 109.09,168.77 108.39,165.07 107.49,161.42 106.4,157.83 105.11,154.29 103.63,150.83" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122.07" y="162.09" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="128" y="172" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">24,6°</text>
+<text x="40" y="30" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">sin batería</text>
+<text x="40" y="220" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cos φ = 0,909</text>
+<polyline points="420,180 682,180" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="690,180 681,184.5 681,175.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="555" y="196" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">P = 36 kW</text>
+<polyline points="690,56.25 690,123.25" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="690,131.25 685.5,122.25 694.5,122.25" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="634" y="93.75" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">batería 10 kvar</text>
+<polyline points="690,180 690,139.25" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="690,131.25 694.5,140.25 685.5,140.25" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="702" y="131.25" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">Q = 6,5 kvar</text>
+<polyline points="420,180 682.13,132.67" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="690,131.25 681.94,137.28 680.34,128.42" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="525" y="141.62" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">S = 36,6 kVA</text>
+<polyline points="490,180 489.88,175.83 489.5,171.68 488.89,167.56" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="503.67" y="172.51" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="508" y="172" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">10,2°</text>
+<text x="420" y="30" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">con la batería entera</text>
+<text x="420" y="220" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">cos φ = 0,984</text>
+<polyline points="690,180 690,56.25" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="420" y="240" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">S baja un 7,6 %</text>
+</svg>

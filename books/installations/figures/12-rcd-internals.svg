@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 450" width="620" height="450" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="210,40 210,83" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="210,107 210,390" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="210" cy="83" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="210" cy="107" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="210,107 196,85" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="210" cy="40" r="4" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="210" y="24" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">L</text>
+<circle cx="210" cy="390" r="4" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="210" y="406" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">L</text>
+<polyline points="290,40 290,83" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290,107 290,390" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="290" cy="83" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="290" cy="107" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="290,107 276,85" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="290" cy="40" r="4" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="290" y="24" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">N</text>
+<circle cx="290" cy="390" r="4" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="290" y="406" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">N</text>
+<rect x="165" y="195" width="170" height="40" rx="20" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="6"/>
+<polyline points="210,189 210,241" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290,189 290,241" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="155" y="215" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">toroide</text>
+<path d="M 335.0 215.0 a 6 6 0 0 1 12 0 a 6 6 0 0 1 12 0 a 6 6 0 0 1 12 0 a 6 6 0 0 1 12 0" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="383,215 420,215" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="335,215 335,245 405,245 405,245 420,245" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="365" y="181" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">secundario</text>
+<rect x="420" y="190" width="180" height="70" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="510" y="212" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">relé polarizado</text>
+<text x="510" y="236" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">imán, armadura y muelle</text>
+<rect x="435" y="70" width="150" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="510" y="95" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">mecanismo</text>
+<polyline points="510,190 510,120" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="435,95 196,95" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="510" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">abre los dos polos</text>
+<circle cx="210" cy="290" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="290" cy="140" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="210,290 110,290 110,270" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="103" y="235" width="14" height="35" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="94" y="252" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">R</text>
+<polyline points="110,235 110,190" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="110" cy="190" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="110" cy="170" r="2.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<polyline points="100,192 100,168" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100,180 88,180" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="82" y="180" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">T</text>
+<path d="M 110.0 170 L 110.0 140.0 L 204.0 140.0 a 6.0 6.0 0 0 1 12.0 0 L 290.0 140.0" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="110" y="320" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">circuito de prueba:</text>
+<text x="110" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pasa por fuera</text>
+<text x="110" y="352" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">del toroide</text>
+<text x="250" y="432" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">a los circuitos</text>
+<text x="304" y="267" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">flujo ∝ iL + iN = IΔ</text>
+</svg>

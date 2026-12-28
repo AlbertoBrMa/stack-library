@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="239" y="87.5" width="312" height="292.5" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="395" y="233.75" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="bold">3</text>
+<rect x="161" y="55" width="78" height="32.5" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="200" y="71.25" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="bold">3</text>
+<rect x="161" y="87.5" width="78" height="292.5" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="200" y="233.75" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-weight="bold">2</text>
+<rect x="70" y="55" width="91" height="32.5" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="115.5" y="71.25" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-weight="bold">2</text>
+<rect x="70" y="87.5" width="91" height="221" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="115.5" y="198" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="bold">1</text>
+<rect x="76.5" y="308.5" width="78" height="61.1" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="115.5" y="339.05" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="bold">0</text>
+<polyline points="70,308.5 76.5,308.5 76.5,369.6 154.5,369.6 154.5,308.5 161,308.5 161,380" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,386.5 70,42" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="57,380 590,380" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="57,55 590,55" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="252" y="39.4" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">techo a 2,5 m (fuera de volúmenes sobre el 3)</text>
+<text x="77.8" y="292.9" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">bañera</text>
+<polygon points="161,406 170,401.5 170,410.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="169,406 231,406" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="239,406 230,410.5 230,401.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="200" y="396" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,6 m</text>
+<polygon points="239,406 248,401.5 248,410.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="247,406 543,406" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="551,406 542,410.5 542,401.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="395" y="396" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2,4 m</text>
+<polygon points="70,406 79,401.5 79,410.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="78,406 153,406" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="161,406 152,410.5 152,401.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="115.5" y="396" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">bañera</text>
+<polygon points="60,380 55.5,371 64.5,371" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="60,372 60,95.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="60,87.5 64.5,96.5 55.5,96.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="54" y="233.75" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2,25 m</text>
+</svg>

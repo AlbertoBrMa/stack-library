@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 490" width="690" height="490" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="90" y="300" width="160" height="140" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="170" y="370" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="bold">0</text>
+<rect x="90" y="50" width="360" height="250" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="270" y="175" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="bold"></text>
+<rect x="450" y="50" width="150" height="250" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="525" y="175" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-weight="bold">2</text>
+<text x="350" y="175" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="bold">1</text>
+<polyline points="60,300 90,300 90,440 250,440 250,300 660,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170" y="395" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">vaso</text>
+<text x="630" y="270" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">playa</text>
+<polygon points="250,32 259,27.5 259,36.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="258,32 442,32" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450,32 441,36.5 441,27.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="350" y="22" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2 m</text>
+<polygon points="450,32 459,27.5 459,36.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="458,32 592,32" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="600,32 591,36.5 591,27.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="525" y="22" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1,5 m</text>
+<polygon points="78,300 73.5,291 82.5,291" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="78,292 78,58" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="78,50 82.5,59 73.5,59" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="72" y="175" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2,5 m</text>
+<polyline points="250,450 250,25" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="250" y="470" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">borde del vaso</text>
+</svg>

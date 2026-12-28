@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,320 600,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="320" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="80,285 600,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="285" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">100</text>
+<polyline points="80,250 600,250" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="250" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">200</text>
+<polyline points="80,215 600,215" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="215" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">300</text>
+<polyline points="80,180 600,180" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="180" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">400</text>
+<polyline points="80,145 600,145" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="145" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">500</text>
+<polyline points="80,110 600,110" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="110" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">600</text>
+<polyline points="80,75 600,75" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="75" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">700</text>
+<polyline points="80,40 600,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="40" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">800</text>
+<polyline points="80,40 80,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="80,320 80,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,05</text>
+<polyline points="140.16,40 140.16,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="140.16,320 140.16,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140.16" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,1</text>
+<polyline points="200.32,40 200.32,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="200.32,320 200.32,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="200.32" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,2</text>
+<polyline points="260.48,40 260.48,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="260.48,320 260.48,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="260.48" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,4</text>
+<polyline points="340,40 340,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="340,320 340,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="400.16,40 400.16,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="400.16,320 400.16,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400.16" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2</text>
+<polyline points="479.68,40 479.68,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="479.68,320 479.68,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="479.68" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">5</text>
+<polyline points="539.84,40 539.84,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="539.84,320 539.84,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="539.84" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<polyline points="600,40 600,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="600,320 600,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">20</text>
+<polyline points="80,40 80,320 600,320" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="356" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">duración de la falta (s)</text>
+<text x="80" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Uca admisible (V)</text>
+<polyline points="80,62.75 140.16,98.45 200.32,135.2 235.51,173 260.48,211.5 279.84,248.6 340,282.55 400.16,288.5 479.68,291.65 539.84,292 539.84,302.5 600,302.5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="80" cy="62.75" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="140.16" cy="98.45" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="200.32" cy="135.2" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="235.51" cy="173" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="260.48" cy="211.5" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="279.84" cy="248.6" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="340" cy="282.55" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="400.16" cy="288.5" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="479.68" cy="291.65" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="539.84" cy="292" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<rect x="290.11" y="206" width="138.24" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="293.11" y="215" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">ITC-RAT-13, tabla 1</text>
+<polyline points="80,302.5 600,302.5" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="80,311.6 600,311.6" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="85.4" y="283" width="186.96" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="88.4" y="292" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">50 V y 24 V, límites de BT</text>
+<polyline points="200.32,320 200.32,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="202.32" y="45" width="61.68" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="205.32" y="54" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">TT 0,2 s</text>
+<polyline points="260.48,320 260.48,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="262.48" y="69.5" width="61.68" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="265.48" y="78.5" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">TN 0,4 s</text>
+</svg>

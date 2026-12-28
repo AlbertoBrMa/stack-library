@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 330" width="810" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="60" width="100" height="160" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="70" y="120" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">fuente</text>
+<text x="70" y="140" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">(2Z1 + Z0)/3</text>
+<text x="70" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">3,5 + j12,1 mΩ</text>
+<polyline points="120,80 722,80" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,200 722,200" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="126" y="68" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">fase</text>
+<text x="126" y="188" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">neutro</text>
+<text x="232" y="140" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">línea de la calle, 150 m</text>
+<rect x="186" y="65" width="92" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="232" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">18,8 mΩ</text>
+<rect x="186" y="185" width="92" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="232" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">30,9 mΩ</text>
+<text x="372" y="140" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">acometida, 8 m</text>
+<rect x="326" y="65" width="92" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="372" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">5,1 mΩ</text>
+<rect x="326" y="185" width="92" height="30" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="372" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">5,1 mΩ</text>
+<text x="512" y="140" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">derivación, 20 m</text>
+<rect x="466" y="65" width="92" height="30" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="512" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">24,2 mΩ</text>
+<rect x="466" y="185" width="92" height="30" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="512" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">24,2 mΩ</text>
+<text x="652" y="140" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">circuito C1, 22 m</text>
+<rect x="606" y="65" width="92" height="30" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="652" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">292,6 mΩ</text>
+<rect x="606" y="185" width="92" height="30" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="652" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">292,6 mΩ</text>
+<circle cx="130" cy="80" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="130" cy="200" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="130" y="250" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">CT</text>
+<text x="130" y="268" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">20,12 kA</text>
+<circle cx="302" cy="80" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="302" cy="200" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="302" y="250" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">CS</text>
+<text x="302" y="268" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">3,89 kA</text>
+<circle cx="442" cy="80" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="442" cy="200" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="442" y="250" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">CPM</text>
+<text x="442" y="268" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">3,40 kA</text>
+<circle cx="582" cy="80" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="582" cy="200" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="582" y="250" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">cuadro</text>
+<text x="582" y="268" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">2,12 kA</text>
+<circle cx="722" cy="80" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="722" cy="200" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="722" y="250" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold">final del C1</text>
+<text x="722" y="268" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">0,36 kA</text>
+<polyline points="722,80 734,120 714,140 726,160 722.8,192.04" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="722,200 718.42,190.6 727.37,191.49" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="736" y="140" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">falta</text>
+<text x="405" y="318" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">R a 20 °C; X de los cables de cobre: 0,1 Ω/km. Icc máxima fase-neutro, c = 1,10</text>
+<polyline points="20,300 790,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="390" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">derivación individual</text>
+<polyline points="380,30 380,60" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="380" cy="45" r="7" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="395" y="45" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">TI</text>
+<polyline points="380,60 380,130" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="30,130 670,130" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="114" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">barras del cuadro general, 400 V</text>
+<polyline points="60,130 60,138" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,158 51,141" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,158 60,166" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="56.5,134.5 63.5,141.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="56.5,141.5 63.5,134.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,166 60,188" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="60,196 55.5,187 64.5,187" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="40" y="216" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">alumbrado, tomas,</text>
+<text x="40" y="232" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">refrigeración,</text>
+<text x="40" y="248" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">climatización, M1</text>
+<polyline points="520,130 520,138" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="520,158 511,141" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="520,158 520,166" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="516.5,134.5 523.5,141.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="516.5,141.5 523.5,134.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="528" y="148" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">automático de la batería</text>
+<polyline points="520,166 520,205" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="410,205 630,205" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="410,205 410,215" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="410,215 410,223" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 406.5 223 a 3.5 3.5 0 0 0 7 0" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="410,243 401,226" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="410,243 410,251" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="410,251 410,259" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 410 259 a 5 5 0 0 1 0 10 a 5 5 0 0 1 0 10 a 5 5 0 0 1 0 10" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="410,289 410,297" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="423" y="274" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">7 %</text>
+<polyline points="410,297 410,305" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="401,305 419,305" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="401,311 419,311" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="410,311 410,319" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="427" y="308" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">2,5 kvar</text>
+<polyline points="520,205 520,215" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="520,215 520,223" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 516.5 223 a 3.5 3.5 0 0 0 7 0" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="520,243 511,226" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="520,243 520,251" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="520,251 520,259" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 520 259 a 5 5 0 0 1 0 10 a 5 5 0 0 1 0 10 a 5 5 0 0 1 0 10" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="520,289 520,297" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="533" y="274" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">7 %</text>
+<polyline points="520,297 520,305" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,305 529,305" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="511,311 529,311" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="520,311 520,319" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="537" y="308" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">2,5 kvar</text>
+<polyline points="630,205 630,215" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="630,215 630,223" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 626.5 223 a 3.5 3.5 0 0 0 7 0" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="630,243 621,226" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="630,243 630,251" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="630,251 630,259" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 630 259 a 5 5 0 0 1 0 10 a 5 5 0 0 1 0 10 a 5 5 0 0 1 0 10" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="630,289 630,297" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="643" y="274" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">7 %</text>
+<polyline points="630,297 630,305" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="621,305 639,305" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="621,311 639,311" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="630,311 630,319" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="647" y="308" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">5 kvar</text>
+<rect x="240" y="190" width="120" height="44" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="300" y="204" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">regulador</text>
+<text x="300" y="220" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">de reactiva</text>
+<polyline points="373,45 260,45 260,190" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="266" y="75" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">corriente</text>
+<polyline points="340,130 340,190" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="346" y="160" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tensión</text>
+<polyline points="360,233 621,233" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="240" y="250" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">órdenes a los contactores</text>
+</svg>

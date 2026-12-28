@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,300 480,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="300" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">94  %</text>
+<polyline points="80,260 480,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="260" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">95  %</text>
+<polyline points="80,220 480,220" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="220" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">96  %</text>
+<polyline points="80,180 480,180" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="180" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">97  %</text>
+<polyline points="80,140 480,140" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="140" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">98  %</text>
+<polyline points="80,100 480,100" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="100" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">99  %</text>
+<polyline points="80,60 480,60" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="60" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">100  %</text>
+<polyline points="80,300 80,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0  m</text>
+<polyline points="160,300 160,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10  m</text>
+<polyline points="240,300 240,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">20  m</text>
+<polyline points="320,300 320,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">30  m</text>
+<polyline points="400,300 400,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">40  m</text>
+<polyline points="480,300 480,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="480" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">50  m</text>
+<polyline points="80,40 80,300 480,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="280" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">distancia desde la caja de protección y medida</text>
+<text x="80" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tensión (% de 230 V)</text>
+<polyline points="80,60 240,99.53" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="240" cy="99.53" r="3" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<rect x="98" y="39" width="124.32" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="101" y="48" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">derivación 16 mm²</text>
+<rect x="218" y="75" width="47.76" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="221" y="84" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">cuadro</text>
+<polyline points="240,99.53 480,187.18" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="480" cy="187.18" r="3.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="486.4" y="187.18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">C7 (4 mm²): 96,8 %</text>
+<polyline points="240,99.53 464,235.87" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="464" cy="235.87" r="3.5" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<text x="470.4" y="235.87" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">C6 (1,5 mm²): 95,6 %</text>
+<polyline points="80,120 480,120" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="84" y="127.2" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">límite de la derivación: 1,5 %</text>
+<polyline points="80,240 480,240" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="84" y="247.2" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">límite total: 4,5 %</text>
+<polyline points="240,219.53 480,219.53" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="244" y="212.33" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">3 % desde el cuadro</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="60" y="34" width="50" height="240" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel-bg, #fcf5dc)" stroke-width="0"/>
+<text x="85" y="47.71" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">no debe</text>
+<text x="85" y="60.06" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">disparar</text>
+<polyline points="60,274 610,274" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="274" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0 ms</text>
+<polyline points="60,239.71 610,239.71" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="239.71" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">50 ms</text>
+<polyline points="60,205.43 610,205.43" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="205.43" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">100 ms</text>
+<polyline points="60,171.14 610,171.14" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="171.14" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">150 ms</text>
+<polyline points="60,136.86 610,136.86" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="136.86" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">200 ms</text>
+<polyline points="60,102.57 610,102.57" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="102.57" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">250 ms</text>
+<polyline points="60,68.29 610,68.29" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="68.29" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">300 ms</text>
+<polyline points="60,34 610,34" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="34" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">350 ms</text>
+<polyline points="110,274 110,279" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="110" y="290" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,5 · IΔn</text>
+<polyline points="160,274 160,279" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="290" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1 · IΔn</text>
+<polyline points="260,274 260,279" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="260" y="290" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2 · IΔn</text>
+<polyline points="360,274 360,279" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="290" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">3 · IΔn</text>
+<polyline points="460,274 460,279" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="460" y="290" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4 · IΔn</text>
+<polyline points="560,274 560,279" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560" y="290" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">5 · IΔn</text>
+<polyline points="60,34 60,274 610,274" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="335" y="310" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">corriente de prueba</text>
+<text x="60" y="18" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">tiempo de disparo</text>
+<polyline points="135,136.86 185,136.86" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="235,171.14 285,171.14" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="535,246.57 585,246.57" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="135,68.29 185,68.29" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="187" y="59.29" width="242.64" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="190" y="68.29" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">300 ms con IΔn (norma de producto)</text>
+<rect x="187" y="127.86" width="263.52" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="190" y="136.86" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">200 ms con IΔn (guía de verificación)</text>
+<rect x="287" y="162.14" width="131.28" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="290" y="171.14" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">150 ms con 2 · IΔn</text>
+<rect x="437" y="213.57" width="124.32" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="440" y="222.57" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">40 ms con 5 · IΔn</text>
+<circle cx="160" cy="257.54" r="4" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="260" cy="263.03" r="4" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="560" cy="266.46" r="4" fill="var(--ink, #1c1f24)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="160" cy="252.74" r="4" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="260" cy="260.97" r="4" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="560" cy="265.77" r="4" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="110" cy="260.29" r="4" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="160" cy="258.91" r="4" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="260" cy="263.71" r="4" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="560" cy="267.14" r="4" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<rect x="117" y="199.86" width="200.88" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="120" y="208.86" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">ID-C13 dispara con 0,5 · IΔn</text>
+<text x="530" y="258.91" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">lecturas del acta</text>
+</svg>

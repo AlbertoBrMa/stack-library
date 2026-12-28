@@ -1,0 +1,39 @@
+<svg viewBox="0 0 500 400" role="img" aria-label="Ilustración: una casa en corte con placas solares en el tejado, el cuadro eléctrico con sus interruptores automáticos y el diferencial, el cable que baja hasta una pica de tierra clavada en el suelo y un punto de recarga con un coche eléctrico al lado">
+  <path d="M10 300 H490" fill="none" stroke="var(--mute)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 300 V160 L170 80 L280 160 V300" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 150 L104 131 L112 141 L86 160 Z" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M91 140.5 L99 150.5" fill="none" stroke="var(--blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M108 128 L134 109 L142 119 L116 138 Z" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M121 118.5 L129 128.5" fill="none" stroke="var(--blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M138 106 L164 87 L172 97 L146 116 Z" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M151 96.5 L159 106.5" fill="none" stroke="var(--blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="130" y="175" width="90" height="86" rx="3" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="137" y="195" width="12" height="26" rx="2" fill="var(--yel-bg)" stroke="var(--yel)" stroke-width="2.5"/>
+  <path d="M143 200 V208" fill="none" stroke="var(--yel)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="157" y="195" width="12" height="26" rx="2" fill="var(--bg)" stroke="var(--ink)" stroke-width="2.5"/>
+  <path d="M163 200 V208" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="177" y="195" width="12" height="26" rx="2" fill="var(--bg)" stroke="var(--ink)" stroke-width="2.5"/>
+  <path d="M183 200 V208" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="197" y="195" width="12" height="26" rx="2" fill="var(--bg)" stroke="var(--ink)" stroke-width="2.5"/>
+  <path d="M203 200 V208" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137 232 H213" fill="none" stroke="var(--mute)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M143 232 V248" fill="none" stroke="var(--mute)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M163 232 V248" fill="none" stroke="var(--mute)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M183 232 V248" fill="none" stroke="var(--mute)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M203 232 V248" fill="none" stroke="var(--mute)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M175 261 V300" fill="none" stroke="var(--yel)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M175 300 V370" fill="none" stroke="var(--yel)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M168 370 L175 384 L182 370" fill="var(--yel)" stroke="var(--yel)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150 330 Q175 322 200 330" fill="none" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path d="M142 342 Q175 336 208 342" fill="none" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path d="M134 354 Q175 350 216 354" fill="none" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path d="M220 240 H320 V250" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="306" y="220" width="30" height="80" rx="3" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="313" y="230" width="16" height="12" rx="2" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="2"/>
+  <path d="M336 262 C360 262 360 236 382 240" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M370 290 V262 L392 236 H448 L470 262 V290 Z" fill="var(--bg)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M396 242 H444 L460 262 H384 Z" fill="var(--blue-bg)" stroke="var(--mute)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="392" cy="292" r="12" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+  <circle cx="448" cy="292" r="12" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M325 252 L318 266 H326 L320 280" fill="none" stroke="var(--yel)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

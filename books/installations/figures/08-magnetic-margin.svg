@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="20" y="20" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">relleno: 10·In, lo que necesita el magnético; caja: Icc mínima al final</text>
+<text x="20" y="58" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C1 (1,5 mm², C10)</text>
+<rect x="190" y="50" width="350" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="190" y="50" width="134.59" height="16" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="546" y="58" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">100 de 260 A</text>
+<text x="20" y="88" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C2 (2,5 mm², C16)</text>
+<rect x="190" y="80" width="350" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="190" y="80" width="153.74" height="16" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="546" y="88" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">160 de 364 A</text>
+<text x="20" y="118" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C3 (6 mm², C25)</text>
+<rect x="190" y="110" width="350" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="190" y="110" width="96.21" height="16" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="546" y="118" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">250 de 909 A</text>
+<text x="20" y="148" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C4 (4 mm², C20)</text>
+<rect x="190" y="140" width="350" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="190" y="140" width="106.84" height="16" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="546" y="148" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">200 de 655 A</text>
+<text x="20" y="178" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C5 (2,5 mm², C16)</text>
+<rect x="190" y="170" width="350" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="190" y="170" width="124.58" height="16" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="546" y="178" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">160 de 449 A</text>
+<text x="20" y="208" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C6 (1,5 mm², C10)</text>
+<rect x="190" y="200" width="350" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="190" y="200" width="165.02" height="16" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="546" y="208" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">100 de 212 A</text>
+<text x="20" y="238" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C7 (4 mm², C16)</text>
+<rect x="190" y="230" width="350" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="190" y="230" width="127.6" height="16" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="546" y="238" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">160 de 439 A</text>
+<text x="20" y="268" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C8 (6 mm², C25)</text>
+<rect x="190" y="260" width="350" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="190" y="260" width="133.64" height="16" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="546" y="268" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">250 de 655 A</text>
+<text x="20" y="298" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C9 (6 mm², C25)</text>
+<rect x="190" y="290" width="350" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="190" y="290" width="152.43" height="16" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="546" y="298" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">250 de 574 A</text>
+<text x="20" y="328" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C10 (2,5 mm², C16)</text>
+<rect x="190" y="320" width="350" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<rect x="190" y="320" width="95.48" height="16" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<text x="546" y="328" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">160 de 587 A</text>
+</svg>

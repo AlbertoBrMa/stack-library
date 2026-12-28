@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 378" width="760" height="378" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="170" y="16" width="300" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="320" y="40" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Ley 21/1992 de Industria</text>
+<text x="320" y="57" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">art. 12: reglamentos de seguridad industrial</text>
+<rect x="130" y="128" width="380" height="80" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="320" y="152" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Real Decreto 842/2002: REBT</text>
+<text x="320" y="169" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">29 artículos y 52 ITC (ITC-BT-01 a 52)</text>
+<text x="320" y="185" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">obligatorios</text>
+<polyline points="320,80 320,120" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="320,128 315.5,119 324.5,119" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="328" y="104" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">habilita</text>
+<rect x="20" y="262" width="230" height="96" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="135" y="278" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">normas UNE</text>
+<text x="135" y="295" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">citadas por número</text>
+<text x="135" y="311" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">listadas con su edición</text>
+<text x="135" y="327" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">en la ITC-BT-02</text>
+<text x="135" y="343" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de pago</text>
+<polyline points="206,208 206,235 135,235 135,254" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="135,262 130.5,253 139.5,253" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="266" y="262" width="230" height="96" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="381" y="278" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">especificaciones particulares</text>
+<text x="381" y="295" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de las distribuidoras (art. 14)</text>
+<text x="381" y="311" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">aprobadas por la Administración</text>
+<text x="381" y="327" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">obligatorias en su ámbito</text>
+<text x="381" y="343" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">p. ej. NRZ002, NRZ103</text>
+<polyline points="320,208 320,235 381,235 381,254" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="381,262 376.5,253 385.5,253" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="512" y="262" width="230" height="96" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="627" y="278" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Guías Técnicas de Aplicación</text>
+<text x="627" y="295" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">del Ministerio</text>
+<text x="627" y="311" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">no vinculantes (art. 29)</text>
+<text x="627" y="327" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ejemplos y criterios</text>
+<text x="627" y="343" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de interpretación</text>
+<polyline points="434,208 434,235 627,235 627,254" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="627,262 622.5,253 631.5,253" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="560" y="120" width="180" height="96" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="650" y="140" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">proyecto de reforma</text>
+<text x="650" y="156" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">TRIS 2025/0417/ES</text>
+<text x="650" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">notificado a la Comisión</text>
+<text x="650" y="188" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sin publicar</text>
+<text x="650" y="204" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">en el BOE</text>
+<polyline points="560,168 518,168" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="510,168 519,163.5 519,172.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+</svg>

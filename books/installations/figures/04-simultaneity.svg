@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,300 600,300" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="300" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">40  %</text>
+<polyline points="80,256.67 600,256.67" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="256.67" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">50  %</text>
+<polyline points="80,213.33 600,213.33" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="213.33" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">60  %</text>
+<polyline points="80,170 600,170" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="170" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">70  %</text>
+<polyline points="80,126.67 600,126.67" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="126.67" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">80  %</text>
+<polyline points="80,83.33 600,83.33" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="83.33" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">90  %</text>
+<polyline points="80,40 600,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="40" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">100  %</text>
+<polyline points="80,300 80,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="132,300 132,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="132" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<polyline points="184,300 184,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="184" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">20</text>
+<polyline points="236,300 236,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="236" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">30</text>
+<polyline points="288,300 288,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="288" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">40</text>
+<polyline points="340,300 340,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">50</text>
+<polyline points="392,300 392,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="392" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">60</text>
+<polyline points="444,300 444,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="444" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">70</text>
+<polyline points="496,300 496,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="496" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">80</text>
+<polyline points="548,300 548,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="548" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">90</text>
+<polyline points="600,300 600,305" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100</text>
+<polyline points="80,40 80,300 600,300" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="336" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">número de viviendas n</text>
+<text x="80" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">coeficiente / n</text>
+<polyline points="85.2,40 90.4,40 95.6,40 100.8,61.67 106,74.67 111.2,83.33 116.4,89.52 121.6,94.17 126.8,97.78 132,105 137.2,110.91 142.4,115.83 147.6,120 152.8,123.57 158,129.56 163.2,134.79 168.4,139.41 173.6,143.52 178.8,147.19 184,152.67 189.2,157.62 194.4,162.12 199.6,166.23 204.8,170 210,173.47 215.2,176.67 220.4,179.63 225.6,182.38 230.8,184.94 236,187.33 241.2,189.57 246.4,191.67 251.6,193.64 256.8,195.49 262,197.24 267.2,198.89 272.4,200.45 277.6,201.93 282.8,203.33 288,204.67 293.2,205.93 298.4,207.14 303.6,208.29 308.8,209.39 314,210.44 319.2,211.45 324.4,212.41 329.6,213.33 334.8,214.22 340,215.07 345.2,215.88 350.4,216.67 355.6,217.42 360.8,218.15 366,218.85 371.2,219.52 376.4,220.18 381.6,220.8 386.8,221.41 392,222 397.2,222.57 402.4,223.12 407.6,223.65 412.8,224.17 418,224.67 423.2,225.15 428.4,225.62 433.6,226.08 438.8,226.52 444,226.95 449.2,227.37 454.4,227.78 459.6,228.17 464.8,228.56 470,228.93 475.2,229.3 480.4,229.65 485.6,230 490.8,230.34 496,230.67 501.2,230.99 506.4,231.3 511.6,231.61 516.8,231.9 522,232.2 527.2,232.48 532.4,232.76 537.6,233.03 542.8,233.3 548,233.56 553.2,233.81 558.4,234.06 563.6,234.3 568.8,234.54 574,234.77 579.2,235 584.4,235.22 589.6,235.44 594.8,235.66 600,235.87" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,256.67 600,256.67" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="238" y="265" width="291.36" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="241" y="274" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">límite: 50 % (cada vivienda más suma 0,5)</text>
+<circle cx="132" cy="105" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<rect x="149.6" y="78.67" width="89.52" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="152.6" y="87.67" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">n = 10: 85 %</text>
+<circle cx="184" cy="152.67" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<rect x="201.6" y="126.33" width="89.52" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="204.6" y="135.33" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">n = 20: 74 %</text>
+<circle cx="600" cy="235.87" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<rect x="498" y="204.33" width="96.48" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="501" y="213.33" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">n = 100: 55 %</text>
+<rect x="108" y="44" width="166.08" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="111" y="53" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">100 % hasta 3 viviendas</text>
+</svg>

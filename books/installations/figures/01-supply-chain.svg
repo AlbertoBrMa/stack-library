@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 366" width="850" height="366" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="16" y="18" width="826" height="134" rx="10" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="2"/>
+<text x="28" y="37" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="700">red de distribución, de la distribuidora</text>
+<rect x="30" y="62" width="180" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="120" y="83" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">CT</text>
+<text x="120" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">centro de transformación</text>
+<text x="120" y="116" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">630 kVA, 20/0,42 kV</text>
+<rect x="236" y="62" width="180" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="326" y="83" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">línea de BT</text>
+<text x="326" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">subterránea, 150 m</text>
+<text x="326" y="116" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Al 240 mm²</text>
+<rect x="442" y="62" width="180" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="532" y="83" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">CS</text>
+<text x="532" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">caja de seccionamiento</text>
+<text x="532" y="116" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">en la fachada</text>
+<rect x="648" y="62" width="180" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="738" y="83" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">acometida</text>
+<text x="738" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">8 m</text>
+<text x="738" y="116" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Al 2 × 50 mm²</text>
+<polyline points="210,99 228,99" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="236,99 227,103.5 227,94.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="416,99 434,99" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="442,99 433,103.5 433,94.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="622,99 640,99" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="648,99 639,103.5 639,94.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="16" y="218" width="620" height="134" rx="10" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="2"/>
+<text x="28" y="237" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="700">instalación de enlace, del usuario</text>
+<rect x="30" y="262" width="180" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="120" y="283" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">CPM</text>
+<text x="120" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">caja de protección y medida</text>
+<text x="120" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">fusibles 63 A y contador</text>
+<rect x="236" y="262" width="180" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="326" y="283" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">DI</text>
+<text x="326" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">derivación individual</text>
+<text x="326" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">20 m</text>
+<rect x="442" y="262" width="180" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="532" y="283" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">cuadro general</text>
+<text x="532" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">IGA 40 A</text>
+<text x="532" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y diferenciales</text>
+<polyline points="210,299 228,299" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="236,299 227,303.5 227,294.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="416,299 434,299" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="442,299 433,303.5 433,294.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="634" y="218" width="208" height="134" rx="10" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="2"/>
+<text x="646" y="237" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)" font-weight="700">instalación interior</text>
+<rect x="648" y="262" width="180" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="738" y="283" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">circuitos C1 a C10</text>
+<text x="738" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">hasta los enchufes</text>
+<text x="738" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y los puntos de luz</text>
+<polyline points="622,299 640,299" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="648,299 639,303.5 639,294.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="8,185 842,185" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="12" y="175" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">límite de propiedad</text>
+<polyline points="738,136 738,203 8,203 8,299 22,299" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="30,299 21,303.5 21,294.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

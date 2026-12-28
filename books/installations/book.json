@@ -1,0 +1,16 @@
+{
+  "title": "Instalaciones eléctricas y protecciones",
+  "subtitle": "Cómo se diseña la instalación que va del contador al enchufe y por qué protege a quien la usa: previsión de cargas, secciones y caídas de tensión, cortocircuitos en baja tensión, esquemas de tierra, diferenciales, automáticos y selectividad, sobretensiones, autoconsumo y recarga del coche eléctrico, todo leído en el REBT y calculado sobre papel.",
+  "topic": "instalaciones eléctricas de baja tensión y sus protecciones desde dentro (REBT e ITC-BT, previsión de cargas, sección por calentamiento y caída de tensión, cortocircuito en baja tensión, esquemas TT, TN e IT, diferenciales, puesta a tierra, interruptores automáticos, fusibles, selectividad, sobretensiones, motores, autoconsumo, recarga del vehículo eléctrico, centros de transformación y verificación)",
+  "note": "Tercer libro de la serie de ingeniería eléctrica: sigue a Circuitos, Máquinas eléctricas y accionamientos y Sistemas eléctricos de potencia y los cita. Los cálculos se han comprobado en Python (CPython 3.14 y 3.15) y contrastado con pandapower 3.5 donde aplica; los circuitos, con ngspice 47. Es un libro para entender y calcular, no para ejecutar: no habilita para hacer instalaciones (eso corresponde a una empresa instaladora habilitada y, según el caso, a un proyecto de un técnico competente), no propone tocar ninguna instalación y nada de él usa la red de 230 V.",
+  "color": "#047857",
+  "order": 21,
+  "parts": [
+    {"name": "El marco", "chapters": [1, 2, 3, 4]},
+    {"name": "Dimensionar", "chapters": [5, 6, 7, 8, 9]},
+    {"name": "Proteger a las personas", "chapters": [10, 11, 12, 13, 14]},
+    {"name": "Proteger la instalación", "chapters": [15, 16, 17, 18, 19]},
+    {"name": "Instalaciones de hoy", "chapters": [20, 21, 22, 23, 24]},
+    {"name": "Verificar y diagnosticar", "chapters": [25, 26, 27]}
+  ]
+}

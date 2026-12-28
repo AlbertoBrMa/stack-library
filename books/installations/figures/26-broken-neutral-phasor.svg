@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" width="560" height="500" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="250,250 437.5,250" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="445.5,250 436.5,254.5 436.5,245.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="457.5" y="250" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">L1: 230 V</text>
+<polyline points="250,250 156.25,412.38" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="152.25,419.31 152.85,409.26 160.65,413.76" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="146.25" y="429.7" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">L2: 230 V</text>
+<polyline points="250,250 156.25,87.62" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="152.25,80.69 160.65,86.24 152.85,90.74" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="146.25" y="70.3" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">L3: 230 V</text>
+<polyline points="250,250 172.95,299.43" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="166.21,303.75 171.36,295.1 176.22,302.68" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="133.11" y="258.87" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">neutro desplazado 117 V</text>
+<polyline points="166.21,303.75 437.64,251.51" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="445.5,250 437.51,256.12 435.81,247.28" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="335.86" y="298.87" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">335 V (0,3 kW)</text>
+<polyline points="166.21,303.75 153.21,411.37" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="152.25,419.31 148.86,409.83 157.8,410.91" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="97.23" y="361.53" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">137 V (4 kW)</text>
+<polyline points="166.21,303.75 152.75,88.68" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="152.25,80.69 157.3,89.39 148.32,89.96" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="97.23" y="192.22" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">263 V (2 kW)</text>
+<text x="258" y="238" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">N de la red</text>
+</svg>

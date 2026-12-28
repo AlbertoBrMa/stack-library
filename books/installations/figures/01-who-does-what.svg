@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 552" width="720" height="552" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="16" width="440" height="60" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="240" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">documentación técnica</text>
+<text x="240" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">proyecto de un técnico titulado competente (umbrales ITC-BT-04)</text>
+<text x="240" y="63" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">o memoria técnica de diseño en el resto</text>
+<rect x="20" y="92" width="440" height="60" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="240" y="106" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ejecución</text>
+<text x="240" y="123" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">empresa instaladora habilitada</text>
+<text x="240" y="139" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">con dirección de obra si hubo proyecto</text>
+<rect x="20" y="168" width="440" height="60" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="240" y="190" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">verificaciones previas</text>
+<text x="240" y="207" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la empresa instaladora, según la ITC-BT-05</text>
+<rect x="20" y="244" width="440" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="240" y="266" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-weight="600">inspección inicial</text>
+<text x="240" y="283" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">organismo de control, solo en los casos de la ITC-BT-05</text>
+<rect x="20" y="320" width="440" height="60" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="240" y="342" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">certificado de instalación</text>
+<text x="240" y="359" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lo emite la empresa instaladora</text>
+<rect x="20" y="396" width="440" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="240" y="418" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">registro</text>
+<text x="240" y="435" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">órgano competente de la comunidad autónoma, que lo diligencia</text>
+<rect x="20" y="472" width="440" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="240" y="494" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">conexión</text>
+<text x="240" y="511" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la distribuidora, solo con el certificado diligenciado</text>
+<polyline points="240,76 240,84" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,92 235.5,83 244.5,83" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="240,152 240,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,168 235.5,159 244.5,159" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="240,228 240,236" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,244 235.5,235 244.5,235" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="240,304 240,312" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,320 235.5,311 244.5,311" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="240,380 240,388" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,396 235.5,387 244.5,387" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="240,456 240,464" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,472 235.5,463 244.5,463" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="530" y="168" width="170" height="212" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="615" y="226" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">titular</text>
+<text x="615" y="243" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">encarga el trabajo</text>
+<text x="615" y="259" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">recibe las instrucciones</text>
+<text x="615" y="275" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y el esquema unifilar</text>
+<text x="615" y="291" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">mantiene la instalación</text>
+<text x="615" y="307" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sin modificarla</text>
+<text x="615" y="323" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">por su cuenta</text>
+<polyline points="615,168 615,46 468,46" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="460,46 469,41.5 469,50.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="460,350 522,350" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="530,350 521,354.5 521,345.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+</svg>

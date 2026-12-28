@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="300,215 434.6,215" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="442.6,215 433.6,219.5 433.6,210.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="460.6" y="215" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">L1</text>
+<polyline points="300,215 232.7,331.57" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="228.7,338.5 229.3,328.45 237.1,332.95" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="219.7" y="354.08" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">L2</text>
+<polyline points="300,215 232.7,98.43" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="228.7,91.5 237.1,97.05 229.3,101.55" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="219.7" y="75.92" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">L3</text>
+<polyline points="313.13,276.75 435.38,218.44" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="442.6,215 436.41,222.94 432.54,214.81" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="30" y="40" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">carga en L1: 1500 W, ve 231 V</text>
+<polyline points="313.13,276.75 235.16,333.77" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="228.7,338.5 233.31,329.55 238.62,336.81" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="30" y="60" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">carga en L2: 2100 W, ve 169 V</text>
+<polyline points="313.13,276.75 232.02,98.78" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="228.7,91.5 236.53,97.83 228.34,101.56" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="30" y="80" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">carga en L3: 200 W, ve 328 V</text>
+<circle cx="300" cy="215" r="4" fill="var(--mute, #5b626c)" stroke="none" stroke-width="1.5"/>
+<text x="310" y="201" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">N</text>
+<circle cx="313.13" cy="276.75" r="5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="321.13" y="292.75" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">N' (a 102 V de N)</text>
+</svg>

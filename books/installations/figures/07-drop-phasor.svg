@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" width="640" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="50,165 302,165" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="310,165 301,169.5 301,160.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="180" y="179" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">U2</text>
+<polyline points="50,165 160.59,242.43" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="167.14,247.02 157.19,245.55 162.35,238.17" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="173.14" y="257.41" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">I</text>
+<polyline points="310,165 399.29,227.52" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="405.84,232.11 395.89,230.63 401.05,223.26" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="333.92" y="208.55" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">R·I</text>
+<polyline points="405.84,232.11 494.46,105.55" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="499.05,99 497.57,108.95 490.2,103.79" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="492.44" y="199.55" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">jX·I</text>
+<polyline points="50,165 491.13,100.16" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="499.05,99 490.8,104.76 489.49,95.85" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="493.05" y="88.6" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">U1</text>
+<polyline points="115.53,210.89 117.78,207.49 119.86,203.99 121.75,200.38 123.46,196.69 124.97,192.91 126.3,189.06 127.42,185.14 128.35,181.18 129.07,177.17 129.59,173.13 129.9,169.07 130,165" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="139.65" y="193.27" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">φ</text>
+<polyline points="499.05,99 499.36,101.18 499.67,103.37 499.96,105.56 500.25,107.75 500.52,109.94 500.78,112.13 501.03,114.32 501.28,116.52 501.51,118.71 501.73,120.91 501.93,123.11 502.13,125.31 502.32,127.51 502.5,129.71 502.66,131.91 502.82,134.11 502.96,136.32 503.1,138.52 503.22,140.72 503.33,142.93 503.44,145.13 503.53,147.34 503.61,149.55 503.68,151.75 503.74,153.96 503.79,156.17 503.82,158.38 503.85,160.58 503.87,162.79 503.87,165" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="499.05,99 499.05,165" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="310,165 499.05,165" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="310,266.11 310,278.11" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="499.05,266.11 499.05,278.11" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="310,272.11 499.05,272.11" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="404.52" y="290.11" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">ΔU ≈ R·I·cos φ + X·I·sen φ</text>
+<text x="511.87" y="211" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">|U1| sobre el eje: la</text>
+<text x="511.87" y="227" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">diferencia con la</text>
+<text x="511.87" y="243" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">proyección es el error</text>
+</svg>

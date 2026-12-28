@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 404" width="680" height="404" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="10" y="40" font-size="15" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">H07Z1-K</text>
+<text x="10" y="59" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">450/750 V, armonizado</text>
+<rect x="150" y="30" width="96" height="34" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="198" y="47" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">H</text>
+<text x="198" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">norma</text>
+<text x="198" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">armonizada</text>
+<rect x="254" y="30" width="96" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="302" y="47" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">07</text>
+<text x="302" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">450/750 V</text>
+<text x="302" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<rect x="358" y="30" width="96" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="406" y="47" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Z1</text>
+<text x="406" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">aislamiento:</text>
+<text x="406" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">poliolefina</text>
+<rect x="462" y="30" width="96" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="510" y="47" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">-K</text>
+<text x="510" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">clase 5,</text>
+<text x="510" y="96" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">instalación fija</text>
+<text x="10" y="158" font-size="15" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">RZ1-K</text>
+<text x="10" y="177" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">0,6/1 kV, UNE 21123</text>
+<rect x="150" y="148" width="96" height="34" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="198" y="165" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R</text>
+<text x="198" y="198" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">aislamiento:</text>
+<text x="198" y="214" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">XLPE</text>
+<rect x="254" y="148" width="96" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="302" y="165" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">Z1</text>
+<text x="302" y="198" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">cubierta:</text>
+<text x="302" y="214" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">poliolefina</text>
+<rect x="358" y="148" width="96" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="406" y="165" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">-K</text>
+<text x="406" y="198" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">clase 5,</text>
+<text x="406" y="214" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">instalación fija</text>
+<text x="10" y="276" font-size="15" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">H07RN-F</text>
+<text x="10" y="295" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">450/750 V, armonizado</text>
+<rect x="150" y="266" width="96" height="34" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="198" y="283" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">H</text>
+<text x="198" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">norma</text>
+<text x="198" y="332" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">armonizada</text>
+<rect x="254" y="266" width="96" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="302" y="283" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">07</text>
+<text x="302" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">450/750 V</text>
+<text x="302" y="332" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<rect x="358" y="266" width="96" height="34" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="406" y="283" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R</text>
+<text x="406" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">aislamiento:</text>
+<text x="406" y="332" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">goma</text>
+<rect x="462" y="266" width="96" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="510" y="283" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">N</text>
+<text x="510" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">cubierta:</text>
+<text x="510" y="332" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">policloropreno</text>
+<rect x="566" y="266" width="96" height="34" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="614" y="283" font-size="15" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">-F</text>
+<text x="614" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">clase 5,</text>
+<text x="614" y="332" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">servicio móvil</text>
+<text x="10" y="389" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">La misma R: XLPE en un cable de 0,6/1 kV y goma en uno de 450/750 V.</text>
+</svg>
