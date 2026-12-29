@@ -36,9 +36,17 @@
   text-transform: uppercase;
 }
 
+.cover-text {
+  container-type: inline-size;
+}
+
+/*
+ * El tamaño baja si la palabra más larga del título (--longest-word, en letras, lo pone la página) no
+ * cabe en la columna: una letra de esta serif mide de media unos 0,56 em; 0,6 deja margen.
+ */
 .cover-title {
   margin: 0.2em 0 0.3em;
-  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  font-size: min(clamp(2.2rem, 5vw, 3.2rem), 100cqi / (var(--longest-word, 10) * 0.6));
   line-height: 1.05;
   letter-spacing: -0.03em;
 }

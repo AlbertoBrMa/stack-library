@@ -18,6 +18,8 @@ interface Props {
 
 const { book } = Astro.props;
 const first = book.chapters[0];
+// Para que la palabra más larga del título quepa en su columna (ver .cover-title en cover.css).
+const longestWord = Math.max(...book.meta.title.split(/\s+/).map((word) => word.length));
 const facts = [plural(book.chapters.length, "capítulo", "capítulos"), plural(book.parts.length, "parte", "partes"), `~${String(book.pages)} páginas`];
 ---
 
@@ -27,7 +29,7 @@ const facts = [plural(book.chapters.length, "capítulo", "capítulos"), plural(b
       {book.coverSvg && <div class="cover-art" set:html={book.coverSvg} />}
       <div class="cover-text">
         <p class="cover-kicker">Libro-guía</p>
-        <h1 class="cover-title">{book.meta.title}</h1>
+        <h1 class="cover-title" style={`--longest-word: ${String(longestWord)}`}>{book.meta.title}</h1>
         <p class="cover-subtitle">{book.meta.subtitle}</p>
         <ul class="cover-facts">
           {facts.map((fact) => <li>{fact}</li>)}

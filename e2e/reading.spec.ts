@@ -140,3 +140,17 @@ test("el progreso se combina entre pestañas", async ({ page, context, errors },
   await expect(page.locator("#read-counter")).toHaveText("2/23 leídos");
   expect(errors).toEqual([]);
 });
+
+// Una palabra larga («Electromagnetismo», «matemáticas») no puede invadir la ilustración ni el mueble de al lado.
+test("los títulos de las áreas y de las portadas caben en su columna", async ({ page, errors }) => {
+  const overflowing = (selector: string) =>
+    page.locator(selector).evaluateAll((nodes) => nodes.filter((node) => node.scrollWidth > node.clientWidth).map((node) => node.textContent));
+  await page.goto("/");
+  expect(await overflowing(".area-head h3")).toEqual([]);
+  const books = await page.locator(".book-link").evaluateAll((links) => links.map((a) => (a as HTMLAnchorElement).href));
+  for (const book of books) {
+    await page.goto(book);
+    expect(await overflowing(".cover-title"), book).toEqual([]);
+  }
+  expect(errors).toEqual([]);
+});

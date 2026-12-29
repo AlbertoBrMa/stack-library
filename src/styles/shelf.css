@@ -134,6 +134,8 @@
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.02em;
+  /* Un mueble de un solo libro es más estrecho que algunas palabras: que se partan, no que se salgan. */
+  overflow-wrap: break-word;
 }
 
 .area-head p {
