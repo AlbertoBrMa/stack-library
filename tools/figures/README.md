@@ -131,6 +131,21 @@ Como en *Sistemas*, los `inst_*` solo dibujan y los `inst_model_*` son la única
 - `inst_plot`: rellenos de gráfica con opacidad (`fill_area`, `level_band`).
 - Modelos: `inst_model_common` (400/230 V, `U0_SC` = 400/√3 de IEC 60909, factores c), `inst_model_supply` (CT, red de BT y bucle hasta la CPM), `inst_model_house` (circuitos de la vivienda: `HOUSE_CIRCUITS` con las secciones de la ITC-BT-25 y `DESIGNED_CIRCUITS` con C7 a 4 mm²), `inst_model_cables` y `inst_model_cable_heat` (cables, Iz, caída, cortocircuito adiabático), `inst_model_faults` (cortocircuitos de la vivienda y del local), `inst_model_earth` y `inst_model_electrodes` (cuerpo, diferenciales, tierras), `inst_model_protection` (curvas B/C/D, gG, varistores), `inst_model_neutral` (neutro cortado), `inst_model_loads` (motor y LED), `inst_model_renewables`, `inst_model_ev` (control piloto y gestión dinámica) y `inst_model_substation` (CT de cliente).
 
+### Módulos de *Electromagnetismo y ondas*
+
+Como en *Sistemas*, los `em_*` dibujan y los `em_model_*` son la única fuente de los números del libro (si cambia un dato en un capítulo, se cambia aquí y se regeneran las figuras). Las constantes físicas salen siempre de `em_model_constants` y el coaxial de referencia, de `em_model_coax`: ninguna fuente los reescribe.
+
+- `em_fields`: campos en el plano (`Vec`, `VectorField`, `ScalarField`): rejillas de flechas (`arrow_grid`), isolíneas por cuadrados en marcha (`Grid`, `contour`, `join`, `draw_contour`), líneas de campo con RK4 de paso fijo (`field_line`, `draw_line`), cargas (`charge`, `tag`) y `current_mark` (corriente que entra o sale del papel, que también usa `mach_magnetic`).
+- `em_vectors`: perspectiva caballera para vectores y coordenadas (`Oblique`, `Vec3`, `axes3`, `arrow3`, `arc_arrow`, `path3`, `circle_points`, `label3`).
+- `em_electro`: líneas de campo sembradas alrededor de las cargas (`Seeds`, `Tracing`, `seeded_lines`, `draw_seeded`) con sus condiciones de parada (`outside`, `near`, `either`).
+- `em_laplace`: equipotenciales de una solución en rejilla (`equipotentials`), plano a masa (`ground_plane`) y nodos (`node`).
+- `em_magneto`: líneas de B cerradas y bobinados en corte (`Section`, `full_line`, `closed_line`, `draw_lines`, `winding`, `axis`).
+- `em_induction`: símbolos de circuito para dibujar con el campo alrededor (`resistor`, `capacitor`, `coil`, `meter`, `wire`, `label`) y rejillas de marcas de un campo perpendicular (`field_marks`). El condensador lleva su tamaño en `Plates`: `CIRCUIT_PLATES` en los esquemas de campo y `NETWORK_PLATES` en las redes de los capítulos 10 y 11.
+- `em_waves`: frecuencias con prefijo (`frequency_label`, `frequency_ticks`).
+- `em_radiation`: diagramas de radiación polares (`PolarFrame`, `Pattern`, `normalized`).
+- Modelos: `em_model_constants` (c, e, μ0, ε0 de CODATA 2022, η0 y k), `em_model_coax` (el Belden 8240: datos de la hoja, hipótesis del libro y valores calculados, cada grupo con su nombre), `em_model_electro` (cargas puntuales y la hoja conductora del capítulo 7), `em_model_laplace` y `em_model_laplace_net` (relajación en la caja, la microstrip y la pista en L; las figuras fijan el número de pasadas con `sweeps` para que el corte por tolerancia no dependa de la libm), `em_model_magneto` (espiras, Helmholtz, solenoides, el coaxial con corriente), `em_model_induction` (la transferencia inalámbrica de los capítulos 16 a 19), `em_model_waves` y `em_model_waves_coax` (ondas en materiales, guías, pérdidas del coaxial y carta de Smith), `em_model_radiation` (el dipolo con corriente senoidal), `em_model_radiation_fdtd` (el FDTD del capítulo 25) y `em_model_radiation_mom` (el método de los momentos del capítulo 28).
+- `linalg`: `solve` (eliminación de Gauss con pivote parcial, real o compleja; lanza `SingularMatrixError`), común con `grid_model_flow` y las placas del capítulo 8.
+
 Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
 
 ### schemdraw

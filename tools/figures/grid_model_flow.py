@@ -19,6 +19,7 @@ from figures.grid_model import (
     line_pu,
     trafo_pu,
 )
+from figures.linalg import solve
 
 type Matrix = list[list[complex]]
 type Vector = list[float]
@@ -74,23 +75,6 @@ def powers(y: Matrix, v: Sequence[float], th: Sequence[float]) -> tuple[Vector, 
                 p[i] += v[i] * v[k] * (g * math.cos(a) + b * math.sin(a))
                 q[i] += v[i] * v[k] * (g * math.sin(a) - b * math.cos(a))
     return p, q
-
-
-def solve(a: Sequence[Sequence[float]], b: Sequence[float]) -> Vector:
-    """Eliminación de Gauss con pivote parcial."""
-    n = len(b)
-    m = [[*row, b[i]] for i, row in enumerate(a)]
-    for c in range(n):
-        p = max(range(c, n), key=lambda r: abs(m[r][c]))
-        m[c], m[p] = m[p], m[c]
-        for r in range(c + 1, n):
-            f = m[r][c] / m[c][c]
-            for k in range(c, n + 1):
-                m[r][k] -= f * m[c][k]
-    x = [0.0] * n
-    for r in range(n - 1, -1, -1):
-        x[r] = (m[r][n] - sum(m[r][k] * x[k] for k in range(r + 1, n))) / m[r][r]
-    return x
 
 
 def newton(f: Callable[[Vector], Vector], x: Vector) -> Vector:

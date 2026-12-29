@@ -15,15 +15,13 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from typing import Literal
 
+from figures.em_fields import MARK_R, current_mark
 from figures.style import BLUE, BLUE_BG, INK, MUTE, SMALL_SIZE, THIN, YEL, YEL_BG, Tone
 from figures.svg import Canvas, Point, TextStyle
 
 CORE: Tone = Tone(BLUE_BG, BLUE)
 COIL: Tone = Tone(YEL_BG, YEL)
 MU0 = 4e-7 * math.pi
-MARK_R = 3.5          # radio de los símbolos de corriente que entra y sale del papel
-CROSS_ARM = 0.7       # semibrazo de la cruz de «entra», en radios del símbolo
-DOT_R = 1.2           # radio del punto de «sale»
 MARK_PITCH = 3 * MARK_R   # paso mínimo entre símbolos a lo largo de la bobina
 COIL_LABEL_GAP = 8.0      # px entre la bobina y su rótulo
 FLUX_ARROW = (10.0, 6.0)  # px que la flecha del flujo empieza antes y acaba después del centro
@@ -99,16 +97,6 @@ def draw_core(c: Canvas, core: UCore) -> None:
         c.rect(core.x, core.armature_top, core.width, core.yoke, tone=CORE, radius=0)
 
 
-def _current_mark(c: Canvas, x: float, y: float, into: bool) -> None:
-    c.circle(x, y, MARK_R, fill=COIL.fill, stroke=INK)
-    if into:   # cruz: la corriente entra en el papel
-        d = MARK_R * CROSS_ARM
-        c.line([(x - d, y - d), (x + d, y + d)], width=THIN)
-        c.line([(x - d, y + d), (x + d, y - d)], width=THIN)
-    else:      # punto: sale
-        c.circle(x, y, DOT_R, fill=INK)
-
-
 def coil(
     c: Canvas, core: UCore, side: Side, *, top: float, length: float, thickness: float,
     label: str = "", label_side: Side | None = None,
@@ -126,7 +114,8 @@ def coil(
         c.rect(bx, y, thickness, length, tone=COIL, radius=2)
         rows = max(1, int(length // MARK_PITCH))
         for k in range(rows):
-            _current_mark(c, bx + thickness / 2, y + (k + 0.5) * length / rows, into)
+            current_mark(c, bx + thickness / 2, y + (k + 0.5) * length / rows, into,
+                         r=MARK_R, fill=COIL.fill)
     if label:
         where = label_side or side
         gap = COIL_LABEL_GAP
