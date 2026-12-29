@@ -1,0 +1,16 @@
+{
+  "title": "Electromagnetismo y ondas",
+  "subtitle": "La física que hay debajo de todos los circuitos: campos eléctricos y magnéticos, las ecuaciones de Maxwell, las ondas y las antenas, con cada idea calculada, simulada y, cuando se puede, medida en la mesa.",
+  "topic": "electromagnetismo para ingenieros desde dentro (cálculo vectorial, electrostática, Laplace y Poisson, magnetostática, materiales, inducción, ecuaciones de Maxwell, energía y Poynting, ondas planas, reflexión, líneas de transmisión, guías de onda, FDTD, radiación y antenas)",
+  "note": "Primer libro de las bases de física y matemáticas del ala de electrónica: explica por qué funcionan Circuitos y los demás libros, y los cita. Las matemáticas que necesita (derivadas, integrales y cálculo vectorial) se explican cuando hacen falta. Los cálculos y las simulaciones se han comprobado en Python (CPython 3.14 y 3.15, solo con la biblioteca estándar), los circuitos con ngspice 47 y el firmware con simavr. Las prácticas de mesa son de baja tensión (pilas, USB o una fuente de laboratorio de hasta 12 V) y no emiten radio.",
+  "color": "#7e22ce",
+  "order": 22,
+  "parts": [
+    {"name": "Las herramientas", "chapters": [1, 2, 3, 4]},
+    {"name": "Electrostática", "chapters": [5, 6, 7, 8, 9, 10]},
+    {"name": "Magnetostática", "chapters": [11, 12, 13, 14, 15]},
+    {"name": "Inducción y Maxwell", "chapters": [16, 17, 18, 19]},
+    {"name": "Ondas", "chapters": [20, 21, 22, 23, 24, 25]},
+    {"name": "Radiación y antenas", "chapters": [26, 27, 28]}
+  ]
+}

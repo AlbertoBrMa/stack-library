@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" width="500" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<path d="M 40 300 C 120 120, 260 60, 420 90" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="300,82 352,80.27" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360,80 351.15,84.8 350.86,75.8" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="330" y="60" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">I</text>
+<polyline points="150,168 189.7,136.93" fill="none" stroke="var(--yel, #b8890b)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="196,132 191.69,141.09 186.14,134" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="150" y="128" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">dl</text>
+<polyline points="173,150 382.68,242.76" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="390,246 379.95,246.47 383.59,238.24" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="290" y="222" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">R</text>
+<circle cx="400" cy="250" r="8" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="400" cy="250" r="2.74" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="416" y="250" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">P</text>
+<text x="360" y="278" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">dB sale del papel</text>
+<text x="40" y="316" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">|dB| = μ0·I·dl·sen α / (4π·R²)</text>
+<text x="40" y="30" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">α: ángulo entre dl y R</text>
+</svg>

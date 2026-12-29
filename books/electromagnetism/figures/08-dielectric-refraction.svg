@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="0" y="160" width="560" height="170" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="0,160 560,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="182.12,28.44 227.26,152.48" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="230,160 222.69,153.08 231.15,150" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="230,160 380.02,263.04" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="386.61,267.57 376.65,266.19 381.74,258.77" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="230,50 230,270" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="200" y="100" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">θ1 = 20°</text>
+<text x="238" y="240" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">θ2 = 55,5°</text>
+<text x="12" y="20" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">aire, εr = 1</text>
+<text x="12" y="180" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">dieléctrico, εr = 4</text>
+<polyline points="440,30 469.62,30" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="477.62,30 468.62,34.5 468.62,25.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<polyline points="440,30 440,125.37" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="440,133.37 435.5,124.37 444.5,124.37" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="440,30 474.89,125.85" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="477.62,133.37 470.32,126.45 478.77,123.37" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="477.62,30 477.62,133.37" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="440,190 469.62,190" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="477.62,190 468.62,194.5 468.62,185.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<polyline points="440,190 440,207.84" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="440,215.84 435.5,206.84 444.5,206.84" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="440,190 471.03,211.31" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="477.62,215.84 467.66,214.46 472.75,207.04" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="477.62,190 477.62,215.84" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="434" y="60" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">E normal</text>
+<text x="460" y="18" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">E tangencial (igual)</text>
+<text x="434" y="204" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--blue, #2b5b84)">E normal / 4</text>
+</svg>

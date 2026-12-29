@@ -120,6 +120,18 @@
       "description": "El hardware: medir, diseñar y reparar circuitos, desde la ley de Ohm hasta el aparato terminado.",
       "areas": [
         {
+          "id": "bases",
+          "name": "Bases de física y mate\u00ADmáticas",
+          "description": "Lo que hay debajo de los circuitos: los campos, las ondas y las matemáticas con que se describen.",
+          "series": [
+            {
+              "books": [
+                {"book": "electromagnetism"}
+              ]
+            }
+          ]
+        },
+        {
           "id": "del-circuito-al-producto",
           "name": "Del circuito al producto",
           "description": "Construir, medir y reparar circuitos: de la ley de Ohm a los microcontroladores, la potencia y el diseño de placas.",

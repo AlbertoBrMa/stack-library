@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" width="560" height="480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="280" y="18" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">producto escalar: a·b = a · (b cos α)</text>
+<polyline points="110,160 267.6,160" fill="none" stroke="var(--yel, #b8890b)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="110,160 422,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="430,160 421,164.5 421,155.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="110,160 261.3,41.79" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="267.6,36.87 263.28,45.95 257.74,38.86" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="267.6,36.87 267.6,160" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="444" y="160" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="bold" font-style="italic">a</text>
+<text x="255.6" y="30.87" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-weight="bold" font-style="italic">b</text>
+<text x="158" y="144" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">α</text>
+<text x="188.8" y="182" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">b cos α (proyección de b sobre a)</text>
+<text x="280" y="218" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">producto vectorial: |a × b| = a·b·sen α = área</text>
+<polygon points="150,450 358,450 523.71,384.38 315.71,384.38" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-linejoin="round"/>
+<polyline points="150,450 350,450" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="358,450 349,454.5 349,445.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="150,450 308.27,387.33" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="315.71,384.38 309,391.88 305.69,383.51" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="150,450 150,298" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,290 154.5,299 145.5,299" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="372" y="450" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-style="italic">a</text>
+<text x="305.71" y="376.38" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-style="italic">b</text>
+<text x="178" y="290" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">a × b</text>
+<polyline points="226.04,446.61 226.43,446.19 226.78,445.77 227.12,445.35 227.42,444.93 227.7,444.52 227.95,444.11 228.17,443.7 228.37,443.29 228.54,442.88 228.68,442.48 228.79,442.08 228.88,441.68 228.94,441.29 228.97,440.89 228.97,440.51 228.94,440.12 228.89,439.74 228.81,439.36 228.7,438.99 228.56,438.62 228.4,438.25 228.21,437.89 227.99,437.53 227.74,437.17 227.47,436.83 227.17,436.48 226.84,436.14 226.48,435.81 226.1,435.48 225.69,435.15 225.25,434.83 224.79,434.52 224.3,434.21 223.79,433.91 223.25,433.61 222.68,433.32 222.09,433.03 221.47,432.75 220.83,432.48 220.17,432.21 219.47,431.95 218.76,431.69 218.02,431.44 217.25,431.2 216.47,430.96 215.65,430.74 214.82,430.51" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="214.82,430.51 221.72,432.25" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="213.96,430.3 223.79,428.13 221.6,436.86" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="364.86" y="417.19" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">área = |a × b|</text>
+</svg>

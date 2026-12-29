@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" width="640" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="110,270 520,270" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="30" y="270" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">t = n</text>
+<polyline points="110,170 520,170" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="30" y="170" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">t = n+½</text>
+<polyline points="110,70 520,70" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="30" y="70" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">t = n+1</text>
+<text x="150" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">k − 1</text>
+<text x="300" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">k</text>
+<text x="450" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">k + 1</text>
+<text x="225" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">k − ½</text>
+<text x="375" y="300" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">k + ½</text>
+<polyline points="150,261 219.56,185.87" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="225,180 222.19,189.66 215.58,183.55" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,261 230.44,185.87" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="225,180 234.42,183.55 227.81,189.66" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,261 369.56,185.87" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="375,180 372.19,189.66 365.58,183.55" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="450,261 380.44,185.87" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="375,180 384.42,183.55 377.81,189.66" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="225,162 294.56,86.87" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,81 297.19,90.66 290.58,84.55" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<polyline points="375,162 305.44,86.87" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,81 309.42,84.55 302.81,90.66" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,261 300,89" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,81 304.5,90 295.5,90" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<circle cx="150" cy="270" r="9" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="150" cy="70" r="9" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="300" cy="270" r="9" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="300" cy="70" r="9" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="450" cy="270" r="9" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="450" cy="70" r="9" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polygon points="217,162 233,162 233,178 217,178" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<polygon points="367,162 383,162 383,178 367,178" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-linejoin="round"/>
+<text x="540" y="70" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-style="italic">Ez</text>
+<text x="540" y="170" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-style="italic">Hy</text>
+<text x="540" y="270" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-style="italic">Ez</text>
+<text x="209" y="142" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">Hy ← Ez de k − 1 y k</text>
+<text x="300" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Ez ← su valor anterior y Hy de k ± ½</text>
+<polygon points="150,324 159,319.5 159,328.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="158,324 292,324" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,324 291,328.5 291,319.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="225" y="338" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Δx</text>
+</svg>

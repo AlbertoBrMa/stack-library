@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polygon points="150,70 620,70 620,230 150,230" fill="var(--yel-bg, #fcf5dc)" stroke="none" stroke-linejoin="round"/>
+<polygon points="150,110 620,110 620,190 150,190" fill="var(--blue-bg, #e8f0f7)" stroke="none" stroke-linejoin="round"/>
+<polyline points="150,70 150,230" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,150 77.03,232.32" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="150,150 77.03,67.68" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="59.89,213.09 150,150" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,150 246.66,110 439.97,190 612.61,118.56" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="620,115.5 613.4,123.1 609.96,114.78" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="98.36,247.12 150,150" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,150 204.93,110 300.98,72.88" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="308.44,70 301.67,77.44 298.42,69.05" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="614" y="84" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">revestimiento, n2</text>
+<text x="614" y="174" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">núcleo, n1</text>
+<text x="60" y="40" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">aire</text>
+<text x="20" y="270" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">cono de aceptación θa: sen θa = NA = √(n1² − n2²)</text>
+<text x="620" y="30" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">índices exagerados para que se vea el zigzag</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="60" y="160" width="410" height="160" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="0"/>
+<polyline points="60,160 470,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="480" y="95" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">aire</text>
+<text x="480" y="240" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">FR-4</text>
+<polyline points="60,30 60,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="150,30 150,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="260,30 260,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="390,30 390,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="470,30 470,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="60,30 470,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="60,90 470,90" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="60,160 470,160" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="60,260 470,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="60,320 470,320" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="205,125 325,125 325,210 205,210 205,125" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="206.5,166 206.5,154" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="203.5,166 203.5,154" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,160 206.5,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="203.5,160 150,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150" cy="160" r="4" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="323.5,154 323.5,166" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="326.5,154 326.5,166" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,160 323.5,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="326.5,160 390,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="390" cy="160" r="4" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="254,126.5 266,126.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="254,123.5 266,123.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,160 260,126.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,123.5 260,90" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="260" cy="90" r="4" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="266,208.5 254,208.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="266,211.5 254,211.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,160 260,208.5" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,211.5 260,260" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="260" cy="260" r="4" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="260" cy="160" r="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polygon points="260,346 269,341.5 269,350.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="268,346 382,346" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390,346 381,350.5 381,341.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="325" y="360" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">L</text>
+<polygon points="337,125 341.5,134 332.5,134" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="337,133 337,152" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="337,160 332.5,151 341.5,151" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polygon points="337,160 341.5,169 332.5,169" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="337,168 337,202" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="337,210 332.5,201 341.5,201" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<rect x="338.6" y="133.5" width="56.8" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="367" y="142.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">A arriba</text>
+<rect x="341.9" y="176" width="50.2" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="367" y="185" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">A abajo</text>
+<text x="199" y="135" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">celda de Gauss</text>
+<text x="60" y="390" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C del tramo = (ε aire · A arriba + ε FR-4 · A abajo) / L</text>
+</svg>

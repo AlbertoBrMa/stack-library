@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="0" y="200" width="560" height="100" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<polyline points="0,200 560,200" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="20,224.09 250,200" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250,200 252.92,98" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="253.15,90 257.39,99.13 248.4,98.87" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="110,224.09 340,200" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="340,200 342.92,98" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="343.15,90 347.39,99.13 338.4,98.87" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="200,224.09 430,200" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430,200 432.92,98" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="433.15,90 437.39,99.13 428.4,98.87" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="20" y="30" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">aire: μr = 1</text>
+<text x="20" y="280" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ferrita: μr = 2000</text>
+<text x="20" y="60" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">sale a 1,6° de la normal</text>
+<text x="20" y="255" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">entra a 89° de la normal (inclinación exagerada)</text>
+<text x="540" y="30" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">Bn igual a los dos lados; Ht también</text>
+<text x="540" y="52" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">tan θ2 / tan θ1 = μ2 / μ1</text>
+</svg>

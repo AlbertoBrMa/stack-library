@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 360" width="590" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="300" y="80" width="50" height="180" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue-bg, #e8f0f7)" stroke-width="0"/>
+<polyline points="300,80 300,260" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="350,80 350,260" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="30,170 300,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="350,170 560,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="50,170 92,170" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100,170 91,174.5 91,165.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="75" y="156" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">I</text>
+<polyline points="490,170 532,170" fill="none" stroke="var(--yel, #b8890b)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="540,170 531,174.5 531,165.5" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="515" y="156" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">I</text>
+<polyline points="306,110 336,110" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="344,110 335,114.5 335,105.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="306,150 336,150" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="344,150 335,154.5 335,145.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="306,190 336,190" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="344,190 335,194.5 335,185.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="306,230 336,230" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="344,230 335,234.5 335,225.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="400" y="90" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">E crece</text>
+<ellipse cx="170" cy="170" rx="14" ry="48" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="136" y="128" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">S1</text>
+<text x="170" y="234" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">C</text>
+<path d="M 170.0 122.0 C 240.0 55.0 315.0 55.0 325.0 65.0 L 325.0 275.0 C 315.0 285.0 240.0 285.0 170.0 218.0" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="230" y="62" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">S2</text>
+<circle cx="318" cy="90" r="3.5" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="318" cy="90" r="1.2" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="318" cy="130" r="3.5" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="318" cy="130" r="1.2" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="332" cy="90" r="3.5" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="332" cy="90" r="1.2" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="332" cy="130" r="3.5" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<circle cx="332" cy="130" r="1.2" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<circle cx="318" cy="250" r="3.5" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="315.55,247.55 320.45,252.45" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315.55,252.45 320.45,247.55" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="318" cy="210" r="3.5" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="315.55,207.55 320.45,212.45" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315.55,212.45 320.45,207.55" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="332" cy="250" r="3.5" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="329.55,247.55 334.45,252.45" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="329.55,252.45 334.45,247.55" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="332" cy="210" r="3.5" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<polyline points="329.55,207.55 334.45,212.45" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="329.55,212.45 334.45,207.55" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="250" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">B entre las placas</text>
+<text x="295" y="345" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">S1 corta el cable (pasa I); S2 pasa entre las placas (solo pasa ∂D/∂t)</text>
+</svg>

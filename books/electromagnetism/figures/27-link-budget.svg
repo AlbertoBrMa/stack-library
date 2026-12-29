@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 375" width="640" height="375" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,330 600,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="330" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−150</text>
+<polyline points="80,281.67 600,281.67" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="281.67" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−120</text>
+<polyline points="80,233.33 600,233.33" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="233.33" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−90</text>
+<polyline points="80,185 600,185" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="185" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−60</text>
+<polyline points="80,136.67 600,136.67" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="136.67" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−30</text>
+<polyline points="80,88.33 600,88.33" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="88.33" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="80,40 600,40" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="40" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">30</text>
+<polyline points="80,40 80,330 600,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="366" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="80" y="24" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel (dBm)</text>
+<polyline points="80,65.81 171,65.81" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="97.6" y="42.31" width="61.68" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="100.6" y="51.31" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">14,0 dBm</text>
+<text x="125.5" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">transmisor</text>
+<polyline points="210,62.35 301,62.35" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="171,65.81 210,62.35" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="227.6" y="38.85" width="61.68" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="230.6" y="47.85" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">16,1 dBm</text>
+<text x="255.5" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">antena TX</text>
+<polyline points="340,241.54 431,241.54" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="301,62.35 340,241.54" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="357.6" y="218.04" width="68.64" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="360.6" y="227.04" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">−95,1 dBm</text>
+<text x="385.5" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">espacio libre</text>
+<polyline points="470,238.07 561,238.07" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="431,241.54 470,238.07" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="487.6" y="214.57" width="68.64" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="490.6" y="223.57" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">−92,9 dBm</text>
+<text x="515.5" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">antena RX</text>
+<polyline points="80,307.44 600,307.44" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="86.5" y="297.78" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">sensibilidad del SX1276 (SF12): −136 dBm</text>
+<polygon points="515.5,307.44 511,298.44 520,298.44" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="515.5,299.44 515.5,246.07" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="515.5,238.07 520,247.07 511,247.07" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="522.7" y="254.09" width="103.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="525.7" y="263.09" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">margen 43,1 dB</text>
+<rect x="331.6" y="151.83" width="124.32" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="334.6" y="160.83" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">−111,2 dB a 10 km</text>
+</svg>

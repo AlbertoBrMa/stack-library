@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" width="560" height="470" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polygon points="150,370 480,370 480,40 452.5,40 452.5,342.5 150,342.5" fill="var(--yel-bg, #fcf5dc)" stroke="var(--ink, #1c1f24)" stroke-linejoin="round"/>
+<rect x="25" y="95" width="90" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="70" y="112" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">fuente</text>
+<text x="70" y="130" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">2 A constantes</text>
+<polyline points="70,145 70,356.25 150,356.25" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,95 70,20 466.25,20 466.25,40" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="372.25" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">entra I</text>
+<text x="474.25" y="34" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">sale I</text>
+<polyline points="240,200 205,356.25" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="205" cy="356.25" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="213" y="344.25" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">A</text>
+<polyline points="240,200 342.5,356.25" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="342.5" cy="356.25" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="350.5" y="344.25" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">C</text>
+<polyline points="240,200 466.25,95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="466.25" cy="95" r="3.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-width="1.5"/>
+<text x="458.25" y="83" font-size="14" text-anchor="end" dominant-baseline="central" fill="var(--ink, #1c1f24)">B</text>
+<circle cx="240" cy="200" r="15" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="240" y="200" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">V</text>
+<text x="214" y="184" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">entre A y C;</text>
+<text x="214" y="200" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">luego entre A y B</text>
+<text x="214" y="216" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">(a trazos)</text>
+<polygon points="205,392 214,387.5 214,396.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="213,392 334.5,392" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="342.5,392 333.5,396.5 333.5,387.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="273.75" y="406" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">25 mm: 5 cuadrados</text>
+<polygon points="150,426 159,421.5 159,430.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="158,426 472,426" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="480,426 471,430.5 471,421.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<text x="315" y="440" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">60 mm por fuera; pista de 5 mm</text>
+<g transform="rotate(-90 498 205)">
+<text x="498" y="205" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">A a B: 9 + 9 cuadrados y la esquina</text>
+</g>
+<polyline points="150,370 150,342.5" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="452.5,40 480,40" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

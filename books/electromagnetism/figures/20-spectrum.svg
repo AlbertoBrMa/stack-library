@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" width="680" height="230" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="180.84" y="84" width="232" height="34" rx="3" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="296.84" y="101" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">radio</text>
+<rect x="412.84" y="84" width="90.14" height="34" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="457.91" y="101" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">infrarrojo</text>
+<rect x="512.03" y="84" width="45.81" height="34" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="534.93" y="101" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">UV</text>
+<rect x="557.84" y="84" width="87" height="34" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="601.34" y="101" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">rayos X</text>
+<rect x="644.84" y="84" width="15.16" height="34" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="652.42" y="101" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">γ</text>
+<rect x="502.98" y="84" width="9.05" height="34" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="502.98" y="76" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)">visible</text>
+<rect x="180.84" y="46" width="29" height="28" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<text x="195.33" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">VLF</text>
+<rect x="209.84" y="46" width="29" height="28" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<text x="224.33" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">LF</text>
+<rect x="238.84" y="46" width="29" height="28" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<text x="253.33" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">MF</text>
+<rect x="267.84" y="46" width="29" height="28" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<text x="282.33" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">HF</text>
+<rect x="296.84" y="46" width="29" height="28" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<text x="311.33" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">VHF</text>
+<rect x="325.84" y="46" width="29" height="28" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<text x="340.33" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">UHF</text>
+<rect x="354.84" y="46" width="29" height="28" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<text x="369.33" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">SHF</text>
+<rect x="383.84" y="46" width="29" height="28" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1"/>
+<text x="398.33" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">EHF</text>
+<text x="180.84" y="34" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">bandas de la UIT</text>
+<polyline points="80,176 660,176" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,176 80,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁰</text>
+<polyline points="138,176 138,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="138" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10²</text>
+<polyline points="196,176 196,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="196" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁴</text>
+<polyline points="254,176 254,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="254" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁶</text>
+<polyline points="312,176 312,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁸</text>
+<polyline points="370,176 370,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="370" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10¹⁰</text>
+<polyline points="428,176 428,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="428" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10¹²</text>
+<polyline points="486,176 486,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="486" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10¹⁴</text>
+<polyline points="544,176 544,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="544" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10¹⁶</text>
+<polyline points="602,176 602,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="602" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10¹⁸</text>
+<polyline points="660,176 660,181" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="660" y="192" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10²⁰</text>
+<text x="167" y="210" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">300 km</text>
+<text x="341" y="210" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">30 cm</text>
+<text x="515" y="210" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">300 nm</text>
+<text x="64" y="192" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">f (Hz)</text>
+<text x="64" y="210" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">λ</text>
+<polyline points="129.27,140 129.27,176" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="129.27" y="132" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">50 Hz</text>
+<polyline points="225,154 225,176" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="225" y="146" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">buck, 100 kHz</text>
+<polyline points="312,140 312,176" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312" y="132" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">FM</text>
+<polyline points="352.29,154 352.29,176" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="352.29" y="146" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">wifi</text>
+<polyline points="507.36,140 507.36,176" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="507.36" y="132" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">verde</text>
+<polyline points="633.3,154 633.3,176" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="633.3" y="146" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">rayos X médicos</text>
+<polyline points="526.12,20 526.12,176" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="530.12" y="26" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">10 eV: ioniza</text>
+</svg>
