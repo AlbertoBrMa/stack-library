@@ -294,5 +294,5 @@ print v(2)-v(3)  $ => 5.592 V
 .end
 ```
 
-(Las fuentes de corriente modelan los consumos; las conocerás en el capítulo 10.) Peor aún: la corriente del motor varía al arrancar y con cada vuelta, así que la «masa» del microcontrolador **salta** y sus entradas pueden leer valores falsos o reiniciarse. La solución es que el motor tenga su propio cable de masa hasta la pila (masa en estrella) y desacoplar la alimentación; lo verás en el proyecto del capítulo 27 y en el libro previsto *Diseño de placas*.
+(Las fuentes de corriente modelan los consumos; las conocerás en el capítulo 10.) Peor aún: la corriente del motor varía al arrancar y con cada vuelta, así que la «masa» del microcontrolador **salta** y sus entradas pueden leer valores falsos o reiniciarse. La solución es que el motor tenga su propio cable de masa hasta la pila (masa en estrella) y desacoplar la alimentación; lo verás en el proyecto del capítulo 27 y en *Diseño de placas*.
 </details>

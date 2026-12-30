@@ -8,7 +8,7 @@ En este capítulo verás por qué no existen las fuentes ideales, medirás la **
 
 En los capítulos anteriores las pilas eran **fuentes de tensión ideales**: mantienen su tensión pase la corriente que pase. Es un modelo imposible: si cortocircuitas una fuente ideal de 1,5 V con un cable de resistencia cero, Ohm da una corriente infinita, y una potencia infinita.
 
-Su pareja es la **fuente de corriente ideal**: mantiene su corriente sea cual sea la tensión necesaria. Tampoco existe: en circuito abierto, para mantener 1 mA necesitaría una tensión infinita. En SPICE se escribe con la letra `I` (la corriente entra por su primer nodo y sale por el segundo a través de la fuente). Hay circuitos con transistores que se le parecen dentro de un margen de tensiones (libro previsto *Electrónica analógica*).
+Su pareja es la **fuente de corriente ideal**: mantiene su corriente sea cual sea la tensión necesaria. Tampoco existe: en circuito abierto, para mantener 1 mA necesitaría una tensión infinita. En SPICE se escribe con la letra `I` (la corriente entra por su primer nodo y sale por el segundo a través de la fuente). Hay circuitos con transistores que se le parecen dentro de un margen de tensiones (*Electrónica analógica*).
 
 Las dos son **aproximaciones de ingeniería** que valen mientras la carga no pida algo extremo. Se hacen realistas con una resistencia: en **serie** para la de tensión, en **paralelo** para la de corriente. Y lo interesante es que ese modelo no solo describe pilas: describe **cualquier** circuito lineal visto desde dos de sus puntos.
 

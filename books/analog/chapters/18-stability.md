@@ -2,7 +2,7 @@
 
 Montas un seguidor, le conectas un cable largo o un condensador a la salida y el osciloscopio enseña una senoide de cientos de kilohercios que nadie ha pedido. O no oscila, pero cada flanco llega con un rizo que tarda en apagarse. La realimentación negativa del capítulo 15 tenía letra pequeña: a alta frecuencia, los retrasos del circuito pueden darle la vuelta.
 
-Este capítulo explica cuándo pasa y cómo se mide: la **ganancia de lazo**, los **márgenes de fase y de ganancia**, cómo abrir el lazo en una simulación, por qué el operacional trae un condensador que le quita ancho de banda a propósito y qué hacer con una carga capacitiva. La teoría completa (Laplace, Nyquist) es del libro previsto *Señales y control*; aquí basta el Bode del capítulo 23 de *Circuitos*.
+Este capítulo explica cuándo pasa y cómo se mide: la **ganancia de lazo**, los **márgenes de fase y de ganancia**, cómo abrir el lazo en una simulación, por qué el operacional trae un condensador que le quita ancho de banda a propósito y qué hacer con una carga capacitiva. La teoría completa (Laplace, Nyquist) es de *Señales y control*; aquí basta el Bode del capítulo 23 de *Circuitos*.
 
 ## Por qué oscila un amplificador realimentado
 

@@ -108,7 +108,7 @@ Con tus medidas, calcula:
 <details class="ej" markdown="1">
 <summary>Pista: ¿por qué el rendimiento es tan bajo y cómo se mejoraría?</summary>
 
-El rendimiento es simplemente VF / V_pila, porque la corriente es la misma en los dos componentes: P_LED / P_total = (VF·I) / (V·I). Con 9 V y 1,9 V, casi cuatro quintas partes de la energía calientan la resistencia. Con dos AA el rendimiento sube mucho (1,9 / 3), pero pierdes la estabilidad de la etapa 2. Las linternas de verdad usan un **convertidor conmutado** que fija la corriente sin quemar la diferencia en una resistencia; los verás en el libro previsto *Electrónica de potencia*.
+El rendimiento es simplemente VF / V_pila, porque la corriente es la misma en los dos componentes: P_LED / P_total = (VF·I) / (V·I). Con 9 V y 1,9 V, casi cuatro quintas partes de la energía calientan la resistencia. Con dos AA el rendimiento sube mucho (1,9 / 3), pero pierdes la estabilidad de la etapa 2. Las linternas de verdad usan un **convertidor conmutado** que fija la corriente sin quemar la diferencia en una resistencia; los verás en *Electrónica de potencia*.
 </details>
 
 <details class="ej" markdown="1">
@@ -169,7 +169,7 @@ El circuito está bien: la corriente cuadra con la ley de Ohm, (4,6 − 1,85) V 
 
 - **Otros colores**: un LED verde, azul o blanco tiene una VF mayor (cerca de 3 V en los azules y blancos; búscala en su hoja). Rehaz el cálculo. ¿Funciona un LED blanco con dos AA?
 - **LED en serie**: con 9 V puedes poner dos o tres LED rojos en serie con una sola resistencia, porque la corriente es la misma en todos. Calcula la resistencia y el rendimiento, que mejora porque hay más tensión útil y menos desperdiciada.
-- **Interruptor con memoria**: el pulsador solo enciende mientras lo aprietas. En el libro previsto *Electrónica digital y microcontroladores*, un pin de un microcontrolador hará de interruptor, y verás por qué un pin puede encender este LED pero no un motor.
+- **Interruptor con memoria**: el pulsador solo enciende mientras lo aprietas. En *Electrónica digital y microcontroladores*, un pin de un microcontrolador hará de interruptor, y verás por qué un pin puede encender este LED pero no un motor.
 - **Medir la curva**: con varias resistencias (10 kΩ, 4,7 kΩ, 2,2 kΩ, 1 kΩ, 680 Ω), anota VF e I en cada caso. Es la curva I–V del LED, que el capítulo 25 explica.
 
 ## Solución

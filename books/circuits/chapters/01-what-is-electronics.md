@@ -92,7 +92,7 @@ No hace falta un laboratorio. Esto es lo que vas a usar en el libro, por orden d
 
 **Componentes**: un surtido de **resistencias** de 1/4 W de la serie E12 (de 10 Ω a 1 MΩ; capítulo 3), algunas de 1/2 W, un par de **potenciómetros**, **condensadores** cerámicos (de 100 pF a 1 µF) y electrolíticos (de 1 µF a 1.000 µF), **LED** de 5 mm de varios colores, **diodos** 1N4148 y 1N4007, unos cuantos **transistores** NPN de pequeña señal (2N2222 o BC547) y algún MOSFET de nivel lógico (capítulo 26), **pulsadores**, una LDR y un termistor NTC (capítulo 12), un relé pequeño de 5 V (capítulo 15) y un motor de juguete de 3–6 V (capítulo 27).
 
-**Más adelante**, un **osciloscopio** y un **generador de señales**, no antes de la parte IV; el capítulo 20 explica una alternativa barata para audio: la **tarjeta de sonido del PC**. No hace falta soldar: todo se monta en la placa de prototipos (la soldadura llega en el libro previsto *Diseño de placas*).
+**Más adelante**, un **osciloscopio** y un **generador de señales**, no antes de la parte IV; el capítulo 20 explica una alternativa barata para audio: la **tarjeta de sonido del PC**. No hace falta soldar: todo se monta en la placa de prototipos (la soldadura llega en *Diseño de placas*).
 
 ## Tu primera simulación con ngspice
 
@@ -167,7 +167,7 @@ print(round(230 / 1500 * 1000) > 100)  # => True
 Por eso la NTP recoge como **tensiones de seguridad** 24 V para emplazamientos húmedos y 50 V para secos. Las prácticas de este libro usan **pilas, USB de 5 V o una fuente de laboratorio de hasta 12 V**, muy por debajo de esos valores: con la piel intacta, ni siquiera notarás 9 V entre los dedos.
 
 !!! nota "Norma del libro: nada de red eléctrica"
-    No abras ni midas aparatos conectados a la red de 230 V, ni la red misma, ni fuentes de alimentación abiertas (sus condensadores pueden seguir cargados después de desenchufarlas). Cuando el libro hable de la red (capítulos 19 y 24), es teoría. Trabajar con ella es materia del libro previsto *Electrónica de potencia*, con sus propias precauciones.
+    No abras ni midas aparatos conectados a la red de 230 V, ni la red misma, ni fuentes de alimentación abiertas (sus condensadores pueden seguir cargados después de desenchufarlas). Cuando el libro hable de la red (capítulos 19 y 24), es teoría. Trabajar con ella es materia de *Electrónica de potencia*, con sus propias precauciones.
 
 Que la baja tensión no electrocute no significa que no haga daño. Lo que sí puede hacerte daño en la mesa:
 
@@ -185,7 +185,7 @@ Tres recursos clásicos encajan con esta serie; ninguno es obligatorio.
 
 - **_Circuits and Electronics_ (6.002) del MIT**, en MIT OpenCourseWare (edición de primavera de 2007, del profesor Anant Agarwal: `ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007`). Gratuito, en inglés, con vídeos, problemas y exámenes. **No es para el primer día**: da por sabidas las ecuaciones diferenciales y algo de electromagnetismo. Al terminar la parte III (capítulo 18) estarás preparado para seguirlo como repaso y, sobre todo, para practicar con sus problemas.
 - ***Practical Electronics for Inventors***, de Paul Scherz y Simon Monk. Consulta práctica: componentes, fórmulas y circuitos tipo. Úsalo como diccionario desde el principio.
-- ***The Art of Electronics***, de Paul Horowitz y Winfield Hill. La referencia del diseño real. Es denso: sácale partido a partir de la parte V y, sobre todo, con el libro previsto *Electrónica analógica*.
+- ***The Art of Electronics***, de Paul Horowitz y Winfield Hill. La referencia del diseño real. Es denso: sácale partido a partir de la parte V y, sobre todo, con *Electrónica analógica*.
 
 ## En la mesa: conocer el multímetro
 

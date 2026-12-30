@@ -1,6 +1,6 @@
 # Proyecto de mesa: temporizador RC y antirrebote
 
-En el capítulo 14 viste en las fórmulas que un condensador que se carga a través de una resistencia sigue una exponencial con constante de tiempo τ = RC. En este proyecto la vas a **ver en la mesa**: un RC con τ de unos 10 segundos, lo bastante lento para seguirlo con el multímetro y un cronómetro, comparado punto a punto con la curva calculada y simulada. Después montarás el circuito que convierte esa misma exponencial en algo útil para el libro previsto *Electrónica digital y microcontroladores*: el **antirrebote** de un pulsador, primero a cámara lenta, para verlo con el multímetro, y luego con sus valores reales.
+En el capítulo 14 viste en las fórmulas que un condensador que se carga a través de una resistencia sigue una exponencial con constante de tiempo τ = RC. En este proyecto la vas a **ver en la mesa**: un RC con τ de unos 10 segundos, lo bastante lento para seguirlo con el multímetro y un cronómetro, comparado punto a punto con la curva calculada y simulada. Después montarás el circuito que convierte esa misma exponencial en algo útil para *Electrónica digital y microcontroladores*: el **antirrebote** de un pulsador, primero a cámara lenta, para verlo con el multímetro, y luego con sus valores reales.
 
 Repasa el capítulo 14 (carga, descarga, τ y el 63 %), el 10 (el equivalente de Thévenin, que usarás para meter el multímetro en las cuentas) y el 13 (polaridad y tensión de los electrolíticos).
 
@@ -94,7 +94,7 @@ En la descarga, `V(t) = V₀·e^(-t/τ)`. Para que `V = V₀/2` hace falta `e^(-
 
 ## Etapa 4: el antirrebote, a cámara lenta y de verdad
 
-Un pulsador no cierra limpio. Sus contactos metálicos chocan y rebotan, y durante unos milisegundos el circuito se abre y se cierra varias veces. Jack Ganssle midió el rebote de casi veinte interruptores y pulsadores distintos (*A Guide to Debouncing*): de media duraba 1,6 ms, y el peor, 6,2 ms. Tú no lo notas, pero un microcontrolador, que lee un pin millones de veces por segundo, ve cinco pulsaciones donde tú hiciste una: el contador de tu proyecto salta de 1 a 6. El libro previsto *Electrónica digital y microcontroladores* lo resolverá también por software; aquí lo resuelves con un RC.
+Un pulsador no cierra limpio. Sus contactos metálicos chocan y rebotan, y durante unos milisegundos el circuito se abre y se cierra varias veces. Jack Ganssle midió el rebote de casi veinte interruptores y pulsadores distintos (*A Guide to Debouncing*): de media duraba 1,6 ms, y el peor, 6,2 ms. Tú no lo notas, pero un microcontrolador, que lee un pin millones de veces por segundo, ve cinco pulsaciones donde tú hiciste una: el contador de tu proyecto salta de 1 a 6. *Electrónica digital y microcontroladores* lo resolverá también por software; aquí lo resuelves con un RC.
 
 ![Esquema del antirrebote de la mesa: una pila de 4,5 V pone a +4,5 V un extremo de R4 de 10 kΩ, cuyo otro extremo es el nodo a. Del nodo a, el pulsador S1 baja a GND, y R2 lleva a la salida. De la salida, el condensador C baja a GND. La salida va al terminal (V) del multímetro y GND al (COM).](figures/18-debounce-bench.svg "El antirrebote: al apretar S1, el nodo a va a masa y C se descarga a través de R2")
 

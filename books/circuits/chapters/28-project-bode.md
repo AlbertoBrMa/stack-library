@@ -324,7 +324,7 @@ Antes de montar el filtro, conecta la salida directamente a las dos entradas a l
 
 ## Etapa 7: medir y construir el Bode
 
-Para cada grabación, la amplitud y la fase del tono en cada canal salen de correlacionar las muestras con un seno y un coseno de esa frecuencia: es una sola componente de la transformada de Fourier, que verás en el libro previsto *Señales y control*. Basta con usar un número entero de ciclos. El código lo comprueba con una grabación sintética, en la que el canal derecho es el izquierdo multiplicado por la H exacta del paso bajo a 1 kHz:
+Para cada grabación, la amplitud y la fase del tono en cada canal salen de correlacionar las muestras con un seno y un coseno de esa frecuencia: es una sola componente de la transformada de Fourier, que verás en *Señales y control*. Basta con usar un número entero de ciclos. El código lo comprueba con una grabación sintética, en la que el canal derecho es el izquierdo multiplicado por la H exacta del paso bajo a 1 kHz:
 
 ```python
 import array
@@ -394,7 +394,7 @@ Montas el paso banda, mides y a 1 kHz te sale −6,2 dB en lugar de los −0,13 
 
 La pista es el número: unos 6 dB es la mitad de la tensión, lo que da un divisor de dos resistencias iguales. La salida del paso banda sale por R2 = 10 kΩ, y la entrada de la tarjeta tiene del orden de 10 kΩ: forman un divisor por 2. La simulación con la carga de la tarjeta (−6,15 dB, corte inferior en 165 Hz, superior en 32 kHz, fuera del alcance de la tarjeta) explica las tres observaciones. No es una avería del filtro, sino del sistema de medida: **el instrumento forma parte del circuito**, como el voltímetro sobre un divisor del capítulo 5.
 
-Qué hacer: o lo tienes en cuenta en la simulación (añade la resistencia de 10 kΩ, como en este capítulo) o rediseñas para que la carga importe poco: divide las resistencias de la segunda etapa por 10 y multiplica el condensador por 10 (1 kΩ y 10 nF, mismo corte), de modo que la salida tenga 1 kΩ frente a los 10 kΩ de la tarjeta. A cambio, la segunda etapa carga más a la primera; con tu simulador puedes comprobar cuánto en un minuto. La solución de verdad es un **seguidor de tensión** con un amplificador operacional, que tiene una impedancia de entrada altísima y de salida casi nula; lo verás en el libro previsto *Electrónica analógica*.
+Qué hacer: o lo tienes en cuenta en la simulación (añade la resistencia de 10 kΩ, como en este capítulo) o rediseñas para que la carga importe poco: divide las resistencias de la segunda etapa por 10 y multiplica el condensador por 10 (1 kΩ y 10 nF, mismo corte), de modo que la salida tenga 1 kΩ frente a los 10 kΩ de la tarjeta. A cambio, la segunda etapa carga más a la primera; con tu simulador puedes comprobar cuánto en un minuto. La solución de verdad es un **seguidor de tensión** con un amplificador operacional, que tiene una impedancia de entrada altísima y de salida casi nula; lo verás en *Electrónica analógica*.
 </details>
 
 ## Para ir más allá

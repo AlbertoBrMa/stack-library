@@ -164,7 +164,7 @@ El regulador paralelo funciona para referencias y cargas de pocos miliamperios, 
 - **Corriente máxima**: si la carga pide más de `(V_ent − V_Z)/R`, el zener sale de la ruptura y la salida es un divisor (la avería). Bajar R sube el consumo en vacío.
 - **Precisión**: ±6 % de fábrica, milivoltios por miliamperio de carga y la deriva térmica. Además, la avalancha es ruidosa.
 
-Para alimentar un circuito se usa un regulador lineal o conmutado (el libro previsto *Electrónica de potencia*), y la referencia que lleva dentro casi siempre es la siguiente.
+Para alimentar un circuito se usa un regulador lineal o conmutado (*Electrónica de potencia*), y la referencia que lleva dentro casi siempre es la siguiente.
 
 ## La referencia *bandgap* por dentro
 

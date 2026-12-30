@@ -301,7 +301,7 @@ El caso práctico ha tocado casi todo el libro. Empezaste por la frontera entre 
 
 Una idea se repite: el kernel **reparte** recursos escasos, los **abstrae** para que cada programa crea tenerlos para sí y **aísla** a unos programas de otros. Y casi todo lo que parecía magia en tu trabajo diario (`await`, un contenedor, un *worker* de gunicorn, `Ctrl+C`, un `COMMIT` que tarda) es alguna de esas piezas: ahora sabes dónde mirar.
 
-El siguiente libro del área, el previsto *Redes*, sigue desde aquí: lo que hay detrás de un *socket* de red (TCP/IP, el camino de un paquete hasta tu `recv`, DNS, TLS, HTTP), cómo se conectan los namespaces de red de los contenedores y cómo diagnosticar una conexión lenta con las ideas de este capítulo.
+El siguiente libro del área, *Redes*, sigue desde aquí: lo que hay detrás de un *socket* de red (TCP/IP, el camino de un paquete hasta tu `recv`, DNS, TLS, HTTP), cómo se conectan los namespaces de red de los contenedores y cómo diagnosticar una conexión lenta con las ideas de este capítulo.
 
 ## Resumen
 

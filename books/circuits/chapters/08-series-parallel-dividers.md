@@ -121,7 +121,7 @@ print -i(V1)  $ => 0.6 mA
 .end
 ```
 
-¿Y divisores con resistencias muy pequeñas? Consumen siempre, haya carga o no: uno de 10 Ω + 10 Ω en 9 V gastaría 450 mA y 4 W para nada. Por eso **un divisor sirve para medir o para dar una referencia a una entrada que apenas consume**, nunca para alimentar algo. Para alimentar hace falta un **regulador**, que mantiene la tensión aunque cambie la carga; lo verás en el libro previsto *Electrónica de potencia*. Es exactamente el error de quien intenta sacar 5 V de una pila de 9 V con dos resistencias para alimentar un Arduino.
+¿Y divisores con resistencias muy pequeñas? Consumen siempre, haya carga o no: uno de 10 Ω + 10 Ω en 9 V gastaría 450 mA y 4 W para nada. Por eso **un divisor sirve para medir o para dar una referencia a una entrada que apenas consume**, nunca para alimentar algo. Para alimentar hace falta un **regulador**, que mantiene la tensión aunque cambie la carga; lo verás en *Electrónica de potencia*. Es exactamente el error de quien intenta sacar 5 V de una pila de 9 V con dos resistencias para alimentar un Arduino.
 
 ## El divisor de corriente
 
@@ -174,7 +174,7 @@ Con 10 k/20 k la salida puede llegar a 3,61 V, por encima de los 3,3 V de alimen
 
 Los límites de esta solución:
 
-- **Solo funciona en un sentido**, de 5 V a 3,3 V. Para subir de 3,3 a 5 V o para buses bidireccionales (I2C) hacen falta otros circuitos, que verás en el libro previsto *Electrónica digital y microcontroladores*.
+- **Solo funciona en un sentido**, de 5 V a 3,3 V. Para subir de 3,3 a 5 V o para buses bidireccionales (I2C) hacen falta otros circuitos, que verás en *Electrónica digital y microcontroladores*.
 - **Consume siempre**: 5 V / 5,5 kΩ ≈ 0,9 mA mientras la señal está alta.
 - **Es lento para señales rápidas**: la capacidad de la entrada y de los cables se carga a través de la resistencia de Thévenin del divisor (1,32 kΩ con 2,2 k/3,3 k; 6,7 kΩ con 10 k/20 k). Sobra para un pulsador o un puerto serie lento, no para un bus SPI de decenas de megahercios (la cuenta, τ = RC, en el capítulo 14).
 
@@ -188,7 +188,7 @@ Muchos sensores son resistencias que cambian **muy poco** (una galga de una bás
 
 ![Esquema del puente de Wheatstone: del nodo V de arriba bajan dos ramas a masa. La de la izquierda tiene R1 arriba y R2 abajo, con el punto A entre ellas; la de la derecha, R3 arriba y R4 (el sensor) abajo, con el punto B entre ellas. De A y de B salen dos terminales enfrentados; la salida es la diferencia V_A − V_B.](figures/08-wheatstone.svg "El puente de Wheatstone: dos divisores en paralelo y la salida entre sus puntos medios")
 
-Si R1/R2 = R3/R4, las dos salidas son iguales y la diferencia es **cero**: el puente está **equilibrado**. Si el sensor R4 cambia un poco, aparece una tensión pequeña **sobre cero**, que se puede medir en una escala sensible o amplificar (libro previsto *Electrónica analógica*). Con cuatro resistencias de 10 kΩ y el sensor un 1 % por encima:
+Si R1/R2 = R3/R4, las dos salidas son iguales y la diferencia es **cero**: el puente está **equilibrado**. Si el sensor R4 cambia un poco, aparece una tensión pequeña **sobre cero**, que se puede medir en una escala sensible o amplificar (*Electrónica analógica*). Con cuatro resistencias de 10 kΩ y el sensor un 1 % por encima:
 
 ```python
 V = 9.0
@@ -312,7 +312,7 @@ print -i(V1)  $ => 0.294 mA
 .end
 ```
 
-En el peor caso, 3,18 V: por debajo de 3,3 V. Consume 0,3 mA de la batería, poco pero constante: en un aparato que pasa meses guardado se usan resistencias diez veces mayores. Y la resistencia de Thévenin, 39 k ∥ 10 k ≈ 8 kΩ, tiene que ser compatible con lo que pida el ADC del microcontrolador (su hoja de datos da una impedancia máxima de la fuente); lo verás en el libro previsto *Electrónica digital y microcontroladores*.
+En el peor caso, 3,18 V: por debajo de 3,3 V. Consume 0,3 mA de la batería, poco pero constante: en un aparato que pasa meses guardado se usan resistencias diez veces mayores. Y la resistencia de Thévenin, 39 k ∥ 10 k ≈ 8 kΩ, tiene que ser compatible con lo que pida el ADC del microcontrolador (su hoja de datos da una impedancia máxima de la fuente); lo verás en *Electrónica digital y microcontroladores*.
 </details>
 
 <details class="ej" markdown="1">
@@ -338,5 +338,5 @@ print v(2)  $ => 1.88 V
 .end
 ```
 
-1,9 V en lugar de 5: el módulo no puede arrancar. La resistencia de Thévenin del divisor (470 ∥ 680 ≈ 278 Ω) es mayor que la del propio módulo, así que el divisor «se hunde». Y si el módulo consumiera menos en algún momento, la tensión subiría hacia los 7,1 V y podría dañarlo. Es el caso de libro de «un divisor no es una fuente»: hace falta un regulador de 5 V (libro previsto *Electrónica de potencia*).
+1,9 V en lugar de 5: el módulo no puede arrancar. La resistencia de Thévenin del divisor (470 ∥ 680 ≈ 278 Ω) es mayor que la del propio módulo, así que el divisor «se hunde». Y si el módulo consumiera menos en algún momento, la tensión subiría hacia los 7,1 V y podría dañarlo. Es el caso de libro de «un divisor no es una fuente»: hace falta un regulador de 5 V (*Electrónica de potencia*).
 </details>

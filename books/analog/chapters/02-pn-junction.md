@@ -383,5 +383,5 @@ Con −2,1 mV/°C, ΔT sería 19,5 °C (41,5 °C): unos 2 °C de diferencia. Por
 <details class="ej" markdown="1">
 <summary>3. En el esquema de un cargador USB que conmuta a 200 kHz, la IA te propone un 1N4148 para rectificar 1 A. ¿Qué dos cosas fallan?</summary>
 
-La velocidad está bien (nanosegundos frente a 5 µs de periodo). Falla la **corriente**: la hoja de Vishay da como máximo 300 mA continuos y 150 mA de media rectificada. Y a 1 A la caída pasaría del voltio: más de 1 W en una cápsula de 500 mW como mucho. Toca un Schottky de potencia (capítulo 3; a fondo, en el libro previsto *Electrónica de potencia*).
+La velocidad está bien (nanosegundos frente a 5 µs de periodo). Falla la **corriente**: la hoja de Vishay da como máximo 300 mA continuos y 150 mA de media rectificada. Y a 1 A la caída pasaría del voltio: más de 1 W en una cápsula de 500 mW como mucho. Toca un Schottky de potencia (capítulo 3; a fondo, en *Electrónica de potencia*).
 </details>

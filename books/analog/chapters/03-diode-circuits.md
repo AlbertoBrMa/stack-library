@@ -29,7 +29,7 @@ print(round(i / (2 * 50 * 220e-6), 2), "V de rizado en onda completa")  # => 0.5
 print(round(i / (50 * 220e-6), 2), "V en media onda")  # => 1.0 V en media onda
 ```
 
-En la simulación, el transformador es una fuente senoidal con 2 Ω en serie (la resistencia de su devanado; un valor ilustrativo, el tuyo puede tener más), los diodos son 1N4148 (para 11 mA sobra; para más corriente harían falta rectificadores, que son del libro previsto *Electrónica de potencia*) y `Rb` da a la fuente flotante un camino a masa para que ngspice pueda resolverla. Antes, la biblioteca de modelos del libro (capítulo 1):
+En la simulación, el transformador es una fuente senoidal con 2 Ω en serie (la resistencia de su devanado; un valor ilustrativo, el tuyo puede tener más), los diodos son 1N4148 (para 11 mA sobra; para más corriente harían falta rectificadores, que son de *Electrónica de potencia*) y `Rb` da a la fuente flotante un camino a masa para que ngspice pueda resolverla. Antes, la biblioteca de modelos del libro (capítulo 1):
 
 ```spice
 * archivo: modelos.lib
@@ -212,7 +212,7 @@ El pin queda a 5,6 V (o a −0,62 V con −12 V) y por el diodo pasan 0,64 mA. T
 
 - **La corriente va a parar al raíl de 5 V.** Si el resto del circuito consume menos de lo que entra (un aparato en reposo, o apagado), esa corriente **sube** la tensión de la alimentación o incluso alimenta el chip a través de la entrada. Aquí `Rcarga` consume 5 mA y absorbe de sobra los 0,64 mA.
 - **El 1N4148 no gana a los diodos internos**: los dos conducen hacia 0,6 V y la corriente se reparte. Un **Schottky** (unión metal-semiconductor, con menos caída: los 1N5817-1N5819 del capítulo 25 de *Circuitos* garantizan como mucho 0,45–0,60 V a 1 A) conduce antes y se lleva casi toda. A cambio, fuga más en inversa.
-- **Contra picos de energía** (descargas, cables largos) se usa un **TVS**, un diodo de avalancha hecho para absorber pulsos de muchos amperios; su elección es del libro previsto *Diseño de placas*.
+- **Contra picos de energía** (descargas, cables largos) se usa un **TVS**, un diodo de avalancha hecho para absorber pulsos de muchos amperios; su elección es de *Diseño de placas*.
 
 Dos diodos en antiparalelo **entre** las entradas de un operacional que no tolere mucha tensión diferencial son otra protección clásica.
 

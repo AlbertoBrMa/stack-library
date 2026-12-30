@@ -223,7 +223,7 @@ El firmware hace lo que debe: lectura 0, fallo de sensor, carga encendida como e
 ## Para ir más allá
 
 - **Calibración en dos puntos**: mide en agua con hielo y a temperatura ambiente con el termómetro de referencia y guarda un offset y una ganancia en la EEPROM (como en el proyecto 12 de *Circuitos*).
-- **Control proporcional del ventilador** con el PWM del proyecto 15: velocidad proporcional al exceso sobre la consigna. El PID completo es del libro previsto *Señales y control*.
+- **Control proporcional del ventilador** con el PWM del proyecto 15: velocidad proporcional al exceso sobre la consigna. El PID completo es de *Señales y control*.
 - **Un registro de temperaturas** en la EEPROM 24C02 por I2C: es el proyecto 23.
 - **Sin esperas**: el `printf` bloquea unos 36 ms cada segundo (35 caracteres a 9600 baudios), así que la vuelta del bucle no dura exactamente 100 ms. Reescríbelo con un *tick* de temporizador y la UART por interrupción (capítulos 20 y 24).
 

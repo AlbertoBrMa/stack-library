@@ -371,7 +371,7 @@ El **free-threading** (PEP 703) es CPython sin GIL. Según la documentación ofi
 
 ## NUMA, a vista de pájaro
 
-En mi máquina toda la RAM está a la misma distancia de todos los núcleos (`lscpu`: «Modo(s) NUMA: 1»). En un servidor de dos zócalos (*sockets*), cada CPU tiene su memoria y leer la del otro zócalo es más lento: es **NUMA** (*Non-Uniform Memory Access*). El sistema operativo intenta colocar las páginas de un proceso en su nodo (`numactl` permite fijarlo); cómo lo hace es tema del libro previsto *Sistemas operativos*.
+En mi máquina toda la RAM está a la misma distancia de todos los núcleos (`lscpu`: «Modo(s) NUMA: 1»). En un servidor de dos zócalos (*sockets*), cada CPU tiene su memoria y leer la del otro zócalo es más lento: es **NUMA** (*Non-Uniform Memory Access*). El sistema operativo intenta colocar las páginas de un proceso en su nodo (`numactl` permite fijarlo); cómo lo hace es tema de *Sistemas operativos*.
 
 ## Resumen
 

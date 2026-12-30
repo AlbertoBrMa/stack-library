@@ -210,7 +210,7 @@ print t90  $ => 2,26 ms
 print([round(255 * (i / 7) ** 2.2) for i in range(8)])  # => [0, 4, 16, 40, 74, 122, 182, 255]
 ```
 
-**El motor.** El MOSFET de nivel lógico del capítulo 27 de *Circuitos*, con su diodo de libre circulación, convierte el PWM del pin en PWM de la tensión del motor; la bobina del motor alisa la corriente, como el condensador alisaba la tensión. Dos cosas a vigilar: por debajo de unos 20 kHz, el bobinado y las chapas vibran a la frecuencia del PWM y **pitan**; y cuanto más alta la frecuencia, más veces por segundo pasa el MOSFET por la zona en que disipa (lo verás en el libro previsto *Electrónica de potencia*). Unos 20–25 kHz es el compromiso habitual. Los ventiladores de PC de 4 hilos traen su propio transistor y esperan el PWM en un pin aparte, a 25 kHz: es el proyecto del capítulo 15.
+**El motor.** El MOSFET de nivel lógico del capítulo 27 de *Circuitos*, con su diodo de libre circulación, convierte el PWM del pin en PWM de la tensión del motor; la bobina del motor alisa la corriente, como el condensador alisaba la tensión. Dos cosas a vigilar: por debajo de unos 20 kHz, el bobinado y las chapas vibran a la frecuencia del PWM y **pitan**; y cuanto más alta la frecuencia, más veces por segundo pasa el MOSFET por la zona en que disipa (lo verás en *Electrónica de potencia*). Unos 20–25 kHz es el compromiso habitual. Los ventiladores de PC de 4 hilos traen su propio transistor y esperan el PWM en un pin aparte, a 25 kHz: es el proyecto del capítulo 15.
 
 ## Captura de entrada: medir el tiempo de un flanco
 

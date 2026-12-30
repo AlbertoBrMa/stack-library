@@ -1,6 +1,6 @@
 # Proyecto de mesa: un pulsador que gobierna un motor
 
-En este proyecto vas a gobernar un motor de continua pequeño con un pulsador a través de un MOSFET, con todo lo que un circuito así necesita para durar: el diodo de libre circulación, un condensador en el motor y otro en la alimentación, y una resistencia que mantiene la puerta apagada. Medirás lo que un motor tiene de especial: al arrancar pide **diez veces más corriente** que girando, y al cortarlo intenta devolverte un pico de tensión. El pulsador es el sustituto provisional del pin de un microcontrolador: en el libro previsto *Electrónica digital y microcontroladores*, este mismo circuito lo gobernará un programa.
+En este proyecto vas a gobernar un motor de continua pequeño con un pulsador a través de un MOSFET, con todo lo que un circuito así necesita para durar: el diodo de libre circulación, un condensador en el motor y otro en la alimentación, y una resistencia que mantiene la puerta apagada. Medirás lo que un motor tiene de especial: al arrancar pide **diez veces más corriente** que girando, y al cortarlo intenta devolverte un pico de tensión. El pulsador es el sustituto provisional del pin de un microcontrolador: en *Electrónica digital y microcontroladores*, este mismo circuito lo gobernará un programa.
 
 Repasa antes la bobina y su pico (capítulo 15), la resistencia interna de las pilas (capítulo 10), el diodo de libre circulación (capítulo 25) y el MOSFET como interruptor (capítulo 26).
 
@@ -249,7 +249,7 @@ print vmin  $ => 3,66 V ±2 %
 .end
 ```
 
-3,66 V: por debajo del umbral, el microcontrolador se reinicia cada vez que arranca el motor. El electrolítico de 470 µF no lo evita: con 3 Ω de pilas, su constante de tiempo es de 1,4 ms, y el arranque dura cientos de milisegundos (la simulación con 4700 µF todavía baja a unos 4 V). Lo que sí funciona es separar las alimentaciones: el microcontrolador con su propio regulador y margen, o con otra fuente, y las masas unidas. Lo verás en los libros previstos *Electrónica digital y microcontroladores* y *Electrónica de potencia*.
+3,66 V: por debajo del umbral, el microcontrolador se reinicia cada vez que arranca el motor. El electrolítico de 470 µF no lo evita: con 3 Ω de pilas, su constante de tiempo es de 1,4 ms, y el arranque dura cientos de milisegundos (la simulación con 4700 µF todavía baja a unos 4 V). Lo que sí funciona es separar las alimentaciones: el microcontrolador con su propio regulador y margen, o con otra fuente, y las masas unidas. Lo verás en *Electrónica digital y microcontroladores* y *Electrónica de potencia*.
 
 ## Avería
 
@@ -283,7 +283,7 @@ El multímetro miente por lento: muestra el valor medio de unas décimas de segu
 
 ## Para ir más allá
 
-- **Velocidad variable**: si encendieras y apagaras el MOSFET muy deprisa (cientos o miles de veces por segundo), el motor «vería» la tensión media. Es el PWM, la técnica con la que un microcontrolador regula la velocidad de un motor o el brillo de un LED; lo verás en el libro previsto *Electrónica digital y microcontroladores*. Fíjate en que con PWM el diodo de libre circulación trabaja en cada ciclo: ahí un Schottky (más rápido y con menos caída) es mejor elección.
+- **Velocidad variable**: si encendieras y apagaras el MOSFET muy deprisa (cientos o miles de veces por segundo), el motor «vería» la tensión media. Es el PWM, la técnica con la que un microcontrolador regula la velocidad de un motor o el brillo de un LED; lo verás en *Electrónica digital y microcontroladores*. Fíjate en que con PWM el diodo de libre circulación trabaja en cada ciclo: ahí un Schottky (más rápido y con menos caída) es mejor elección.
 - **Sentido de giro**: para invertir el giro hay que invertir la tensión del motor; con cuatro transistores se forma un **puente en H**. Dibuja uno con lo que sabes y piensa qué pasaría si se encendieran a la vez los dos transistores de un mismo lado.
 - **Ver el arranque**: con un osciloscopio o la tarjeta de sonido (capítulo 20; ¡con el divisor de protección!), mide la tensión en una resistencia de 0,1 Ω en serie con el motor y compara la curva con la simulación.
 

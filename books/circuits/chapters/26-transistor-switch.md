@@ -2,7 +2,7 @@
 
 Un microcontrolador decide, pero no tiene músculo. Su pin de salida puede encender un LED pequeño y poco más; un motor, un relé, una tira de LED o un ventilador piden diez o cien veces más corriente de la que el pin puede dar sin romperse. Entre la decisión y la carga hace falta un intermediario: un componente que una corriente pequeña pueda abrir y cerrar y que deje pasar una grande. Es el **transistor** usado como interruptor.
 
-Ya lo conoces de *Cómo funciona un ordenador* (capítulo 6), donde el MOSFET era un interruptor ideal para construir puertas lógicas. Con cargas reales hay que mirar lo que allí se ignoraba: cuánto hay que excitarlo para que cierre del todo, qué tensión le queda, cuánto se calienta y qué pasa con una bobina. Verás el **BJT** y el **MOSFET** y sabrás elegir entre ellos, como base del proyecto del capítulo 27 y del libro previsto *Electrónica digital y microcontroladores*.
+Ya lo conoces de *Cómo funciona un ordenador* (capítulo 6), donde el MOSFET era un interruptor ideal para construir puertas lógicas. Con cargas reales hay que mirar lo que allí se ignoraba: cuánto hay que excitarlo para que cierre del todo, qué tensión le queda, cuánto se calienta y qué pasa con una bobina. Verás el **BJT** y el **MOSFET** y sabrás elegir entre ellos, como base del proyecto del capítulo 27 y de *Electrónica digital y microcontroladores*.
 
 ## El problema: un pin no mueve un motor
 
@@ -28,7 +28,7 @@ I_C = β · I_B      (en la región activa)
 β (o h_FE en las hojas de datos) es la **ganancia de corriente**. Para usar el BJT como interruptor hay que entender sus tres modos:
 
 - **Corte**: sin corriente de base, no hay corriente de colector. Interruptor abierto.
-- **Activa**: I_C = β·I_B, y la tensión colector-emisor es la que sobre. Es el modo de los amplificadores, que verás en el libro previsto *Electrónica analógica*. Como interruptor, es el modo malo: el transistor tiene tensión y corriente a la vez, y se calienta.
+- **Activa**: I_C = β·I_B, y la tensión colector-emisor es la que sobre. Es el modo de los amplificadores, que verás en *Electrónica analógica*. Como interruptor, es el modo malo: el transistor tiene tensión y corriente a la vez, y se calienta.
 - **Saturación**: le das más corriente de base de la que necesita. β·I_B pediría más corriente de la que el circuito puede dar, así que manda la carga: el transistor queda «todo lo cerrado que puede», con una tensión colector-emisor pequeña, la **V_CE(sat)**. Interruptor cerrado.
 
 !!! nota "β no es un dato fiable"
@@ -116,7 +116,7 @@ print(f"{t_union(0.186, 200):.0f} °C")  # => 62 °C
 print(f"{(150 - 40) / 200 * 1000:.0f} mW como mucho a 40 °C de ambiente")  # => 550 mW como mucho a 40 °C de ambiente
 ```
 
-Saturado, el transistor ni se entera. En activa, 62 °C: quema al tacto, aunque aún no se rompe. El «625 mW» de la primera línea de la hoja es a 25 °C de ambiente; en una caja a 40 °C quedan 550 mW, y lo prudente es no pasar de la mitad. Si la cuenta no sale, hace falta un **disipador** (libro previsto *Electrónica de potencia*) o, casi siempre mejor, un transistor que disipe menos. Lo mismo vale para el «110 W» del IRLZ44N que verás enseguida: es con la cápsula mantenida a 25 °C, algo imposible sin un disipador enorme.
+Saturado, el transistor ni se entera. En activa, 62 °C: quema al tacto, aunque aún no se rompe. El «625 mW» de la primera línea de la hoja es a 25 °C de ambiente; en una caja a 40 °C quedan 550 mW, y lo prudente es no pasar de la mitad. Si la cuenta no sale, hace falta un **disipador** (*Electrónica de potencia*) o, casi siempre mejor, un transistor que disipe menos. Lo mismo vale para el «110 W» del IRLZ44N que verás enseguida: es con la cápsula mantenida a 25 °C, algo imposible sin un disipador enorme.
 
 ## El MOSFET de canal N
 
@@ -164,7 +164,7 @@ Con 5 V en la puerta, 16 mΩ: con 2 A disipa 2²·0,016 ≈ 64 mW. Con 3,3 V, el
 
 ## Lado bajo, lado alto y cargas inductivas
 
-Todos los montajes de este capítulo son de **lado bajo**: el transistor está entre la carga y masa, con el emisor o la fuente a 0 V, y la señal de control se mide respecto a masa. En **lado alto** (entre la alimentación y la carga) la fuente de un NMOS sube con la carga y haría falta una tensión de puerta mayor que la alimentación; ahí se usan PNP o MOSFET de canal P (libro previsto *Electrónica de potencia*).
+Todos los montajes de este capítulo son de **lado bajo**: el transistor está entre la carga y masa, con el emisor o la fuente a 0 V, y la señal de control se mide respecto a masa. En **lado alto** (entre la alimentación y la carga) la fuente de un NMOS sube con la carga y haría falta una tensión de puerta mayor que la alimentación; ahí se usan PNP o MOSFET de canal P (*Electrónica de potencia*).
 
 Si la carga es una bobina (relé, motor, solenoide), al cortar el transistor aparece el pico del capítulo 15, que en la simulación del capítulo 25 llegaba a mil voltios; el P2N2222A aguanta 40 V entre colector y emisor y el IRLZ44N, 55 V entre drenador y fuente. El **diodo de libre circulación** en paralelo con la bobina, con el cátodo al positivo, es obligatorio:
 

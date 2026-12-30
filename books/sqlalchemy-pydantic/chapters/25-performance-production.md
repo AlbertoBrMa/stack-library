@@ -301,7 +301,7 @@ El patrón sirve igual para PostgreSQL: leer una opción de ejecución (que en l
 
 ## `EXPLAIN` desde Python
 
-Cuando una sola consulta es lenta, la pregunta es qué hace la base de datos con ella, y conviene preguntarlo con el SQL exacto que genera tu código. Cómo elige el plan el optimizador es tema del libro previsto *Bases de datos relacionales por dentro*; aquí, solo cómo obtenerlo.
+Cuando una sola consulta es lenta, la pregunta es qué hace la base de datos con ella, y conviene preguntarlo con el SQL exacto que genera tu código. Cómo elige el plan el optimizador es tema de *Bases de datos relacionales por dentro*; aquí, solo cómo obtenerlo.
 
 `stmt.compile(conexion)` da el SQL del dialecto y `construct_params()`, los valores. Dos detalles: las listas de `in_()` se compilan como un marcador `POSTCOMPILE` que se expande al ejecutar (hay que pedir `render_postcompile=True`), y unos drivers usan parámetros posicionales (`?` en `sqlite3`) y otros con nombre (`%(nombre)s` en psycopg), lo que dice `compilado.positional`:
 

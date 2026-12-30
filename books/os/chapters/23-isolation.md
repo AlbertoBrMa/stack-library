@@ -160,7 +160,7 @@ cajita
 cachyOSberto
 ```
 
-El de **red** empieza con solo `lo`, apagada (Docker añade un par `veth`, un cable virtual con un extremo en el puente `docker0`; eso, en el libro previsto *Redes*):
+El de **red** empieza con solo `lo`, apagada (Docker añade un par `veth`, un cable virtual con un extremo en el puente `docker0`; eso, en *Redes*):
 
 ```bash
 unshare -rn ip -o link

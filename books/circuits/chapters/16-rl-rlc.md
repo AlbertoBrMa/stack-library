@@ -234,7 +234,7 @@ Con R = 20 Ω, cada pico de la oscilación es el 53 % del anterior.
 ## Dónde aparece en la vida real
 
 - **El *ringing* de una señal digital**: la inductancia de un cable y la capacidad de una entrada forman un RLC, y un flanco es un escalón. Es la avería de este capítulo.
-- **El arranque de una fuente**: con bobinas y condensadores, la salida puede pasarse y oscilar al encender o ante un cambio brusco de carga (libro previsto *Electrónica de potencia*).
+- **El arranque de una fuente**: con bobinas y condensadores, la salida puede pasarse y oscilar al encender o ante un cambio brusco de carga (*Electrónica de potencia*).
 - **La sintonía**: una radio elige emisora con un LC cuya frecuencia natural coincide con la suya; la Wi-Fi usa filtros y antenas resonantes. Es la **resonancia** del capítulo 23.
 
 ## En la mesa
@@ -315,7 +315,7 @@ print vmax2  $ => 3,35 V
 .end
 ```
 
-El precio es un flanco más lento, sin importancia para un reloj de unos MHz. Además, acorta los cables y trenza la señal con su masa. El libro previsto *Diseño de placas* lo trata con líneas de transmisión, el modelo correcto para cables largos; el RLC es una primera aproximación que ya explica el síntoma.
+El precio es un flanco más lento, sin importancia para un reloj de unos MHz. Además, acorta los cables y trenza la señal con su masa. *Diseño de placas* lo trata con líneas de transmisión, el modelo correcto para cables largos; el RLC es una primera aproximación que ya explica el síntoma.
 </details>
 
 ## Resumen

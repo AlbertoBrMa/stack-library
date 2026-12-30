@@ -181,7 +181,7 @@ m50 = [math.sin(2 * math.pi * 50 * n / fs) for n in range(20)]
 print(max(abs(a - b) for a, b in zip(m1050, m50)) < 1e-9)  # => True
 ```
 
-Es el ***aliasing***: una frecuencia alta se disfraza de baja y nada posterior las distingue (las ruedas que giran hacia atrás en un vídeo). Por eso la hoja de datos pide filtrar **antes** del ADC lo que pase de la mitad de la frecuencia de muestreo (sección 24.6.1). Una LDR bajo una lámpara de 100 Hz leída 60 veces por segundo da una oscilación de 40 Hz que no existe. El muestreo a fondo, en el libro previsto *Señales y control*.
+Es el ***aliasing***: una frecuencia alta se disfraza de baja y nada posterior las distingue (las ruedas que giran hacia atrás en un vídeo). Por eso la hoja de datos pide filtrar **antes** del ADC lo que pase de la mitad de la frecuencia de muestreo (sección 24.6.1). Una LDR bajo una lámpara de 100 Hz leída 60 veces por segundo da una oscilación de 40 Hz que no existe. El muestreo a fondo, en *Señales y control*.
 
 ## Ruido, promediado y sobremuestreo
 

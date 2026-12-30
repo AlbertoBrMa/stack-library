@@ -248,7 +248,7 @@ Al final da `v(a) = 0`, un valor que el circuito no determina: la conductancia f
 
 - **Análisis `.dc`**: barre el valor de una fuente y devuelve una tabla de tensiones de un nodo. Úsalo para dibujar (en texto) la tensión de salida de un divisor con carga frente a la carga.
 - **Thévenin automático**: dado un par de nodos, calcula `Vth` con el circuito abierto y `Rth` inyectando 1 A con una fuente de corriente y con las demás fuentes apagadas (V → 0, I → 0). Compáralo con `tf` de ngspice (capítulo 10).
-- **Fuentes dependientes**: SPICE tiene fuentes controladas (`E`, `G`, `F`, `H`), como una fuente de tensión cuyo valor es 100 veces la tensión entre otros dos nodos. Se estampan con términos fuera de la diagonal y son la base de los modelos de amplificadores del libro previsto *Electrónica analógica*.
+- **Fuentes dependientes**: SPICE tiene fuentes controladas (`E`, `G`, `F`, `H`), como una fuente de tensión cuyo valor es 100 veces la tensión entre otros dos nodos. Se estampan con términos fuera de la diagonal y son la base de los modelos de amplificadores de *Electrónica analógica*.
 - **Fracciones exactas**: haz que `simular` acepte un parámetro para usar `Fraction` en lugar de `float`; con resistencias y fuentes con valores decimales exactos, la suma de potencias dará cero de verdad.
 
 ## Solución

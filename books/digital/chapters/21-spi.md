@@ -57,7 +57,7 @@ uart = 10 / 9600 * 1e6          # 8N1: 10 bits por byte
 print(round(uart))  # => 1042
 ```
 
-Mil veces más rápido que la UART, a cambio de cuatro hilos y de chips a pocos centímetros: a 8 MHz, un cable de 30 cm en una placa de prototipos ya da reflexiones y diafonía (lo verás en el libro previsto *Diseño de placas*). Si algo falla, lo primero es bajar la velocidad.
+Mil veces más rápido que la UART, a cambio de cuatro hilos y de chips a pocos centímetros: a 8 MHz, un cable de 30 cm en una placa de prototipos ya da reflexiones y diafonía (lo verás en *Diseño de placas*). Si algo falla, lo primero es bajar la velocidad.
 
 ## El periférico SPI del ATmega328P
 

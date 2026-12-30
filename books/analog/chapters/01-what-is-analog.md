@@ -76,7 +76,7 @@ Dos lecciones que vas a usar todo el libro. La distorsión **crece con la amplit
 
 ## Ruido y relación señal/ruido
 
-Sin señal, la salida de un amplificador nunca está quieta: los electrones de una resistencia se agitan con la temperatura y la corriente son cargas discretas que llegan a destiempo. Es el **ruido**, y no se elimina, solo se hace pequeño frente a la señal (capítulo 23). No lo confundas con las **interferencias**, como el zumbido de 50 Hz, que vienen de fuera (el libro previsto *Diseño de placas*).
+Sin señal, la salida de un amplificador nunca está quieta: los electrones de una resistencia se agitan con la temperatura y la corriente son cargas discretas que llegan a destiempo. Es el **ruido**, y no se elimina, solo se hace pequeño frente a la señal (capítulo 23). No lo confundas con las **interferencias**, como el zumbido de 50 Hz, que vienen de fuera (*Diseño de placas*).
 
 La medida es la **relación señal/ruido** (SNR): `20·log10(Vseñal/Vruido)`, en valores eficaces. El ruido de la primera etapa se amplifica en todas las siguientes; por eso es la que se diseña con más cuidado:
 
@@ -203,7 +203,7 @@ Con condensadores en juego, la impedancia cambia con la frecuencia y el efecto d
 
 ## El mapa del libro y cómo se trabaja
 
-Este es el tercer libro de la serie de electrónica. La parte I (capítulos 1–7) abre los semiconductores: la unión PN, los circuitos con diodos, el zener y las referencias, el bipolar y el MOSFET. La II (8–14) amplifica con transistores, hasta un amplificador de auriculares discreto. La III (15–21) está dedicada al amplificador operacional: realimentación, circuitos, el operacional real, estabilidad, comparadores y osciladores. La IV (22–25) trata filtros activos, ruido y la frontera con el ADC, y la V (26–28) las etapas de sensor, hasta una báscula completa con el ATmega328P. Los reguladores, motores y la disipación a fondo quedan para el libro previsto *Electrónica de potencia*; las masas, el desacoplo y la compatibilidad electromagnética, para *Diseño de placas*; Laplace y el PID, para *Señales y control*.
+Este es el tercer libro de la serie de electrónica. La parte I (capítulos 1–7) abre los semiconductores: la unión PN, los circuitos con diodos, el zener y las referencias, el bipolar y el MOSFET. La II (8–14) amplifica con transistores, hasta un amplificador de auriculares discreto. La III (15–21) está dedicada al amplificador operacional: realimentación, circuitos, el operacional real, estabilidad, comparadores y osciladores. La IV (22–25) trata filtros activos, ruido y la frontera con el ADC, y la V (26–28) las etapas de sensor, hasta una báscula completa con el ATmega328P. Los reguladores, motores y la disipación a fondo quedan para *Electrónica de potencia*; las masas, el desacoplo y la compatibilidad electromagnética, para *Diseño de placas*; Laplace y el PID, para *Señales y control*.
 
 Cada circuito pasa por cuatro fases, en este orden:
 

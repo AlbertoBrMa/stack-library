@@ -196,7 +196,7 @@ print(leer_codigo("220J"))  # => (22, '±5 %')
 
 Junto a cada patilla de alimentación de cada chip de una placa (un Arduino, una Raspberry Pi, tu portátil) hay un condensador pequeño, casi siempre un cerámico de 100 nF: el **condensador de desacoplo**.
 
-El porqué, sin matemáticas: un chip digital no consume una corriente constante. Cada vez que sus transistores conmutan (*Cómo funciona un ordenador*, capítulo 6) pide un tirón de corriente durante nanosegundos. La fuente está al final de pistas y cables que **se oponen a los cambios rápidos de corriente** (la inductancia, capítulo 15), y sin ayuda la tensión del chip caería en cada tirón; una caída suficiente cambia un bit o reinicia el procesador. El condensador, pegado a la patilla, es un **depósito local**: entrega la carga al momento y la fuente lo rellena con calma. Por eso tiene que estar **cerca**. El capítulo 14 le pone números, y el libro previsto *Diseño de placas* trata cómo colocarlo.
+El porqué, sin matemáticas: un chip digital no consume una corriente constante. Cada vez que sus transistores conmutan (*Cómo funciona un ordenador*, capítulo 6) pide un tirón de corriente durante nanosegundos. La fuente está al final de pistas y cables que **se oponen a los cambios rápidos de corriente** (la inductancia, capítulo 15), y sin ayuda la tensión del chip caería en cada tirón; una caída suficiente cambia un bit o reinicia el procesador. El condensador, pegado a la patilla, es un **depósito local**: entrega la carga al momento y la fuente lo rellena con calma. Por eso tiene que estar **cerca**. El capítulo 14 le pone números, y *Diseño de placas* trata cómo colocarlo.
 
 ## En la mesa
 

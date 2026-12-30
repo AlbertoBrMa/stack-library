@@ -354,5 +354,5 @@ Para acercarse al 50 %, RB mucho mayor que RA. De f ≈ 1,44/((RA + 2RB)·C): RA
 <details class="ej" markdown="1">
 <summary>3. Una placa con ATmega328P y cristal de 16 MHz no arranca, o arranca solo a veces, desde que la rediseñaste. Una IA te sugiere quitar los condensadores de 22 pF «porque no hacen falta con el oscilador interno del chip». ¿Qué le contestas y qué miras?</summary>
 
-Que con los *fuses* en cristal externo el oscilador es un Pierce y los condensadores son parte de la red que da los 180°: sin ellos puede no arrancar. La hoja (tablas 9-3 y 9-5) pide de 12 a 22 pF. Mira que estén y vayan a masa, que las pistas del cristal sean cortas (la capacidad parásita cuenta en CL), la CL del cristal y el modo de los *fuses* (el de bajo consumo es más sensible al ruido, según la hoja). La disposición en la placa, en el libro previsto *Diseño de placas*.
+Que con los *fuses* en cristal externo el oscilador es un Pierce y los condensadores son parte de la red que da los 180°: sin ellos puede no arrancar. La hoja (tablas 9-3 y 9-5) pide de 12 a 22 pF. Mira que estén y vayan a masa, que las pistas del cristal sean cortas (la capacidad parásita cuenta en CL), la CL del cristal y el modo de los *fuses* (el de bajo consumo es más sensible al ruido, según la hoja). La disposición en la placa, en *Diseño de placas*.
 </details>

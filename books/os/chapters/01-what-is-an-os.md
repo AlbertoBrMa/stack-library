@@ -246,7 +246,7 @@ El libro sigue las tres tareas del principio, de abajo arriba:
 | V. Ficheros y E/S | 17 a 21 | Descriptores, sistemas de ficheros, caché de páginas y `fsync`, `epoll` e `io_uring`; proyecto: un sistema de ficheros |
 | VI. Seguridad, aislamiento y diagnóstico | 22 a 24 | Permisos, de `chroot` a los contenedores, y cómo diagnosticar un sistema lento |
 
-La referencia es Linux, lo que corre en tus servidores y contenedores. Los ejemplos van en Python (el módulo `os` expone las llamadas al sistema casi tal cual) y en C; las salidas de `strace` o `perf` son reales, de mi máquina. Queda fuera lo que tiene libro propio: la red a fondo (el libro previsto *Redes*), Docker como herramienta (*Docker y contenedores*) y el uso diario de la terminal y de systemd (*Linux y la terminal*).
+La referencia es Linux, lo que corre en tus servidores y contenedores. Los ejemplos van en Python (el módulo `os` expone las llamadas al sistema casi tal cual) y en C; las salidas de `strace` o `perf` son reales, de mi máquina. Queda fuera lo que tiene libro propio: la red a fondo (*Redes*), Docker como herramienta (*Docker y contenedores*) y el uso diario de la terminal y de systemd (*Linux y la terminal*).
 
 ## Resumen
 

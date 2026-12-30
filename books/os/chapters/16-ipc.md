@@ -135,7 +135,7 @@ El `0o10` del modo es el tipo «FIFO» (`S_IFIFO`), y `ls -l` lo muestra con una
 
 ## Sockets Unix
 
-Un **socket de dominio Unix** (`AF_UNIX`) usa la misma interfaz que un socket de red (`socket`, `bind`, `listen`, `accept`, `connect`; el libro previsto *Redes* los trata a fondo), pero sin red: los datos van de proceso a proceso a través del kernel. Respecto a una tubería añade tres cosas: es **bidireccional**, admite **muchos clientes** conectados a un servidor por una ruta (`/var/run/docker.sock`) y puede enviar **datos de control**, como descriptores de fichero o las credenciales del otro extremo (`SO_PEERCRED`: el PID, UID y GID del cliente, verificados por el kernel). `socketpair` crea dos ya conectados, el equivalente de `pipe`.
+Un **socket de dominio Unix** (`AF_UNIX`) usa la misma interfaz que un socket de red (`socket`, `bind`, `listen`, `accept`, `connect`; *Redes* los trata a fondo), pero sin red: los datos van de proceso a proceso a través del kernel. Respecto a una tubería añade tres cosas: es **bidireccional**, admite **muchos clientes** conectados a un servidor por una ruta (`/var/run/docker.sock`) y puede enviar **datos de control**, como descriptores de fichero o las credenciales del otro extremo (`SO_PEERCRED`: el PID, UID y GID del cliente, verificados por el kernel). `socketpair` crea dos ya conectados, el equivalente de `pipe`.
 
 Hay dos tipos principales. `SOCK_STREAM` es un flujo de bytes, como una tubería; `SOCK_DGRAM` conserva las **fronteras de mensaje**:
 

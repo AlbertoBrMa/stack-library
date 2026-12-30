@@ -193,7 +193,7 @@ A 1 kHz, 2879 nV/√Hz a la salida con 1 kΩ: los 28,5 de la entrada por 101. Lo
 
 La **relación señal/ruido** (SNR) es `20·log10(señal eficaz/ruido eficaz)`. La **figura de ruido**, `NF = 10·log10(1 + en²/(4kT·Rs))`, compara el ruido total con el que trae la resistencia de fuente: con el MCP6002, 16,8 dB con 1 kΩ y 1,7 dB con 100 kΩ. Trampa: con 100 kΩ la figura es mejor pero el ruido total es mayor; mide cuánto empeora el amplificador lo que ya trae la fuente, no cuánto ruido hay.
 
-Y no confundas ruido con **interferencia**: el zumbido de 50 Hz, el pitido de un convertidor o el procesador colándose por la alimentación son señales concretas que llegan por acoplamiento, y se arreglan en el trazado de la placa (el libro previsto *Diseño de placas*). El ruido de este capítulo no lo quita ningún trazado: se gestiona con valores, ancho de banda y componentes.
+Y no confundas ruido con **interferencia**: el zumbido de 50 Hz, el pitido de un convertidor o el procesador colándose por la alimentación son señales concretas que llegan por acoplamiento, y se arreglan en el trazado de la placa (*Diseño de placas*). El ruido de este capítulo no lo quita ningún trazado: se gestiona con valores, ancho de banda y componentes.
 
 ## En la mesa
 

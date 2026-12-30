@@ -51,7 +51,7 @@ print cresta_q   $ => 1,73 ±1 %
 .end
 ```
 
-La senoide sale como senoide (factor de cresta 1,414), solo más pequeña: de 1 V a 99,5 mV. La cuadrada entra cuadrada (1) y sale **casi triangular** (1,73): el filtro ha cambiado su forma. Esto es lo que hace que las senoides sean la «base» natural del análisis de circuitos: cualquier señal periódica se puede escribir como una suma de senoides (la idea de Fourier, que llegará en el libro previsto *Señales y control*), y cada una de ellas atraviesa el circuito sin deformarse.
+La senoide sale como senoide (factor de cresta 1,414), solo más pequeña: de 1 V a 99,5 mV. La cuadrada entra cuadrada (1) y sale **casi triangular** (1,73): el filtro ha cambiado su forma. Esto es lo que hace que las senoides sean la «base» natural del análisis de circuitos: cualquier señal periódica se puede escribir como una suma de senoides (la idea de Fourier, que llegará en *Señales y control*), y cada una de ellas atraviesa el circuito sin deformarse.
 
 ## Amplitud, frecuencia, periodo y fase
 
@@ -152,14 +152,14 @@ print(round(eficaz(pulsos), 4))  # => 0.5
 
 - **Cuadrada de ±Vp**: `V_ef = Vp`. Su cuadrado es siempre Vp², así que calienta como una continua de Vp.
 - **Triangular de ±Vp**: `V_ef = Vp/√3 ≈ 0,577·Vp`.
-- **Pulsos de 0 a Vp** con un **ciclo de trabajo** D (la fracción del tiempo que está arriba): `V_ef = Vp·√D`, y su valor medio es `Vp·D`. Con D = 25 %, el eficaz es la mitad de Vp. Así funciona el PWM con el que un microcontrolador regula el brillo de un LED o la velocidad de un motor (libro previsto *Electrónica digital y microcontroladores*).
+- **Pulsos de 0 a Vp** con un **ciclo de trabajo** D (la fracción del tiempo que está arriba): `V_ef = Vp·√D`, y su valor medio es `Vp·D`. Con D = 25 %, el eficaz es la mitad de Vp. Así funciona el PWM con el que un microcontrolador regula el brillo de un LED o la velocidad de un motor (*Electrónica digital y microcontroladores*).
 
 Si una señal tiene una parte continua y otra alterna (unos pulsos de 0 a 5 V, por ejemplo), su eficaz total cumple `V_ef² = V_media² + V_ef(alterna)²`: los cuadrados se suman porque las potencias se suman. Lo usarás en la avería.
 
 ## La red eléctrica
 
 !!! nota "Seguridad: la red es teoría en este libro"
-    Todo lo de esta sección es para entender, no para medir. **No abras aparatos conectados a la red, no midas en enchufes ni en cuadros eléctricos y no manipules nada conectado a ella.** Los 325 V de pico de la red pueden hacer pasar por tu cuerpo corrientes peligrosas (el capítulo 1 explica, con sus fuentes, qué corriente hace daño y por qué), y un multímetro de baja categoría de medida puede fallar con los picos de la red. Trabajar con la red es del libro previsto *Electrónica de potencia*.
+    Todo lo de esta sección es para entender, no para medir. **No abras aparatos conectados a la red, no midas en enchufes ni en cuadros eléctricos y no manipules nada conectado a ella.** Los 325 V de pico de la red pueden hacer pasar por tu cuerpo corrientes peligrosas (el capítulo 1 explica, con sus fuentes, qué corriente hace daño y por qué), y un multímetro de baja categoría de medida puede fallar con los picos de la red. Trabajar con la red es de *Electrónica de potencia*.
 
 En Europa, la tensión nominal de la red de baja tensión es de **230 V eficaces a 50 Hz** entre fase y neutro. La norma europea **EN 50160** describe lo que la compañía debe entregar en el punto de suministro en condiciones normales; para la baja tensión, en resumen (según las notas técnicas de fabricantes de analizadores de red que la aplican):
 

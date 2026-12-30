@@ -227,7 +227,7 @@ print(round(vcc**2 / (math.pi**2 * 8) * 1000))  # => 1026
 print(round(2 * vcc / math.pi / 8 * 1000))  # => 716
 ```
 
-Con 100 Ω, el peor caso son 82 mW por transistor (a plena señal, solo 55 mW). La hoja de datos del 2N3904 (onsemi, *2N3903/D*, tabla de máximos) admite 625 mW a 25 °C, con 200 °C/W de resistencia térmica unión-ambiente: 82 mW suben la unión unos 16 °C. Con un altavoz de 8 Ω, el peor caso pasa a 1,03 W por transistor y el pico de corriente a 716 mA, cuando el 2N3904 y el 2N3906 admiten 200 mA de colector (misma tabla en sus hojas, *2N3903/D* y *2N3906/D*). Para un altavoz hacen falta transistores de potencia con disipador (libro previsto *Electrónica de potencia*). La regla: **dimensiona la disipación para V_p = 2V_CC/π**.
+Con 100 Ω, el peor caso son 82 mW por transistor (a plena señal, solo 55 mW). La hoja de datos del 2N3904 (onsemi, *2N3903/D*, tabla de máximos) admite 625 mW a 25 °C, con 200 °C/W de resistencia térmica unión-ambiente: 82 mW suben la unión unos 16 °C. Con un altavoz de 8 Ω, el peor caso pasa a 1,03 W por transistor y el pico de corriente a 716 mA, cuando el 2N3904 y el 2N3906 admiten 200 mA de colector (misma tabla en sus hojas, *2N3903/D* y *2N3906/D*). Para un altavoz hacen falta transistores de potencia con disipador (*Electrónica de potencia*). La regla: **dimensiona la disipación para V_p = 2V_CC/π**.
 
 ## Deriva térmica y resistencias de emisor
 
@@ -266,7 +266,7 @@ Sin resistencias de emisor, 30 °C multiplican la corriente de reposo por 6,3; c
 
 ## Protección y clase D
 
-Con la salida en cortocircuito, un seguidor da toda la corriente que su base permite. Los integrados (y los operacionales, capítulo 17) la **limitan** con una resistencia pequeña en el emisor y un transistor extra que roba la corriente de base cuando la caída llega a unos 0,6 V. Y las clases A, B y AB son **lineales**: el transistor disipa la diferencia entre alimentación y salida. En **clase D** los transistores conmutan (capítulo 26 de *Circuitos*) con una PWM que sigue a la señal (capítulo 14 de *Electrónica digital*) y un filtro LC recupera la media; el rendimiento pasa del 90 %. Es lo que lleva un altavoz Bluetooth, y es materia del libro previsto *Electrónica de potencia*.
+Con la salida en cortocircuito, un seguidor da toda la corriente que su base permite. Los integrados (y los operacionales, capítulo 17) la **limitan** con una resistencia pequeña en el emisor y un transistor extra que roba la corriente de base cuando la caída llega a unos 0,6 V. Y las clases A, B y AB son **lineales**: el transistor disipa la diferencia entre alimentación y salida. En **clase D** los transistores conmutan (capítulo 26 de *Circuitos*) con una PWM que sigue a la señal (capítulo 14 de *Electrónica digital*) y un filtro LC recupera la media; el rendimiento pasa del 90 %. Es lo que lleva un altavoz Bluetooth, y es materia de *Electrónica de potencia*.
 
 ## En la mesa
 

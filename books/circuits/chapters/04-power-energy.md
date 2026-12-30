@@ -56,7 +56,7 @@ Ojo: con P = V² / R, duplicar la tensión sobre una resistencia **cuadruplica**
 
 Es útil cuando lo quieres (un secador, un hervidor) y una **pérdida** cuando no: todo cable, pista y conector se calienta cuando pasa corriente. Con el **cuadrado** de la corriente: el doble de corriente por el mismo cable produce **cuatro veces** más calor. Por eso los cables se dimensionan por su corriente: uno demasiado fino se calienta, su resistencia sube (capítulo 3), se calienta más y puede fundir el aislante.
 
-¿Y el cargador que se calienta? Por dentro convierte una tensión en otra con transistores, bobinas y condensadores (lo verás en el libro previsto *Electrónica de potencia*), y ninguno es perfecto: tienen resistencias, conmutan con pérdidas. La diferencia entre lo que el cargador toma y lo que entrega se convierte en calor dentro de la carcasa.
+¿Y el cargador que se calienta? Por dentro convierte una tensión en otra con transistores, bobinas y condensadores (lo verás en *Electrónica de potencia*), y ninguno es perfecto: tienen resistencias, conmutan con pérdidas. La diferencia entre lo que el cargador toma y lo que entrega se convierte en calor dentro de la carcasa.
 
 ## Rendimiento y pérdidas
 

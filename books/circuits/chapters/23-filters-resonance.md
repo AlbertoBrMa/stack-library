@@ -8,7 +8,7 @@ En este capítulo vas a describir un filtro con su **respuesta en frecuencia**, 
 
 Un circuito lineal convierte una senoide de entrada en otra senoide de la misma frecuencia, con otra amplitud y otra fase (capítulo 21). El cociente entre los fasores de salida y de entrada es la **función de transferencia** H(f) = Vsal/Vent, un número complejo que depende de la frecuencia: su módulo |H| es la **ganancia** (cuánto se multiplica la amplitud) y su ángulo, el **desfase**.
 
-|H| y su fase frente a la frecuencia son la **respuesta en frecuencia**, la huella dactilar de un filtro. Como cualquier señal es una suma de senoides (el libro previsto *Señales y control* lo cuenta con Fourier), H(f) dice qué hará el filtro con cualquier señal: los graves de una canción salen multiplicados por |H| a 100 Hz; los agudos, por |H| a 10 kHz.
+|H| y su fase frente a la frecuencia son la **respuesta en frecuencia**, la huella dactilar de un filtro. Como cualquier señal es una suma de senoides (*Señales y control* lo cuenta con Fourier), H(f) dice qué hará el filtro con cualquier señal: los graves de una canción salen multiplicados por |H| a 100 Hz; los agudos, por |H| a 10 kHz.
 
 ## Decibelios
 
@@ -137,7 +137,7 @@ def banda_ideal(f):
 print(round(db(banda_ideal(1591.5)), 2))  # => -0.09
 ```
 
-Con impedancias iguales, el circuito real pierde 6 dB porque el paso alto, en el centro de la banda casi una resistencia de 1 kΩ, forma un divisor con la de 1 kΩ del paso bajo. Con diez veces más impedancia, la pérdida baja a 0,9 dB. La regla práctica de siempre: **la impedancia de entrada de cada etapa, al menos diez veces la de salida de la anterior**. Si no puede ser, se pone entre las dos un amplificador separador (un *buffer*), con un amplificador operacional; es del libro previsto *Electrónica analógica*.
+Con impedancias iguales, el circuito real pierde 6 dB porque el paso alto, en el centro de la banda casi una resistencia de 1 kΩ, forma un divisor con la de 1 kΩ del paso bajo. Con diez veces más impedancia, la pérdida baja a 0,9 dB. La regla práctica de siempre: **la impedancia de entrada de cada etapa, al menos diez veces la de salida de la anterior**. Si no puede ser, se pone entre las dos un amplificador separador (un *buffer*), con un amplificador operacional; es de *Electrónica analógica*.
 
 ## Filtros RL
 
@@ -364,7 +364,7 @@ fc2 = 1 / (2 * math.pi * 8200 * 100e-9)
 print(round(fc2), round(db(paso_alto(50, 8200, 100e-9)), 1), round(db(paso_alto(300, 8200, 100e-9)), 1))  # => 194 -12.1 -1.5
 ```
 
-−12,1 dB a 50 Hz y solo −1,5 dB a 300 Hz. Para más atenuación sin comerte la voz hace falta un filtro de orden mayor (libro previsto *Electrónica analógica*).
+−12,1 dB a 50 Hz y solo −1,5 dB a 300 Hz. Para más atenuación sin comerte la voz hace falta un filtro de orden mayor (*Electrónica analógica*).
 </details>
 
 <details class="ej" markdown="1">

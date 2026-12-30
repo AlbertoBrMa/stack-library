@@ -118,7 +118,7 @@ Nadie piensa en miles de millones de transistores a la vez. La informática se c
 ```text
   tu programa (Python, JavaScript, SQL)
   intérprete / máquina virtual / JIT        <- cap. 16
-  sistema operativo                         <- libro previsto
+  sistema operativo                         <- libro Sistemas operativos
   ejecutable y llamadas a función           <- cap. 15, 17
   lenguaje máquina: la ISA                  <- cap. 9
   CPU: registros, ALU, control              <- cap. 8, 10
@@ -199,7 +199,7 @@ Para cerrar el mapa, sigamos a vista de pájaro lo que ocurre cuando escribes `p
 
 1. **Teclado y terminal.** Cada tecla llega a la CPU con una interrupción (capítulo 21) y el sistema operativo la pasa a la terminal y a tu *shell*.
 2. **Buscar el programa.** La *shell* busca `python` en los directorios de `PATH` y encuentra un **ejecutable**: un fichero ELF con código máquina x86-64 (capítulo 15). En la máquina de referencia, `file` lo confirma: `ELF 64-bit LSB pie executable, x86-64, dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2`.
-3. **Crear un proceso.** La *shell* pide al sistema operativo, con llamadas al sistema, un proceso nuevo con ese ejecutable cargado. El proceso recibe un espacio de memoria propio en el que cree estar solo (memoria virtual, capítulo 14). Los procesos son tema del libro previsto *Sistemas operativos*.
+3. **Crear un proceso.** La *shell* pide al sistema operativo, con llamadas al sistema, un proceso nuevo con ese ejecutable cargado. El proceso recibe un espacio de memoria propio en el que cree estar solo (memoria virtual, capítulo 14). Los procesos son tema de *Sistemas operativos*.
 4. **El cargador dinámico.** El ejecutable `python` es diminuto (unos 14 KB aquí): casi todo CPython está en una biblioteca compartida, `libpython3.14.so`, que depende de la biblioteca de C del sistema. Antes de llegar al `main` de CPython, el cargador `ld-linux` carga y enlaza esas bibliotecas (capítulo 15).
 5. **CPython arranca.** Inicializa el intérprete, importa unas decenas de módulos, lee `hola.py` como bytes, los decodifica como UTF-8 (capítulo 4) y lo compila a *bytecode* (capítulo 16; *Python por dentro*, capítulo 1).
 6. **El bucle del intérprete.** Un bucle en C ejecuta el *bytecode*; cada instrucción son muchas de x86-64, que la CPU busca a través de las cachés, decodifica y ejecuta (capítulos 8, 12 y 17).

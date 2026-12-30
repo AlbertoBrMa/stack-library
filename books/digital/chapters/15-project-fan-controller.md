@@ -186,7 +186,7 @@ Dos pulsadores, en PD4 (D4) y PD7 (D7) con los *pull-ups* internos, suben y baja
 <details class="ej" markdown="1">
 <summary>Pista: ¿esto es un control proporcional?</summary>
 
-No exactamente. Un control proporcional puro haría `ciclo = base + K·error`, y necesitaría un error permanente para mantener el ventilador por encima de la base. Aquí cada vuelta del bucle **suma** al ciclo de trabajo una cantidad proporcional al error: el ciclo de trabajo acumula los errores pasados, que es la parte integral de un PID. Por eso, con el error a cero, el ciclo de trabajo se queda donde estaba, que es lo que quieres. El PID completo, sus ajustes y por qué puede oscilar están en el libro previsto *Señales y control*. Con un paso máximo de 8 y 200 ms entre correcciones, este ajuste es lento pero no oscila con un ventilador, que tarda del orden de un segundo en cambiar de velocidad.
+No exactamente. Un control proporcional puro haría `ciclo = base + K·error`, y necesitaría un error permanente para mantener el ventilador por encima de la base. Aquí cada vuelta del bucle **suma** al ciclo de trabajo una cantidad proporcional al error: el ciclo de trabajo acumula los errores pasados, que es la parte integral de un PID. Por eso, con el error a cero, el ciclo de trabajo se queda donde estaba, que es lo que quieres. El PID completo, sus ajustes y por qué puede oscilar están en *Señales y control*. Con un paso máximo de 8 y 200 ms entre correcciones, este ajuste es lento pero no oscila con un ventilador, que tarda del orden de un segundo en cambiar de velocidad.
 </details>
 
 ## Etapa 5: el informe por la UART

@@ -91,7 +91,7 @@ Hacen lo mismo con distinto equilibrio entre flexibilidad y velocidad:
 
 Las nativas son mucho más rápidas (también porque usan varios hilos); a cambio, un *plugin* de Babel es JavaScript y uno de SWC, Rust o WebAssembly.
 
-Ninguna **comprueba tipos**. Quitar anotaciones es una transformación local, fichero a fichero; comprobar tipos exige `tsc` y conocer todo el programa. Por eso Vite sirve código con errores de tipos sin quejarse (ese otro mundo es el del libro previsto *TypeScript por dentro*).
+Ninguna **comprueba tipos**. Quitar anotaciones es una transformación local, fichero a fichero; comprobar tipos exige `tsc` y conocer todo el programa. Por eso Vite sirve código con errores de tipos sin quejarse (ese otro mundo es el de *TypeScript por dentro*).
 
 ## La eliminación de tipos de Node
 

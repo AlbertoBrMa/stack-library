@@ -152,7 +152,7 @@ Quince cambios con un umbral, uno con histéresis. Los pines del ATmega328P tien
 
 Toda entrada CMOS lleva **diodos de protección** a VCC y a masa (figura 14-1 de la hoja de datos del ATmega): si la entrada pasa de VCC + 0,6 V o baja de −0,6 V, conducen. Son para picos breves: el 74HC14 admite como máximo ±20 mA por ellos (I_IK, tabla 5.1), y el ATmega no garantiza nada fuera de −0,5 V a VCC + 0,5 V (sección 30.1).
 
-Si una entrada puede recibir más tensión de la debida (un cable que sale de la placa, una señal de 12 V), se pone una **resistencia en serie**: para 12 V y 1 mA en un 74HC a 5 V, R ≥ (12 − 5 − 0,6)/1 mA ≈ 6,4 kΩ, así que 10 kΩ. Esa corriente entra en el **VCC** del chip: si el circuito consume menos, la alimentación sube, y con la fuente apagada la entrada llega a alimentar el chip por el diodo. Contra las descargas electrostáticas, el 74HC14 aguanta ±2000 V con el modelo del cuerpo humano (tabla 5.2); las entradas que salen al mundo llevan protecciones externas, del libro previsto *Diseño de placas*.
+Si una entrada puede recibir más tensión de la debida (un cable que sale de la placa, una señal de 12 V), se pone una **resistencia en serie**: para 12 V y 1 mA en un 74HC a 5 V, R ≥ (12 − 5 − 0,6)/1 mA ≈ 6,4 kΩ, así que 10 kΩ. Esa corriente entra en el **VCC** del chip: si el circuito consume menos, la alimentación sube, y con la fuente apagada la entrada llega a alimentar el chip por el diodo. Contra las descargas electrostáticas, el 74HC14 aguanta ±2000 V con el modelo del cuerpo humano (tabla 5.2); las entradas que salen al mundo llevan protecciones externas, de *Diseño de placas*.
 
 ## El rebote otra vez: en hardware o en software
 

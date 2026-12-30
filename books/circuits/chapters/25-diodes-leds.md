@@ -172,7 +172,7 @@ Con resistencia, un 5 % más de tensión da un 8 % más de corriente, no un 111 
 Un adaptador de pared de alterna (los antiguos de 9 V AC, cerrados y aislados de la red) entrega una senoide de baja tensión: 9 V eficaces son unos 12,7 V de pico (capítulo 19). Para alimentar algo de continua hay que **rectificar**.
 
 !!! nota "Seguridad"
-    Todo lo de esta sección trabaja **después** de un adaptador de baja tensión cerrado. No abras nunca un adaptador ni montes nada conectado a la red de 230 V: eso es del libro previsto *Electrónica de potencia*.
+    Todo lo de esta sección trabaja **después** de un adaptador de baja tensión cerrado. No abras nunca un adaptador ni montes nada conectado a la red de 230 V: eso es de *Electrónica de potencia*.
 
 Con **un diodo** (media onda) pasan solo los semiciclos positivos. Con **cuatro diodos en puente** (onda completa), los dos semiciclos salen con el mismo signo, a costa de dos caídas de diodo en serie. Después, un **condensador de filtrado** se carga hasta el pico y alimenta la carga entre picos; lo que baja entretanto es el **rizado**. Con lo que sabes del capítulo 14: si la carga se lleva una corriente I durante un tiempo t, el condensador pierde ΔV = I·t/C, con t ≈ 1/(2f) = 10 ms en onda completa a 50 Hz (el doble en media onda).
 

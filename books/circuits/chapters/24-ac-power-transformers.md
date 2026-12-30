@@ -5,7 +5,7 @@ En continua, la potencia era P = V·I (capítulo 4). En alterna, tensión y corr
 La segunda mitad va del aparato que hace posible la red: el **transformador**. Verás por qué la red transporta la energía a cientos de miles de voltios, qué es la trifásica y cómo te protegen el transformador, el diferencial y el magnetotérmico. Todo lo que toca la red de 230 V es **teoría y simulación**: la práctica se queda en la salida de baja tensión de un adaptador cerrado.
 
 !!! nota "Seguridad: la red de 230 V no es para practicar"
-    No abras aparatos conectados a la red, no midas en enchufes ni en cuadros eléctricos y no desmontes adaptadores ni fuentes. Según el INSST (NTP 400, que recoge la norma IEC 60479-1), una corriente alterna de 50 Hz se empieza a percibir hacia 0,5 mA y a partir de unos 10 mA puede impedir soltar lo que agarras; la red puede hacer pasar por el cuerpo muchísimo más. Trabajar en la red es del libro previsto *Electrónica de potencia*, con sus precauciones; aquí, solo cálculo y simulación.
+    No abras aparatos conectados a la red, no midas en enchufes ni en cuadros eléctricos y no desmontes adaptadores ni fuentes. Según el INSST (NTP 400, que recoge la norma IEC 60479-1), una corriente alterna de 50 Hz se empieza a percibir hacia 0,5 mA y a partir de unos 10 mA puede impedir soltar lo que agarras; la red puede hacer pasar por el cuerpo muchísimo más. Trabajar en la red es de *Electrónica de potencia*, con sus precauciones; aquí, solo cálculo y simulación.
 
 ## Potencia instantánea
 
@@ -89,7 +89,7 @@ print(round(abs(I_total), 2))  # => 2.76
 
 Con unos 51 µF en paralelo, la corriente de la red baja de 4,6 A a 2,76 A, y la carga sigue recibiendo lo mismo. (Es un cálculo: un condensador conectado a la red guarda carga peligrosa aun desenchufado, y su montaje es de un instalador.)
 
-Una **fuente de PC** tiene otro problema: su entrada es un rectificador con condensador (capítulo 25), que pide corriente en picos estrechos cerca del máximo de la tensión. Sin desfase, el FP cae igual, porque esos picos tienen mucha corriente eficaz para poca potencia. Las fuentes actuales llevan una etapa de **PFC** (*power factor correction*) que obliga a la corriente a seguir la forma senoidal de la tensión (libro previsto *Electrónica de potencia*).
+Una **fuente de PC** tiene otro problema: su entrada es un rectificador con condensador (capítulo 25), que pide corriente en picos estrechos cerca del máximo de la tensión. Sin desfase, el FP cae igual, porque esos picos tienen mucha corriente eficaz para poca potencia. Las fuentes actuales llevan una etapa de **PFC** (*power factor correction*) que obliga a la corriente a seguir la forma senoidal de la tensión (*Electrónica de potencia*).
 
 ## Energía y la factura
 
@@ -186,7 +186,7 @@ print(round(abs(Va - Vb), 1))  # => 398.4
 
 - **Las tres suman cero.** Con tres cargas iguales, las corrientes también suman cero y el neutro no lleva nada: tres circuitos con cuatro cables (o tres) en lugar de seis.
 - **Entre dos fases hay √3 veces más tensión**: 230·√3 ≈ 398 V, los «400 V» de la trifásica (por eso se escribe 230/400 V).
-- **La potencia total es constante.** En monofásica la potencia late a 100 Hz; con tres fases equilibradas los latidos se compensan y la suma no varía, lo que hace que los motores trifásicos giren suaves. Las tres fases desfasadas crean además un campo magnético giratorio que hace girar un motor sin escobillas (libro previsto *Electrónica de potencia*).
+- **La potencia total es constante.** En monofásica la potencia late a 100 Hz; con tres fases equilibradas los latidos se compensan y la suma no varía, lo que hace que los motores trifásicos giren suaves. Las tres fases desfasadas crean además un campo magnético giratorio que hace girar un motor sin escobillas (*Electrónica de potencia*).
 
 ```python
 def p_trifasica(t, R=23):

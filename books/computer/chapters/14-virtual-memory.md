@@ -2,7 +2,7 @@
 
 En el capítulo 13 imprimiste direcciones como `0x7ffef11451bc` en una máquina con 30 GiB de RAM. Eso son unos 128 TiB: la dirección no puede ser la posición real de un byte en los módulos de memoria. Y dos programas a la vez pueden usar la misma dirección sin pisarse. Detrás de las dos cosas está la **memoria virtual**: cada proceso ve un espacio de direcciones propio, y el hardware traduce cada acceso a una dirección física real.
 
-Este capítulo explica esa traducción desde el lado del hardware: páginas, la tabla de páginas de x86-64, la MMU y la TLB (con su coste medido), los fallos de página, los permisos, las páginas grandes y por qué pedir 1 GiB no gasta 1 GiB. Al final entenderás qué cuenta el límite de memoria de un contenedor. Lo que hace el sistema operativo con todo esto es tema del libro previsto *Sistemas operativos*.
+Este capítulo explica esa traducción desde el lado del hardware: páginas, la tabla de páginas de x86-64, la MMU y la TLB (con su coste medido), los fallos de página, los permisos, las páginas grandes y por qué pedir 1 GiB no gasta 1 GiB. Al final entenderás qué cuenta el límite de memoria de un contenedor. Lo que hace el sistema operativo con todo esto es tema de *Sistemas operativos*.
 
 ## El problema: varios programas, una sola RAM
 
@@ -145,7 +145,7 @@ Si la MMU encuentra una entrada con el bit **presente** a 0, o un acceso que los
 - **Fallo mayor** (*major*): la página es legítima pero sus datos están en disco: un fichero mapeado que aún no se ha leído o una página que el SO había mandado al *swap*. Hay que leer del almacenamiento: de decenas de microsegundos (SSD) a milisegundos (disco duro).
 - **Acceso inválido**: la dirección no pertenece a ninguna zona del proceso, o la zona no permite esa operación. El SO no puede arreglarlo y envía al proceso la señal SIGSEGV: el ***segmentation fault*** del capítulo 13.
 
-El programa no se entera de los dos primeros: una instrucción ha tardado un poco más. Así el SO puede dar memoria **perezosamente**, cargar los programas página a página y mandar a disco lo poco usado. Cómo decide qué páginas echar, el *swap* o el *copy-on-write* los cuenta el libro previsto *Sistemas operativos*.
+El programa no se entera de los dos primeros: una instrucción ha tardado un poco más. Así el SO puede dar memoria **perezosamente**, cargar los programas página a página y mandar a disco lo poco usado. Cómo decide qué páginas echar, el *swap* o el *copy-on-write* los cuenta *Sistemas operativos*.
 
 ## Permisos por página y el *segfault*
 

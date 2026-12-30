@@ -64,7 +64,7 @@ print t99  $ => 3,99 ms ±3 %
 
 Media de 1,25 V y 15 mV de rizado, lo que da la fórmula (el 99 % llega antes de los 4,6τ teóricos porque el pico del rizado cruza antes que la media). Tres consecuencias:
 
-- **La salida tiene la impedancia de R**: una carga de 10 kΩ la divide por dos; detrás va un seguidor (el libro previsto *Electrónica analógica*).
+- **La salida tiene la impedancia de R**: una carga de 10 kΩ la divide por dos; detrás va un seguidor (*Electrónica analógica*).
 - **La referencia es Vcc**: el ruido y la tolerancia de los 5 V del USB pasan a la salida.
 - **Resolución frente a frecuencia**: el temporizador 1 da 10 bits, pero a 15,6 kHz, con cuatro veces más rizado. Un filtro de segundo orden corta mucho mejor (otra vez, *Analógica*).
 

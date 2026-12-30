@@ -2,7 +2,7 @@
 
 Un servidor web pasa casi todo su tiempo **esperando**: a que llegue la siguiente petición, a que el cliente lea la respuesta, a que conteste la base de datos. Con `read` y `write` tal como los viste en el capítulo 17, esperar significa que el hilo se queda dormido dentro del kernel. Con diez clientes, diez hilos dormidos no son problema. Con diez mil, sí.
 
-Verás cómo atender muchas conexiones con pocos hilos: E/S **no bloqueante**, **multiplexación** con `select`, `poll` y `epoll`, **`io_uring`**, **copia cero** y cómo lo usan nginx, asyncio y libuv. Los ejemplos usan sockets Unix y `socketpair`; las redes de verdad son del libro previsto *Redes*.
+Verás cómo atender muchas conexiones con pocos hilos: E/S **no bloqueante**, **multiplexación** con `select`, `poll` y `epoll`, **`io_uring`**, **copia cero** y cómo lo usan nginx, asyncio y libuv. Los ejemplos usan sockets Unix y `socketpair`; las redes de verdad son de *Redes*.
 
 ## El problema de los 10.000 clientes
 
