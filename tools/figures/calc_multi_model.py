@@ -35,6 +35,14 @@ def temperature_gradient(x: float, y: float) -> Point2:
     return -2 * x / SPREAD * factor, -2 * Y_WEIGHT * y / SPREAD * factor
 
 
+def temperature_hessian(x: float, y: float) -> tuple[Point2, Point2]:
+    """Segundas derivadas de la temperatura de la placa, en K/cm² (la usa *Álgebra lineal* 17)."""
+    e = T_RISE * math.exp(-(x * x + Y_WEIGHT * y * y) / SPREAD)
+    gx, gy = 2 * x / SPREAD, 2 * Y_WEIGHT * y / SPREAD
+    return ((e * (gx * gx - 2 / SPREAD), e * gx * gy),
+            (e * gx * gy, e * (gy * gy - 2 * Y_WEIGHT / SPREAD)))
+
+
 def isotherm_axes(level: float) -> Point2:
     """Semiejes en x y en y de la isoterma `level` (una elipse): x² + 2y² = -4·ln((T - 25)/40)."""
     radius2 = -SPREAD * math.log((level - T_AMBIENT) / T_RISE)
@@ -95,4 +103,5 @@ __all__ = [
     "losses",
     "temperature",
     "temperature_gradient",
+    "temperature_hessian",
 ]

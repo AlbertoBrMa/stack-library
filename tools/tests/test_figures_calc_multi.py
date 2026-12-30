@@ -28,6 +28,7 @@ from figures.calc_multi_model import (
     losses,
     temperature,
     temperature_gradient,
+    temperature_hessian,
 )
 from figures.style import BLUE, YEL
 from figures.svg import Canvas
@@ -136,3 +137,16 @@ def test_best_split_is_the_current_divider_with_1_2_watts() -> None:
     assert i1 + i2 == pytest.approx(I_TOTAL)
     assert losses(i1, i2) == pytest.approx(R1 * R2 / (R1 + R2) * I_TOTAL**2)
     assert losses(i1 + 0.01, i2 - 0.01) > losses(i1, i2)
+
+
+def test_temperature_hessian_matches_finite_differences() -> None:
+    x, y = PLATE_POINT
+    h = 1e-4
+    (fxx, fxy), (fyx, fyy) = temperature_hessian(x, y)
+    assert fxy == fyx
+    assert fxx == pytest.approx((temperature_gradient(x + h, y)[0]
+                                 - temperature_gradient(x - h, y)[0]) / (2 * h), rel=1e-6)
+    assert fyy == pytest.approx((temperature_gradient(x, y + h)[1]
+                                 - temperature_gradient(x, y - h)[1]) / (2 * h), rel=1e-6)
+    assert fxy == pytest.approx((temperature_gradient(x, y + h)[0]
+                                 - temperature_gradient(x, y - h)[0]) / (2 * h), rel=1e-6)

@@ -144,7 +144,7 @@ Como en *Sistemas*, los `em_*` dibujan y los `em_model_*` son la única fuente d
 - `em_waves`: frecuencias con prefijo (`frequency_label`, `frequency_ticks`).
 - `em_radiation`: diagramas de radiación polares (`PolarFrame`, `Pattern`, `normalized`).
 - Modelos: `em_model_constants` (c, e y k_B exactas, μ0, ε0 de CODATA 2022, η0 y k), `em_model_coax` (el Belden 8240: datos de la hoja, hipótesis del libro y valores calculados, cada grupo con su nombre), `em_model_electro` (cargas puntuales y la hoja conductora del capítulo 7), `em_model_laplace` y `em_model_laplace_net` (relajación en la caja, la microstrip y la pista en L; las figuras fijan el número de pasadas con `sweeps` para que el corte por tolerancia no dependa de la libm), `em_model_magneto` (espiras, Helmholtz, solenoides, el coaxial con corriente), `em_model_induction` (la transferencia inalámbrica de los capítulos 16 a 19), `em_model_waves` y `em_model_waves_coax` (ondas en materiales, guías, pérdidas del coaxial y carta de Smith), `em_model_radiation` (el dipolo con corriente senoidal), `em_model_radiation_fdtd` (el FDTD del capítulo 25) y `em_model_radiation_mom` (el método de los momentos del capítulo 28).
-- `linalg`: `solve` (eliminación de Gauss con pivote parcial, real o compleja; lanza `SingularMatrixError`), común con `grid_model_flow` y las placas del capítulo 8.
+- `linalg`: `solve` (eliminación de Gauss con pivote parcial, real o compleja; lanza `SingularMatrixError`), común con `grid_model_flow` y las placas del capítulo 8. Las operaciones con listas de *Álgebra lineal* (`dot`, `norm`, `unit`, `mat_vec`, `mat_mat`, `transpose`, y los tipos `Vector` y `Matrix`) también están aquí, añadidas sin tocar `solve`.
 
 ### Módulos de *Cálculo*
 
@@ -157,6 +157,19 @@ Como en *Sistemas*, los `calc_*` dibujan y los modelos son la única fuente de l
 - `calc_integ`: trozos de sumas de Riemann y de reglas numéricas (`pieces`, `height`, `extreme`; `UnknownRuleError`, `OddPiecesError`). `calc_apply_adaptive`: los integradores adaptativos del capítulo 16.
 - `calc_series`: sumas parciales, polinomios de Taylor y la cota de Lagrange. `calc_series_complex`: el plano complejo (`ComplexPlane`, un `Plot` con la misma escala en los dos ejes).
 - `calc_multi`: superficies y prismas en perspectiva (`View`, `Scene`, `draw_scene`, `surface`, `prism`). `calc_vector`: flechas de giro (`loop_arrow`), curvas paramétricas y polilíneas; `calc_vector_ode`: el método de Euler.
+
+### Módulos de *Álgebra lineal*
+
+Como en *Cálculo*, los `la_*` dibujan y los `la_*_model` son la única fuente de los números del libro: si cambia un dato en un capítulo, se cambia en su modelo y se regeneran las figuras; un rótulo con una cifra que sale de un modelo se formatea a partir de él (`la_matrix.entry`, `pair_text`, `la_sys.short`), nunca se escribe a mano. Las cuentas con listas son las de `linalg` (ninguna fuente ni modelo escribe otro producto escalar o matricial) y lo que pasa por la libm (senos, cosenos, exponenciales, `random.gauss`) se redondea en el propio modelo, para que las figuras no dependan del último bit.
+
+- `la_plane`: `VectorPlane`, un plano con la misma escala en los dos ejes que habla en pares (x, y): ejes con otros nombres (`axes(names=...)`), flechas, rótulos, rectas recortadas a la parte visible y la imagen por una matriz de 2 por 2 de la rejilla, el cuadrado y la circunferencia unidad. También las cuentas de 2 por 2 (`apply`, `compose`, `project`) y lo que comparte con `la_vec`: `clip_to_window`, `integer_ticks` y `rounded_arc` (arcos redondeados a `DIGITS`).
+- `la_vec`: `FramedPlane`, un `VectorPlane` con una ventana que no es simétrica (solo cambia la parte visible); marcas de ángulo recto, arcos de ángulo y la letra F transformada (`shape_image`, `shape_outline`).
+- `la_space`: flechas encadenadas (`chain`), un vector como suma de pasos a lo largo de una base.
+- `la_matrix`: matrices escritas con corchetes, resaltados por celda, filas y columnas (`matrix`, `row_marks`, `column_marks`, `operator`) y el formato de los números (`entry`, `entries`, `pair_text`).
+- `la_sys`: la matriz ampliada, los patrones de no nulos y los números exactos redondeados (`short`, `short_rows`); `la_sys_sparse`, la eliminación simbólica (relleno y grado mínimo).
+- `la_logplot`: ejes lineales en el exponente, con los logaritmos redondeados a `DIGITS` y las marcas de `calc_labels.pow10_label` (`exponent`, `log_points`, `log_series`, `series_line`, `decade_ticks`, `rate_line`). Todas las gráficas logarítmicas del libro van con él.
+- `la_eig`: el bucle de un nodo sobre sí mismo para los diagramas de estados (`self_loop`). `la_svd_image`: imágenes en grises con rectángulos.
+- Modelos: `la_sys_model` (el puente de referencia y Hilbert, con `Fraction`; su `Matrix` es de `Fraction`, no la de `linalg`; `bridge_conductances` la da en `float`), `la_space_model` (la Pt100 y los ajustes), `la_eig_model` (la matriz de referencia, la cadena LC, la forma cuadrática y la hessiana de la placa, que sale de `calc_multi_model.temperature_hessian`), `la_eig_qr_model` (el QR sobre la G del puente), `la_eig_iir_model` (el resonador), `la_eig_markov_model` (las cadenas de Markov, su reparto estacionario y PageRank), `la_svd_model` (la imagen de referencia y la SVD por Jacobi), `la_svd_pca_model` (los sensores del capítulo 21), `la_svd_rlc_model` (el RLC del capítulo 23) y `la_svd_iter_model` (la caja de Laplace del capítulo 24).
 
 Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
 
