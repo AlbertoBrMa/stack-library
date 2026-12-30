@@ -2,7 +2,8 @@
 
 `Plot` es el rectángulo de la gráfica en píxeles y el rango de datos que representa; sus métodos
 dibujan en el lienzo que se les pasa. `decimal`, `ticks` y `decades` preparan los rótulos de las
-marcas con coma decimal y signo menos tipográfico.
+marcas con coma decimal y signo menos tipográfico. `spaced` y `sample` reparten un intervalo en
+tramos iguales (las abscisas de una curva y sus puntos).
 """
 
 import math
@@ -18,6 +19,11 @@ DB_FLOOR_MAGNITUDE = 10 ** (DB_FLOOR / 20)
 AXIS_TEXT = TextStyle(size=SMALL_SIZE, color=MUTE)
 
 type Tick = tuple[float, str]
+
+
+class SampleError(ValueError):
+    def __init__(self, a: float, b: float, steps: int) -> None:
+        super().__init__(f"para muestrear hacen falta a < b y un tramo o más, no {a}, {b}, {steps}")
 
 
 class LogScaleError(ValueError):
@@ -40,6 +46,20 @@ def decades(lo: float, hi: float, unit: str = "") -> list[Tick]:
     """Marcas en cada potencia de diez entre lo y hi."""
     first, last = math.ceil(math.log10(lo) - 1e-9), math.floor(math.log10(hi) + 1e-9)
     return ticks([10.0**exp for exp in range(first, last + 1)], unit=unit)
+
+
+def spaced(a: float, b: float, steps: int) -> list[float]:
+    """`steps + 1` valores igualmente espaciados de a a b, los dos incluidos."""
+    if steps < 1 or not a < b:
+        raise SampleError(a, b, steps)
+    return [a + (b - a) * k / steps for k in range(steps + 1)]
+
+
+def sample(
+    f: Callable[[float], float], a: float, b: float, steps: int,
+) -> list[tuple[float, float]]:
+    """Puntos (x, f(x)) en `steps` tramos iguales de a a b."""
+    return [(x, f(x)) for x in spaced(a, b, steps)]
 
 
 def logspace(start: float, stop: float, count: int) -> list[float]:
@@ -156,8 +176,7 @@ class Plot:
     ) -> None:
         """Curva y = f(x) en los puntos `xs` o, sin ellos, en `steps` tramos iguales del eje x."""
         if xs is None:
-            x0, x1 = self.x_range
-            xs = [x0 + (x1 - x0) * k / steps for k in range(steps + 1)]
+            xs = spaced(*self.x_range, steps)
         self.curve(c, [(x, f(x)) for x in xs], color=color, dashed=dashed)
 
     def stems(self, c: Canvas, points: Sequence[tuple[float, float]], *, color: str = INK) -> None:
@@ -183,4 +202,7 @@ class Plot:
         c.text(px, py, text, TextStyle(anchor=anchor, size=SMALL_SIZE, color=color))
 
 
-__all__ = ["LogScaleError", "Plot", "Tick", "db", "decades", "decimal", "logspace", "ticks"]
+__all__ = [
+    "LogScaleError", "Plot", "SampleError", "Tick", "db", "decades", "decimal", "logspace",
+    "sample", "spaced", "ticks",
+]

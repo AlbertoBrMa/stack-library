@@ -10,12 +10,11 @@ from collections.abc import Callable, Sequence
 from dataclasses import dataclass
 from typing import Final
 
-from figures.plot_axes import Plot
+from figures.plot_axes import Plot, sample
 from figures.style import INK, MUTE, SMALL_SIZE, THIN
 from figures.svg import Canvas, TextStyle
 
 SHADE_STEPS: Final = 120        # tramos con los que se aproxima el borde de un área sombreada
-SAMPLE_STEPS: Final = 200
 MARKER_LABEL_Y: Final = 4.0     # px desde el techo de la gráfica hasta el rótulo de una vertical
 MARKER_TOP: Final = 14.0        # px desde el techo hasta donde empieza la vertical, bajo el rótulo
 
@@ -71,13 +70,6 @@ def traces(c: Canvas, ax: Plot, series: Sequence[Trace]) -> None:
         ax.curve(c, s.points, color=s.color, dashed=s.dashed)
         if s.label and s.label_at is not None:
             ax.label(c, s.label_at[0], s.label_at[1], s.label, s.color)
-
-
-def sample(
-    f: Callable[[float], float], x0: float, x1: float, steps: int = SAMPLE_STEPS,
-) -> list[tuple[float, float]]:
-    """Puntos (x, f(x)) en `steps` tramos iguales de x0 a x1."""
-    return [(x0 + (x1 - x0) * k / steps, f(x0 + (x1 - x0) * k / steps)) for k in range(steps + 1)]
 
 
 __all__ = ["EmptySpanError", "Trace", "marker", "sample", "shade_between", "traces"]
