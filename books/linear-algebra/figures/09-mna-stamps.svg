@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 182" width="680" height="182" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="10" y="16" font-size="13" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">resistencia</text>
+<text x="10" y="34" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">g = 1/R entre i y j</text>
+<rect x="44" y="65" width="25.36" height="24" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="56.68" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">+g</text>
+<rect x="71.36" y="65" width="25.36" height="24" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="84.04" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">−g</text>
+<rect x="44" y="91" width="25.36" height="24" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="56.68" y="103" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">−g</text>
+<rect x="71.36" y="91" width="25.36" height="24" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="84.04" y="103" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">+g</text>
+<polyline points="46,64 40,64 40,116 46,116" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="94.72,64 100.72,64 100.72,116 94.72,116" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56.68" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">i</text>
+<text x="28" y="77" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">i</text>
+<text x="84.04" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">j</text>
+<text x="28" y="103" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">j</text>
+<text x="200" y="16" font-size="13" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">fuente de tensión</text>
+<text x="200" y="34" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">V de i (+) a j (−), corriente k</text>
+<text x="246.68" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)"></text>
+<text x="274.04" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)"></text>
+<rect x="288.72" y="65" width="25.36" height="24" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="301.4" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">+1</text>
+<text x="246.68" y="103" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)"></text>
+<text x="274.04" y="103" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)"></text>
+<rect x="288.72" y="91" width="25.36" height="24" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="301.4" y="103" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">−1</text>
+<rect x="234" y="117" width="25.36" height="24" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="246.68" y="129" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">+1</text>
+<rect x="261.36" y="117" width="25.36" height="24" rx="4" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="274.04" y="129" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">−1</text>
+<text x="301.4" y="129" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)"></text>
+<polyline points="236,64 230,64 230,142 236,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="312.08,64 318.08,64 318.08,142 312.08,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="246.68" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">i</text>
+<text x="218" y="77" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">i</text>
+<text x="274.04" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">j</text>
+<text x="218" y="103" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">j</text>
+<text x="301.4" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">k</text>
+<text x="218" y="129" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">k</text>
+<text x="360.08" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)"></text>
+<text x="360.08" y="103" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)"></text>
+<rect x="348.08" y="117" width="24" height="24" rx="4" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="360.08" y="129" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">V</text>
+<polyline points="350.08,64 344.08,64 344.08,142 350.08,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370.08,64 376.08,64 376.08,142 370.08,142" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360.08" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">b</text>
+<text x="230" y="172" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">la casilla (k, k) es un cero: hay que pivotar</text>
+<text x="520" y="16" font-size="13" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">fuente de corriente</text>
+<text x="520" y="34" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">I sale de i y entra en j</text>
+<rect x="564" y="65" width="25.36" height="24" rx="4" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="576.68" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">−I</text>
+<rect x="564" y="91" width="25.36" height="24" rx="4" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="576.68" y="103" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">+I</text>
+<polyline points="566,64 560,64 560,116 566,116" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="587.36,64 593.36,64 593.36,116 587.36,116" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="576.68" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">b</text>
+<text x="540" y="77" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">i</text>
+<text x="540" y="103" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">j</text>
+</svg>

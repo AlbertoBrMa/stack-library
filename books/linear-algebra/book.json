@@ -1,0 +1,15 @@
+{
+  "title": "Álgebra lineal",
+  "subtitle": "Vectores, matrices, sistemas de ecuaciones, autovalores y la SVD, programados a la vista y aplicados a los circuitos, los datos y las redes que ya conoces.",
+  "topic": "álgebra lineal desde cero para ingenieros (vectores, matrices como transformaciones, eliminación de Gauss, factorización LU, condicionamiento, espacios vectoriales, mínimos cuadrados y QR, autovalores, cadenas de Markov, SVD, PCA y álgebra lineal numérica)",
+  "note": "Segundo libro de matemáticas de las bases del ala de electrónica: sigue a Cálculo y no pide más que lo que allí se explica. Cada método se programa a la vista y se comprueba en Python (CPython 3.14 y 3.15, solo con la biblioteca estándar).",
+  "color": "#115e59",
+  "order": 24,
+  "parts": [
+    {"name": "Vectores y matrices", "chapters": [1, 2, 3, 4]},
+    {"name": "Sistemas de ecuaciones", "chapters": [5, 6, 7, 8, 9]},
+    {"name": "Espacios vectoriales", "chapters": [10, 11, 12, 13, 14]},
+    {"name": "Autovalores", "chapters": [15, 16, 17, 18, 19]},
+    {"name": "La SVD y la práctica", "chapters": [20, 21, 22, 23, 24]}
+  ]
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" width="600" height="290" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="114,160 268,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="276,160 267,164.5 267,155.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="177.12" y="151" width="35.76" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="195" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0,02</text>
+<polyline points="324,160 478,160" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="486,160 477,164.5 477,155.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="390.84" y="151" width="28.32" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="405" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0,1</text>
+<polyline points="114,160 300,60 478.95,156.21" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="486,160 475.94,159.7 480.2,151.77" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="282.12" y="51" width="35.76" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="300" y="60" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0,01</text>
+<polyline points="486,160 300,260 121.05,163.79" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="114,160 124.06,160.3 119.8,168.23" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<rect x="244.92" y="251" width="110.16" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="300" y="260" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">reparación 0,5</text>
+<circle cx="90" cy="160" r="24" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="90" y="160" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">S</text>
+<circle cx="300" cy="160" r="24" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="160" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">D</text>
+<circle cx="510" cy="160" r="24" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="510" y="160" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">A</text>
+<path d="M 78 139.22 C 56.4 90.4 123.6 90.4 102 139.22" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="102,139.22 101.53,129.16 109.76,132.81" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="90" y="91.8" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0,97</text>
+<text x="90" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">sana</text>
+<path d="M 288 139.22 C 266.4 90.4 333.6 90.4 312 139.22" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="312,139.22 311.53,129.16 319.76,132.81" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="300" y="91.8" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0,9</text>
+<text x="300" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">degradada</text>
+<path d="M 498 139.22 C 476.4 90.4 543.6 90.4 522 139.22" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="522,139.22 521.53,129.16 529.76,132.81" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="510" y="91.8" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1 (0,5)</text>
+<text x="510" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">averiada</text>
+</svg>

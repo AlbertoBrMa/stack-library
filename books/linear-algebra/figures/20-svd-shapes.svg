@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" width="400" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="30" width="60" height="120" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="50" y="90" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">A</text>
+<text x="50" y="164" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">m × n</text>
+<text x="90" y="90" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">=</text>
+<rect x="100" y="30" width="60" height="120" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="130" y="90" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">U</text>
+<text x="130" y="164" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">m × n</text>
+<rect x="168" y="30" width="60" height="60" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="198" y="60" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="198" y="104" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">n × n</text>
+<circle cx="174" cy="36" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="186" cy="48" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="198" cy="60" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="210" cy="72" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<circle cx="222" cy="84" r="3" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="211.2" y="46.8" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Σ</text>
+<rect x="236" y="30" width="60" height="60" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="266" y="60" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Vᵀ</text>
+<text x="266" y="104" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">n × n</text>
+<rect x="20" y="200" width="60" height="120" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="50" y="260" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">A</text>
+<text x="50" y="334" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">m × n</text>
+<text x="90" y="260" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">=</text>
+<text x="112" y="260" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">σ₁</text>
+<rect x="126" y="200" width="20" height="120" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="136" y="260" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<text x="136" y="334" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">u₁</text>
+<rect x="152" y="200" width="60" height="20" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="182" y="210" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">v₁ᵀ</text>
+<text x="226" y="260" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+<text x="248" y="260" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">σ₂</text>
+<rect x="262" y="200" width="20" height="120" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="272" y="260" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)"></text>
+<text x="272" y="334" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">u₂</text>
+<rect x="288" y="200" width="60" height="20" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="318" y="210" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">v₂ᵀ</text>
+<text x="362" y="260" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">+</text>
+<text x="386" y="260" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">…</text>
+</svg>

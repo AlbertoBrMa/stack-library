@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="170" y="10" width="220" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="280" y="33" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">I. Vectores y matrices</text>
+<text x="280" y="50" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulos 1–4</text>
+<rect x="170" y="116" width="220" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="280" y="139" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">II. Sistemas de ecuaciones</text>
+<text x="280" y="156" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulos 5–9</text>
+<rect x="20" y="222" width="220" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="130" y="245" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">III. Espacios vectoriales</text>
+<text x="130" y="262" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10–14: rango, proyecciones, QR</text>
+<rect x="320" y="222" width="220" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="430" y="245" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">IV. Autovalores</text>
+<text x="430" y="262" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">15–19: potencias, Markov</text>
+<rect x="170" y="328" width="220" height="62" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="280" y="351" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">V. La SVD y la práctica</text>
+<text x="280" y="368" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulos 20–24</text>
+<polyline points="280,72 280,108" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,116 275.5,107 284.5,107" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,178 137.68,219.75" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="130,222 137.37,215.15 139.9,223.78" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="130,284 272.32,325.75" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,328 270.1,329.78 272.63,321.15" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,178 422.32,219.75" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="430,222 420.1,223.78 422.63,215.15" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="430,284 287.68,325.75" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,328 287.37,321.15 289.9,329.78" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="240,253 312,253" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="320,253 311,257.5 311,248.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

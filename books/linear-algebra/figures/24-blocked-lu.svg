@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 340" width="630" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="30" y="30" width="280" height="80" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="30" y="110" width="80" height="200" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="110" y="110" width="40" height="200" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<rect x="150" y="110" width="160" height="40" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="230" y="130" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">U₁₂</text>
+<rect x="150" y="150" width="160" height="160" rx="0" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="230" y="230" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--bg, #faf8f4)">A₂₂</text>
+<rect x="340" y="62" width="16" height="16" rx="2" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="364" y="70" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">ya factorizado</text>
+<rect x="340" y="96" width="16" height="16" rx="2" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="364" y="104" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">panel: LU de nivel 2</text>
+<rect x="340" y="130" width="16" height="16" rx="2" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="364" y="138" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">U₁₂ = L₁₁⁻¹·A₁₂: trsm, nivel 3</text>
+<rect x="340" y="164" width="16" height="16" rx="2" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="364" y="172" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">A₂₂ ← A₂₂ − L₂₁·U₁₂: gemm, nivel 3</text>
+</svg>

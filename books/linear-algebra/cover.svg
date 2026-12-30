@@ -1,0 +1,11 @@
+<svg viewBox="0 0 500 400" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ilustración: una rejilla de cuadrados tenue y, encima, la misma rejilla deformada por una matriz en una malla de paralelogramos azules; el cuadrado unidad se ha convertido en un paralelogramo azul relleno, los dos vectores de la base transformados salen del origen como flechas, una azul y otra amarilla, y una recta discontinua marca la dirección que la matriz no gira">
+<path d="M66.0 380.0L66.0 25.0 M112.0 380.0L112.0 25.0 M30.0 353.0L470.0 353.0 M158.0 380.0L158.0 25.0 M30.0 307.0L470.0 307.0 M204.0 380.0L204.0 25.0 M30.0 261.0L470.0 261.0 M250.0 380.0L250.0 25.0 M30.0 215.0L470.0 215.0 M296.0 380.0L296.0 25.0 M30.0 169.0L470.0 169.0 M342.0 380.0L342.0 25.0 M30.0 123.0L470.0 123.0 M388.0 380.0L388.0 25.0 M30.0 77.0L470.0 77.0 M434.0 380.0L434.0 25.0 M30.0 31.0L470.0 31.0" stroke="var(--mute)" stroke-width="1" opacity="0.45"/>
+<path d="M30.0 73.0L55.1 25.0 M30.0 166.6L104.2 25.0 M396.7 380.0L470.0 359.5 M30.0 260.3L153.3 25.0 M249.5 380.0L470.0 318.3 M30.0 354.0L202.3 25.0 M102.3 380.0L470.0 277.0 M65.4 380.0L251.4 25.0 M30.0 359.0L470.0 235.8 M114.5 380.0L300.5 25.0 M30.0 317.8L470.0 194.6 M163.6 380.0L349.5 25.0 M30.0 276.6L470.0 153.4 M212.6 380.0L398.6 25.0 M30.0 235.4L470.0 112.2 M261.7 380.0L447.7 25.0 M30.0 194.2L470.0 71.0 M310.8 380.0L470.0 76.0 M30.0 153.0L470.0 29.8 M359.8 380.0L470.0 169.7 M30.0 111.7L339.8 25.0 M408.9 380.0L470.0 263.4 M30.0 70.5L192.6 25.0 M458.0 380.0L470.0 357.0 M30.0 29.3L45.4 25.0" stroke="var(--blue)" stroke-width="1.5" opacity="0.7"/>
+<path d="M250.0 215.0 L365.0 182.8 L415.6 86.2 L300.6 118.4Z" fill="var(--blue-bg)" stroke="var(--blue)" stroke-width="3"/>
+<path d="M30.0 355.0L470.0 75.0" stroke="var(--ink)" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M250.0 215.0L347.7 187.7" stroke="var(--blue)" stroke-width="5"/>
+<path d="M365.0 182.8L350.1 196.3L345.2 179.0Z" fill="var(--blue)" stroke="var(--blue)" stroke-width="1.5"/>
+<path d="M250.0 215.0L292.2 134.3" stroke="var(--yel)" stroke-width="5"/>
+<path d="M300.6 118.4L300.2 138.5L284.3 130.2Z" fill="var(--yel)" stroke="var(--yel)" stroke-width="1.5"/>
+<circle cx="250.0" cy="215.0" r="6" fill="var(--ink)"/>
+</svg>

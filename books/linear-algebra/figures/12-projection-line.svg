@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 315" width="460" height="315" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="24,262 442,262" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450,262 441,266.5 441,257.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="60,298 60,24" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="60,16 64.5,25 55.5,25" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="150,258 150,266" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="240,258 240,266" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2</text>
+<polyline points="330,258 330,266" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">3</text>
+<polyline points="420,258 420,266" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4</text>
+<polyline points="56,172 64,172" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="53" y="172" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="56,82 64,82" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="53" y="82" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2</text>
+<text x="454" y="262" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">x</text>
+<text x="68" y="16" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">y</text>
+<polyline points="24,274 438,136" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="210.37,211.88 205.25,196.51 189.88,201.63" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,262 322.41,174.53" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="330,172 322.88,179.12 320.04,170.58" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="310" y="188" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">a = (3, 1)</text>
+<polyline points="60,262 146.42,89.16" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,82 150,92.06 141.95,88.04" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="116" y="70" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">b = (1, 2)</text>
+<polyline points="60,262 187.41,219.53" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="195,217 187.88,224.12 185.04,215.58" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="189" y="235" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">p = (1,5; 0,5)</text>
+<polyline points="195,217 150,82" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="180.5" y="149.5" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">e = b − p</text>
+</svg>

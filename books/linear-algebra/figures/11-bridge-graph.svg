@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="339,290 110,290 110,50 331,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="339,50 330,54.5 330,45.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="92" y="161" width="36" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="110" y="170" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">pila</text>
+<polyline points="345.15,64.85 260.51,149.49" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="254.85,155.15 258.03,145.6 264.4,151.97" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="289.56" y="101" width="20.88" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="300" y="110" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R1</text>
+<polyline points="254.85,184.85 339.49,269.49" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="345.15,275.15 335.6,271.97 341.97,265.6" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="289.56" y="221" width="20.88" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="300" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R2</text>
+<polyline points="375.43,64.24 468.69,150.33" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="474.57,155.76 464.9,152.96 471.01,146.34" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="414.56" y="101" width="20.88" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="425" y="110" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R3</text>
+<polyline points="474.57,184.24 381.31,270.33" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="375.43,275.76 378.99,266.34 385.1,272.96" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="414.56" y="221" width="20.88" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="425" y="230" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R4</text>
+<polyline points="261,170 461,170" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="469,170 460,174.5 460,165.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="354.56" y="161" width="20.88" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="365" y="170" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">R5</text>
+<circle cx="360" cy="50" r="21" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="360" y="50" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">t</text>
+<circle cx="240" cy="170" r="21" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="240" y="170" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">a</text>
+<circle cx="490" cy="170" r="21" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="490" y="170" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">b</text>
+<circle cx="360" cy="290" r="21" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="360" y="290" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">masa</text>
+<polyline points="167,150.95 169.58,149.67 172.31,148.75 175.13,148.19 178,148 180.87,148.19 183.69,148.75 186.42,149.67 189,150.95 191.39,152.55 193.56,154.44 195.45,156.61 197.05,159 198.33,161.58 199.25,164.31 199.81,167.13 200,170 199.81,172.87 199.25,175.69 198.33,178.42 197.05,181 195.45,183.39 193.56,185.56 191.39,187.45 189,189.05 186.42,190.33 183.69,191.25 180.87,191.81 178,192 175.13,191.81 172.31,191.25 169.58,190.33 167,189.05 164.61,187.45 162.44,185.56 160.55,183.39 158.95,181 157.67,178.42 156.75,175.69 156.19,172.87 156.52,177.98" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="156,170 161.08,178.69 152.1,179.28" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="178" y="170" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">1</text>
+<polyline points="349,108.95 351.58,107.67 354.31,106.75 357.13,106.19 360,106 362.87,106.19 365.69,106.75 368.42,107.67 371,108.95 373.39,110.55 375.56,112.44 377.45,114.61 379.05,117 380.33,119.58 381.25,122.31 381.81,125.13 382,128 381.81,130.87 381.25,133.69 380.33,136.42 379.05,139 377.45,141.39 375.56,143.56 373.39,145.45 371,147.05 368.42,148.33 365.69,149.25 362.87,149.81 360,150 357.13,149.81 354.31,149.25 351.58,148.33 349,147.05 346.61,145.45 344.44,143.56 342.55,141.39 340.95,139 339.67,136.42 338.75,133.69 338.19,130.87 338.52,135.98" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="338,128 343.08,136.69 334.1,137.28" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="360" y="128" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">2</text>
+<polyline points="349,195.95 351.58,194.67 354.31,193.75 357.13,193.19 360,193 362.87,193.19 365.69,193.75 368.42,194.67 371,195.95 373.39,197.55 375.56,199.44 377.45,201.61 379.05,204 380.33,206.58 381.25,209.31 381.81,212.13 382,215 381.81,217.87 381.25,220.69 380.33,223.42 379.05,226 377.45,228.39 375.56,230.56 373.39,232.45 371,234.05 368.42,235.33 365.69,236.25 362.87,236.81 360,237 357.13,236.81 354.31,236.25 351.58,235.33 349,234.05 346.61,232.45 344.44,230.56 342.55,228.39 340.95,226 339.67,223.42 338.75,220.69 338.19,217.87 338.52,222.98" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="338,215 343.08,223.69 334.1,224.28" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="360" y="215" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)">3</text>
+</svg>
