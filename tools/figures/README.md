@@ -182,6 +182,17 @@ La misma regla: los `ode_*` dibujan o integran y los `ode_*_model` guardan los n
 - `ode_num_rk` (Fehlberg y Dormand-Prince, `EmbeddedTableau`), `ode_num_stiff` (regiones de estabilidad), `ode_num_symplectic`, `ode_num_chaos`, `ode_num_bdf` (el BDF de paso variable del capítulo 19) y `ode_num_plot` (aspas y pasos en escala logarítmica, sobre `la_logplot`).
 - `ode_pde_numeric` (FTCS, Thomas, método θ), `ode_pde_plot`, y los modelos `ode_pde_model` (la aleta y la cuerda), `ode_pde_bvp_model` (disparo y pozo cuántico) y `ode_pde_board_model` (la placa del capítulo 24, con gradiente conjugado y `steady_state`).
 
+### Módulos de *Probabilidad y procesos aleatorios*
+
+Los `prob_*_model` (y `prob_basic_rng`, `prob_est_sim`, `prob_limit_mc`, `prob_limit_clt`) guardan los números y los sorteos; los `*_plot`, el dibujo. Todo lo aleatorio sale de `prob_plot.rng()` (`random.Random(2026)`) u otra semilla fija, y los sorteos se guardan crudos: lo que se redondea con `steady` es lo dibujado (`scatter`, `indexed`, `density_heights`) y lo que pasa por la libm. Las constantes compartidas se importan, no se copian: el divisor de `prob_limit_model`, el motor de `sig_realworld`, el AR(1) de `prob_proc_model` y el servicio de `prob_est_queue_model` (`MEAN_SERVICE`). Las nubes de puntos van en un solo `<path>` con `svg.Canvas.dots` (un subtrazo de longitud cero por punto, extremos redondeados), unos 15 B por punto en vez de 100.
+
+- `prob_plot`: lo común. `rng`, densidades (`density`, `normal_pdf`, `normal_cdf`, `pmf`), histogramas normalizados (`density_heights`, `density_histogram`), `ecdf`, `scatter`, `indexed` (los puntos k, x[k] de una serie) y `vline`.
+- `prob_basic_model` (binomial, Poisson, hipergeométrica, geométrica, `cumulative`) y `prob_basic_rng` (LCG, RANDU, PCG32, Box-Muller del proyecto 6).
+- `prob_limit_model` (sensores, divisor, cadenas, el armario), `prob_limit_clt` (distancias de Kolmogórov exactas), `prob_limit_mc` (Halton, antitéticas, frontera de fallo del proyecto 11) y `prob_limit_plot` (Irwin-Hall).
+- `prob_stat_model`, `prob_stat_ci_model` (t de Student, Wald, Wilson, bootstrap), `prob_stat_test_model` (potencia y *peeking*; usa `binomialvariate`, cuya secuencia la biblioteca no garantiza entre versiones: comprobado en 3.14 y 3.15), `prob_stat_reg_model` (la Pt100 y su covarianza) y `prob_stat_bayes_model` (beta, Metropolis).
+- `prob_proc_model` (blanco, AR(1), paseos, rosa, Allan, Ornstein-Uhlenbeck), `prob_proc_spectrum` (FFT, periodograma, Welch; `ShortSeriesError`) y `prob_proc_plot` (ejes log-log, `thinned`, `collinear_free` para quitar vértices de tramos rectos, `side_histogram`, `bands`).
+- `prob_est_queue_model` (M/M/1 por la recursión de Lindley; el simulador por eventos de `prob_est_sim` sortea en otro orden y da otra muestra, así que cada figura usa la de su capítulo), `prob_est_wiener_model`, `prob_est_kalman_model` (sobre `sig_realworld.Motor`) y `prob_est_pendulum_model` (el EKF).
+
 Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
 
 ### schemdraw

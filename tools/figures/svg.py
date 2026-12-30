@@ -128,6 +128,20 @@ class Canvas:
             f' stroke-width="{num(STROKE)}"/>'
         )
 
+    def dots(self, points: Sequence[Point], r: float, *, color: str) -> None:
+        """Puntos llenos de radio r en un solo `<path>`: un subtrazo de longitud cero por punto.
+
+        Con extremos redondos, cada subtrazo se pinta como un círculo de diámetro igual al grosor
+        de línea; una nube de miles de puntos ocupa así unos 16 bytes por punto, no 100.
+        """
+        if not points:
+            return
+        d = "".join(f"M{num(x)} {num(y)}h0" for x, y in points)
+        self.parts.append(
+            f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{num(2 * r)}"'
+            ' stroke-linecap="round"/>'
+        )
+
     def ellipse(
         self, cx: float, cy: float, rx: float, ry: float, *, fill: str, stroke: str = "none",
     ) -> None:
