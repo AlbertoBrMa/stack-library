@@ -171,6 +171,17 @@ Como en *Cálculo*, los `la_*` dibujan y los `la_*_model` son la única fuente d
 - `la_eig`: el bucle de un nodo sobre sí mismo para los diagramas de estados (`self_loop`). `la_svd_image`: imágenes en grises con rectángulos.
 - Modelos: `la_sys_model` (el puente de referencia y Hilbert, con `Fraction`; su `Matrix` es de `Fraction`, no la de `linalg`; `bridge_conductances` la da en `float`), `la_space_model` (la Pt100 y los ajustes), `la_eig_model` (la matriz de referencia, la cadena LC, la forma cuadrática y la hessiana de la placa, que sale de `calc_multi_model.temperature_hessian`), `la_eig_qr_model` (el QR sobre la G del puente), `la_eig_iir_model` (el resonador), `la_eig_markov_model` (las cadenas de Markov, su reparto estacionario y PageRank), `la_svd_model` (la imagen de referencia y la SVD por Jacobi), `la_svd_pca_model` (los sensores del capítulo 21), `la_svd_rlc_model` (el RLC del capítulo 23) y `la_svd_iter_model` (la caja de Laplace del capítulo 24).
 
+### Módulos de *Ecuaciones diferenciales*
+
+La misma regla: los `ode_*` dibujan o integran y los `ode_*_model` guardan los números. Los sistemas compartidos por varios capítulos (RLC, planta térmica, péndulo con y sin rozamiento, Van der Pol, Lorenz, Lotka-Volterra, SIR y SEIR, Robertson) están solo en `ode_model_ref`; el RC sale de `calc_model_rc`. Todo lo que pasa por la libm se redondea con `ode_plot.steady` antes de dibujarse, y lo caótico se integra solo con sumas y productos (`poly_sin`, `poly_exp`) para que salga igual bit a bit en cualquier máquina.
+
+- `ode_plot`: lo común. `rk4_step` y `rk4` (sistemas con tuplas), `axpy` y `combine` (las combinaciones de etapas de cualquier tabla de Butcher), `bisect`, `steady`, trayectorias recortadas en los dos ejes con flecha (`window_runs`, `trajectory`), campos de pendientes y de direcciones (`slope_field`, `direction_field`) y puntos de equilibrio (`equilibrium`).
+- `ode_first`, `ode_first_rk`: línea de fases y estabilidad; tablas de Butcher de paso fijo (Euler, Heun, punto medio, RK4 por `rk4_step`, 3/8).
+- `ode_osc_model`, `ode_osc_ident`: segundo orden normalizado (libre, escalón, impulso, frecuencia, `rlc_labels`), conformador ZV, retardo, el electrolítico; la función de Green variable y la identificación con una MLS.
+- `ode_phase`, `ode_phase_model`: retratos de fase (órbitas, jacobiano numérico, separatrices, rectas propias) y los sistemas de la parte III.
+- `ode_num_rk` (Fehlberg y Dormand-Prince, `EmbeddedTableau`), `ode_num_stiff` (regiones de estabilidad), `ode_num_symplectic`, `ode_num_chaos`, `ode_num_bdf` (el BDF de paso variable del capítulo 19) y `ode_num_plot` (aspas y pasos en escala logarítmica, sobre `la_logplot`).
+- `ode_pde_numeric` (FTCS, Thomas, método θ), `ode_pde_plot`, y los modelos `ode_pde_model` (la aleta y la cuerda), `ode_pde_bvp_model` (disparo y pozo cuántico) y `ode_pde_board_model` (la placa del capítulo 24, con gradiente conjugado y `steady_state`).
+
 Si ninguno encaja, dibuja con `svg.Canvas` (rectángulos, líneas, flechas, texto) usando los mismos colores y tamaños; si el patrón se va a repetir, añade un módulo nuevo con sus tests en `tools/tests/` (≤ 250 líneas, tipado).
 
 ### schemdraw
