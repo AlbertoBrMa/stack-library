@@ -1,0 +1,15 @@
+{
+  "title": "Ecuaciones diferenciales",
+  "subtitle": "De la carga de un condensador al caos y a la ecuación del calor: resolver, dibujar y simular las leyes del cambio, con cada método programado a la vista.",
+  "topic": "ecuaciones diferenciales desde cero para ingenieros (primer orden, estabilidad, segundo orden y resonancia, Laplace y convolución, sistemas y espacio de fases, no linealidad, ciclos límite, Runge-Kutta y paso adaptativo, ecuaciones rígidas, métodos simplécticos, caos, ecuación del calor, diferencias finitas, ondas y problemas de contorno)",
+  "note": "Tercer libro de matemáticas de las bases del ala de electrónica: sigue a Cálculo y Álgebra lineal y no pide más que lo que allí se explica. Cada método se programa a la vista y se comprueba en Python (CPython 3.14 y 3.15, solo con la biblioteca estándar).",
+  "color": "#9f1239",
+  "order": 25,
+  "parts": [
+    {"name": "Primer orden", "chapters": [1, 2, 3, 4, 5]},
+    {"name": "Segundo orden y oscilaciones", "chapters": [6, 7, 8, 9]},
+    {"name": "Sistemas de ecuaciones", "chapters": [10, 11, 12, 13, 14]},
+    {"name": "Métodos numéricos de verdad", "chapters": [15, 16, 17, 18, 19]},
+    {"name": "Ecuaciones en derivadas parciales", "chapters": [20, 21, 22, 23, 24]}
+  ]
+}

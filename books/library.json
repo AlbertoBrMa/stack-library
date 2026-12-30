@@ -128,7 +128,7 @@
               "books": [
                 {"book": "calculus"},
                 {"book": "linear-algebra"},
-                {"planned": "Ecuaciones diferenciales", "summary": "De los circuitos RC y RLC al espacio de estados, los métodos numéricos, las ecuaciones rígidas, el caos y la ecuación del calor."},
+                {"book": "differential-equations"},
                 {"planned": "Probabilidad y procesos aleatorios", "summary": "Probabilidad, estadística, ruido, procesos aleatorios, Monte Carlo y el filtro de Kalman, con todo simulado."},
                 {"book": "electromagnetism"}
               ]
