@@ -137,10 +137,21 @@ ata = [[escalar(ci, cj) for cj in columnas] for ci in columnas]
 inversa = [resolver(ata, [float(i == j) for i in range(3)]) for j in range(3)]
 sigma = [s * math.sqrt(inversa[k][k]) for k in range(3)]
 print(round(s, 4), round(max(abs(r) for r in res), 4))  # => 0.0544 0.0972
-print(round(sigma[0], 4), f"{sigma[1] / c0:.1e}", round(sigma[2] / c0 * 1e7, 4))  # => 0.0325 7.5e-06 0.363
+print(round(sigma[0], 4), round(sigma[1] * 1e4, 2), round(sigma[2] * 1e6, 2))  # => 0.0325 7.52 3.63
+
+
+def sigma_cociente(k):
+    """Desviación típica de c_k/c_0, con la correlación entre c_0 y c_k (propagación lineal)."""
+    q = (c1, c2)[k - 1] / c0
+    var = (inversa[k][k] - 2 * q * inversa[0][k] + q * q * inversa[0][0]) * s * s / (c0 * c0)
+    return math.sqrt(var)
+
+
+print(round(inversa[0][1] / math.sqrt(inversa[0][0] * inversa[1][1]), 2))  # => -0.84
+print(f"{sigma_cociente(1):.2e}", round(sigma_cociente(2) * 1e7, 3))  # => 8.61e-06 0.364
 ```
 
-El ruido estimado, s = 0,054 Ω, es parecido a los 0,05 Ω con que se generaron los datos. Las incertidumbres de los coeficientes son 0,032 Ω en R₀, 7,5·10⁻⁶ °C⁻¹ en A y 0,36·10⁻⁷ °C⁻² en B. Las diferencias con la norma (0,009 Ω, 6,5·10⁻⁶ y 0,33·10⁻⁷) están todas dentro de una desviación típica: el ajuste es compatible con la norma. B se determina mal (su incertidumbre es un 6 % de su valor) porque la curvatura de una Pt100 es pequeña entre 0 y 200 °C: para medirla mejor habría que llegar a temperaturas más altas.
+El ruido estimado, s = 0,054 Ω, es parecido a los 0,05 Ω con que se generaron los datos. R₀ es directamente c₀, con 0,032 Ω de incertidumbre. A y B, en cambio, son cocientes, c₁/c₀ y c₂/c₀, y no basta con dividir la incertidumbre de c₁ entre c₀: c₀ y c₁ están correlacionados (−0,84, de los elementos de fuera de la diagonal de (AᵀA)⁻¹; si la recta sube un poco en el origen, tiende a bajar en pendiente), y eso hay que propagarlo. Con la derivada de un cociente y esa correlación, las incertidumbres son 8,6·10⁻⁶ °C⁻¹ en A y 0,36·10⁻⁷ °C⁻² en B; sin la correlación, A habría salido un 14 % más precisa de lo que es (el capítulo 15 de *Probabilidad y procesos aleatorios* lo comprueba simulando miles de calibraciones). Las diferencias con la norma (0,009 Ω, 6,5·10⁻⁶ y 0,33·10⁻⁷) están todas dentro de una desviación típica: el ajuste es compatible con la norma. B se determina mal (su incertidumbre es un 6 % de su valor) porque la curvatura de una Pt100 es pequeña entre 0 y 200 °C: para medirla mejor habría que llegar a temperaturas más altas.
 
 ### Lo que dicen los residuos
 
