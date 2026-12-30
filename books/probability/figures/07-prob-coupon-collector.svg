@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="80,260 600,260" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="260" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="80,190 600,190" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="190" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">300</text>
+<polyline points="80,120 600,120" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="120" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">600</text>
+<polyline points="80,50 600,50" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="50" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">900</text>
+<polyline points="80,260 80,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">100</text>
+<polyline points="195.56,260 195.56,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="195.56" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">200</text>
+<polyline points="311.11,260 311.11,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="311.11" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">300</text>
+<polyline points="426.67,260 426.67,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="426.67" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">400</text>
+<polyline points="542.22,260 542.22,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="542.22" y="276" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">500</text>
+<polyline points="80,50 80,260 600,260" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ejecuciones hasta cubrir los 50 casos</text>
+<text x="80" y="34" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">simulaciones (de 10.000)</text>
+<rect x="80.5" y="258.37" width="10.56" height="1.63" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="92.06" y="252.53" width="10.56" height="7.47" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="103.61" y="240.87" width="10.56" height="19.13" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="115.17" y="221.27" width="10.56" height="38.73" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="126.72" y="188.6" width="10.56" height="71.4" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="138.28" y="155" width="10.56" height="105" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="149.83" y="119.77" width="10.56" height="140.23" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="161.39" y="95.27" width="10.56" height="164.73" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="172.94" y="88.5" width="10.56" height="171.5" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="184.5" y="69.6" width="10.56" height="190.4" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="196.06" y="85.93" width="10.56" height="174.07" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="207.61" y="85.7" width="10.56" height="174.3" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="219.17" y="110.2" width="10.56" height="149.8" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="230.72" y="122.8" width="10.56" height="137.2" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="242.28" y="136.8" width="10.56" height="123.2" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="253.83" y="151.5" width="10.56" height="108.5" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="265.39" y="161.53" width="10.56" height="98.47" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="276.94" y="183.7" width="10.56" height="76.3" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="288.5" y="194.9" width="10.56" height="65.1" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="300.06" y="203.07" width="10.56" height="56.93" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="311.61" y="211.93" width="10.56" height="48.07" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="323.17" y="216.6" width="10.56" height="43.4" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="334.72" y="231.77" width="10.56" height="28.23" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="346.28" y="232.47" width="10.56" height="27.53" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="357.83" y="242.27" width="10.56" height="17.73" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="369.39" y="243.67" width="10.56" height="16.33" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="380.94" y="250.2" width="10.56" height="9.8" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="392.5" y="248.57" width="10.56" height="11.43" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="404.06" y="250.2" width="10.56" height="9.8" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="415.61" y="250.67" width="10.56" height="9.33" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="427.17" y="253.23" width="10.56" height="6.77" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="438.72" y="254.87" width="10.56" height="5.13" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="450.28" y="255.1" width="10.56" height="4.9" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="461.83" y="255.1" width="10.56" height="4.9" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="473.39" y="256.97" width="10.56" height="3.03" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="484.94" y="256.73" width="10.56" height="3.27" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="496.5" y="257.9" width="10.56" height="2.1" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="508.06" y="259.3" width="10.56" height="0.7" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="519.61" y="258.83" width="10.56" height="1.17" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="531.17" y="258.83" width="10.56" height="1.17" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="542.72" y="259.77" width="10.56" height="0.23" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="554.28" y="259.07" width="10.56" height="0.93" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="565.83" y="259.53" width="10.56" height="0.47" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="577.39" y="259.77" width="10.56" height="0.23" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="588.94" y="259.53" width="10.56" height="0.47" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<polyline points="224.4,260 224.4,50" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.81,260 152.81,50" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="295.99,260 295.99,50" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="226.4" y="55.7" width="75.6" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="229.4" y="64.7" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">E[T] = 225</text>
+<rect x="297.99" y="83" width="61.68" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="300.99" y="92" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">E[T] + σ</text>
+<rect x="154.81" y="83" width="61.68" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="157.81" y="92" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">E[T] − σ</text>
+<text x="80" y="20" font-size="14" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">El coleccionista de cromos con n = 50</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="60,280 570,280" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="280" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,0</text>
+<polyline points="60,217.5 570,217.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="217.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,4</text>
+<polyline points="60,155 570,155" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="155" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,8</text>
+<polyline points="60,92.5 570,92.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="92.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1,2</text>
+<polyline points="60,30 570,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="30" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1,6</text>
+<polyline points="60,280 60,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2,0</text>
+<polyline points="152.73,280 152.73,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="152.73" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2,2</text>
+<polyline points="245.45,280 245.45,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="245.45" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2,4</text>
+<polyline points="338.18,280 338.18,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="338.18" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2,6</text>
+<polyline points="430.91,280 430.91,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="430.91" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2,8</text>
+<polyline points="523.64,280 523.64,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="523.64" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">3,0</text>
+<polyline points="60,30 60,280 570,280" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="315" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">potencia en la carga (W)</text>
+<text x="60" y="14" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">densidad (por vatio)</text>
+<rect x="72.09" y="103.38" width="10.59" height="176.62" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="83.68" y="111.38" width="10.59" height="168.62" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="95.27" y="111.56" width="10.59" height="168.44" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="106.86" y="110.31" width="10.59" height="169.69" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="118.45" y="107.56" width="10.59" height="172.44" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="130.05" y="110" width="10.59" height="170" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="141.64" y="111.94" width="10.59" height="168.06" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="153.23" y="115.44" width="10.59" height="164.56" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="164.82" y="112.69" width="10.59" height="167.31" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="176.41" y="115.69" width="10.59" height="164.31" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="188" y="114.88" width="10.59" height="165.12" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="199.59" y="116.56" width="10.59" height="163.44" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="211.18" y="116.69" width="10.59" height="163.31" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="222.77" y="113.69" width="10.59" height="166.31" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="234.36" y="121.75" width="10.59" height="158.25" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="245.95" y="115.06" width="10.59" height="164.94" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="257.55" y="124.44" width="10.59" height="155.56" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="269.14" y="123.56" width="10.59" height="156.44" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="280.73" y="125.94" width="10.59" height="154.06" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="292.32" y="129.25" width="10.59" height="150.75" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="303.91" y="127.38" width="10.59" height="152.62" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="315.5" y="130" width="10.59" height="150" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="327.09" y="127.81" width="10.59" height="152.19" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="338.68" y="120.06" width="10.59" height="159.94" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="350.27" y="127.69" width="10.59" height="152.31" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="361.86" y="128.44" width="10.59" height="151.56" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="373.45" y="128.69" width="10.59" height="151.31" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="385.05" y="128.94" width="10.59" height="151.06" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="396.64" y="132.81" width="10.59" height="147.19" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="408.23" y="130.94" width="10.59" height="149.06" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="419.82" y="127.56" width="10.59" height="152.44" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="431.41" y="130.62" width="10.59" height="149.38" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="443" y="138.06" width="10.59" height="141.94" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="454.59" y="137.38" width="10.59" height="142.62" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="466.18" y="131.38" width="10.59" height="148.62" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="477.77" y="136.75" width="10.59" height="143.25" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="489.36" y="134.06" width="10.59" height="145.94" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="500.95" y="141.38" width="10.59" height="138.62" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="512.55" y="138.06" width="10.59" height="141.94" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="524.14" y="140.25" width="10.59" height="139.75" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<polyline points="71.59,280 71.59,106.39 73.91,106.6 76.23,106.82 78.55,107.03 80.86,107.24 83.18,107.45 85.5,107.66 87.82,107.87 90.14,108.08 92.45,108.29 94.77,108.49 97.09,108.7 99.41,108.91 101.73,109.11 104.05,109.31 106.36,109.52 108.68,109.72 111,109.92 113.32,110.12 115.64,110.32 117.95,110.52 120.27,110.72 122.59,110.92 124.91,111.12 127.23,111.32 129.55,111.51 131.86,111.71 134.18,111.9 136.5,112.1 138.82,112.29 141.14,112.48 143.45,112.67 145.77,112.87 148.09,113.06 150.41,113.25 152.73,113.44 155.05,113.63 157.36,113.81 159.68,114 162,114.19 164.32,114.38 166.64,114.56 168.95,114.75 171.27,114.93 173.59,115.11 175.91,115.3 178.23,115.48 180.55,115.66 182.86,115.84 185.18,116.03 187.5,116.21 189.82,116.39 192.14,116.56 194.45,116.74 196.77,116.92 199.09,117.1 201.41,117.27 203.73,117.45 206.05,117.63 208.36,117.8 210.68,117.98 213,118.15 215.32,118.32 217.64,118.5 219.95,118.67 222.27,118.84 224.59,119.01 226.91,119.18 229.23,119.35 231.55,119.52 233.86,119.69 236.18,119.86 238.5,120.03 240.82,120.19 243.14,120.36 245.45,120.53 247.77,120.69 250.09,120.86 252.41,121.02 254.73,121.19 257.05,121.35 259.36,121.52 261.68,121.68 264,121.84 266.32,122 268.64,122.16 270.95,122.32 273.27,122.48 275.59,122.64 277.91,122.8 280.23,122.96 282.55,123.12 284.86,123.28 287.18,123.44 289.5,123.59 291.82,123.75 294.14,123.91 296.45,124.06 298.77,124.22 301.09,124.37 303.41,124.53 305.73,124.68 308.05,124.83 310.36,124.99 312.68,125.14 315,125.29 317.32,125.44 319.64,125.59 321.95,125.74 324.27,125.89 326.59,126.04 328.91,126.19 331.23,126.34 333.55,126.49 335.86,126.64 338.18,126.78 340.5,126.93 342.82,127.08 345.14,127.22 347.45,127.37 349.77,127.52 352.09,127.66 354.41,127.81 356.73,127.95 359.05,128.09 361.36,128.24 363.68,128.38 366,128.52 368.32,128.66 370.64,128.81 372.95,128.95 375.27,129.09 377.59,129.23 379.91,129.37 382.23,129.51 384.55,129.65 386.86,129.79 389.18,129.93 391.5,130.06 393.82,130.2 396.14,130.34 398.45,130.48 400.77,130.61 403.09,130.75 405.41,130.89 407.73,131.02 410.05,131.16 412.36,131.29 414.68,131.43 417,131.56 419.32,131.69 421.64,131.83 423.95,131.96 426.27,132.09 428.59,132.23 430.91,132.36 433.23,132.49 435.55,132.62 437.86,132.75 440.18,132.88 442.5,133.01 444.82,133.14 447.14,133.27 449.45,133.4 451.77,133.53 454.09,133.66 456.41,133.79 458.73,133.91 461.05,134.04 463.36,134.17 465.68,134.3 468,134.42 470.32,134.55 472.64,134.67 474.95,134.8 477.27,134.93 479.59,135.05 481.91,135.18 484.23,135.3 486.55,135.42 488.86,135.55 491.18,135.67 493.5,135.79 495.82,135.92 498.14,136.04 500.45,136.16 502.77,136.28 505.09,136.4 507.41,136.52 509.73,136.65 512.05,136.77 514.36,136.89 516.68,137.01 519,137.13 521.32,137.24 523.64,137.36 525.95,137.48 528.27,137.6 530.59,137.72 532.91,137.84 535.23,137.95 535.23,280" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291.82,280 291.82,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="295.23,280 295.23,30" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="356" y="31" width="255.76" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<polyline points="360,40 384,40" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="392" y="40" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">densidad por cambio de variable</text>
+<rect x="356" y="57" width="137.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<polyline points="360,66 384,66" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="392" y="66" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">mediana, 2,5 W</text>
+<rect x="356" y="83" width="200.08" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<polyline points="360,92 384,92" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="392" y="92" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">media simulada, 2,507 W</text>
+</svg>

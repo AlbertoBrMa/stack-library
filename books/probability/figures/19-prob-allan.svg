@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="70,330 590,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="330" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻²</text>
+<polyline points="70,210 590,210" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="210" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻¹</text>
+<polyline points="70,90 590,90" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="90" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="70,30 70,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="70,330 70,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="200,30 200,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="200,330 200,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="200" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10¹</text>
+<polyline points="330,30 330,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="330,330 330,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10²</text>
+<polyline points="460,30 460,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="460,330 460,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="460" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10³</text>
+<polyline points="590,30 590,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="590,330 590,335" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590" y="346" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁴</text>
+<polyline points="70,30 70,330 590,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="366" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">muestras promediadas M</text>
+<text x="70" y="14" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">desviación de Allan</text>
+<polyline points="70,90 74.37,92.02 78.74,94.03 83.11,96.05 87.48,98.07 91.85,100.08 96.22,102.1 100.59,104.12 104.96,106.13 109.33,108.15 113.7,110.17 118.07,112.18 122.44,114.2 126.81,116.22 131.18,118.24 135.55,120.25 139.92,122.27 144.29,124.29 148.66,126.3 153.03,128.32 157.39,130.34 161.76,132.35 166.13,134.37 170.5,136.39 174.87,138.4 179.24,140.42 183.61,142.44 187.98,144.45 192.35,146.47 196.72,148.49 201.09,150.5 205.46,152.52 209.83,154.54 214.2,156.55 218.57,158.57 222.94,160.59 227.31,162.61 231.68,164.62 236.05,166.64 240.42,168.66 244.79,170.67 249.16,172.69 253.53,174.71 257.9,176.72 262.27,178.74 266.64,180.76 271.01,182.77 275.38,184.79 279.75,186.81 284.12,188.82 288.49,190.84 292.86,192.86 297.23,194.87 301.6,196.89 305.97,198.91 310.34,200.92 314.71,202.94 319.08,204.96 323.45,206.97 327.82,208.99 332.18,211.01 336.55,213.03 340.92,215.04 345.29,217.06 349.66,219.08 354.03,221.09 358.4,223.11 362.77,225.13 367.14,227.14 371.51,229.16 375.88,231.18 380.25,233.19 384.62,235.21 388.99,237.23 393.36,239.24 397.73,241.26 402.1,243.28 406.47,245.29 410.84,247.31 415.21,249.33 419.58,251.34 423.95,253.36 428.32,255.38 432.69,257.39 437.06,259.41 441.43,261.43 445.8,263.45 450.17,265.46 454.54,267.48 458.91,269.5 463.28,271.51 467.65,273.53 472.02,275.55 476.39,277.56 480.76,279.58 485.13,281.6 489.5,283.61 493.87,285.63 498.24,287.65 502.61,289.66 506.97,291.68 511.34,293.7 515.71,295.71 520.08,297.73 524.45,299.75 528.82,301.76 533.19,303.78 537.56,305.8 541.93,307.82 546.3,309.83 550.67,311.85 555.04,313.87 559.41,315.88 563.78,317.9 568.15,319.92 572.52,321.93 576.89,323.95 581.26,325.97 585.63,327.98 590,330" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="70,90 74.37,92.02 78.74,94.03 83.11,96.05 87.48,98.07 91.85,100.08 96.22,102.1 100.59,104.12 104.96,106.13 109.33,108.15 113.7,110.16 118.07,112.18 122.44,114.2 126.81,116.21 131.18,118.23 135.55,120.24 139.92,122.26 144.29,124.27 148.66,126.29 153.03,128.3 157.39,130.32 161.76,132.33 166.13,134.34 170.5,136.36 174.87,138.37 179.24,140.38 183.61,142.39 187.98,144.4 192.35,146.4 196.72,148.41 201.09,150.41 205.46,152.42 209.83,154.42 214.2,156.41 218.57,158.4 222.94,160.39 227.31,162.38 231.68,164.36 236.05,166.33 240.42,168.29 244.79,170.25 249.16,172.2 253.53,174.13 257.9,176.06 262.27,177.96 266.64,179.85 271.01,181.72 275.38,183.56 279.75,185.38 284.12,187.17 288.49,188.92 292.86,190.63 297.23,192.29 301.6,193.89 305.97,195.44 310.34,196.92 314.71,198.32 319.08,199.64 323.45,200.86 327.82,201.99 332.18,202.99 336.55,203.88 340.92,204.64 345.29,205.25 349.66,205.73 354.03,206.05 358.4,206.22 362.77,206.24 367.14,206.1 371.51,205.8 375.88,205.36 380.25,204.77 384.62,204.04 388.99,203.18 393.36,202.19 397.73,201.09 402.1,199.89 406.47,198.59 410.84,197.2 415.21,195.73 419.58,194.2 423.95,192.6 428.32,190.95 432.69,189.25 437.06,187.51 441.43,185.73 445.8,183.92 450.17,182.08 454.54,180.22 458.91,178.33 463.28,176.43 467.65,174.51 472.02,172.58 476.39,170.63 480.76,168.68 485.13,166.71 489.5,164.74 493.87,162.76 498.24,160.78 502.61,158.79 506.97,156.8 511.34,154.8 515.71,152.8 520.08,150.8 524.45,148.8 528.82,146.79 533.19,144.79 537.56,142.78 541.93,140.77 546.3,138.76 550.67,136.75 555.04,134.73 559.41,132.72 563.78,130.71 568.15,128.69 572.52,126.68 576.89,124.67 581.26,122.65 585.63,120.63 590,118.62" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="70,90.24 109.13,108.25 148.27,126.39 187.4,144.7 226.54,162.05 265.67,179.52 304.8,197.47 343.94,214.92 383.07,232.64 422.21,252.31 461.34,280.2 500.47,285.99 539.61,312.47" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="90.24" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="109.13" cy="108.25" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="148.27" cy="126.39" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="187.4" cy="144.7" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="226.54" cy="162.05" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="265.67" cy="179.52" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="304.8" cy="197.47" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="343.94" cy="214.92" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="383.07" cy="232.64" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="422.21" cy="252.31" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="461.34" cy="280.2" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="500.47" cy="285.99" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="539.61" cy="312.47" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<polyline points="70,88.94 109.13,89.44 148.27,88.13 187.4,87.01 226.54,86.76 265.67,86.24 304.8,85.65 343.94,84.87 383.07,85.33 422.21,90.06 461.34,89.88 500.47,97.39 539.61,104.94" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="88.94" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="109.13" cy="89.44" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="148.27" cy="88.13" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="187.4" cy="87.01" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="226.54" cy="86.76" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="265.67" cy="86.24" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="304.8" cy="85.65" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="343.94" cy="84.87" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="383.07" cy="85.33" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="422.21" cy="90.06" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="461.34" cy="89.88" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="500.47" cy="97.39" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<circle cx="539.61" cy="104.94" r="3.5" fill="var(--yel, #b8890b)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<polyline points="70,90.16 109.13,108.26 148.27,126.36 187.4,144.06 226.54,162.45 265.67,179.91 304.8,195.11 343.94,204.44 383.07,202.31 422.21,189.86 461.34,171.5 500.47,152.79 539.61,132.27 578.74,116.64" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="90.16" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="109.13" cy="108.26" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="148.27" cy="126.36" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="187.4" cy="144.06" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="226.54" cy="162.45" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="265.67" cy="179.91" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="304.8" cy="195.11" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="343.94" cy="204.44" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="383.07" cy="202.31" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="422.21" cy="189.86" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="461.34" cy="171.5" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="500.47" cy="152.79" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="539.61" cy="132.27" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<circle cx="578.74" cy="116.64" r="3.5" fill="var(--mute, #5b626c)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<rect x="86" y="251" width="220.96" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<polyline points="90,260 114,260" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="260" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">blanco (discontinua: 1/√M)</text>
+<rect x="86" y="277" width="67.84" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<polyline points="90,286 114,286" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="286" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">rosa</text>
+<rect x="86" y="303" width="158.32" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<polyline points="90,312 114,312" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="312" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">sensor con deriva</text>
+</svg>

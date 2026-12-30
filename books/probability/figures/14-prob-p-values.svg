@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" width="640" height="370" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="70,150 610,150" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="150" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="70,90 610,90" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="90" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">5</text>
+<polyline points="70,30 610,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="30" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<polyline points="70,150 70,155" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="166" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,0</text>
+<polyline points="178,150 178,155" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="178" y="166" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,2</text>
+<polyline points="286,150 286,155" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="286" y="166" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,4</text>
+<polyline points="394,150 394,155" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="394" y="166" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,6</text>
+<polyline points="502,150 502,155" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="166" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,8</text>
+<polyline points="610,150 610,155" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="610" y="166" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1,0</text>
+<polyline points="70,30 70,150 610,150" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="186" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)"></text>
+<text x="70" y="14" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">densidad</text>
+<rect x="70.5" y="137.5" width="26" height="12.5" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="97.5" y="138.23" width="26" height="11.77" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="124.5" y="138.23" width="26" height="11.77" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="151.5" y="137.79" width="26" height="12.21" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="178.5" y="137.9" width="26" height="12.1" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="205.5" y="138.16" width="26" height="11.84" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="232.5" y="138.12" width="26" height="11.88" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="259.5" y="137.9" width="26" height="12.1" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="286.5" y="137.79" width="26" height="12.21" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="313.5" y="137.87" width="26" height="12.13" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="340.5" y="137.75" width="26" height="12.25" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="367.5" y="137.92" width="26" height="12.08" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="394.5" y="137.7" width="26" height="12.3" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="421.5" y="138.83" width="26" height="11.17" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="448.5" y="138.18" width="26" height="11.82" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="475.5" y="138.15" width="26" height="11.85" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="502.5" y="137.76" width="26" height="12.24" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="529.5" y="138.14" width="26" height="11.86" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="556.5" y="138.52" width="26" height="11.48" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<rect x="583.5" y="137.54" width="26" height="12.46" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1"/>
+<polyline points="97,150 97,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="234" y="45" width="214.8" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="237" y="54" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">18.007 experimentos sin efecto</text>
+<polyline points="70,325 610,325" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="325" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="70,265 610,265" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="265" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">5</text>
+<polyline points="70,205 610,205" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="205" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<polyline points="70,325 70,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="341" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,0</text>
+<polyline points="178,325 178,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="178" y="341" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,2</text>
+<polyline points="286,325 286,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="286" y="341" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,4</text>
+<polyline points="394,325 394,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="394" y="341" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,6</text>
+<polyline points="502,325 502,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="341" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0,8</text>
+<polyline points="610,325 610,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="610" y="341" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1,0</text>
+<polyline points="70,205 70,325 610,325" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="361" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">p-valor</text>
+<text x="70" y="189" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">densidad</text>
+<rect x="70.5" y="205.54" width="26" height="119.46" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="97.5" y="297.42" width="26" height="27.58" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="124.5" y="306.94" width="26" height="18.06" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="151.5" y="311.51" width="26" height="13.49" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="178.5" y="314.52" width="26" height="10.48" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="205.5" y="318.26" width="26" height="6.74" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="232.5" y="319.46" width="26" height="5.54" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="259.5" y="318.86" width="26" height="6.14" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="286.5" y="320.42" width="26" height="4.58" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="313.5" y="321.03" width="26" height="3.97" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="340.5" y="321.63" width="26" height="3.37" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="367.5" y="322.23" width="26" height="2.77" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="394.5" y="321.51" width="26" height="3.49" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="421.5" y="322.23" width="26" height="2.77" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="448.5" y="323.07" width="26" height="1.93" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="475.5" y="323.92" width="26" height="1.08" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="502.5" y="323.07" width="26" height="1.93" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="529.5" y="322.35" width="26" height="2.65" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="556.5" y="323.43" width="26" height="1.57" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<rect x="583.5" y="322.59" width="26" height="2.41" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1"/>
+<polyline points="97,325 97,205" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="234" y="220" width="193.92" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="237" y="229" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">1.993 con efecto de medio σ</text>
+</svg>

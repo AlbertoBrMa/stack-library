@@ -1,0 +1,15 @@
+{
+  "title": "Probabilidad y procesos aleatorios",
+  "subtitle": "Del azar de un dado al ruido de un amplificador y al filtro de Kalman: probabilidad, estadística y procesos aleatorios, con todo simulado y programado a la vista.",
+  "topic": "probabilidad, estadística y procesos aleatorios desde cero para ingenieros (combinatoria, Bayes, variables discretas y continuas, generadores de números aleatorios, esperanza y varianza, propagación de errores, teorema central del límite, Monte Carlo, estimación, intervalos de confianza, bootstrap, contrastes, estadística bayesiana, procesos estacionarios, densidad espectral y ruido, colas, paseos aleatorios, filtro de Wiener y filtro de Kalman)",
+  "note": "Cuarto libro de matemáticas de las bases del ala de electrónica: sigue a Cálculo, Álgebra lineal y Ecuaciones diferenciales y no pide más que lo que allí se explica. Cada resultado se simula y se comprueba en Python (CPython 3.14 y 3.15, solo con la biblioteca estándar).",
+  "color": "#3730a3",
+  "order": 26,
+  "parts": [
+    {"name": "Probabilidad", "chapters": [1, 2, 3, 4, 5, 6]},
+    {"name": "Varias variables y teoremas límite", "chapters": [7, 8, 9, 10, 11]},
+    {"name": "Estadística", "chapters": [12, 13, 14, 15, 16]},
+    {"name": "Procesos aleatorios y ruido", "chapters": [17, 18, 19, 20, 21, 22]},
+    {"name": "Estimación", "chapters": [23, 24]}
+  ]
+}

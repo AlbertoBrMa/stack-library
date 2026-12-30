@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 600" width="660" height="600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="70,140 630,140" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="140" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,0</text>
+<polyline points="70,108.57 630,108.57" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="108.57" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,2</text>
+<polyline points="70,77.14 630,77.14" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="77.14" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,4</text>
+<polyline points="70,45.71 630,45.71" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="45.71" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,6</text>
+<polyline points="70,140 70,145" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="156" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻⁶</text>
+<polyline points="210,140 210,145" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="210" y="156" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻⁵</text>
+<polyline points="350,140 350,145" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="156" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻⁴</text>
+<polyline points="490,140 490,145" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="490" y="156" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻³</text>
+<polyline points="630,140 630,145" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="630" y="156" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻²</text>
+<polyline points="70,30 70,140 630,140" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="176" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ruido de proceso q_d (V² por muestra)</text>
+<text x="70" y="14" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">error real de la velocidad (rad/s)</text>
+<polyline points="350,140 350,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="70,298.33 630,298.33" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="298.33" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="70,225 630,225" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="225" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">10¹</text>
+<polyline points="70,335 70,340" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="351" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻⁶</text>
+<polyline points="210,335 210,340" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="210" y="351" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻⁵</text>
+<polyline points="350,335 350,340" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="351" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻⁴</text>
+<polyline points="490,335 490,340" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="490" y="351" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻³</text>
+<polyline points="630,335 630,340" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="630" y="351" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻²</text>
+<polyline points="70,225 70,335 630,335" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="371" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ruido de proceso q_d (V² por muestra)</text>
+<text x="70" y="209" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">NIS de la innovación (escala logarítmica)</text>
+<polyline points="350,335 350,225" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="70,498.57 630,498.57" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="498.57" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,0</text>
+<polyline points="70,459.29 630,459.29" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="459.29" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,5</text>
+<polyline points="70,420 630,420" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="62" y="420" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1,0</text>
+<polyline points="70,530 70,535" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="546" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻⁶</text>
+<polyline points="210,530 210,535" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="210" y="546" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻⁵</text>
+<polyline points="350,530 350,535" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="546" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻⁴</text>
+<polyline points="490,530 490,535" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="490" y="546" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻³</text>
+<polyline points="630,530 630,535" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="630" y="546" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10⁻²</text>
+<polyline points="70,420 70,530 630,530" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="566" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ruido de proceso q_d (V² por muestra)</text>
+<text x="70" y="404" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">autocorrelación a un paso de la innovación</text>
+<polyline points="350,530 350,420" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="70,48.72 105,59.33 140,68.93 175,77.4 210,84.69 245,90.71 280,95.38 315,98.57 350,100.16 385,100.05 420,98.2 455,94.64 490,89.49 525,82.85 560,74.8 595,65.37 630,54.52" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,235.83 105,247.98 140,259.24 175,269.23 210,277.65 245,284.39 280,289.52 315,293.31 350,296.06 385,298.07 420,299.57 455,300.76 490,301.75 525,302.64 560,303.51 595,304.41 630,305.37" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,432.11 105,437.57 140,444.85 175,453.83 210,463.89 245,474.05 280,483.34 315,491.18 350,497.45 385,502.33 420,506.14 455,509.2 490,511.77 525,514.08 560,516.29 595,518.52 630,520.85" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,498.57 630,498.57" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="359" y="33.57" width="200.88" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="362" y="42.57" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">q_d = 10⁻⁴: mínimo del error</text>
+<rect x="492" y="267.33" width="54.72" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="495" y="276.33" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">NIS = 1</text>
+</svg>

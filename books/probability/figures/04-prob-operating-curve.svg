@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="60,280 570,280" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="280" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,00</text>
+<polyline points="60,217.5 570,217.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="217.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,25</text>
+<polyline points="60,155 570,155" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="155" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,50</text>
+<polyline points="60,92.5 570,92.5" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="92.5" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,75</text>
+<polyline points="60,30 570,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="30" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1,00</text>
+<polyline points="60,280 60,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="123.75,280 123.75,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="123.75" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">5</text>
+<polyline points="187.5,280 187.5,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="187.5" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10</text>
+<polyline points="251.25,280 251.25,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="251.25" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">15</text>
+<polyline points="315,280 315,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="315" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">20</text>
+<polyline points="378.75,280 378.75,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="378.75" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">25</text>
+<polyline points="442.5,280 442.5,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="442.5" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">30</text>
+<polyline points="506.25,280 506.25,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="506.25" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">35</text>
+<polyline points="570,280 570,285" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="570" y="296" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">40</text>
+<polyline points="60,30 60,280 570,280" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="315" y="316" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">placas defectuosas en el lote de 200</text>
+<text x="60" y="14" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">P(aceptar el lote)</text>
+<polyline points="111,280 111,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="117.38" y="40" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">2 %</text>
+<polyline points="315,280 315,30" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="321.38" y="40" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">10 %</text>
+<polyline points="60,30 72.75,63.75 85.5,93.09 98.25,118.58 111,140.7 123.75,159.89 136.5,176.52 149.25,190.92 162,203.38 174.75,214.16 187.5,223.47 200.25,231.5 213,238.43 225.75,244.4 238.5,249.54 251.25,253.96 264,257.76 276.75,261.02 289.5,263.82 302.25,266.22 315,268.28 327.75,270.04 340.5,271.54 353.25,272.82 366,273.92 378.75,274.85 391.5,275.65 404.25,276.32 417,276.9 429.75,277.38 442.5,277.8 455.25,278.15 468,278.44 480.75,278.69 493.5,278.9 506.25,279.08 519,279.23 531.75,279.36 544.5,279.46 557.25,279.55 570,279.63" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,30 72.75,30 85.5,45.39 98.25,68.71 111,95.16 123.75,121.79 136.5,146.89 149.25,169.56 162,189.42 174.75,206.45 187.5,220.79 200.25,232.7 213,242.48 225.75,250.42 238.5,256.81 251.25,261.92 264,265.97 276.75,269.17 289.5,271.68 302.25,273.63 315,275.14 327.75,276.31 340.5,277.21 353.25,277.9 366,278.42 378.75,278.82 391.5,279.12 404.25,279.35 417,279.52 429.75,279.64 442.5,279.74 455.25,279.81 468,279.86 480.75,279.9 493.5,279.93 506.25,279.95 519,279.96 531.75,279.97 544.5,279.98 557.25,279.99 570,279.99" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="326" y="111" width="214" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<polyline points="330,120 354,120" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="362" y="120" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">27 probadas, ninguna mala</text>
+<rect x="326" y="137" width="262.72" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<polyline points="330,146 354,146" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="362" y="146" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">50 probadas, una mala como mucho</text>
+</svg>

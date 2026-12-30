@@ -129,7 +129,7 @@
                 {"book": "calculus"},
                 {"book": "linear-algebra"},
                 {"book": "differential-equations"},
-                {"planned": "Probabilidad y procesos aleatorios", "summary": "Probabilidad, estadística, ruido, procesos aleatorios, Monte Carlo y el filtro de Kalman, con todo simulado."},
+                {"book": "probability"},
                 {"book": "electromagnetism"}
               ]
             }

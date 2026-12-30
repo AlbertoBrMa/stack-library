@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 130" width="620" height="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="77,65 120,43 155.88,61.36" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="163,65 152.94,64.91 157.04,56.89" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="113.28" y="34" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="120" y="43" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">λ</text>
+<polyline points="163,65 120,87 84.12,68.64" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="77,65 87.06,65.09 82.96,73.11" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<rect x="113.28" y="78" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="120" y="87" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">μ</text>
+<polyline points="197,65 240,43 275.88,61.36" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="283,65 272.94,64.91 277.04,56.89" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="233.28" y="34" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="240" y="43" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">λ</text>
+<polyline points="283,65 240,87 204.12,68.64" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="197,65 207.06,65.09 202.96,73.11" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<rect x="233.28" y="78" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="240" y="87" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">μ</text>
+<polyline points="317,65 360,43 395.88,61.36" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="403,65 392.94,64.91 397.04,56.89" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="353.28" y="34" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="360" y="43" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">λ</text>
+<polyline points="403,65 360,87 324.12,68.64" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="317,65 327.06,65.09 322.96,73.11" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<rect x="353.28" y="78" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="360" y="87" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">μ</text>
+<polyline points="437,65 480,43 515.88,61.36" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="523,65 512.94,64.91 517.04,56.89" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<rect x="473.28" y="34" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="480" y="43" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--blue, #2b5b84)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">λ</text>
+<polyline points="523,65 480,87 444.12,68.64" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="437,65 447.06,65.09 442.96,73.11" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<rect x="473.28" y="78" width="13.44" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="480" y="87" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--yel, #b8890b)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">μ</text>
+<circle cx="60" cy="65" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="60" y="65" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0</text>
+<circle cx="180" cy="65" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="180" y="65" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1</text>
+<circle cx="300" cy="65" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="65" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">2</text>
+<circle cx="420" cy="65" r="17" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="420" y="65" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">3</text>
+<circle cx="540" cy="65" r="17" fill="var(--bg, #faf8f4)" stroke="var(--mute, #5b626c)" stroke-width="1.5"/>
+<text x="540" y="65" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">…</text>
+</svg>
