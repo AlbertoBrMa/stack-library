@@ -90,6 +90,8 @@ test("marcar como leído actualiza el contador y Continuar", async ({ page, erro
   expect(errors).toEqual([]);
 });
 
+const MS_PER_VISIT = 500;
+
 test("ninguna página de ningún libro desborda en horizontal", async ({ page, errors }) => {
   test.setTimeout(120_000);
   await page.goto("/");
@@ -100,6 +102,8 @@ test("ninguna página de ningún libro desborda en horizontal", async ({ page, e
     hrefs.push(...(await page.locator(".toc-link").evaluateAll((links) => links.map((a) => (a as HTMLAnchorElement).href))));
   }
   expect(books.length).toBeGreaterThanOrEqual(2);
+  // El recorrido crece con la biblioteca: medio segundo por visita (claro y oscuro) basta de sobra.
+  test.setTimeout(60_000 + hrefs.length * 2 * MS_PER_VISIT);
   for (const href of hrefs) {
     for (const scheme of ["light", "dark"] as const) {
       await page.emulateMedia({ colorScheme: scheme });
