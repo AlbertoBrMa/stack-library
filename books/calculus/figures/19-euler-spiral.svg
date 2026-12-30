@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 500" width="540" height="500" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="68.8,245 495.2,245" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="503.2,245 494.2,249.5 494.2,240.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,456.2 280,29.8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,21.8 284.5,30.8 275.5,30.8" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="88,241 88,249" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88" y="259" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−4</text>
+<polyline points="136,241 136,249" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="136" y="259" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−3</text>
+<polyline points="184,241 184,249" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="184" y="259" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−2</text>
+<polyline points="232,241 232,249" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="259" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<polyline points="328,241 328,249" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="328" y="259" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="376,241 376,249" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="376" y="259" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2</text>
+<polyline points="424,241 424,249" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="424" y="259" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">3</text>
+<polyline points="472,241 472,249" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="472" y="259" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">4</text>
+<polyline points="276,437 284,437" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273" y="437" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−4</text>
+<polyline points="276,389 284,389" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273" y="389" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−3</text>
+<polyline points="276,341 284,341" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273" y="341" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−2</text>
+<polyline points="276,293 284,293" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273" y="293" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">−1</text>
+<polyline points="276,197 284,197" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273" y="197" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="276,149 284,149" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273" y="149" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2</text>
+<polyline points="276,101 284,101" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273" y="101" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">3</text>
+<polyline points="276,53 284,53" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273" y="53" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">4</text>
+<text x="507.2" y="245" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">Re</text>
+<text x="288" y="21.8" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">Im</text>
+<polyline points="328,245 327.97,243.32 327.88,241.65 327.74,239.98 327.53,238.32 327.27,236.66 326.95,235.02 326.57,233.39 326.14,231.77 325.65,230.17 325.11,228.58 324.5,227.02 323.85,225.48 323.14,223.96 322.38,222.47 321.57,221 320.71,219.56 319.79,218.16 318.83,216.79 317.82,215.45 316.77,214.15 315.67,212.88 314.53,211.66 313.34,210.47 312.12,209.33 310.85,208.23 309.55,207.18 308.21,206.17 306.84,205.21 305.44,204.29 304,203.43 302.53,202.62 301.04,201.86 299.52,201.15 297.98,200.5 296.42,199.89 294.83,199.35 293.23,198.86 291.61,198.43 289.98,198.05 288.34,197.73 286.68,197.47 285.02,197.26 283.35,197.12 281.68,197.03 280,197 278.32,197.03 276.65,197.12 274.98,197.26 273.32,197.47 271.66,197.73 270.02,198.05 268.39,198.43 266.77,198.86 265.17,199.35 263.58,199.89 262.02,200.5 260.48,201.15 258.96,201.86 257.47,202.62 256,203.43 254.56,204.29 253.16,205.21 251.79,206.17 250.45,207.18 249.15,208.23 247.88,209.33 246.66,210.47 245.47,211.66 244.33,212.88 243.23,214.15 242.18,215.45 241.17,216.79 240.21,218.16 239.29,219.56 238.43,221 237.62,222.47 236.86,223.96 236.15,225.48 235.5,227.02 234.89,228.58 234.35,230.17 233.86,231.77 233.43,233.39 233.05,235.02 232.73,236.66 232.47,238.32 232.26,239.98 232.12,241.65 232.03,243.32 232,245 232.03,246.68 232.12,248.35 232.26,250.02 232.47,251.68 232.73,253.34 233.05,254.98 233.43,256.61 233.86,258.23 234.35,259.83 234.89,261.42 235.5,262.98 236.15,264.52 236.86,266.04 237.62,267.53 238.43,269 239.29,270.44 240.21,271.84 241.17,273.21 242.18,274.55 243.23,275.85 244.33,277.12 245.47,278.34 246.66,279.53 247.88,280.67 249.15,281.77 250.45,282.82 251.79,283.83 253.16,284.79 254.56,285.71 256,286.57 257.47,287.38 258.96,288.14 260.48,288.85 262.02,289.5 263.58,290.11 265.17,290.65 266.77,291.14 268.39,291.57 270.02,291.95 271.66,292.27 273.32,292.53 274.98,292.74 276.65,292.88 278.32,292.97 280,293 281.68,292.97 283.35,292.88 285.02,292.74 286.68,292.53 288.34,292.27 289.98,291.95 291.61,291.57 293.23,291.14 294.83,290.65 296.42,290.11 297.98,289.5 299.52,288.85 301.04,288.14 302.53,287.38 304,286.57 305.44,285.71 306.84,284.79 308.21,283.83 309.55,282.82 310.85,281.77 312.12,280.67 313.34,279.53 314.53,278.34 315.67,277.12 316.77,275.85 317.82,274.55 318.83,273.21 319.79,271.84 320.71,270.44 321.57,269 322.38,267.53 323.14,266.04 323.85,264.52 324.5,262.98 325.11,261.42 325.65,259.83 326.14,258.23 326.57,256.61 326.95,254.98 327.27,253.34 327.53,251.68 327.74,250.02 327.88,248.35 327.97,246.68 328,245" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="328,245 328,94.2 91.13,94.2 91.13,342.25 285.95,342.25 285.95,219.85 221.86,219.85 221.86,248.61 233.15,248.61 233.15,244.67 231.91,244.67 231.91,245.02 232,245.02" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="328" cy="245" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="328" cy="94.2" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="91.13" cy="94.2" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="91.13" cy="342.25" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285.95" cy="342.25" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="285.95" cy="219.85" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="221.86" cy="219.85" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="221.86" cy="248.61" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="233.15" cy="248.61" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="233.15" cy="244.67" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="231.91" cy="244.67" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="231.91" cy="245.02" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<circle cx="232" cy="245.02" r="3.5" fill="var(--blue, #2b5b84)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="334" y="235" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">S₀</text>
+<text x="334" y="84.2" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">S₁</text>
+<text x="97.13" y="84.2" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">S₂</text>
+<text x="97.13" y="356.25" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">S₃</text>
+<text x="291.95" y="356.25" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">S₄</text>
+<text x="291.95" y="209.85" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">S₅</text>
+<circle cx="232" cy="245" r="3.5" fill="var(--bg, #faf8f4)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+</svg>

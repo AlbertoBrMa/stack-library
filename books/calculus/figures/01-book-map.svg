@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 412" width="560" height="412" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="170" y="10" width="220" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="280" y="33" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">I. Funciones y límites</text>
+<text x="280" y="50" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulos 1–4</text>
+<rect x="20" y="120" width="220" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="130" y="143" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">II. Derivadas</text>
+<text x="130" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">5–9: cuánto cambia</text>
+<rect x="320" y="120" width="220" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="430" y="143" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">III. Integrales</text>
+<text x="430" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">10–16: cuánto se acumula</text>
+<rect x="170" y="230" width="220" height="62" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="280" y="253" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">IV. Series y complejos</text>
+<text x="280" y="270" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulos 17–20</text>
+<rect x="170" y="340" width="220" height="62" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="280" y="363" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">V. Varias variables</text>
+<text x="280" y="380" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">capítulos 21–26</text>
+<polyline points="280,72 137.62,117.56" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="130,120 137.2,112.97 139.94,121.54" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="130,182 272.38,227.56" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,230 270.06,231.54 272.8,222.97" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,72 422.38,117.56" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="430,120 420.06,121.54 422.8,112.97" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="430,182 287.62,227.56" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,230 287.2,222.97 289.94,231.54" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polygon points="240,151 249,146.5 249,155.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="248,151 312,151" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="320,151 311,155.5 311,146.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="280" y="139" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">cap. 11</text>
+<polyline points="280,292 280,332" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280,340 275.5,331 284.5,331" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

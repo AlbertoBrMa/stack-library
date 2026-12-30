@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="70" y="70" width="330" height="190" rx="0" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="235" y="165" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">f·g (el área de antes)</text>
+<rect x="400" y="70" width="70" height="190" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="435" y="165" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">g·Δf</text>
+<rect x="70" y="24" width="330" height="46" rx="0" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="235" y="47" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">f·Δg</text>
+<rect x="400" y="24" width="70" height="46" rx="0" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="435" y="47" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Δf·Δg</text>
+<text x="235" y="280" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">f</text>
+<text x="435" y="280" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Δf</text>
+<text x="54" y="165" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">g</text>
+<text x="54" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Δg</text>
+<text x="270" y="306" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Δ(f·g) = g·Δf + f·Δg + Δf·Δg</text>
+</svg>

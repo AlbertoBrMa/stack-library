@@ -126,6 +126,10 @@
           "series": [
             {
               "books": [
+                {"book": "calculus"},
+                {"planned": "Álgebra lineal", "summary": "Vectores, matrices, sistemas, autovalores y la SVD, programados a la vista y aplicados al análisis de circuitos, PageRank y la compresión de imágenes."},
+                {"planned": "Ecuaciones diferenciales", "summary": "De los circuitos RC y RLC al espacio de estados, los métodos numéricos, las ecuaciones rígidas, el caos y la ecuación del calor."},
+                {"planned": "Probabilidad y procesos aleatorios", "summary": "Probabilidad, estadística, ruido, procesos aleatorios, Monte Carlo y el filtro de Kalman, con todo simulado."},
                 {"book": "electromagnetism"}
               ]
             }

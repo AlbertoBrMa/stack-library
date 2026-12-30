@@ -1,0 +1,15 @@
+{
+  "title": "Cálculo",
+  "subtitle": "Derivadas, integrales, series y varias variables explicadas desde cero, con cada idea calculada con números antes que escrita con símbolos, y conectada con los circuitos, las señales y el software que ya conoces.",
+  "topic": "cálculo de una y varias variables desde cero para ingenieros (funciones, límites, derivadas, integrales, métodos numéricos, series de Taylor, números complejos, derivadas parciales, gradiente, integrales múltiples y cálculo vectorial)",
+  "note": "Primer libro de matemáticas de las bases del ala de electrónica: no da nada por sabido más allá de la ESO y se puede leer antes que Electromagnetismo y ondas. Cada método se programa a la vista y se comprueba en Python (CPython 3.14 y 3.15, solo con la biblioteca estándar).",
+  "color": "#2563eb",
+  "order": 23,
+  "parts": [
+    {"name": "Funciones y límites", "chapters": [1, 2, 3, 4]},
+    {"name": "Derivadas", "chapters": [5, 6, 7, 8, 9]},
+    {"name": "Integrales", "chapters": [10, 11, 12, 13, 14, 15, 16]},
+    {"name": "Series y complejos", "chapters": [17, 18, 19, 20]},
+    {"name": "Varias variables", "chapters": [21, 22, 23, 24, 25, 26]}
+  ]
+}

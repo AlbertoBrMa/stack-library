@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" width="480" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="54.8,330 399.2,330" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="407.2,330 398.2,334.5 398.2,325.5" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="110,385.2 110,40.8" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="110,32.8 114.5,41.8 105.5,41.8" fill="var(--mute, #5b626c)" stroke="none" stroke-linejoin="round"/>
+<polyline points="202,326 202,334" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="202" y="344" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="294,326 294,334" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="294" y="344" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2</text>
+<polyline points="386,326 386,334" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="386" y="344" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">3</text>
+<polyline points="106,238 114,238" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="103" y="238" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="106,146 114,146" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="103" y="146" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">2</text>
+<polyline points="106,54 114,54" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="103" y="54" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">3</text>
+<text x="411.2" y="330" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">Re</text>
+<text x="118" y="32.8" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)" font-style="italic">Im</text>
+<polyline points="174.4,330 174.37,327.99 174.27,325.98 174.12,323.98 173.9,321.98 173.62,319.99 173.27,318 172.87,316.04 172.4,314.08 171.87,312.14 171.29,310.22 170.64,308.31 169.93,306.43 169.17,304.57 168.34,302.73 167.46,300.93 166.53,299.15 165.54,297.4 164.49,295.68 163.39,293.99 162.24,292.34 161.04,290.73 159.79,289.16 158.49,287.62 157.15,286.13 155.75,284.68 154.32,283.27 152.84,281.91 151.31,280.6 149.75,279.33 148.15,278.12 146.51,276.95 144.84,275.84 143.13,274.77 141.39,273.77 139.62,272.81 137.82,271.92 135.99,271.08 134.14,270.29 132.26,269.57 130.37,268.9" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="110,330 286.84,241.58" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="294,238 287.96,246.05 283.94,238" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="110,330 196.34,243.66" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="202,238 198.82,247.55 192.45,241.18" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="110,330 199.47,61.59" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="202,54 203.42,63.96 194.88,61.12" fill="var(--yel, #b8890b)" stroke="none" stroke-linejoin="round"/>
+<text x="302" y="234" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">z = 2 + i</text>
+<text x="302" y="250" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--ink, #1c1f24)">|z| ≈ 2,24; 26,6°</text>
+<text x="210" y="214" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">w = 1 + i</text>
+<text x="210" y="230" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">|w| ≈ 1,41; 45°</text>
+<text x="210" y="50" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">z·w = 1 + 3i</text>
+<text x="210" y="66" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">|z·w| ≈ 3,16 = 2,24·1,41</text>
+<text x="180.73" y="317.86" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">71,6° = 26,6° + 45°</text>
+</svg>
