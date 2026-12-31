@@ -126,6 +126,10 @@ for n in (1, 2, 3, 4, 5):
 
 De ahí las dos reglas que oirás siempre: **en un τ, el condensador hace el 63 % del camino**; **en 5τ, se considera cargado** (99,3 %). En la descarga, en un τ queda el 37 %.
 
+Cambia R y C en el visor y mira cómo se mueven τ y la curva: ¿qué pasa con la curva si doblas R, y qué si doblas C?
+
+<div class="visor" data-visor="rc"></div>
+
 Compruébalo en ngspice. La fuente `PULSE(0 5 0 1n 1n 1 2)` es un escalón: pasa de 0 a 5 V en t = 0 con una subida de 1 ns y se queda arriba 1 s. `meas … when v(2)=3.161 rise=1` mide cuándo la tensión cruza ese valor subiendo por primera vez:
 
 ```spice
