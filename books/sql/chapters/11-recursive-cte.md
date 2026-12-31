@@ -2,7 +2,7 @@
 
 Hay preguntas que SQL no sabe responder con una sola consulta de tablas fijas: ¿quién depende de quién en todo el organigrama?, ¿qué piezas entran en un producto, aunque estén anidadas cinco niveles?, ¿a qué nodos se llega desde este otro en un grafo? La respuesta siempre tiene la misma forma: empezar por una fila y, a partir de ella, añadir filas que cuelgan de las anteriores, hasta que no quede ninguna que añadir. Eso es una **CTE recursiva**, y es la única manera que tiene SQL estándar de expresar un bucle sin salir del lenguaje.
 
-En este capítulo vas a escribir CTE recursivas desde su definición, a leer su bucle paso a paso, a usarlas para recorrer jerarquías y grafos, a evitar que den vueltas para siempre (con `UNION`, con una columna de ruta y con la cláusula `CYCLE`) y a saber cuándo es mejor no usarlas. Las consultas se comprueban sobre un organigrama pequeño y un grafo de cuatro nodos, con datos escritos a mano para que cada resultado se pueda predecir antes de ejecutarlo.
+En este capítulo leerás el bucle de una CTE recursiva paso a paso, la usarás para recorrer jerarquías y grafos, la harás terminar en los ciclos (con `UNION`, con una ruta o con `CYCLE`) y verás cuándo es mejor no usarla. Los datos son pequeños y escritos a mano, para que cada resultado se pueda predecir antes de ejecutarlo.
 
 ## Una CTE es un nombre para una consulta
 
@@ -31,7 +31,7 @@ SELECT nombre FROM directos ORDER BY nombre;
 -- => Luis
 ```
 
-Una CTE no recursiva es solo una forma de escribir: desde PostgreSQL 12, si se usa una sola vez y no tiene efectos secundarios, el planificador la integra en la consulta principal, igual que una subconsulta. Con `MATERIALIZED` se le pide que calcule su resultado una sola vez y lo guarde, y con `NOT MATERIALIZED` que la integre aunque se use varias veces. Eso afecta al rendimiento, no al resultado, y es material del libro *Bases de datos relacionales por dentro*. Aquí lo que importa es el resultado.
+Una CTE no recursiva es solo una forma de escribir: desde PostgreSQL 12 el planificador suele integrarla en la consulta principal, igual que una subconsulta. `MATERIALIZED` y `NOT MATERIALIZED` cambian cómo se ejecuta, no el resultado, y ese tema está en *Bases de datos relacionales por dentro*.
 
 Una CTE es **recursiva** cuando se refiere a sí misma. Esa es la única diferencia sintáctica: la palabra `RECURSIVE` después de `WITH` y una consulta en dos partes unidas por `UNION` o `UNION ALL`.
 
@@ -57,7 +57,7 @@ SELECT n FROM numeros ORDER BY n;
 -- => 5
 ```
 
-Así se ejecuta, en orden. PostgreSQL mantiene una **tabla de trabajo** con las filas que se acaban de producir:
+Así se ejecuta. PostgreSQL mantiene una **tabla de trabajo** con las filas que se acaban de producir:
 
 1. Ejecuta el término no recursivo y guarda sus filas en la tabla de trabajo y en el resultado.
 2. Mientras la tabla de trabajo no esté vacía, ejecuta el término recursivo tomando como entrada *solo* las filas de la tabla de trabajo (no todas las acumuladas).
@@ -66,7 +66,7 @@ Así se ejecuta, en orden. PostgreSQL mantiene una **tabla de trabajo** con las 
 
 En el ejemplo, la vuelta 1 produce el 2 a partir del 1; la 2, el 3 a partir del 2; y así hasta el 5, donde `WHERE n < 5` no deja pasar ninguna fila y la tabla de trabajo se vacía. Esa última condición es la que **garantiza el final**. Si la quitas, el bucle no termina nunca: PostgreSQL seguirá generando números hasta que alguien cancele la consulta.
 
-Fíjate en la última consecuencia del mecanismo: el término recursivo ve solo la vuelta anterior. Por eso una fila no puede "ver" a las que se generaron dos vueltas antes, y por eso el orden de las filas del resultado no está garantizado sin `ORDER BY`.
+El término recursivo ve solo la vuelta anterior, y el orden de las filas del resultado no está garantizado sin `ORDER BY`.
 
 ## Recorrer un organigrama
 
@@ -98,11 +98,11 @@ Tres detalles que vale la pena copiar:
 - La semilla fija el **tipo** de cada columna, y el término recursivo tiene que producir ese mismo tipo. Por eso `nombre::text` va en la semilla: así `ruta` es `text` desde el principio, y no depende de lo que el término recursivo devuelva en la primera vuelta.
 - La ruta se construye concatenando. Es lo que después permitirá detectar ciclos, porque si conoces el camino que ya has recorrido, sabes si estás volviendo a un nodo visitado.
 
-Si cambias `UNION ALL` por `UNION` en ese ejemplo, el resultado es el mismo, porque ninguna fila se repite. La diferencia aparece cuando puede haber filas repetidas, y ahí está el tema siguiente.
+Con `UNION` en lugar de `UNION ALL` el resultado sería el mismo aquí, porque ninguna fila se repite. La diferencia aparece cuando sí hay repeticiones.
 
 ## UNION y UNION ALL en la recursión
 
-En una CTE recursiva, `UNION` hace algo que `UNION ALL` no hace: descarta las filas que ya están en el resultado. La documentación lo dice de forma precisa: con `UNION` se descartan las filas del término recursivo que **duplican cualquier fila de resultado anterior**, no solo las repetidas de la misma vuelta. Eso convierte a `UNION` en un freno: si una vuelta vuelve a producir una fila que ya existe, esa fila no entra y, si no entra ninguna, el bucle termina.
+En una CTE recursiva, `UNION` descarta las filas del término recursivo que **duplican cualquier fila de resultado anterior**, no solo las de la misma vuelta. Así actúa como freno: si una vuelta no produce filas nuevas, el bucle termina.
 
 Un grafo con un ciclo lo muestra. Tenemos cuatro nodos y las aristas `A → B`, `B → C`, `C → A` y `C → D`:
 
@@ -129,7 +129,7 @@ SELECT nodo FROM alcance ORDER BY nodo;
 -- => D
 ```
 
-Desde `A` se llega a `B`, luego a `C`, luego de nuevo a `A`. Ese `A` ya está en el resultado, así que `UNION` lo descarta y la recursión termina. Con `UNION ALL` la misma consulta no termina: cada vuelta vuelve a producir `A`, `B`, `C` y `D`, y la tabla de trabajo nunca se vacía. Puedes comprobarlo cambiando la palabra clave y cancelando la consulta; no lo dejamos así en el libro porque el comprobador, con su límite de 30 segundos, daría error.
+Desde `A` se llega a `B`, luego a `C`, luego de nuevo a `A`. Ese `A` ya está en el resultado, así que `UNION` lo descarta y la recursión termina. Con `UNION ALL` la misma consulta no termina: cada vuelta vuelve a producir `A`, `B`, `C` y `D`, y la tabla de trabajo nunca se vacía. Puedes comprobarlo cambiando la palabra clave y cancelando la consulta; en el libro no lo dejamos así porque el comprobador daría error por tiempo.
 
 Hay una trampa que conviene conocer. `UNION` solo corta el ciclo si la fila entera se repite. En cuanto añades una columna que cambia en cada vuelta, como la profundidad o la ruta, las filas ya no son iguales y `UNION` deja de servir de freno:
 
@@ -156,7 +156,7 @@ SELECT nivel, count(*) AS filas FROM alcance GROUP BY nivel ORDER BY nivel;
 -- => 10 | 1
 ```
 
-Aquí el `WHERE a.nivel < 10` es lo que frena el bucle, porque `UNION` ya no puede hacerlo: como `nivel` cambia en cada vuelta, cada fila es distinta de la anterior y nada se descarta. Sin ese límite, el ciclo daría vueltas para siempre. La salida muestra el patrón: en los niveles 3, 6 y 9 aparecen dos filas, `A` (que cierra el ciclo `A → B → C → A`) y `D` (que cuelga de `C`), y el ciclo se repite cada tres niveles. `UNION` sigue evitando que una misma pareja nodo-nivel aparezca dos veces, pero no puede cortar el crecimiento por sí solo.
+Aquí es el `WHERE a.nivel < 10` el que frena el bucle: como `nivel` cambia en cada vuelta, `UNION` ya no descarta nada que cierre el ciclo. La salida muestra el patrón: en los niveles 3, 6 y 9 aparecen dos filas (`A`, que cierra `A → B → C → A`, y `D`), y se repite cada tres niveles.
 
 La regla práctica es esta: **en un grafo, no confíes en `UNION` solo y no uses `UNION ALL` sin una forma de cortar el ciclo.**
 
@@ -180,9 +180,9 @@ SELECT nodo, array_to_string(ruta, ' > ') FROM alcance ORDER BY nodo;
 -- => D | A > B > C > D
 ```
 
-Ahora `UNION ALL` sirve, porque la condición `WHERE NOT (e.destino = ANY (a.ruta))` impide que la recursión entre en un nodo que ya está en el camino. Las filas de `A` que vuelven por `C` no se generan. El resultado tiene una fila por nodo y, además, el camino por el que se llega a cada uno, que es información útil por sí misma (por ejemplo, para explicar por qué un permiso llega a un recurso).
+Ahora `UNION ALL` sirve, porque `WHERE NOT (e.destino = ANY (a.ruta))` impide entrar en un nodo que ya está en el camino. Además del resultado, obtienes el camino hasta cada nodo, que a veces es lo que se busca (por qué llega un permiso a un recurso, por ejemplo).
 
-Este patrón tiene un coste: la ruta crece con cada vuelta y ocupa memoria. Para grafos pequeños no importa; para un grafo grande, conviene reconsiderar el diseño.
+La ruta crece con cada vuelta y ocupa memoria: para grafos pequeños no importa, para uno grande conviene revisar el diseño.
 
 ## La cláusula CYCLE
 
@@ -205,13 +205,13 @@ SELECT nodo, es_ciclo FROM alcance ORDER BY nodo, es_ciclo;
 -- => D | f
 ```
 
-PostgreSQL añade la columna `ruta` (que no hemos seleccionado aquí) y, cuando una fila repite un nodo ya presente en su camino, la devuelve marcada con `es_ciclo = t` y no la amplía. Por eso aparece `A` dos veces: una vez como punto de partida (`f`) y otra al cerrar el ciclo (`t`). Si no quieres las filas del ciclo, filtra con `WHERE NOT es_ciclo` fuera de la CTE. La cláusula es, en esencia, la versión declarativa de la condición con `ANY` de la sección anterior.
+PostgreSQL añade la columna `ruta` (aquí no la seleccionamos) y, cuando una fila repite un nodo de su camino, la devuelve con `es_ciclo = t` sin ampliarla. Por eso aparece `A` dos veces: como punto de partida (`f`) y al cerrar el ciclo (`t`). Para quitar esas filas, filtra con `WHERE NOT es_ciclo` fuera de la CTE.
 
-Con la misma sintaxis hay una cláusula `SEARCH`, que controla el orden en que se devuelven las filas: `SEARCH DEPTH FIRST BY nodo SET orden` produce un orden de recorrido en profundidad, útil para imprimir un árbol con sangría sin depender de `ORDER BY` por nivel. Como con cualquier orden, hay que pedirlo explícitamente en la consulta exterior (`ORDER BY orden`).
+La cláusula `SEARCH` controla el orden de recorrido: `SEARCH DEPTH FIRST BY nodo SET orden` sirve para imprimir un árbol en profundidad. Como cualquier orden, hay que pedirlo con `ORDER BY orden` en la consulta exterior.
 
 ## Cuándo no usar una CTE recursiva
 
-Una CTE recursiva es la herramienta adecuada cuando el número de niveles **no se conoce de antemano**. Si sabes que una jerarquía tiene siempre tres niveles, dos joins son más claros y el planificador los trata mejor. Y si el recorrido crece sin control, por ejemplo sobre un grafo social con millones de aristas, la consulta puede tardar mucho o consumir mucha memoria; en ese caso, o bien se materializan los caminos en una tabla con un proceso aparte, o bien se usa la extensión de grafos de la base que corresponda. La decisión no es de sintaxis, es de volumen y de frecuencia.
+Una CTE recursiva es la herramienta adecuada cuando el número de niveles **no se conoce de antemano**. Si una jerarquía tiene siempre tres niveles, dos joins son más claros. Y si el recorrido crece sin control (un grafo social con millones de aristas, por ejemplo), conviene materializar los caminos fuera de la consulta. La decisión depende del volumen, no de la sintaxis.
 
 ## Resumen
 
@@ -220,7 +220,6 @@ Una CTE recursiva es la herramienta adecuada cuando el número de niveles **no s
 - Siempre hay que tener una condición que haga que la recursión se detenga (un límite de nivel, la ausencia de hijos, un nodo ya visitado).
 - En grafos con ciclos, `UNION` corta la recursión solo si la fila entera se repite. Si la fila cambia en cada vuelta, necesitas una ruta (`ARRAY`) con `NOT ... = ANY(...)` o la cláusula `CYCLE` (PostgreSQL 14 y posteriores).
 - La cláusula `SEARCH` (también desde la 14) controla el orden de las filas devueltas; sin `ORDER BY`, ese orden no está garantizado.
-- Usa `numeric` para importes que se calculan en cada vuelta; `float` acumula errores de redondeo.
 - No escribas la recursión para lo que es una agregación ni la dejes sin límite cuando el volumen puede crecer.
 
 ## Ejercicios
