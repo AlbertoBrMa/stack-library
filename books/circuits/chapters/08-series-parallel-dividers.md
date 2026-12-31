@@ -88,6 +88,10 @@ Por las dos pasa la misma corriente, I = V / (R1 + R2), y la tensión de salida 
 
 La tensión se reparte **en proporción a las resistencias**: la resistencia mayor se queda con la mayor parte. Con R1 = R2, la mitad; con R2 = 2·R1, dos tercios. Solo importa la **relación** entre las dos, no su valor absoluto: 1 kΩ y 1 kΩ dan lo mismo que 1 MΩ y 1 MΩ… mientras no conectes nada a la salida.
 
+Prueba el visor: mueve R1 y R2 y mira cómo se reparte la tensión; luego conecta una carga y mira cuánto baja la salida.
+
+<div class="visor" data-visor="divisor"></div>
+
 ## El efecto de carga: un divisor no es una fuente
 
 Aquí está la trampa. El divisor da V · R2/(R1 + R2) **sin nada conectado**. En cuanto conectas una carga a la salida (un LED, la entrada de otro circuito, un voltímetro), esa carga queda **en paralelo con R2**, la resistencia de abajo baja y la salida cae. Es el efecto de carga del voltímetro del capítulo 5, pero ahora con cargas que no son despreciables:

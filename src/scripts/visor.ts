@@ -5,58 +5,21 @@ import {
   formatFarads,
   formatOhms,
   formatTime,
-  logSlider,
-  quantize,
   rcSeries,
   rcVoltage,
   type RcMode,
   SETTLE_TAU,
   timeConstant,
 } from "../lib/visor-rc";
-
-const SVG_NS = "http://www.w3.org/2000/svg";
+import { buildBode } from "./visor-bode";
+import { buildDivisor } from "./visor-divisor";
 import { drawAxes, PLOT, plotScale } from "./visor-plot";
+import { el, type Exp, field, slider, sliderValue, svgEl } from "./visor-dom";
 
-const RANGE_STEPS = 1000;
 // Exponentes en base 10: de 1 kΩ (10^3) a 1 MΩ (10^6); de 1 µF (10^-6) a 1 mF (10^-3).
-const R_EXP: [number, number] = [3, 6];
-const C_EXP: [number, number] = [-6, -3];
+const R_EXP: Exp = [3, 6];
+const C_EXP: Exp = [-6, -3];
 const START = { ohms: 1e3, farads: 1e-6 };
-
-function el<K extends keyof HTMLElementTagNameMap>(tag: K, className?: string, text?: string): HTMLElementTagNameMap[K] {
-  const node = document.createElement(tag);
-  if (className !== undefined) {
-    node.className = className;
-  }
-  if (text !== undefined) {
-    node.textContent = text;
-  }
-  return node;
-}
-
-function svgEl(tag: string, attrs: Record<string, string | number>): SVGElement {
-  const node = document.createElementNS(SVG_NS, tag);
-  for (const [name, value] of Object.entries(attrs)) {
-    node.setAttribute(name, String(value));
-  }
-  return node;
-}
-
-function positionOf(value: number, exp: [number, number]): number {
-  return Math.round(((Math.log10(value) - exp[0]) / (exp[1] - exp[0])) * RANGE_STEPS);
-}
-
-function slider(label: string, value: number, exp: [number, number]): HTMLInputElement {
-  const input = el("input");
-  input.type = "range";
-  input.min = "0";
-  input.max = String(RANGE_STEPS);
-  // Paso de 10: con las flechas del teclado, cada pulsación mueve el valor un 1 % de la década.
-  input.step = "10";
-  input.value = String(positionOf(value, exp));
-  input.setAttribute("aria-label", label);
-  return input;
-}
 
 interface Refs {
   rSlider: HTMLInputElement;
@@ -72,12 +35,6 @@ interface Refs {
   readTau: HTMLElement;
   readAtTau: HTMLElement;
   readSettle: HTMLElement;
-}
-
-function field(text: string, input: HTMLInputElement, output: HTMLOutputElement): HTMLElement {
-  const wrap = el("label", "visor-field");
-  wrap.append(el("span", "visor-field-name", text), input, output);
-  return wrap;
 }
 
 function buildControls(refs: Pick<Refs, "rSlider" | "cSlider" | "rOut" | "cOut">): HTMLElement {
@@ -134,12 +91,8 @@ function createRefs(): Refs {
   };
 }
 
-// Los valores de los deslizadores se cuantizan: lo que se muestra es lo que se calcula.
 function valuesOf(refs: Pick<Refs, "rSlider" | "cSlider">): { ohms: number; farads: number } {
-  return {
-    ohms: quantize(logSlider(Number(refs.rSlider.value) / RANGE_STEPS, R_EXP[0], R_EXP[1])),
-    farads: quantize(logSlider(Number(refs.cSlider.value) / RANGE_STEPS, C_EXP[0], C_EXP[1])),
-  };
+  return { ohms: sliderValue(refs.rSlider, R_EXP), farads: sliderValue(refs.cSlider, C_EXP) };
 }
 
 function decimal(value: number): string {
@@ -205,8 +158,11 @@ function buildRc(root: HTMLElement): void {
   update();
 }
 
+// Cada visor es un constructor: el nombre es el valor de data-visor en el Markdown del capítulo.
 const BUILDERS: Record<string, (root: HTMLElement) => void> = {
   rc: buildRc,
+  divisor: buildDivisor,
+  "bode-rc": buildBode,
 };
 
 export function initVisors(): void {

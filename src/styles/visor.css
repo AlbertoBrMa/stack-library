@@ -99,6 +99,44 @@
   font: 600 16px var(--font-sans);
 }
 
+.visor-grid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.visor-curve-phase {
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-dasharray: 6 3;
+  stroke-linejoin: round;
+}
+
+.visor-track {
+  fill: var(--bg);
+  stroke: var(--line);
+}
+
+.visor-bar-fill {
+  fill: var(--blue);
+}
+
+.visor-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  color: var(--mute);
+  cursor: pointer;
+}
+
+.visor-check input {
+  accent-color: var(--blue);
+}
+
+.visor-field input:disabled {
+  opacity: 0.4;
+}
+
 .visor-readout {
   display: grid;
   grid-template-columns: auto 1fr;

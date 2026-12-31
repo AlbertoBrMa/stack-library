@@ -1,15 +1,7 @@
 import { formatTime, VISOR_RC_T_MAX, VISOR_RC_T_MIN, VISOR_RC_VS } from "../lib/visor-rc";
-
-const SVG_NS = "http://www.w3.org/2000/svg";
+import { svgEl } from "./visor-dom";
 export const PLOT = { width: 600, height: 260, left: 52, right: 16, top: 16, bottom: 40 };
 
-function svgEl(tag: string, attrs: Record<string, string | number>): SVGElement {
-  const node = document.createElementNS(SVG_NS, tag);
-  for (const [name, value] of Object.entries(attrs)) {
-    node.setAttribute(name, String(value));
-  }
-  return node;
-}
 
 // Eje X logarítmico en tiempo (fijo) y Y lineal en tensión: al cambiar τ la curva se desplaza.
 export function plotScale(): { x: (t: number) => number; y: (v: number) => number } {

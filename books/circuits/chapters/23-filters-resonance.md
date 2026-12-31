@@ -58,6 +58,10 @@ print([round(db(paso_bajo(f)), 2) for f in (fc / 10, fc, 10 * fc, 100 * fc)])  #
 
 Las asíntotas del Bode son dos rectas: 0 dB hasta f_c y una caída de −20 dB/década desde ahí. La curva real se separa de ellas como mucho 3 dB, justo en el codo. La fase va de 0° a −90°, pasando por −45° en f_c.
 
+Mueve R y C en el visor: la frecuencia de corte se desplaza con ellas, y la curva se mueve sin cambiar de forma.
+
+<div class="visor" data-visor="bode-rc"></div>
+
 ngspice hace el barrido entero. En los capítulos 21 y 22 usaste `ac lin 1` para un solo punto; aquí `ac dec 100 10 1meg` pide 100 puntos por década entre 10 Hz y 1 MHz. `vdb()` es la ganancia en dB, `meas ac … when` busca la frecuencia en la que se cumple una condición y `meas ac … find … at=` lee un valor a una frecuencia:
 
 ```spice
