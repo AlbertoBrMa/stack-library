@@ -77,6 +77,8 @@ describe("visor RC: deslizadores, cuantización y formatos", () => {
   it("formatea capacidades intermedias", () => {
     expect(formatFarads(quantize(2.2e-3))).toBe("2,2 mF");
     expect(formatFarads(1e-6)).toBe("1 µF");
+    expect(formatFarads(100e-9)).toBe("100 nF");
+    expect(formatFarads(47e-9)).toBe("47 nF");
   });
 
   it("formatea tiempos con coma decimal y la unidad adecuada", () => {

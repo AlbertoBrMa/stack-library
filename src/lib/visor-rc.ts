@@ -83,7 +83,10 @@ export function formatFarads(farads: number): string {
   if (farads >= 1e-3) {
     return `${decimalText(farads / 1e-3)} mF`;
   }
-  return `${decimalText(farads / 1e-6)} µF`;
+  if (farads >= 1e-6) {
+    return `${decimalText(farads / 1e-6)} µF`;
+  }
+  return `${decimalText(farads / 1e-9)} nF`;
 }
 
 // Tiempo para llegar al 99 % del valor final: ln(100) τ ≈ 4,6 τ, igual en carga y en descarga.
