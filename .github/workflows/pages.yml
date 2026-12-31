@@ -28,7 +28,6 @@ jobs:
       - id: pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - run: pip install -r requirements-dev.txt
-      - run: python -m pytest
       # Los ejemplos del libro de bases de datos se ejecutan contra un PostgreSQL real.
       - name: Arrancar PostgreSQL para los ejemplos
         run: |
@@ -38,6 +37,11 @@ jobs:
           docker logs pg
           exit 1
       - run: python tools/check_examples.py python books/*/chapters/*.md
+        env:
+          LIBRO_PG_DSN: postgresql://postgres:libro@127.0.0.1:55433/libro
+      - run: python -m pytest
+      # Los bloques sql de «SQL a fondo» se ejecutan contra el mismo PostgreSQL 19.
+      - run: python tools/check_examples_sql.py books/sql/chapters/*.md
         env:
           LIBRO_PG_DSN: postgresql://postgres:libro@127.0.0.1:55433/libro
       # Los ejemplos de C se compilan y se ejecutan con GCC y con Clang.
