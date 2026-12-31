@@ -1,0 +1,15 @@
+{
+  "title": "SQL a fondo",
+  "subtitle": "El lenguaje de conjuntos: qué devuelve cada consulta, cómo se evalúa y por qué a veces no hace lo que parece.",
+  "topic": "SQL en PostgreSQL desde cero hasta consultas avanzadas (modelo relacional, orden lógico de SELECT, NULL y la lógica de tres valores, joins y semijoins, subconsultas y LATERAL, agregación y funciones de ventana, CTE recursivas, restricciones como diseño, jsonb, escrituras idiomáticas, transacciones desde SQL, vistas y funciones, y las trampas típicas)",
+  "note": "Libro de la parte de datos: enseña a escribir SQL; el plan de ejecución y el MVCC están en Bases de datos relacionales por dentro, y aquí se citan. Todos los bloques sql se ejecutan contra un PostgreSQL 19 real (con 18 comprobado también), cada capítulo en su propio esquema.",
+  "color": "#0e7490",
+  "order": 28,
+  "parts": [
+    {"name": "Pensar en conjuntos", "chapters": [1, 2, 3]},
+    {"name": "Joins, subconsultas y semijoins", "chapters": [4, 5, 6, 7]},
+    {"name": "Agregación y funciones de ventana", "chapters": [8, 9, 10]},
+    {"name": "Recursión, restricciones y escrituras", "chapters": [11, 12, 13, 14]},
+    {"name": "Escribir con seguridad", "chapters": [15, 16, 17, 18]}
+  ]
+}

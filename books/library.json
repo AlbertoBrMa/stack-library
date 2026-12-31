@@ -28,7 +28,7 @@
             {
               "books": [
                 {"book": "databases"},
-                {"planned": "SQL a fondo", "summary": "Joins, funciones de ventana, CTE y pensar en conjuntos."},
+                {"book": "sql"},
                 {"planned": "Redis y NoSQL", "summary": "Modelos de datos, cuándo sí y cuándo no."}
               ]
             }

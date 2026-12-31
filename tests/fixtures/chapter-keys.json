@@ -701,6 +701,26 @@
     "why-feedback",
     "z-transform"
   ],
+  "sql": [
+    "constraints-design",
+    "correlated-lateral",
+    "group-by-filter",
+    "idiomatic-writes",
+    "joins",
+    "jsonb",
+    "null-three-valued",
+    "project-billing",
+    "project-order-report",
+    "queries-that-lie",
+    "recursive-cte",
+    "relational-model",
+    "select-logical-order",
+    "semijoins-antijoins",
+    "transactions-sql",
+    "views-functions-triggers",
+    "window-functions",
+    "window-patterns"
+  ],
   "sqlalchemy-pydantic": [
     "advanced-queries",
     "alembic",
