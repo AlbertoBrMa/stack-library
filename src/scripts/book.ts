@@ -5,6 +5,7 @@ import { initDrawer } from "./drawer";
 import { initNotes } from "./notes";
 import { initProgress } from "./progress";
 import { initSearch } from "./search";
+import { initVisors } from "./visor";
 
 export function initBook(): void {
   const context = readBookContext();
@@ -17,4 +18,5 @@ export function initBook(): void {
   initAsk(context);
   initNotes(context);
   initCopyButtons();
+  initVisors();
 }

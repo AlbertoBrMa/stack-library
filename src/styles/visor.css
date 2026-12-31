@@ -1,0 +1,128 @@
+/* Visores interactivos de los capítulos (src/scripts/visor.ts). Solo variables de la página: modo claro y oscuro. */
+/* Sin JavaScript el bloque queda vacío: no se muestra como una tarjeta sin contenido. */
+.visor:empty {
+  display: none;
+}
+
+.visor {
+  margin: 1.5em 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  font: 0.92rem var(--font-sans);
+  color: var(--ink);
+}
+
+.visor-controls {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.visor-field {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.visor-field-name {
+  color: var(--mute);
+  font-weight: 600;
+}
+
+.visor-field output {
+  min-width: 6.5em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.visor-field input[type="range"] {
+  width: 100%;
+  accent-color: var(--blue);
+}
+
+.visor-modes {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.visor-mode {
+  padding: 4px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--mute);
+  font: 600 0.8rem var(--font-sans);
+  cursor: pointer;
+}
+
+.visor-mode[aria-pressed="true"] {
+  border-color: var(--blue);
+  color: var(--ink);
+  background: var(--blue-bg);
+}
+
+.visor-plot {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 8px 0;
+}
+
+.visor-axis {
+  stroke: var(--mute);
+  stroke-width: 1;
+}
+
+.visor-tick {
+  fill: var(--mute);
+  font: 16px var(--font-sans);
+}
+
+.visor-curve {
+  stroke: var(--blue);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.visor-marker {
+  stroke: var(--yel);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.visor-marker-label {
+  fill: var(--ink);
+  font: 600 16px var(--font-sans);
+}
+
+.visor-readout {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 16px;
+  margin: 8px 0 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.visor-readout dt {
+  color: var(--mute);
+}
+
+.visor-readout dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .visor-field {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .visor-field output {
+    text-align: left;
+  }
+}
