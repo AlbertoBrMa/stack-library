@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" width="440" height="200" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="150" y="60" width="140" height="80" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="220" y="92" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cuadripolo</text>
+<text x="220" y="109" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">S11, S12, S21, S22</text>
+<text x="80" y="42" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">puerto 1</text>
+<polyline points="30,70 142,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,70 141,74.5 141,65.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="80" y="88" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">a1 entra</text>
+<polyline points="150,120 38,120" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="30,120 39,115.5 39,124.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="80" y="138" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">b1 sale</text>
+<polyline points="290,70 402,70" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="410,70 401,74.5 401,65.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="350" y="88" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">a2 entra</text>
+<polyline points="410,120 298,120" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="290,120 299,115.5 299,124.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="350" y="138" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">b2 sale</text>
+<text x="220" y="180" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Bₓ = ondas que salen; aₓ = ondas que entran en el puerto x</text>
+</svg>

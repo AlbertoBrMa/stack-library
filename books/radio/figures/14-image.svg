@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 336" width="600" height="336" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<polyline points="60,250 570,250" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="250" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0</text>
+<polyline points="60,154.35 570,154.35" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="154.35" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">0,5</text>
+<polyline points="60,58.7 570,58.7" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="52" y="58.7" font-size="12" text-anchor="end" dominant-baseline="central" fill="var(--mute, #5b626c)">1</text>
+<polyline points="60,250 60,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">425</text>
+<polyline points="123.75,250 123.75,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="123.75" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">430</text>
+<polyline points="187.5,250 187.5,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="187.5" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">435</text>
+<polyline points="251.25,250 251.25,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="251.25" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">440</text>
+<polyline points="315,250 315,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="315" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">445</text>
+<polyline points="378.75,250 378.75,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="378.75" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">450</text>
+<polyline points="442.5,250 442.5,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="442.5" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">455</text>
+<polyline points="506.25,250 506.25,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="506.25" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">460</text>
+<polyline points="570,250 570,255" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="570" y="266" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">465</text>
+<polyline points="60,30 60,250 570,250" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="315" y="286" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">frecuencia (MHz)</text>
+<text x="60" y="14" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">amplitud en la entrada</text>
+<polyline points="173.73,250 173.73,58.7" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="173.73" cy="58.7" r="2.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<polyline points="446.58,250 446.58,77.83" fill="none" stroke="var(--yel, #b8890b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="446.58" cy="77.83" r="2.5" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<polyline points="310.16,250 310.16,39.57" fill="none" stroke="var(--mute, #5b626c)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="175.73" y="49.7" width="173.04" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="178.73" y="58.7" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--blue, #2b5b84)">señal deseada 433,92 MHz</text>
+<rect x="448.58" y="68.83" width="124.32" height="18" rx="3" fill="var(--bg, #faf8f4)" stroke="var(--bg, #faf8f4)" stroke-width="0"/>
+<text x="451.58" y="77.83" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--yel, #b8890b)">imagen 455,32 MHz</text>
+<text x="316.16" y="163.91" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">OL 444,62 MHz</text>
+<text x="300" y="328" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">OL por encima de la señal: la imagen queda a 2 FI de la deseada, del otro lado del OL</text>
+</svg>

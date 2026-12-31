@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="235" y="96" width="170" height="110" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="320" y="127" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ATmega328P</text>
+<text x="320" y="144" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">PD4: salida de datos</text>
+<text x="320" y="160" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">PD2 (INT0): entrada de datos</text>
+<text x="320" y="176" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">5 V y masa por el USB</text>
+<rect x="20" y="40" width="170" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="105" y="61" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Emisor 433,92 MHz</text>
+<text x="105" y="78" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">5 V, masa, DATA</text>
+<text x="105" y="94" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">antena de hilo de 17 cm</text>
+<rect x="450" y="40" width="170" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="535" y="61" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Receptor 433,92 MHz</text>
+<text x="535" y="78" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">5 V, masa, DATA</text>
+<text x="535" y="94" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">antena de hilo de 17 cm</text>
+<rect x="20" y="190" width="170" height="74" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="105" y="219" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">LED de prueba</text>
+<text x="105" y="236" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">en PB5, con resistencia</text>
+<polyline points="235,129 195.24,83.05" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190,77 199.29,80.86 192.49,86.75" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="450,77 410.24,122.95" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="405,129 407.49,119.25 414.29,125.14" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="235,173 195.12,220.85" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190,227 192.3,217.21 199.22,222.97" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="262" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la trama viaja por el aire; los módulos solo ven niveles 1 y 0 en DATA</text>
+</svg>

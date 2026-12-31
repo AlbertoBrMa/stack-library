@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 446" width="600" height="446" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="70" y="10" width="460" height="58" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="31" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Ley General de Telecomunicaciones</text>
+<text x="300" y="48" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Ley 11/2022, de 28 de junio, General de Telecomunicaciones</text>
+<rect x="70" y="102" width="460" height="58" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="123" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Cuadro Nacional de Atribución de Frecuencias</text>
+<text x="300" y="140" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Orden TDF/732/2026 (BOE de 17 de julio de 2026)</text>
+<rect x="70" y="194" width="460" height="58" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="300" y="215" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ERC/REC 70-03 (CEPT)</text>
+<text x="300" y="232" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">bandas, potencia y ciclo de trabajo de los SRD</text>
+<rect x="70" y="286" width="460" height="58" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="300" y="307" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">EN 300 220 y EN 300 328 (ETSI)</text>
+<text x="300" y="324" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ensayos que demuestran el cumplimiento</text>
+<rect x="70" y="378" width="460" height="58" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="300" y="399" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Tu equipo</text>
+<text x="300" y="416" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">declaración de conformidad y marcado CE</text>
+<polyline points="300,68 300,94" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,102 295.5,93 304.5,93" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,160 300,186" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,194 295.5,185 304.5,185" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,252 300,278" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,286 295.5,277 304.5,277" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,344 300,370" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,378 295.5,369 304.5,369" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

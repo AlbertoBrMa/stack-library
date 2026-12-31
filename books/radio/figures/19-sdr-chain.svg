@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 238" width="670" height="238" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="10" width="180" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="100" y="39" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Antena</text>
+<text x="100" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">señal de 433 a 868 MHz</text>
+<rect x="240" y="10" width="180" height="74" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="330" y="39" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Front-end analógico</text>
+<text x="330" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">filtro, LNA, mezclador con OL</text>
+<rect x="470" y="10" width="180" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="560" y="39" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ADC de 8 bits</text>
+<text x="560" y="56" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">2,4 millones de muestras/s</text>
+<rect x="470" y="154" width="180" height="74" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="560" y="183" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Muestras IQ</text>
+<text x="560" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pares (I, Q) en bytes</text>
+<rect x="240" y="154" width="180" height="74" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="330" y="183" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Procesado en el PC</text>
+<text x="330" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">quitar continua, filtrar, decimar</text>
+<rect x="10" y="154" width="180" height="74" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="100" y="183" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Demodulación</text>
+<text x="100" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">FM, AM o ASK: audio o bits</text>
+<polyline points="190,47 232,47" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240,47 231,51.5 231,42.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="420,47 462,47" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="470,47 461,51.5 461,42.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="560,84 560,146" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="560,154 555.5,145 564.5,145" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="470,191 428,191" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="420,191 429,186.5 429,195.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="240,191 198,191" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190,191 199,186.5 199,195.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

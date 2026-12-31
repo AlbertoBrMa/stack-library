@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="20" y="60" width="190" height="180" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="115" y="134" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ATmega328P</text>
+<text x="115" y="151" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">16 MHz, con C</text>
+<text x="115" y="167" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">SPI en modo maestro</text>
+<rect x="390" y="60" width="190" height="180" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="485" y="134" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">SX1276</text>
+<text x="485" y="151" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">LoRa a 868 MHz</text>
+<text x="485" y="167" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">SPI esclavo</text>
+<polyline points="210,96 382,96" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390,96 381,100.5 381,91.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="300" y="88" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">SCK</text>
+<polyline points="210,124 382,124" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390,124 381,128.5 381,119.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="300" y="116" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">MOSI</text>
+<polyline points="390,152 218,152" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="210,152 219,147.5 219,156.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="300" y="144" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">MISO</text>
+<polyline points="210,180 382,180" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390,180 381,184.5 381,175.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="300" y="172" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">NSS</text>
+<polyline points="390,208 218,208" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="210,208 219,203.5 219,212.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="300" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">DIO0</text>
+<text x="300" y="268" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">Los pines concretos están en el texto del capítulo.</text>
+</svg>

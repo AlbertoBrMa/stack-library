@@ -148,6 +148,7 @@
                 {"book": "power"},
                 {"book": "pcb"},
                 {"book": "signals"},
+                {"book": "radio"},
                 {"book": "reliability"}
               ]
             }

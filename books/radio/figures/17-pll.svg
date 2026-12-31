@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="12" y="70" width="100" height="64" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="62" y="86" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Referencia</text>
+<text x="62" y="103" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">f_ref</text>
+<text x="62" y="119" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">p. ej. 25 kHz</text>
+<rect x="132" y="70" width="124" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="194" y="86" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Detector</text>
+<text x="194" y="103" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de fase y</text>
+<text x="194" y="119" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">frecuencia</text>
+<rect x="276" y="70" width="110" height="64" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="331" y="86" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Filtro</text>
+<text x="331" y="103" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">de lazo</text>
+<text x="331" y="119" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">promedia</text>
+<rect x="406" y="70" width="110" height="64" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="461" y="86" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">VCO</text>
+<text x="461" y="103" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">oscilador</text>
+<text x="461" y="119" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">por tensión</text>
+<rect x="536" y="70" width="96" height="64" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="584" y="94" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Salida</text>
+<text x="584" y="111" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N · f_ref</text>
+<rect x="406" y="176" width="110" height="44" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="461" y="190" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Divisor ÷N</text>
+<text x="461" y="207" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">N entero</text>
+<polyline points="112,102 124,102" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="132,102 123,106.5 123,97.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="256,102 268,102" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="276,102 267,106.5 267,97.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="386,102 398,102" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="406,102 397,106.5 397,97.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="516,102 528,102" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="536,102 527,106.5 527,97.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="461,134 461,168" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="461,176 456.5,167 465.5,167" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="406,198 200,198" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="192,198 201,193.5 201,202.5" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<polyline points="192,198 193.75,142" fill="none" stroke="var(--blue, #2b5b84)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="194,134 198.22,143.14 189.22,142.86" fill="var(--blue, #2b5b84)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="28" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">el bucle fuerza que la salida dividida por N sea igual a la referencia</text>
+</svg>

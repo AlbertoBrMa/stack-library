@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 526" width="600" height="526" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="80" y="10" width="440" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Potencia de salida: +14 dBm</text>
+<text x="300" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">el módulo, a 868 MHz</text>
+<rect x="80" y="86" width="440" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="103" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Antena del transmisor: +2 dBi</text>
+<text x="300" y="120" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ganancia respecto a la isótropa</text>
+<rect x="80" y="162" width="440" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="300" y="179" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Pérdida en el espacio libre: -91,2 dB</text>
+<text x="300" y="196" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">a 1 km y 868 MHz (32,44 + 20 log d + 20 log f)</text>
+<rect x="80" y="238" width="440" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="255" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Antena del receptor: +2 dBi</text>
+<text x="300" y="272" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la misma antena en los dos extremos</text>
+<rect x="80" y="314" width="440" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="300" y="331" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Potencia en el receptor: -73,2 dBm</text>
+<text x="300" y="348" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">14 + 2 - 91,2 + 2</text>
+<rect x="80" y="390" width="440" height="50" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="300" y="407" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Sensibilidad de SF12 y 125 kHz: -137 dBm</text>
+<text x="300" y="424" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">tabla del SX1276, revisión 7</text>
+<rect x="80" y="466" width="440" height="50" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="300" y="483" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Margen del enlace: 63,8 dB</text>
+<text x="300" y="500" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">lo que sobra para lluvia, obstáculos y envejecimiento</text>
+<polyline points="300,60 300,78" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,86 295.5,77 304.5,77" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,136 300,154" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,162 295.5,153 304.5,153" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,212 300,230" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,238 295.5,229 304.5,229" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,288 300,306" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,314 295.5,305 304.5,305" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,364 300,382" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,390 295.5,381 304.5,381" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="300,440 300,458" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,466 295.5,457 304.5,457" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "title": "Radiofrecuencia y comunicaciones",
+  "subtitle": "De los decibelios de un enlace a la antena y al protocolo: cómo se mueve una señal por el aire, con medidas, simulaciones y módulos de radio de verdad.",
+  "topic": "radiofrecuencia y comunicaciones inalámbricas desde cero (decibelios y presupuesto de enlace, adaptación con la carta de Smith, parásitos y osciladores, amplificadores, mezcladores y filtros de RF, parámetros S, analizador de espectros, modulaciones analógicas y digitales, receptores y ruido, PLL y síntesis, referencias de frecuencia, SDR, protocolos de corta distancia, antenas en la práctica y normativa del espectro)",
+  "note": "Libro de la parte de circuitos y comunicaciones del ala de electrónica: sigue a Circuitos, Electrónica digital, Electrónica analógica, Señales y control y Electromagnetismo y ondas, y los cita sin repetirlos. Los ejemplos de Python usan solo la biblioteca estándar; los circuitos, ngspice. Las medidas de los proyectos de mesa son esperadas, no medidas aquí. Nada de este libro usa la red de 230 V ni emite fuera de la normativa de baja potencia de cada banda.",
+  "color": "#075985",
+  "order": 27,
+  "parts": [
+    {"name": "Qué es comunicar por radio", "chapters": [1, 2, 3]},
+    {"name": "Circuitos de radiofrecuencia", "chapters": [4, 5, 6, 7, 8]},
+    {"name": "Medir en radiofrecuencia", "chapters": [9, 10, 11]},
+    {"name": "Modulación y recepción", "chapters": [12, 13, 14, 15, 16]},
+    {"name": "Frecuencia y sincronismo", "chapters": [17, 18, 19]},
+    {"name": "Comunicaciones reales", "chapters": [20, 21, 22, 23, 24]}
+  ]
+}

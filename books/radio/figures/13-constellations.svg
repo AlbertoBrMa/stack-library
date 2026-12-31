@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="150" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">QPSK: 4 símbolos</text>
+<text x="450" y="30" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">16-QAM: 16 símbolos</text>
+<polyline points="66.8,140 233.2,140" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,56.8 150,223.2" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="233.2" y="154" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">I</text>
+<text x="158" y="56.8" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Q</text>
+<circle cx="113.23" cy="176.77" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="113.23" y="160.77" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">00</text>
+<circle cx="113.23" cy="103.23" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="113.23" y="87.23" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">01</text>
+<circle cx="186.77" cy="176.77" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="186.77" y="160.77" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">10</text>
+<circle cx="186.77" cy="103.23" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="186.77" y="87.23" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">11</text>
+<polyline points="363.6,140 536.4,140" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450,53.6 450,226.4" fill="none" stroke="var(--mute, #5b626c)" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="536.4" y="154" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">I</text>
+<text x="458" y="53.6" font-size="12" text-anchor="start" dominant-baseline="central" fill="var(--mute, #5b626c)">Q</text>
+<circle cx="378" cy="212" r="5" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<text x="378" y="196" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0000</text>
+<circle cx="378" cy="164" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="378" y="148" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0001</text>
+<circle cx="378" cy="116" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="378" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0011</text>
+<circle cx="378" cy="68" r="5" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<text x="378" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0010</text>
+<circle cx="426" cy="212" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="426" y="196" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0100</text>
+<circle cx="426" cy="164" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="426" y="148" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0101</text>
+<circle cx="426" cy="116" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="426" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0111</text>
+<circle cx="426" cy="68" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="426" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">0110</text>
+<circle cx="474" cy="212" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="474" y="196" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1100</text>
+<circle cx="474" cy="164" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="474" y="148" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1101</text>
+<circle cx="474" cy="116" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="474" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1111</text>
+<circle cx="474" cy="68" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="474" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1110</text>
+<circle cx="522" cy="212" r="5" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<text x="522" y="196" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1000</text>
+<circle cx="522" cy="164" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="522" y="148" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1001</text>
+<circle cx="522" cy="116" r="5" fill="var(--blue, #2b5b84)" stroke="none" stroke-width="1.5"/>
+<text x="522" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1011</text>
+<circle cx="522" cy="68" r="5" fill="var(--yel, #b8890b)" stroke="none" stroke-width="1.5"/>
+<text x="522" y="52" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-family="var(--font-mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace)">1010</text>
+<text x="300" y="284" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">QAM: cada eje lleva 2 bits en Gray; las esquinas (amarillo) son los símbolos de mayor potencia</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<text x="320" y="18" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Superheterodino: la señal pasa por una frecuencia intermedia fija</text>
+<rect x="10" y="40" width="104" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="62" y="63" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Filtro RF</text>
+<text x="62" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">deja la banda</text>
+<rect x="132" y="40" width="104" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="184" y="55" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">LNA</text>
+<text x="184" y="72" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">amplifica</text>
+<text x="184" y="88" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">y añade ruido</text>
+<polyline points="114,71 124,71" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="132,71 123,75.5 123,66.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="254" y="40" width="104" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="306" y="63" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Mezclador</text>
+<text x="306" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">RF - OL = FI</text>
+<polyline points="236,71 246,71" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="254,71 245,75.5 245,66.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="376" y="40" width="104" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="428" y="63" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Filtro FI</text>
+<text x="428" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">estrecho, fijo</text>
+<polyline points="358,71 368,71" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="376,71 367,75.5 367,66.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="498" y="40" width="104" height="62" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="550" y="63" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Detector</text>
+<text x="550" y="80" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">demodula</text>
+<polyline points="480,71 490,71" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="498,71 489,75.5 489,66.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="136" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">el oscilador local (OL) se sintoniza; la FI no cambia</text>
+<text x="320" y="166" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">Conversión directa: la señal baja a banda base en un paso</text>
+<rect x="10" y="196" width="104" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="62" y="219" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Filtro RF</text>
+<text x="62" y="236" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">deja la banda</text>
+<rect x="132" y="196" width="104" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="184" y="219" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">LNA</text>
+<text x="184" y="236" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">amplifica</text>
+<polyline points="114,227 124,227" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="132,227 123,231.5 123,222.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="254" y="196" width="104" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="306" y="219" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Mezcla I/Q</text>
+<text x="306" y="236" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">OL a 0° y 90°</text>
+<polyline points="236,227 246,227" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="254,227 245,231.5 245,222.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="376" y="196" width="104" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="428" y="219" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Filtros I/Q</text>
+<text x="428" y="236" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">paso bajo</text>
+<polyline points="358,227 368,227" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="376,227 367,231.5 367,222.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<rect x="498" y="196" width="104" height="62" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="550" y="219" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">ADC</text>
+<text x="550" y="236" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">muestras I y Q</text>
+<polyline points="480,227 490,227" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="498,227 489,231.5 489,222.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="288" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)">I y Q: dos señales en cuadratura que juntas dan el signo de la frecuencia</text>
+</svg>

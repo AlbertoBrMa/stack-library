@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230" width="440" height="230" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="160" y="80" width="120" height="80" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="220" y="104" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Mezclador</text>
+<text x="220" y="121" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">multiplica</text>
+<text x="220" y="137" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">dos señales</text>
+<rect x="10" y="90" width="110" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="65" y="112" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Antena o filtro</text>
+<text x="65" y="129" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">RF: 433 MHz</text>
+<rect x="160" y="10" width="120" height="50" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="220" y="27" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Oscilador local</text>
+<text x="220" y="44" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">LO: 423 MHz</text>
+<rect x="320" y="90" width="110" height="60" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="375" y="112" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Filtro de FI</text>
+<text x="375" y="129" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">FI: 10 MHz</text>
+<polyline points="120,120 152,120" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,120 151,124.5 151,115.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="220,60 220,72" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,80 215.5,71 224.5,71" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="280,120 312,120" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="320,120 311,124.5 311,115.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="220" y="200" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">la salida tiene RF − LO, RF + LO y restos de ambas</text>
+</svg>

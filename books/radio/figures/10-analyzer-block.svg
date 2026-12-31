@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" width="640" height="180" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<rect x="10" y="50" width="100" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="60" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Entrada</text>
+<text x="60" y="94" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">atenuador</text>
+<rect x="135" y="50" width="110" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="190" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Mezclador</text>
+<text x="190" y="94" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">con el oscilador</text>
+<rect x="270" y="50" width="110" height="70" rx="6" fill="var(--blue-bg, #e8f0f7)" stroke="var(--blue, #2b5b84)" stroke-width="1.5"/>
+<text x="325" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Filtro de FI</text>
+<text x="325" y="94" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">ancho = RBW</text>
+<rect x="405" y="50" width="100" height="70" rx="6" fill="var(--bg, #faf8f4)" stroke="var(--ink, #1c1f24)" stroke-width="1.5"/>
+<text x="455" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Detector</text>
+<text x="455" y="94" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">pico, muestra…</text>
+<rect x="530" y="50" width="100" height="70" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="580" y="77" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Pantalla</text>
+<text x="580" y="94" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">nivel en dBm</text>
+<rect x="135" y="140" width="110" height="30" rx="6" fill="var(--yel-bg, #fcf5dc)" stroke="var(--yel, #b8890b)" stroke-width="1.5"/>
+<text x="190" y="155" font-size="14" text-anchor="middle" dominant-baseline="central" fill="var(--ink, #1c1f24)" font-weight="600">Barrido (VCO)</text>
+<polyline points="110,85 127,85" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="135,85 126,89.5 126,80.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="245,85 262,85" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="270,85 261,89.5 261,80.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="380,85 397,85" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="405,85 396,89.5 396,80.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="505,85 522,85" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="530,85 521,89.5 521,80.5" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<polyline points="190,140 190,128" fill="none" stroke="var(--ink, #1c1f24)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190,120 194.5,129 185.5,129" fill="var(--ink, #1c1f24)" stroke="none" stroke-linejoin="round"/>
+<text x="320" y="170" font-size="12" text-anchor="middle" dominant-baseline="central" fill="var(--mute, #5b626c)">el barrido mueve el oscilador y la pantalla a la vez</text>
+</svg>
